@@ -1,0 +1,219 @@
+{
+  "manifest": "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+  "manifest_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "test_split": "test",
+  "test_count": 149,
+  "component": "2",
+  "inference": {
+    "input": "full 512x512 RGB tile, uint8 divided by 255",
+    "model_mode": "eval",
+    "gradients": false,
+    "test_time_augmentation": false,
+    "threshold": 0.5,
+    "positive_prediction": "mean_probability >= 0.5",
+    "valid_policy": "edge_connected_black_4_neighbors_keep_positive_v1",
+    "batch_size": 4,
+    "order": "test filenames sorted ascending",
+    "last_batch": "remaining samples only; no padding or duplication",
+    "precision": "float32; no autocast",
+    "seed": 0,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "normalization": "RGB / 255, then recorded encoder mean and std",
+    "decoder": "Conv2d(1024,1,1), bilinear logits to 512x512, align_corners=False",
+    "probability": "sigmoid after logit interpolation"
+  },
+  "mosaic": {
+    "native_grid_step_pixels": 256,
+    "coordinates": "frozen manifest grid coordinates",
+    "probability_aggregation": "equal mean over valid tile contributions",
+    "validity": "union of valid tile contributions",
+    "label_conflict": "abort if valid overlapping labels disagree",
+    "metrics": "count each covered valid mosaic pixel exactly once",
+    "uncovered_pixels": "excluded"
+  },
+  "reporting": {
+    "metrics": [
+      "iou",
+      "f1",
+      "precision",
+      "recall"
+    ],
+    "zero_denominator": null,
+    "seeds": "report separately, then mean and sample standard deviation",
+    "ensemble": false
+  },
+  "spatial_bootstrap": {
+    "block_side_pixels": 833,
+    "block_grid_origin_native_xy": [
+      0,
+      0
+    ],
+    "nominal_uav_pixel_metres": 0.6,
+    "nominal_block_side_metres": 499.8,
+    "resolution_status": "nominal, not independently verified",
+    "unit": "nonempty blocks on the original component coordinate grid",
+    "sampling": "sample blocks with replacement; pool their confusion counts",
+    "replicates": 10000,
+    "seed": 20261127,
+    "confidence": 0.95,
+    "interval": "percentile",
+    "across_seeds": "use identical block draws; average per-seed metrics",
+    "undefined_replicates": "exclude per metric and report their count",
+    "limitation": "conditional on these checkpoints and this test region"
+  },
+  "boundary_evaluation": {
+    "tolerance_pixels": 2,
+    "distance": "Euclidean on original UAV pixel grid",
+    "boundary": "one-pixel inner boundary using 3x3 erosion",
+    "aggregation": "pooled matched boundary counts on deduplicated mosaic",
+    "coverage_edge_policy": "exclude a 3-pixel square erosion band from scored support",
+    "both_boundaries_empty": null,
+    "exactly_one_boundary_empty_f1": 0.0,
+    "reporting": "per-seed score, seed mean and sample standard deviation"
+  },
+  "created_utc": "2026-11-28T21:42:59.680624+00:00",
+  "scope": "A484 frozen DINOv3 linear heads; two variants, three seeds each",
+  "status": "fixed_before_test_inference",
+  "reference_protocol": "reports/tables/uav_segformer_A_v1_test_protocol.json",
+  "reference_protocol_sha256": "e2795e4d19e9fc678743c7ab8ecad1a0a7e2bc71b9c814cc5f9fd7f9b78e2fb3",
+  "training_summary_sha256": "6fdd855305290e6de38f11c4a020317c1bac9a8d6d1358ce4a31d95fca3680a4",
+  "feature_cache_index_sha256": "25a81308a2a31669f370fe672518c9ceff5e17127f8018990ec144d0cb501eab",
+  "runs": [
+    {
+      "variant": "lvd1689m",
+      "seed": 17,
+      "run_json": "experiments/uav_A_dinov3_linear_lvd1689m_seed17_j95n_4vt/run.json",
+      "run_json_sha256": "88edaddb31050cae27a4e3f3207996019f6d4fb25240540ae2e74a7314d6b589",
+      "checkpoint": "experiments/uav_A_dinov3_linear_lvd1689m_seed17_j95n_4vt/best.pt",
+      "checkpoint_sha256": "7e7879e6500808aa52188fb3440cfbae08737a3492b51bde481772f24ca207db",
+      "best_epoch": 99
+    },
+    {
+      "variant": "lvd1689m",
+      "seed": 42,
+      "run_json": "experiments/uav_A_dinov3_linear_lvd1689m_seed42_jkt19ijj/run.json",
+      "run_json_sha256": "15ea8528fac99dc5709a5aae6565e6a9294eeb9087424724d114367a37d31fb9",
+      "checkpoint": "experiments/uav_A_dinov3_linear_lvd1689m_seed42_jkt19ijj/best.pt",
+      "checkpoint_sha256": "d3a5837863773f139c98f546bf7e935194ce002dec7041cb3f7547ac6a48c449",
+      "best_epoch": 100
+    },
+    {
+      "variant": "lvd1689m",
+      "seed": 123,
+      "run_json": "experiments/uav_A_dinov3_linear_lvd1689m_seed123_0h5fzgnq/run.json",
+      "run_json_sha256": "65b2c1aabfafebe55d0a937f5ed644a0872f8804a6d2c95c361d0166596db993",
+      "checkpoint": "experiments/uav_A_dinov3_linear_lvd1689m_seed123_0h5fzgnq/best.pt",
+      "checkpoint_sha256": "8df1c2031ebbe51e8d921e9d64f5af9f9ae83c0a9c70b069f7e5e66f99d201f9",
+      "best_epoch": 96
+    },
+    {
+      "variant": "sat493m",
+      "seed": 17,
+      "run_json": "experiments/uav_A_dinov3_linear_sat493m_seed17_y1__6_sh/run.json",
+      "run_json_sha256": "d1252119889673d887dfdc3001700db668fdda5985633efcb0781dd848a810fb",
+      "checkpoint": "experiments/uav_A_dinov3_linear_sat493m_seed17_y1__6_sh/best.pt",
+      "checkpoint_sha256": "f8e3484b18b5c107b4514a7234efb99021015ad6a5a68b056f963de6ad84a75e",
+      "best_epoch": 99
+    },
+    {
+      "variant": "sat493m",
+      "seed": 42,
+      "run_json": "experiments/uav_A_dinov3_linear_sat493m_seed42_uw22775g/run.json",
+      "run_json_sha256": "aa588a0778985daaf00164cdbc7def3d83fc5e995cac0dfe0a07680177bb05d8",
+      "checkpoint": "experiments/uav_A_dinov3_linear_sat493m_seed42_uw22775g/best.pt",
+      "checkpoint_sha256": "82afe59cdae751c32f78338a47d321a6fdd5e957fb766b23b8cf75f7f3991362",
+      "best_epoch": 100
+    },
+    {
+      "variant": "sat493m",
+      "seed": 123,
+      "run_json": "experiments/uav_A_dinov3_linear_sat493m_seed123_ekwkz7tq/run.json",
+      "run_json_sha256": "15d128d732415c8cd6f7be1de57235f5054dc9739aad26e4c7415118d9443a99",
+      "checkpoint": "experiments/uav_A_dinov3_linear_sat493m_seed123_ekwkz7tq/best.pt",
+      "checkpoint_sha256": "6099d719ecfa116b4b2dee313b289de0453885b23c56c0328760eb5c391ea49b",
+      "best_epoch": 97
+    }
+  ],
+  "encoders": {
+    "lvd1689m": {
+      "directory": "weights/dinov3/dinov3-vitl16-pretrain-lvd1689m",
+      "revision": "ea8dc2863c51be0a264bab82070e3e8836b02d51",
+      "image_mean": [
+        0.48500001430511475,
+        0.4560000002384186,
+        0.4059999883174896
+      ],
+      "image_std": [
+        0.2290000021457672,
+        0.2240000069141388,
+        0.22499999403953552
+      ],
+      "files_sha256": {
+        "model.safetensors": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+        "config.json": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5",
+        "preprocessor_config.json": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7"
+      }
+    },
+    "sat493m": {
+      "directory": "weights/dinov3/dinov3-vitl16-pretrain-sat493m",
+      "revision": "f692fa42da72c6797b67cd73494a168d1120d3ee",
+      "image_mean": [
+        0.4300000071525574,
+        0.41100001335144043,
+        0.29600000381469727
+      ],
+      "image_std": [
+        0.21299999952316284,
+        0.15600000321865082,
+        0.14300000667572021
+      ],
+      "files_sha256": {
+        "model.safetensors": "4e6356d992c1301b5e7c275f465e47296c5c4ad17052e262b29fc21e82ccc698",
+        "config.json": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5",
+        "preprocessor_config.json": "75df1d1f640a714fc160a5041554c5624e5d0cc4c81af2ca7695725f2c9d8c01"
+      }
+    }
+  },
+  "environment": {
+    "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+    "packages": {
+      "torch": "2.8.0+cu128",
+      "torchvision": "0.23.0+cu128",
+      "numpy": "2.3.2",
+      "scipy": "1.17.1",
+      "rasterio": "1.4.4",
+      "transformers": "4.57.1",
+      "huggingface-hub": "0.36.0",
+      "safetensors": "0.8.0",
+      "segmentation-models-pytorch": "0.6.0"
+    }
+  },
+  "constraints": [
+    "No threshold, checkpoint, or hyperparameter selection using test results.",
+    "Training validation scores were tile-pooled without overlap deduplication.",
+    "This A484 result is not an equal-sample factorial comparison.",
+    "Spatial bootstrap does not establish independence of geographic regions.",
+    "Frozen pretrained encoder with a trained 1025-parameter linear head.",
+    "Not an initialization-only comparison against fully trained random models.",
+    "Report each variant separately; no ensemble across variants or seeds.",
+    "Do not select a variant or alter training based on these test results."
+  ],
+  "source_sha256": {
+    "scripts/training/dinov3_linear_a_v1.py": "c190bb3079bf4500f3f55546e996ac1944aa9555d3f6949c424bac9f2b8915ba",
+    "src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "src/data/uav_data.py": "c1f5fbc2bd9f434a117f31461e68f0e70e1633dc3eea7332589d202fde3fed23",
+    "src/data/uav_formal_v1.py": "7b6efe700dd038526f36f90eda027e909440cad95220d29d1936c19ac0bec09a",
+    "src/metrics/binary_segmentation.py": "c0695d2301ad0ee13f24e6272b373343bdbcdab3e6a7d9df4099719179642c5b",
+    "src/metrics/boundary_v1.py": "f018cf9511c17421a3fdc590a14360429b045760428c822f14c41a2b19383301",
+    "src/metrics/mosaic_v1.py": "3ef658e14c1790b4a645b2c9e3ac7be862915d1e7c2f136260e9e8dab601ce8c",
+    "src/metrics/spatial_bootstrap_v1.py": "d7aded1451e39c7bed61135186b666ecdf9cc46713a79ee3cce7b3882468f8d2",
+    "src/models/deeplabv3plus.py": "51e664c8218dc65b7fb1fd40e260406a8fc7ad0856c34226b96f21a41fd8c2ff",
+    "src/models/dinov3_segmentation.py": "4c40d789be38f2d909d121acce93e2c9e5b0b1261d511d132559110c8929a9e1",
+    "src/models/segformer.py": "20665eebcef1ef6d6bb34a9af1e74e17f8ad78342ef96d3d72c1a9974a870a0d",
+    "src/training/exploratory.py": "787936e339234469e7396c998f789a9a317fcaabb344b6f7a82d50150365e661",
+    "src/training/segmentation_steps.py": "04abaa97ded8d0ccd466785a4dbf0eb8f364a9bc8440c787bf67db4fe8771f37"
+  }
+}
