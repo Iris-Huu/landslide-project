@@ -19,12 +19,12 @@ from src.data_audit.audit_nodata_candidate import find_candidate
 from src.metrics.binary_segmentation import ConfusionMatrix
 
 MANIFEST = ROOT / "data/interim/splits/moxitaidi_unified_spatial_manifest_v1.csv"
-AUDIT = ROOT / "reports/tables/moxitaidi_nodata_audit_v1.csv"
-OLD_REVIEW = ROOT / "reports/tables/uav_train_val_review_selection_v1.json"
+AUDIT = ROOT / "data/interim/audits/moxitaidi_nodata_audit_v1.csv"
+OLD_REVIEW = ROOT / "data/interim/audits/uav_train_val_review_selection_v1.json"
 SENSITIVITY = ROOT / "experiments/uav_val_error_y69erm3a/summary.json"
 DATA = ROOT / "data/raw/CAS/Moxitaidi_UAV_0.6m"
-OUT = ROOT / "reports/figures/uav_nodata_review_supplement_v1"
-TABLE = ROOT / "reports/tables/uav_nodata_review_supplement_v1.json"
+OUT = ROOT / "data/interim/image_previews/uav_nodata_review_supplement_v1"
+TABLE = ROOT / "data/interim/audits/uav_nodata_review_supplement_v1.json"
 
 
 def validate_partition(full, retained, excluded):

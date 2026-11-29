@@ -40,7 +40,7 @@ DATASET_DIR = (
     / "Moxitaidi_UAV_0.6m"
 )
 
-OUTPUT_DIR = PROJECT_DIR / "reports" / "figures"
+OUTPUT_DIR = PROJECT_DIR / "data/interim/image_previews"
 OUTPUT_PATH = OUTPUT_DIR / "UAV_nodata_landslide_overlap.png"
 
 # 根据前面的统计，选择重叠像素最多的 5 张无人机影像

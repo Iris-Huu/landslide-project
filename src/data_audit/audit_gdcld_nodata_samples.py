@@ -23,7 +23,7 @@ PROJECT = Path(__file__).resolve().parents[2]
 ROOT = PROJECT / "data/raw/GDCLD/Lushan_extracted"
 
 OUTPUT = (
-    PROJECT / "reports/tables/"
+    PROJECT / "data/interim/audits/"
     "gdcld_lushan_nodata_samples_v1.csv"
 )
 

@@ -10,7 +10,6 @@ UAV_SPLIT = ROOT / "data/interim/splits/moxitaidi_uav_split_candidate_v1.csv"
 SAT_RISK = ROOT / "data/interim/splits/satellite_leakage_risk_v1.csv"
 
 OUTPUT = ROOT / "data/interim/splits/moxitaidi_unified_spatial_manifest_v1.csv"
-REPORT = ROOT / "reports/moxitaidi_unified_spatial_manifest_validation_v1.md"
 
 def read_rows(path):
     if not path.is_file():
@@ -169,7 +168,6 @@ report += [
     "",
 ]
 
-REPORT.write_text("\n".join(report), encoding="utf-8")
 
 print("===== 统一划分清单生成成功 =====")
 print("SAT图块：", len(sat_grid))
@@ -180,4 +178,3 @@ print("UAV划分：", dict(
 ))
 print("正式批准训练数量：", sum(r["approved_for_training"] for r in rows))
 print("CSV：", OUTPUT)
-print("报告：", REPORT)

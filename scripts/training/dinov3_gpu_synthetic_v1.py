@@ -14,7 +14,7 @@ import huggingface_hub
 from src.models.dinov3_segmentation import build_local_dinov3
 from src.training.segmentation_steps import train_step
 
-OUT = ROOT / "reports/tables/dinov3_gpu_synthetic_v1.json"
+OUT = ROOT / "data/interim/audits/dinov3_gpu_synthetic_v1.json"
 if OUT.exists():
     raise SystemExit("检查记录已存在，未重复运行。")
 if not torch.cuda.is_available():

@@ -1,0 +1,23 @@
+{
+  "dataset": "e2_palu",
+  "image_count": 817,
+  "candidate_edges": 1273,
+  "used_edges": 1273,
+  "skipped_by_status": {},
+  "component_count": 21,
+  "largest_components": [
+    588,
+    82,
+    22,
+    19,
+    15,
+    14,
+    14,
+    9,
+    9,
+    6
+  ],
+  "isolated_images": 0,
+  "conflict_count": 0,
+  "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+}

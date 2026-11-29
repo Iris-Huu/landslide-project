@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "experiment": "E2_equal_N_draft",
+  "status": "draft_pending_common_N",
+  "execution_authorized": false,
+  "common_n": null,
+  "max_updates": null,
+  "sampling_seed": 20261129,
+  "training_seeds": [
+    17,
+    42,
+    123
+  ],
+  "all_models_share_training_manifest": true,
+  "model": {
+    "architecture": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "tile_size": 512,
+  "batch_size": 4,
+  "learning_rate": 0.0001,
+  "validate_every_updates": null,
+  "validation_manifest": null,
+  "units": {
+    "A": {
+      "train_manifest": null,
+      "source_quotas": null
+    },
+    "B": {
+      "train_manifest": null,
+      "source_quotas": null
+    },
+    "C": {
+      "train_manifest": null,
+      "source_quotas": null
+    },
+    "D": {
+      "train_manifest": null,
+      "source_quotas": null
+    }
+  },
+  "candidate_reference": "../../../data/interim/splits/e2_equal234_candidates_v1/all_candidates.csv",
+  "candidate_N234_status": "alternative for discussion because B<300, not approved",
+  "NoData": "edge-connected pure black 4-neighbor ignored unless positive; white kept; labels for offline training/evaluation only",
+  "C_D_grid_requirement": false,
+  "D_absolute_resolution": "unverified; does not block baseline E2 or require D prime",
+  "data_root": "../../../",
+  "runtime_preflight": {
+    "candidate_checks": {
+      "path": "../../../data/interim/audits/e2_runtime_preflight_v1/run.json",
+      "sha256": "0f44b73d8c29ab1dc4295074b59cb4ad723dc3624c355577e9a5a33316c115e8"
+    },
+    "model_checks_corrected_environment": {
+      "path": "../../../data/interim/audits/e2_model_preflight_v2/run.json",
+      "sha256": "52f3c0d6f6fe8c4c2fe642b600a5494c0e7c16be9a18fd2c288f15f23d4c851c"
+    }
+  },
+  "compatible_runtime_versions": {
+    "transformers": "4.57.1",
+    "huggingface-hub": "0.36.0"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "anchor": "sat156 confirmed independently to uav2",
+  "relations": [
+    {
+      "source": "sat_148",
+      "target": "sat_156",
+      "unique_matches": 17,
+      "status": "geometric_support_failed",
+      "scale": 0.482318098572668,
+      "rotation_degrees": 60.726877719512,
+      "fit_inliers": 2,
+      "holdout_total": 6,
+      "holdout_inliers": 0,
+      "holdout_median_error_working": 280.2700121545215,
+      "support_span_working_xy": [
+        794.240478515625,
+        749.7247314453125
+      ],
+      "matrix_working": [
+        [
+          0.23584067526158906,
+          -0.42072547356074314,
+          670.638545515522
+        ],
+        [
+          0.42072547356074314,
+          0.23584067526158906,
+          -83.83453359865973
+        ]
+      ]
+    },
+    {
+      "source": "sat_157",
+      "target": "sat_156",
+      "unique_matches": 8,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "sat_153",
+      "target": "sat_156",
+      "unique_matches": 1,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "sat_161",
+      "target": "sat_156",
+      "unique_matches": 3,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "sat_160",
+      "target": "sat_156",
+      "unique_matches": 2,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "sat_150",
+      "target": "sat_156",
+      "unique_matches": 2,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "sat_151",
+      "target": "sat_156",
+      "unique_matches": 6,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "sat_155",
+      "target": "sat_156",
+      "unique_matches": 5,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "sat_162",
+      "target": "sat_156",
+      "unique_matches": 2,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "sat_159",
+      "target": "sat_156",
+      "unique_matches": 3,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "sat_164",
+      "target": "sat_156",
+      "unique_matches": 0,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "uav_1",
+      "target": "sat_156",
+      "unique_matches": 6,
+      "status": "insufficient_matches"
+    },
+    {
+      "source": "uav_3",
+      "target": "sat_156",
+      "unique_matches": 6,
+      "status": "insufficient_matches"
+    }
+  ],
+  "source": "one bounded new-anchor round; no labels, component IDs not merged"
+}

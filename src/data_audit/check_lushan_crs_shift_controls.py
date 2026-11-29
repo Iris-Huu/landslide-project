@@ -25,7 +25,7 @@ LABEL1 = ROOT / "test_label/Lushan/Lushan_1.tif"
 LABEL3 = ROOT / "test_label/Lushan/Lushan_3.tif"
 
 OUTPUT = (
-    PROJECT / "reports/tables/"
+    PROJECT / "data/interim/audits/"
     "gdcld_lushan_crs_shift_controls_v1.json"
 )
 

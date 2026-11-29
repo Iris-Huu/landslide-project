@@ -1,0 +1,287 @@
+{
+  "status": "diagnostic_only",
+  "audit_csv_sha256": "ddc0eba7ecc953af3a1f86030857d8d8c5331b419ad107cd965c68732df30535",
+  "audit_summary_sha256": "74ab2431c467666b0007c2a79f6143bb61884f0e6a6dabb90612ce51443a9146",
+  "stratum_definition": [
+    "zero",
+    "(0,1%)",
+    "[1%,5%)",
+    "[5%,10%)",
+    "[10%,100%]"
+  ],
+  "capacities": [
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "pairs": 1752,
+      "example_quota_unapproved": 117,
+      "enough_total_for_example_quota": true,
+      "full_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 298,
+        "[1%,5%)": 525,
+        "[5%,10%)": 300,
+        "[10%,100%]": 629
+      },
+      "provisional_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 298,
+        "[1%,5%)": 525,
+        "[5%,10%)": 300,
+        "[10%,100%]": 629
+      },
+      "suspect_positive_overlap": 1568526,
+      "suspect_overlap_over_positive": 0.026875042427937958,
+      "relative_grid": {
+        "status": "existing_relative_grid_only",
+        "path": "data/interim/reconstructed_grids/jiuzhai_uav_05_grid_coordinates_v1.csv",
+        "sha256": "f6484bfa26d8e922b37dfd2885650345d1a558877575fdd245cd956163ac3b1e",
+        "successful_images_without_grid": [],
+        "coverage": {
+          "tiles": 1752,
+          "component_count": 23,
+          "sum_tile_pixels": 459276288,
+          "relative_grid_union_pixels": 154796032,
+          "union_over_sum": 0.3370433789954338,
+          "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+        },
+        "limitation": "Geometric coverage grouped by local component IDs; not a valid-pixel union, physical area, or proof that different components are geographically disjoint."
+      }
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "pairs": 2504,
+      "example_quota_unapproved": 117,
+      "enough_total_for_example_quota": true,
+      "full_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 207,
+        "[1%,5%)": 563,
+        "[5%,10%)": 485,
+        "[10%,100%]": 1249
+      },
+      "provisional_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 207,
+        "[1%,5%)": 563,
+        "[5%,10%)": 485,
+        "[10%,100%]": 1249
+      },
+      "suspect_positive_overlap": 388920,
+      "suspect_overlap_over_positive": 0.0040783089853645,
+      "relative_grid": {
+        "status": "existing_relative_grid_only",
+        "path": "data/interim/reconstructed_grids/longxi_uav_grid_coordinates_v1.csv",
+        "sha256": "d24f7a5dd475dfc4a3a554474118c7cb4d7f3b142e163cb292244b77be6b0503",
+        "successful_images_without_grid": [],
+        "coverage": {
+          "tiles": 2504,
+          "component_count": 9,
+          "sum_tile_pixels": 656408576,
+          "relative_grid_union_pixels": 194445312,
+          "union_over_sum": 0.2962260383386581,
+          "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+        },
+        "limitation": "Geometric coverage grouped by local component IDs; not a valid-pixel union, physical area, or proof that different components are geographically disjoint."
+      }
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "pairs": 1769,
+      "example_quota_unapproved": 46,
+      "enough_total_for_example_quota": true,
+      "full_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 285,
+        "[1%,5%)": 647,
+        "[5%,10%)": 347,
+        "[10%,100%]": 490
+      },
+      "provisional_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 285,
+        "[1%,5%)": 646,
+        "[5%,10%)": 348,
+        "[10%,100%]": 490
+      },
+      "suspect_positive_overlap": 1918,
+      "suspect_overlap_over_positive": 4.6952490811277593e-05,
+      "relative_grid": {
+        "status": "existing_relative_grid_only",
+        "path": "data/interim/reconstructed_grids/longxi_sat_grid_coordinates_v1.csv",
+        "sha256": "0d6e43f08b2d6214e82d7c1d782b23167fcde8bd7fd9daf3a837eec65a1e041f",
+        "successful_images_without_grid": [],
+        "coverage": {
+          "tiles": 1769,
+          "component_count": 32,
+          "sum_tile_pixels": 463732736,
+          "relative_grid_union_pixels": 162070528,
+          "union_over_sum": 0.3494912379875636,
+          "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+        },
+        "limitation": "Geometric coverage grouped by local component IDs; not a valid-pixel union, physical area, or proof that different components are geographically disjoint."
+      }
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "pairs": 1155,
+      "example_quota_unapproved": 47,
+      "enough_total_for_example_quota": true,
+      "full_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 130,
+        "[1%,5%)": 299,
+        "[5%,10%)": 241,
+        "[10%,100%]": 485
+      },
+      "provisional_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 130,
+        "[1%,5%)": 297,
+        "[5%,10%)": 242,
+        "[10%,100%]": 486
+      },
+      "suspect_positive_overlap": 391333,
+      "suspect_overlap_over_positive": 0.0118022653613149,
+      "relative_grid": {
+        "status": "no_grid_assessed"
+      }
+    },
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "pairs": 1484,
+      "example_quota_unapproved": 47,
+      "enough_total_for_example_quota": true,
+      "full_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 353,
+        "[1%,5%)": 357,
+        "[5%,10%)": 216,
+        "[10%,100%]": 558
+      },
+      "provisional_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 353,
+        "[1%,5%)": 357,
+        "[5%,10%)": 216,
+        "[10%,100%]": 558
+      },
+      "suspect_positive_overlap": 34006,
+      "suspect_overlap_over_positive": 0.000852504083463474,
+      "relative_grid": {
+        "status": "no_grid_assessed"
+      }
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "pairs": 817,
+      "example_quota_unapproved": 47,
+      "enough_total_for_example_quota": true,
+      "full_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 547,
+        "[1%,5%)": 240,
+        "[5%,10%)": 22,
+        "[10%,100%]": 8
+      },
+      "provisional_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 547,
+        "[1%,5%)": 240,
+        "[5%,10%)": 22,
+        "[10%,100%]": 8
+      },
+      "suspect_positive_overlap": 30,
+      "suspect_overlap_over_positive": 1.1562939391696884e-05,
+      "relative_grid": {
+        "status": "no_grid_assessed"
+      }
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "pairs": 436,
+      "example_quota_unapproved": 47,
+      "enough_total_for_example_quota": true,
+      "full_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 217,
+        "[1%,5%)": 152,
+        "[5%,10%)": 36,
+        "[10%,100%]": 31
+      },
+      "provisional_fraction_strata_counts": {
+        "zero": 0,
+        "(0,1%)": 214,
+        "[1%,5%)": 155,
+        "[5%,10%)": 36,
+        "[10%,100%]": 31
+      },
+      "suspect_positive_overlap": 284,
+      "suspect_overlap_over_positive": 8.10640860124205e-05,
+      "relative_grid": {
+        "status": "no_grid_assessed"
+      }
+    }
+  ],
+  "visual_examples": [
+    {
+      "source": "Jiuzhai_UAV_0.5m",
+      "filename": "jiuzzhaigou_0.5m_UVA0530.tif",
+      "img_sha256": "51e7e32460e344728ba84d4c35e5354d364997e825560b673041fbb752e61528",
+      "mask_sha256": "bc62a2df6d8bb4cefcf4e941e333b170be18b84da94a07266034c9f38ad53536",
+      "suspect_positive_overlap": 77375
+    },
+    {
+      "source": "Jiuzhai_UAV_0.5m",
+      "filename": "jiuzzhaigou_0.5m_UVA0556.tif",
+      "img_sha256": "d781b38e78a8986af259be0ab7b160ac92a5a13fa578999c9907788a1e2e1c2b",
+      "mask_sha256": "bb99b7125b666791a914b77edacbcd822417c085a3de9dbfdedfae83dc5e5aef",
+      "suspect_positive_overlap": 74109
+    },
+    {
+      "source": "Longxi_UAV",
+      "filename": "longxihe_UAV0051.tif",
+      "img_sha256": "8f59e2e72f1b501f10d6381660bde9ee17530e1830cd9fba256c965add0791ff",
+      "mask_sha256": "f61d18985aad050c92ebfbb3c2f995a70c7a8f81026c97aa423d25a424debd6f",
+      "suspect_positive_overlap": 56751
+    },
+    {
+      "source": "Longxi_UAV",
+      "filename": "longxihe_UAV0052.tif",
+      "img_sha256": "a871496c7fed5576eff9ef41d4fe5284fcfb88eebc24e403562fc7e910811a02",
+      "mask_sha256": "64a4ad87454e809d2de5fe9d85f8ab435e94d9c3100f91ab24a09f28a3453e7b",
+      "suspect_positive_overlap": 49621
+    },
+    {
+      "source": "Mengdong",
+      "filename": "Mengdong0786.tif",
+      "img_sha256": "28aa1e0d103c22b8efee90368209ee123d14910480123a26926237f182a4dce3",
+      "mask_sha256": "f2fd85ca06d56f9256d80c5d0c564f7acf09fb4b817424c9c061eea7965698dc",
+      "suspect_positive_overlap": 18283
+    },
+    {
+      "source": "Mengdong",
+      "filename": "Mengdong0737.tif",
+      "img_sha256": "81ea8beee9b5a4af6359cad17b3916f2e9dd3f61e06bb13b1efb8b0b6870c5e8",
+      "mask_sha256": "f8324167df13f9c43c9e5721b769cf2eecc368416df886710bd5fab1c6cc62de",
+      "suspect_positive_overlap": 13959
+    }
+  ],
+  "figure": "reports/figures/e2_cd_nodata_review_v1.png",
+  "figure_sha256": "1fbd8ccf723bdbbfd3130a3d351a3c75ca39df83c9d8e351aefda6be5f192397",
+  "limitations": [
+    "Quotas are examples, not approved allocations.",
+    "No training samples selected.",
+    "No requirement to match B stratum proportions has been adopted.",
+    "Suspect regions are not confirmed NoData.",
+    "Counts include tile overlap.",
+    "Examples deliberately show large overlaps and are not representative estimates.",
+    "No target validation/test imagery or labels accessed."
+  ]
+}

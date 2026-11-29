@@ -1,0 +1,20 @@
+{
+  "dataset": "e2_hokkaido",
+  "image_count": 1484,
+  "candidate_edges": 2727,
+  "used_edges": 2727,
+  "skipped_by_status": {},
+  "component_count": 7,
+  "largest_components": [
+    1425,
+    23,
+    20,
+    6,
+    4,
+    4,
+    2
+  ],
+  "isolated_images": 0,
+  "conflict_count": 0,
+  "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+}

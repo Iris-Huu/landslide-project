@@ -1,0 +1,17 @@
+{
+  "dataset": "e2_mengdong",
+  "image_count": 1155,
+  "candidate_edges": 2112,
+  "used_edges": 2112,
+  "skipped_by_status": {},
+  "component_count": 4,
+  "largest_components": [
+    1131,
+    12,
+    11,
+    1
+  ],
+  "isolated_images": 1,
+  "conflict_count": 0,
+  "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+}

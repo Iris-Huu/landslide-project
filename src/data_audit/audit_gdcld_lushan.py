@@ -21,7 +21,7 @@ ROOT = PROJECT / "data/raw/GDCLD/Lushan_extracted"
 
 OUTPUT = (
     PROJECT
-    / "reports/tables"
+    / "data/interim/audits"
     / "gdcld_lushan_metadata_v1.csv"
 )
 

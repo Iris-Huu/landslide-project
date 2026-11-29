@@ -22,7 +22,7 @@ from scipy import ndimage
 
 PROJECT = Path(__file__).resolve().parents[2]
 ROOT = PROJECT / "data/raw/GDCLD/Lushan_extracted"
-OUTPUT = PROJECT / "reports/tables/gdcld_lushan_scene_edge_black_v1.csv"
+OUTPUT = PROJECT / "data/interim/audits/gdcld_lushan_scene_edge_black_v1.csv"
 
 SCENES = ["Lushan_1.tif", "Lushan_2.tif"]
 BLOCK = 2048

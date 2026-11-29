@@ -8,7 +8,7 @@ from src.data_audit.audit_nodata_candidate import find_candidate
 
 out=Path(sys.argv[1]); out.mkdir(parents=True,exist_ok=False)
 manifest=ROOT/'data/interim/splits/moxitaidi_unified_spatial_manifest_v1.csv'; data=ROOT/'data/raw/CAS/Moxitaidi_UAV_0.6m'
-with (ROOT/'reports/tables/moxitaidi_nodata_audit_v1.csv').open(newline='',encoding='utf-8-sig') as f:
+with (ROOT/'data/interim/audits/moxitaidi_nodata_audit_v1.csv').open(newline='',encoding='utf-8-sig') as f:
     audit={r['filename']:r for r in csv.DictReader(f) if r['subset']=='Moxitaidi_UAV_0.6m'}
 rows=[]
 for sample in sorted(select_samples(manifest,'val_candidate','2'),key=lambda s:s.filename):

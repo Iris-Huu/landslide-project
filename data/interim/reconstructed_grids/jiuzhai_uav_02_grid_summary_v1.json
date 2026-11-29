@@ -1,0 +1,25 @@
+{
+  "dataset": "jiuzhai_uav_02",
+  "image_count": 5925,
+  "candidate_edges": 9920,
+  "used_edges": 9895,
+  "skipped_by_status": {
+    "ambiguous": 25
+  },
+  "component_count": 104,
+  "largest_components": [
+    1327,
+    935,
+    251,
+    243,
+    219,
+    198,
+    186,
+    166,
+    163,
+    122
+  ],
+  "isolated_images": 0,
+  "conflict_count": 0,
+  "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+}

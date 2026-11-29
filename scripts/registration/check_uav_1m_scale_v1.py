@@ -11,7 +11,7 @@ import rasterio
 from rasterio.errors import NotGeoreferencedWarning
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "reports/tables/uav_1m_relative_scale_v1.json"
+OUT = ROOT / "data/interim/provenance/uav_1m_relative_scale_v1.json"
 MANIFEST = ROOT / "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv"
 MOSAIC = ROOT / "data/interim/registration/mosaics_v1/uav_component_2.npz"
 SOURCE = ROOT / "data/raw/CAS/Moxitaidi_UAV_1m/img"

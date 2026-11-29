@@ -5,7 +5,7 @@ import numpy as np
 
 ROOT = Path("/root/autodl-tmp/landslide_project")
 REG = ROOT / "data/interim/registration"
-TABLE = ROOT / "reports/tables"
+TABLE = ROOT / "data/interim/audits"
 
 model_files = {
     "0518": REG / "sat100_uav0518_neighbor_result.json",
@@ -112,7 +112,6 @@ with out_csv.open("w", encoding="utf-8", newline="") as f:
     writer.writeheader()
     writer.writerows(rows)
 
-out_md = ROOT / "reports/sat100_registration_reliability_decision_v1.md"
 
 lines = [
     "# SAT100局部跨平台配准可靠性判定",
@@ -149,7 +148,6 @@ lines.extend([
     "",
 ])
 
-out_md.write_text("\n".join(lines), encoding="utf-8")
 
 print("===== 配准可靠性判定 =====")
 for r in rows:
@@ -162,4 +160,3 @@ for r in rows:
     )
 
 print("\nCSV保存：", out_csv)
-print("报告保存：", out_md)

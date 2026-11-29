@@ -1,0 +1,72 @@
+{
+  "created_utc": "2026-11-29T00:14:38.734484+00:00",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+  "numpy": "2.3.2",
+  "scipy": "1.17.1",
+  "rasterio": "1.4.4",
+  "input_sha256": {
+    "data/interim/splits/moxitaidi_sat_B_candidates_v3_robust.csv": "fdb1b25d8f7b93e2056655fbbfa44b24b0b6bccf2ea720fa53c4ef80fb875d5f",
+    "data/interim/reconstructed_grids/satellite_grid_coordinates_v2.csv": "32772da45cc166ae4435416a19fa811f451ad750159db7587985a933a82d5422",
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+    "scripts/audit/e2_b_candidate_audit_v1.py": "0be511a7741d51fb5964fbdf46cca3fdb619e5225b6bba64360e9e67c843d9d3",
+    "src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "src/data_audit/audit_nodata_candidate.py": "8c4472e01db49beba4d7303c5e0677454ee4321ff994e6f7c452e7fccfb27c02"
+  },
+  "scope": "Only selected B candidate image/mask files read; no target holdout imagery or labels. Current conservative NoData rule used.",
+  "candidate_count": 4,
+  "successful_pairs": 4,
+  "failed_pairs": 0,
+  "missing_file_count": 0,
+  "errors": [],
+  "labels": {
+    "0|1": 4
+  },
+  "pixel_totals": {
+    "total_pixels": 1048576,
+    "positive_pixels": 68856,
+    "provisional_valid_pixels": 1048413,
+    "provisional_excluded_pixels": 163,
+    "valid_positive_pixels": 68856,
+    "suspect_black_white_pixels": 645,
+    "suspect_positive_overlap": 33
+  },
+  "per_image_fraction_quantiles": {
+    "full_positive_fraction": {
+      "min": 0.03900909423828125,
+      "q25": 0.05521106719970703,
+      "median": 0.06201744079589844,
+      "q75": 0.07247257232666016,
+      "max": 0.09962081909179688
+    },
+    "valid_positive_fraction": {
+      "min": 0.039020555812063325,
+      "q25": 0.05521722765115603,
+      "median": 0.06202133117268401,
+      "q75": 0.07248014916035127,
+      "max": 0.09964096439786181
+    }
+  },
+  "coverage_selected_components": {
+    "tiles": 4,
+    "component_count": 2,
+    "sum_tile_pixels": 1048576,
+    "relative_grid_union_pixels": 786432,
+    "union_over_sum": 0.75,
+    "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+  },
+  "coverage_A_train": {
+    "tiles": 484,
+    "component_count": 1,
+    "sum_tile_pixels": 126877696,
+    "relative_grid_union_pixels": 41353216,
+    "union_over_sum": 0.3259297520661157,
+    "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+  },
+  "limitations": [
+    "Current NoData rule retains white and positive labels; offline positive retention is label-assisted, not label-free deployment.",
+    "Black/white edge-connected suspect is diagnostic only.",
+    "Pixel counts double-count tile overlap; coverage is relative, cross-component location and absolute area unknown.",
+    "B is not approved for training."
+  ]
+}

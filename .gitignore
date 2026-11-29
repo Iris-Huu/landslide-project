@@ -5,12 +5,9 @@ data/processed/
 # 含原始影像内容的中间预览
 data/interim/image_previews/
 
-# 报告图片先排除；保留不含原始影像的网格分布图
-reports/figures/*
-!reports/figures/uav_grid_components.png
 
 # 实验输出和日志
-experiments/
+experiments/*
 logs/
 
 # 模型权重和常见大文件
@@ -41,3 +38,7 @@ venv/
 
 # 本地模型权重及随附文件
 /weights/
+
+# 保留轻量机器结果；训练日志、缓存及检查点仍忽略
+!experiments/results/
+!experiments/results/**

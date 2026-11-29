@@ -1,0 +1,72 @@
+{
+  "created_utc": "2026-11-28T22:06:35.039908+00:00",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+  "numpy": "2.3.2",
+  "scipy": "1.17.1",
+  "rasterio": "1.4.4",
+  "input_sha256": {
+    "data/interim/splits/moxitaidi_sat_B_candidates_v1.csv": "d39d1f4322f9b8037ba83202eae30f549686ed249811cad6b391204fb632be68",
+    "data/interim/reconstructed_grids/satellite_grid_coordinates_v2.csv": "32772da45cc166ae4435416a19fa811f451ad750159db7587985a933a82d5422",
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+    "scripts/audit/e2_b_candidate_audit_v1.py": "54ab51b7ad19edc7d60bfbdf62cc0b997976eba6c353bca34801b21c11eca906",
+    "src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "src/data_audit/audit_nodata_candidate.py": "836850122c3480033cc9084017410150736db0c089fe88efcbb7a320423a2597"
+  },
+  "scope": "Only B154 candidate image and mask files read; no UAV test, excluded SAT or other images accessed.",
+  "candidate_count": 234,
+  "successful_pairs": 234,
+  "failed_pairs": 0,
+  "missing_file_count": 0,
+  "errors": [],
+  "labels": {
+    "0|1": 234
+  },
+  "pixel_totals": {
+    "total_pixels": 61341696,
+    "positive_pixels": 4213183,
+    "provisional_valid_pixels": 61338135,
+    "provisional_excluded_pixels": 3561,
+    "valid_positive_pixels": 4213183,
+    "suspect_black_white_pixels": 404380,
+    "suspect_positive_overlap": 561
+  },
+  "per_image_fraction_quantiles": {
+    "full_positive_fraction": {
+      "min": 0.0012664794921875,
+      "q25": 0.01639842987060547,
+      "median": 0.04193305969238281,
+      "q75": 0.09679031372070312,
+      "max": 0.42594146728515625
+    },
+    "valid_positive_fraction": {
+      "min": 0.0012666099489922439,
+      "q25": 0.01639847642963585,
+      "median": 0.041934409375459544,
+      "q75": 0.09679040541630875,
+      "max": 0.42597559161157167
+    }
+  },
+  "coverage_B154": {
+    "tiles": 234,
+    "component_count": 1,
+    "sum_tile_pixels": 61341696,
+    "relative_grid_union_pixels": 21495808,
+    "union_over_sum": 0.3504273504273504,
+    "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+  },
+  "coverage_A_train": {
+    "tiles": 484,
+    "component_count": 1,
+    "sum_tile_pixels": 126877696,
+    "relative_grid_union_pixels": 41353216,
+    "union_over_sum": 0.3259297520661157,
+    "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+  },
+  "limitations": [
+    "UAV NoData v1 applied provisionally to SAT; retains positive labels and white pixels and is not validated for SAT.",
+    "Black/white edge-connected suspect is diagnostic only.",
+    "Pixel counts double-count tile overlap; coverage is relative, cross-component location and absolute area unknown.",
+    "B is not approved for training."
+  ]
+}

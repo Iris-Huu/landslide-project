@@ -1,0 +1,169 @@
+{
+  "status": "finished_with_qualifications",
+  "audit_csv_sha256": "ddc0eba7ecc953af3a1f86030857d8d8c5331b419ad107cd965c68732df30535",
+  "source_sha256": {
+    "scripts/audit/e2_build_d_grids_v1.py": "eca00ae2748a212fce3623ea93c14824641084b83f82ed219af0c7e3dc1d1993",
+    "src/grid_reconstruction/find_source_hv_candidates.py": "5ec68127a36d0513210c598654e57caa944ebc0e9555f9be047b504df3d67e6e",
+    "src/grid_reconstruction/build_source_grid.py": "dc5f0fa4f7970c42b52d8f56cb2bcd5063c549bb4718f9d67f50a443dac69be9",
+    "src/grid_reconstruction/validate_source_grids.py": "52ad493c6e086f92196fd5fa7c8d060eff065a2cd52190a2dbdc800e08690961",
+    "src/grid_reconstruction/find_horizontal_vertical_matches.py": "8f80e9677f91cacbbcf5164ecac068c62d28d3482bce9ca2f431f75c2264b4a9",
+    "src/grid_reconstruction/validate_grid_overlaps.py": "478dd661546790bee7341211999d2688d675d5976e6e2d2849b8ff53a18df57d",
+    "scripts/audit/e2_b_candidate_audit_v1.py": "54ab51b7ad19edc7d60bfbdf62cc0b997976eba6c353bca34801b21c11eca906"
+  },
+  "datasets": {
+    "Mengdong": {
+      "status": "within_component_image_overlaps_verified",
+      "candidate_status_counts": {
+        "unique_candidate": 2112
+      },
+      "candidate_sha256": "fe952e9139211c7c7ccd1e8298aaf063b646843922912f79aef1b1c132aaa23c",
+      "grid_summary": {
+        "dataset": "e2_mengdong",
+        "image_count": 1155,
+        "candidate_edges": 2112,
+        "used_edges": 2112,
+        "skipped_by_status": {},
+        "component_count": 4,
+        "largest_components": [
+          1131,
+          12,
+          11,
+          1
+        ],
+        "isolated_images": 1,
+        "conflict_count": 0,
+        "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+      },
+      "overlap_status_counts": {
+        "identical": 4136
+      },
+      "output_sha256": {
+        "data/interim/reconstructed_grids/e2_mengdong_grid_coordinates_v1.csv": "32077a4af2db98d12233d6055b3317ee0f404269d76a0ccbbe65c7ee41ad7faa",
+        "data/interim/reconstructed_grids/e2_mengdong_grid_conflicts_v1.csv": "625a6b4e786908ba3b256b591e05683ea9ad9d161acb78871c4d4af09aebc430",
+        "data/interim/reconstructed_grids/e2_mengdong_grid_summary_v1.json": "7745ad3ffe2bae7aec594d2294a4a48b590000fc980347f54add8dfb9a3e8c29",
+        "data/interim/reconstructed_grids/e2_mengdong_grid_overlap_validation_v1.csv": "1121e97e1d3329b44968b0056ea9ff2dd244a7839fc3631c99c3401164714846"
+      }
+    },
+    "Hokkaido": {
+      "status": "within_component_image_overlaps_verified",
+      "candidate_status_counts": {
+        "unique_candidate": 2727
+      },
+      "candidate_sha256": "69016aa08859d098a03590ca2ffdfbd8f4a2bfe73dbdc83e8425d9de39a9c220",
+      "grid_summary": {
+        "dataset": "e2_hokkaido",
+        "image_count": 1484,
+        "candidate_edges": 2727,
+        "used_edges": 2727,
+        "skipped_by_status": {},
+        "component_count": 7,
+        "largest_components": [
+          1425,
+          23,
+          20,
+          6,
+          4,
+          4,
+          2
+        ],
+        "isolated_images": 0,
+        "conflict_count": 0,
+        "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+      },
+      "overlap_status_counts": {
+        "identical": 5363
+      },
+      "output_sha256": {
+        "data/interim/reconstructed_grids/e2_hokkaido_grid_coordinates_v1.csv": "b64c39078400b0a1b6b2ec6d3e37e915255d9902af715af29505e1e8d9cbd7c6",
+        "data/interim/reconstructed_grids/e2_hokkaido_grid_conflicts_v1.csv": "625a6b4e786908ba3b256b591e05683ea9ad9d161acb78871c4d4af09aebc430",
+        "data/interim/reconstructed_grids/e2_hokkaido_grid_summary_v1.json": "a3da29e09cef19f124fe86d18750453fd3bc23969edf138497268e48d8cd4bc6",
+        "data/interim/reconstructed_grids/e2_hokkaido_grid_overlap_validation_v1.csv": "6724257055d5fe54e6ce27437ac928dad1fa239eba092a44803a8691be912507"
+      }
+    },
+    "Palu": {
+      "status": "within_component_image_overlaps_verified",
+      "candidate_status_counts": {
+        "unique_candidate": 1273
+      },
+      "candidate_sha256": "573d4c93168809f498dd93f38b1fe710ede7785c5b7363e315e508f848e309f9",
+      "grid_summary": {
+        "dataset": "e2_palu",
+        "image_count": 817,
+        "candidate_edges": 1273,
+        "used_edges": 1273,
+        "skipped_by_status": {},
+        "component_count": 21,
+        "largest_components": [
+          588,
+          82,
+          22,
+          19,
+          15,
+          14,
+          14,
+          9,
+          9,
+          6
+        ],
+        "isolated_images": 0,
+        "conflict_count": 0,
+        "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+      },
+      "overlap_status_counts": {
+        "identical": 2393
+      },
+      "output_sha256": {
+        "data/interim/reconstructed_grids/e2_palu_grid_coordinates_v1.csv": "897655fadf8353d0ff6c4e820b78c7e2b719ad3118219994d08ed5d7ac39882d",
+        "data/interim/reconstructed_grids/e2_palu_grid_conflicts_v1.csv": "625a6b4e786908ba3b256b591e05683ea9ad9d161acb78871c4d4af09aebc430",
+        "data/interim/reconstructed_grids/e2_palu_grid_summary_v1.json": "180cd49b145d1aaa2fd1c870a76add8508d243a456460b802218037be5b7e14c",
+        "data/interim/reconstructed_grids/e2_palu_grid_overlap_validation_v1.csv": "0537c90ac4b16ecf7d90fd39a1e296c6fb8ea6a15f38229ee69f8954abe5a3a4"
+      }
+    },
+    "Lombok": {
+      "status": "within_component_image_overlaps_verified",
+      "candidate_status_counts": {
+        "unique_candidate": 707
+      },
+      "candidate_sha256": "5dcedd74025efb26cd1a200f6629ae3eea6b75e2a2b08d3967ba93dd6832afd1",
+      "grid_summary": {
+        "dataset": "e2_lombok",
+        "image_count": 436,
+        "candidate_edges": 707,
+        "used_edges": 707,
+        "skipped_by_status": {},
+        "component_count": 9,
+        "largest_components": [
+          275,
+          73,
+          65,
+          9,
+          5,
+          5,
+          2,
+          1,
+          1
+        ],
+        "isolated_images": 2,
+        "conflict_count": 0,
+        "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+      },
+      "overlap_status_counts": {
+        "identical": 1340
+      },
+      "output_sha256": {
+        "data/interim/reconstructed_grids/e2_lombok_grid_coordinates_v1.csv": "246b124a6d49964ef4b407cdccf3dfff20c65ddc5d2fb6a5a053ffe18a8ef6f0",
+        "data/interim/reconstructed_grids/e2_lombok_grid_conflicts_v1.csv": "625a6b4e786908ba3b256b591e05683ea9ad9d161acb78871c4d4af09aebc430",
+        "data/interim/reconstructed_grids/e2_lombok_grid_summary_v1.json": "846903ca2e85033ef9a1dade51ded8015baaf9afd67a9b5eadb9c6d6b2222bf0",
+        "data/interim/reconstructed_grids/e2_lombok_grid_overlap_validation_v1.csv": "902b7c63b46f676ed1579c5c4ccc6feb79508c450db8a6a34ff2209d74d05090"
+      }
+    }
+  },
+  "limitations": [
+    "Relative 512px tile / 256px step reconstruction only.",
+    "No absolute geolocation, resolution, or ground area inferred.",
+    "Ambiguous matches are not automatically accepted.",
+    "Cross-component relationships remain unknown.",
+    "Image overlap validation does not validate label overlap.",
+    "No training or validation split created."
+  ]
+}

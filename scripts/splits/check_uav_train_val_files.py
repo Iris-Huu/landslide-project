@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SPLITS = ('train_candidate', 'val_candidate')
 MANIFEST = ROOT / 'data/interim/splits/moxitaidi_unified_spatial_manifest_v1.csv'
 CANDIDATE = ROOT / 'data/interim/splits/moxitaidi_uav_split_candidate_v1.csv'
-VALIDATION = ROOT / 'reports/tables/uav_split_validation_recheck_v1.json'
+VALIDATION = ROOT / 'data/interim/audits/uav_split_validation_recheck_v1.json'
 DATA = ROOT / 'data/raw/CAS/Moxitaidi_UAV_0.6m'
 
 def read_csv(path, required):

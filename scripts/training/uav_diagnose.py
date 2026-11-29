@@ -13,7 +13,7 @@ from src.training.exploratory import CandidateDataset
 from src.metrics.binary_segmentation import ConfusionMatrix
 
 MANIFEST=ROOT/'data/interim/splits/moxitaidi_unified_spatial_manifest_v1.csv'; DATA=ROOT/'data/raw/CAS/Moxitaidi_UAV_0.6m'
-ORIG=ROOT/'experiments/uav_train_0ev4mlp7'; AUDIT=ROOT/'reports/tables/moxitaidi_basics_per_image.csv'
+ORIG=ROOT/'experiments/uav_train_0ev4mlp7'; AUDIT=ROOT/'data/interim/audits/moxitaidi_basics_per_image.csv'
 THRESHOLDS=[i/100 for i in range(5,100,5)]
 
 def stats(a):

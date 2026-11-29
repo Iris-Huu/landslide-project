@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "experiment": "E2_equal238_candidate_v1",
+  "status": "candidate_N238_design_pending",
+  "execution_authorized": false,
+  "common_n": 238,
+  "max_updates": null,
+  "sampling_seed": 20261129,
+  "training_seeds": [
+    17,
+    42,
+    123
+  ],
+  "all_models_share_training_manifest": true,
+  "model": {
+    "architecture": "deeplabv3plus",
+    "encoder": "resnet50"
+  },
+  "tile_size": 512,
+  "batch_size": 4,
+  "learning_rate": 0.0001,
+  "validate_every_updates": null,
+  "validation_manifest": null,
+  "units": {
+    "A": {
+      "train_manifest": {
+        "path": "../../../data/interim/splits/e2_equal238_candidates_v1/A_candidates.csv",
+        "sha256": "476e2b562aa08485b89ab7e2795e422b4598ed1e6952eb3d879a0cef6dead102"
+      },
+      "source_quotas": {
+        "Moxitaidi_UAV_0.6m": 238
+      }
+    },
+    "B": {
+      "train_manifest": {
+        "path": "../../../data/interim/splits/e2_equal238_candidates_v1/B_candidates.csv",
+        "sha256": "ebe152662ed4e6bd07039038fda283ad7813a371269e9a505cf02a5e95393e2b"
+      },
+      "source_quotas": {
+        "Moxitaidi_SAT": 238
+      }
+    },
+    "C": {
+      "train_manifest": {
+        "path": "../../../data/interim/splits/e2_equal238_candidates_v1/C_candidates.csv",
+        "sha256": "ed9863708ad4f990170ceaf85426355e01cfab1dbaf400db4a8be33d1ccbc00c"
+      },
+      "source_quotas": {
+        "Jiuzhai_UAV_0.5m": 119,
+        "Longxi_UAV": 119
+      }
+    },
+    "D": {
+      "train_manifest": {
+        "path": "../../../data/interim/splits/e2_equal238_candidates_v1/D_candidates.csv",
+        "sha256": "fdbbd97bea8940385ef89462cd201a2d092f0c82508f330e3916db2ce2f1aa44"
+      },
+      "source_quotas": {
+        "Mengdong": 48,
+        "Hokkaido": 48,
+        "Palu": 48,
+        "Lombok": 47,
+        "Longxi_SAT": 47
+      }
+    }
+  },
+  "candidate_reference": "../../../data/interim/splits/e2_equal238_candidates_v1/all_candidates.csv",
+  "candidate_N234_status": "alternative for discussion because B<300, not approved",
+  "NoData": "edge-connected pure black 4-neighbor ignored unless positive; white kept; labels for offline training/evaluation only",
+  "C_D_grid_requirement": false,
+  "D_absolute_resolution": "unverified; does not block baseline E2 or require D prime",
+  "data_root": "../../../",
+  "runtime_preflight": {
+    "candidate_checks": {
+      "path": "../../../data/interim/audits/e2_runtime_preflight_n238_v1/run.json",
+      "sha256": "3e1280a6f5d76a38d8dbbea60944304f0f5263933d155eab0373569172c9e0a4"
+    },
+    "model_checks_corrected_environment": {
+      "path": "../../../data/interim/audits/e2_model_preflight_v2/run.json",
+      "sha256": "52f3c0d6f6fe8c4c2fe642b600a5494c0e7c16be9a18fd2c288f15f23d4c851c"
+    }
+  },
+  "compatible_runtime_versions": {
+    "transformers": "4.57.1",
+    "huggingface-hub": "0.36.0"
+  },
+  "candidate_N238_status": "Alternative only; formal common N and budget remain undecided",
+  "design_pending": [
+    "Whether to adopt common N238 formally",
+    "Per-model fixed optimizer update budget",
+    "Validation manifest, validation cadence and checkpoint-selection protocol",
+    "Confirm baseline optimizer/loss/batch/lr/augmentation defaults for all four configurations"
+  ],
+  "candidate_reference_sha256": "ff258233954850f592b056b1285fe035c4fd63c7be5b9705ef588b55697617f0",
+  "B_spatial_pool": {
+    "robust": 238,
+    "base512_diagnostic": 242,
+    "components": {
+      "154": 234,
+      "156": 3,
+      "100": 1
+    },
+    "uniform_2x_upsampling": false,
+    "component_scales": "../../../data/interim/splits/e2_equal238_candidates_v1/b_component_scales.csv"
+  },
+  "available_model_profiles": {
+    "deeplab": {
+      "architecture": "deeplabv3plus",
+      "encoder": "resnet50"
+    },
+    "segformer": {
+      "architecture": "segformer",
+      "encoder": "mit_b2"
+    },
+    "dinov3_lvd1689m": {
+      "architecture": "dinov3_linear",
+      "snapshot": "../../../weights/dinov3/dinov3-vitl16-pretrain-lvd1689m",
+      "snapshot_sha256": {
+        "model.safetensors": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+        "config.json": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5",
+        "preprocessor_config.json": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7"
+      }
+    },
+    "dinov3_sat493m": {
+      "architecture": "dinov3_linear",
+      "snapshot": "../../../weights/dinov3/dinov3-vitl16-pretrain-sat493m",
+      "snapshot_sha256": {
+        "model.safetensors": "4e6356d992c1301b5e7c275f465e47296c5c4ad17052e262b29fc21e82ccc698",
+        "config.json": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5",
+        "preprocessor_config.json": "75df1d1f640a714fc160a5041554c5624e5d0cc4c81af2ca7695725f2c9d8c01"
+      }
+    }
+  }
+}

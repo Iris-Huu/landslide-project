@@ -37,7 +37,7 @@ RESULT_PATH = (
 )
 
 OUTPUT_PATH = (
-    PROJECT_DIR / "reports/figures"
+    PROJECT_DIR / "data/interim/image_previews"
     / "sat001_uav0011_registration_overlay.png"
 )
 

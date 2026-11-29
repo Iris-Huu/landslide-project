@@ -18,7 +18,7 @@ from rasterio.windows import Window
 PROJECT = Path(__file__).resolve().parents[2]
 ROOT = PROJECT / "data/raw/GDCLD/Lushan_extracted"
 OUTPUT = (
-    PROJECT / "reports/tables/"
+    PROJECT / "data/interim/audits/"
     "gdcld_lushan_black_full_v1.csv"
 )
 

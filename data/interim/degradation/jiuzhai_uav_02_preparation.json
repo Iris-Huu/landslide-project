@@ -1,0 +1,28 @@
+{
+  "archive": "data/raw/CAS/Jiuzhai valley (UAV-0.2m).zip",
+  "archive_sha256": "a454c036107077340f74b518421ea096bc0fcd726563eef7f2d4d59b29e2c287",
+  "required_member_bytes": 6214365150,
+  "initial_total_required_bytes": 7929215280,
+  "initial_free_bytes": 18439331840,
+  "pairs": 5925,
+  "members_sha256": "c23367494f0c9938de3a8387c58a66798933eda5771c25355c3f9736231d3d95",
+  "grid_sha256": "be9fa5089eda3f5e1b243c49182268ca13bc8c7b5f09a9245e46003a4edd6426",
+  "draft_block_side_pixels": 4096,
+  "split_status": "unassigned; block size and buffer require design confirmation",
+  "split_inheritance": "All degraded versions must inherit original parent_id split; boundary-crossing tiles need buffer exclusion before freezing.",
+  "overlap_validation": {
+    "pairs": 18845,
+    "status_counts": {
+      "identical": 18845
+    },
+    "path": "data/interim/reconstructed_grids/jiuzhai_uav_02_grid_overlap_validation_v1.csv",
+    "sha256": "d743743520736a170c270399a258c22669023db2d88e8093dba31a530b72b91e"
+  },
+  "spatial_blocks_sha256": "e57c67aef759fb4fa457a45444b501f9cb120b52499b836c4f45d4042de2d592",
+  "source_sha256": {
+    "scripts/data/prepare_curve_sources.py": "115b6f1b17a4e8b1b75843ad649e75a1b2a998b2ea098b03301ddf14f0bb2f26",
+    "src/grid_reconstruction/find_source_hv_candidates.py": "5ec68127a36d0513210c598654e57caa944ebc0e9555f9be047b504df3d67e6e",
+    "src/grid_reconstruction/build_source_grid.py": "dc5f0fa4f7970c42b52d8f56cb2bcd5063c549bb4718f9d67f50a443dac69be9",
+    "src/grid_reconstruction/validate_source_grids.py": "52ad493c6e086f92196fd5fa7c8d060eff065a2cd52190a2dbdc800e08690961"
+  }
+}

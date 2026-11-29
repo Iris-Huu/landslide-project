@@ -1,0 +1,185 @@
+{
+  "component": "100",
+  "filename": "Moxitaidi_Satellite100.tif",
+  "scope": "Two separately estimated prior neighbor transforms and manual records, supplemented with separate raster windows. Prior manual-point independence is not asserted; these are not external GCPs. No labels used.",
+  "native_transforms_from_two_anchors": [
+    [
+      [
+        2.0002774701950985,
+        -0.009486938598852785,
+        8279.30013632554
+      ],
+      [
+        0.009486938598852785,
+        2.0002774701950985,
+        10757.599488251495
+      ]
+    ],
+    [
+      [
+        1.9999528378738656,
+        -0.030038655678854453,
+        8282.387671359014
+      ],
+      [
+        0.030038655678854453,
+        1.9999528378738656,
+        10751.264014846012
+      ]
+    ]
+  ],
+  "maximum_native_corner_disagreement": 9.876755731618564,
+  "windows": [
+    {
+      "center_uav_native_xy": [
+        8576,
+        10880
+      ],
+      "gray_ncc": 0.7649408187464124,
+      "pixels": 15936
+    },
+    {
+      "center_uav_native_xy": [
+        8832,
+        10880
+      ],
+      "gray_ncc": 0.3804370216112021,
+      "pixels": 15872
+    },
+    {
+      "center_uav_native_xy": [
+        9088,
+        10880
+      ],
+      "gray_ncc": 0.5809991613399133,
+      "pixels": 15763
+    },
+    {
+      "center_uav_native_xy": [
+        8576,
+        11136
+      ],
+      "gray_ncc": 0.5040150713788578,
+      "pixels": 16384
+    },
+    {
+      "center_uav_native_xy": [
+        8832,
+        11136
+      ],
+      "gray_ncc": 0.7253014578838903,
+      "pixels": 16384
+    },
+    {
+      "center_uav_native_xy": [
+        9088,
+        11136
+      ],
+      "gray_ncc": 0.35020047009969946,
+      "pixels": 16384
+    },
+    {
+      "center_uav_native_xy": [
+        8576,
+        11392
+      ],
+      "gray_ncc": 0.5249148328788685,
+      "pixels": 16384
+    },
+    {
+      "center_uav_native_xy": [
+        8832,
+        11392
+      ],
+      "gray_ncc": 0.5292588597217156,
+      "pixels": 16384
+    },
+    {
+      "center_uav_native_xy": [
+        9088,
+        11392
+      ],
+      "gray_ncc": 0.6759528135097844,
+      "pixels": 16384
+    },
+    {
+      "center_uav_native_xy": [
+        8576,
+        11648
+      ],
+      "gray_ncc": 0.7897084708395604,
+      "pixels": 16384
+    },
+    {
+      "center_uav_native_xy": [
+        8832,
+        11648
+      ],
+      "gray_ncc": 0.42423701383833484,
+      "pixels": 16384
+    },
+    {
+      "center_uav_native_xy": [
+        9088,
+        11648
+      ],
+      "gray_ncc": 0.457733057109896,
+      "pixels": 16384
+    }
+  ],
+  "good_windows": 9,
+  "support_span_native_xy": [
+    512,
+    768
+  ],
+  "min_holdout_gaps_for_two_models": [
+    1781.4011344460014,
+    1777.3803404549944
+  ],
+  "reliable_and_robust": true,
+  "approved_for_training": false,
+  "uav_native_corners_for_two_models": [
+    [
+      [
+        8279.30013632554,
+        10757.599488251495
+      ],
+      [
+        9303.44220106543,
+        10762.456800814109
+      ],
+      [
+        9298.584888502819,
+        11786.598865553999
+      ],
+      [
+        8274.442823762927,
+        11781.741552991385
+      ]
+    ],
+    [
+      [
+        8282.387671359014,
+        10751.264014846012
+      ],
+      [
+        9306.363524350434,
+        10766.643806553586
+      ],
+      [
+        9290.98373264286,
+        11790.619659545006
+      ],
+      [
+        8267.00787965144,
+        11775.239867837432
+      ]
+    ]
+  ],
+  "input_sha256": {
+    "data/interim/registration/sat100_uav0519_anchor_check_result.json": "d79e626dc349baa74f89eb1a974964bd0737d9e298a1ace4357baf56650fbb98",
+    "data/interim/registration/sat100_uav0533_neighbor_result.json": "e6a10aec2b9917c2d54551ff193f7b5dcdbfd23042aef570563f746bc6dfab24",
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+    "data/raw/CAS/Moxitaidi_SAT/img/Moxitaidi_Satellite100.tif": "3642aa6211b046d598a9517e695d902b06c4a329d9328d2da57b5e65a28758a7"
+  }
+}

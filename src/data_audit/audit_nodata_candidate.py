@@ -25,8 +25,7 @@ CAS_DIR = PROJECT_DIR / "data" / "raw" / "CAS"
 
 OUTPUT_PATH = (
     PROJECT_DIR
-    / "reports"
-    / "tables"
+    / "data/interim/audits"
     / "moxitaidi_nodata_audit_v1.csv"
 )
 

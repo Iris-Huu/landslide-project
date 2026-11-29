@@ -25,8 +25,7 @@ PROJECT_DIR = Path(__file__).resolve().parents[2]
 CAS_DIR = PROJECT_DIR / "data" / "raw" / "CAS"
 OUTPUT_PATH = (
     PROJECT_DIR
-    / "reports"
-    / "tables"
+    / "data/interim/audits"
     / "moxitaidi_basics_per_image.csv"
 )
 

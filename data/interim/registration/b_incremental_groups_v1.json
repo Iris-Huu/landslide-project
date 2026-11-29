@@ -1,0 +1,1005 @@
+{
+  "scope": "Incremental group search; UAV TRAIN RGB only, holdout coordinate metadata only; no mask or model scores.",
+  "method": "Existing gradient masked normalized FFT correlation method; native scale hypotheses bracket prior group evidence near 1 and SAT100 near 2, not forced equal.",
+  "input_sha256": {
+    "data/interim/reconstructed_grids/satellite_grid_coordinates_v2.csv": "32772da45cc166ae4435416a19fa811f451ad750159db7587985a933a82d5422",
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba"
+  },
+  "not_repeated": [
+    "154",
+    "158",
+    "148"
+  ],
+  "searched": [
+    {
+      "component": "157",
+      "tiles": 29,
+      "priority": "remaining size>=9, largest first",
+      "trials": [
+        {
+          "native_scale_hypothesis": 0.9,
+          "gradient_ncc": 0.17244727909564972,
+          "second_peak_outside_4_coarse_pixels": 0.1705428957939148,
+          "translation_native_xy": [
+            3376,
+            3360
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.0,
+          "gradient_ncc": 0.213991180062294,
+          "second_peak_outside_4_coarse_pixels": 0.15312714874744415,
+          "translation_native_xy": [
+            3232,
+            3264
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.1,
+          "gradient_ncc": 0.14868421852588654,
+          "second_peak_outside_4_coarse_pixels": 0.13103462755680084,
+          "translation_native_xy": [
+            6480,
+            7728
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.8,
+          "gradient_ncc": 0.06445150822401047,
+          "second_peak_outside_4_coarse_pixels": 0.06172535941004753,
+          "translation_native_xy": [
+            3136,
+            3760
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.0,
+          "gradient_ncc": 0.05442184954881668,
+          "second_peak_outside_4_coarse_pixels": 0.04719579964876175,
+          "translation_native_xy": [
+            3216,
+            3888
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.2,
+          "gradient_ncc": 0.055184803903102875,
+          "second_peak_outside_4_coarse_pixels": 0.05456981435418129,
+          "translation_native_xy": [
+            3024,
+            4832
+          ]
+        }
+      ],
+      "best": {
+        "native_scale_hypothesis": 1.0,
+        "gradient_ncc": 0.213991180062294,
+        "second_peak_outside_4_coarse_pixels": 0.15312714874744415,
+        "translation_native_xy": [
+          3232,
+          3264
+        ]
+      },
+      "status": "no_supported_location",
+      "added_candidates": 0
+    },
+    {
+      "component": "156",
+      "tiles": 24,
+      "priority": "remaining size>=9, largest first",
+      "trials": [
+        {
+          "native_scale_hypothesis": 0.9,
+          "gradient_ncc": 0.19288773834705353,
+          "second_peak_outside_4_coarse_pixels": 0.1913619339466095,
+          "translation_native_xy": [
+            8128,
+            10848
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.0,
+          "gradient_ncc": 0.1814906895160675,
+          "second_peak_outside_4_coarse_pixels": 0.16134564578533173,
+          "translation_native_xy": [
+            7984,
+            10784
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.1,
+          "gradient_ncc": 0.16535402834415436,
+          "second_peak_outside_4_coarse_pixels": 0.14337638020515442,
+          "translation_native_xy": [
+            8304,
+            11376
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.8,
+          "gradient_ncc": 0.10250551253557205,
+          "second_peak_outside_4_coarse_pixels": 0.09925941377878189,
+          "translation_native_xy": [
+            6064,
+            9360
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.0,
+          "gradient_ncc": 0.0896368995308876,
+          "second_peak_outside_4_coarse_pixels": 0.08199523389339447,
+          "translation_native_xy": [
+            6592,
+            9488
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.2,
+          "gradient_ncc": 0.07925067842006683,
+          "second_peak_outside_4_coarse_pixels": 0.0764864906668663,
+          "translation_native_xy": [
+            4528,
+            8240
+          ]
+        }
+      ],
+      "best": {
+        "native_scale_hypothesis": 0.9,
+        "gradient_ncc": 0.19288773834705353,
+        "second_peak_outside_4_coarse_pixels": 0.1913619339466095,
+        "translation_native_xy": [
+          8128,
+          10848
+        ]
+      },
+      "status": "no_supported_location",
+      "added_candidates": 0
+    },
+    {
+      "component": "153",
+      "tiles": 13,
+      "priority": "remaining size>=9, largest first",
+      "trials": [
+        {
+          "native_scale_hypothesis": 0.9,
+          "gradient_ncc": 0.5704822540283203,
+          "second_peak_outside_4_coarse_pixels": 0.41174301505088806,
+          "translation_native_xy": [
+            -176,
+            3152
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.0,
+          "gradient_ncc": 0.6150529384613037,
+          "second_peak_outside_4_coarse_pixels": 0.36498138308525085,
+          "translation_native_xy": [
+            -256,
+            3056
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.1,
+          "gradient_ncc": 0.33000749349594116,
+          "second_peak_outside_4_coarse_pixels": 0.2733080983161926,
+          "translation_native_xy": [
+            8864,
+            11776
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.8,
+          "gradient_ncc": 0.19878672063350677,
+          "second_peak_outside_4_coarse_pixels": 0.1940636932849884,
+          "translation_native_xy": [
+            8016,
+            10512
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.0,
+          "gradient_ncc": 0.1795922964811325,
+          "second_peak_outside_4_coarse_pixels": 0.17402826249599457,
+          "translation_native_xy": [
+            5632,
+            7888
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.2,
+          "gradient_ncc": 0.18005841970443726,
+          "second_peak_outside_4_coarse_pixels": 0.17327050864696503,
+          "translation_native_xy": [
+            6256,
+            8736
+          ]
+        }
+      ],
+      "best": {
+        "native_scale_hypothesis": 1.0,
+        "gradient_ncc": 0.6150529384613037,
+        "second_peak_outside_4_coarse_pixels": 0.36498138308525085,
+        "translation_native_xy": [
+          -256,
+          3056
+        ]
+      },
+      "status": "local_confirmation_needed_not_admitted",
+      "added_candidates": 0
+    },
+    {
+      "component": "161",
+      "tiles": 11,
+      "priority": "remaining size>=9, largest first",
+      "trials": [
+        {
+          "native_scale_hypothesis": 0.9,
+          "gradient_ncc": 0.42924046516418457,
+          "second_peak_outside_4_coarse_pixels": 0.42307430505752563,
+          "translation_native_xy": [
+            1232,
+            880
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.0,
+          "gradient_ncc": 0.4135366380214691,
+          "second_peak_outside_4_coarse_pixels": 0.36857178807258606,
+          "translation_native_xy": [
+            1120,
+            848
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.1,
+          "gradient_ncc": 0.3472462296485901,
+          "second_peak_outside_4_coarse_pixels": 0.3339477479457855,
+          "translation_native_xy": [
+            1008,
+            816
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.8,
+          "gradient_ncc": 0.1644946187734604,
+          "second_peak_outside_4_coarse_pixels": 0.15914276242256165,
+          "translation_native_xy": [
+            4256,
+            5744
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.0,
+          "gradient_ncc": 0.15410326421260834,
+          "second_peak_outside_4_coarse_pixels": 0.1373596489429474,
+          "translation_native_xy": [
+            6272,
+            9760
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.2,
+          "gradient_ncc": 0.1352866291999817,
+          "second_peak_outside_4_coarse_pixels": 0.12929055094718933,
+          "translation_native_xy": [
+            5952,
+            9488
+          ]
+        }
+      ],
+      "best": {
+        "native_scale_hypothesis": 0.9,
+        "gradient_ncc": 0.42924046516418457,
+        "second_peak_outside_4_coarse_pixels": 0.42307430505752563,
+        "translation_native_xy": [
+          1232,
+          880
+        ]
+      },
+      "status": "no_supported_location",
+      "added_candidates": 0
+    },
+    {
+      "component": "160",
+      "tiles": 9,
+      "priority": "remaining size>=9, largest first",
+      "trials": [
+        {
+          "native_scale_hypothesis": 0.9,
+          "gradient_ncc": 0.5976201891899109,
+          "second_peak_outside_4_coarse_pixels": 0.585438072681427,
+          "translation_native_xy": [
+            6384,
+            7712
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.0,
+          "gradient_ncc": 0.5709381103515625,
+          "second_peak_outside_4_coarse_pixels": 0.5470938086509705,
+          "translation_native_xy": [
+            9232,
+            11088
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.1,
+          "gradient_ncc": 0.5114008784294128,
+          "second_peak_outside_4_coarse_pixels": 0.5093981027603149,
+          "translation_native_xy": [
+            9168,
+            11088
+          ]
+        },
+        {
+          "native_scale_hypothesis": 1.8,
+          "gradient_ncc": 0.2979426085948944,
+          "second_peak_outside_4_coarse_pixels": 0.2863452136516571,
+          "translation_native_xy": [
+            5440,
+            7440
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.0,
+          "gradient_ncc": 0.29979267716407776,
+          "second_peak_outside_4_coarse_pixels": 0.2743244469165802,
+          "translation_native_xy": [
+            5376,
+            7504
+          ]
+        },
+        {
+          "native_scale_hypothesis": 2.2,
+          "gradient_ncc": 0.22394388914108276,
+          "second_peak_outside_4_coarse_pixels": 0.21210047602653503,
+          "translation_native_xy": [
+            5200,
+            7472
+          ]
+        }
+      ],
+      "best": {
+        "native_scale_hypothesis": 0.9,
+        "gradient_ncc": 0.5976201891899109,
+        "second_peak_outside_4_coarse_pixels": 0.585438072681427,
+        "translation_native_xy": [
+          6384,
+          7712
+        ]
+      },
+      "status": "no_supported_location",
+      "added_candidates": 0
+    }
+  ],
+  "stop_rule": "No location supported by conservative gradient peak; small groups without independent clues not exhausted. Any strong coarse peak requires local confirmation before geometric admission.",
+  "new_candidates": 0,
+  "existing_candidate_count": 234,
+  "candidate_approval_unchanged": true,
+  "unsearched_remaining_groups": [
+    {
+      "component": "150",
+      "tiles": 7
+    },
+    {
+      "component": "151",
+      "tiles": 6
+    },
+    {
+      "component": "155",
+      "tiles": 6
+    },
+    {
+      "component": "162",
+      "tiles": 6
+    },
+    {
+      "component": "159",
+      "tiles": 3
+    },
+    {
+      "component": "164",
+      "tiles": 3
+    },
+    {
+      "component": "149",
+      "tiles": 2
+    },
+    {
+      "component": "1",
+      "tiles": 1
+    },
+    {
+      "component": "2",
+      "tiles": 1
+    },
+    {
+      "component": "3",
+      "tiles": 1
+    },
+    {
+      "component": "4",
+      "tiles": 1
+    },
+    {
+      "component": "5",
+      "tiles": 1
+    },
+    {
+      "component": "6",
+      "tiles": 1
+    },
+    {
+      "component": "7",
+      "tiles": 1
+    },
+    {
+      "component": "8",
+      "tiles": 1
+    },
+    {
+      "component": "9",
+      "tiles": 1
+    },
+    {
+      "component": "10",
+      "tiles": 1
+    },
+    {
+      "component": "11",
+      "tiles": 1
+    },
+    {
+      "component": "12",
+      "tiles": 1
+    },
+    {
+      "component": "13",
+      "tiles": 1
+    },
+    {
+      "component": "14",
+      "tiles": 1
+    },
+    {
+      "component": "15",
+      "tiles": 1
+    },
+    {
+      "component": "16",
+      "tiles": 1
+    },
+    {
+      "component": "17",
+      "tiles": 1
+    },
+    {
+      "component": "18",
+      "tiles": 1
+    },
+    {
+      "component": "19",
+      "tiles": 1
+    },
+    {
+      "component": "20",
+      "tiles": 1
+    },
+    {
+      "component": "21",
+      "tiles": 1
+    },
+    {
+      "component": "22",
+      "tiles": 1
+    },
+    {
+      "component": "23",
+      "tiles": 1
+    },
+    {
+      "component": "24",
+      "tiles": 1
+    },
+    {
+      "component": "25",
+      "tiles": 1
+    },
+    {
+      "component": "26",
+      "tiles": 1
+    },
+    {
+      "component": "27",
+      "tiles": 1
+    },
+    {
+      "component": "28",
+      "tiles": 1
+    },
+    {
+      "component": "29",
+      "tiles": 1
+    },
+    {
+      "component": "30",
+      "tiles": 1
+    },
+    {
+      "component": "31",
+      "tiles": 1
+    },
+    {
+      "component": "32",
+      "tiles": 1
+    },
+    {
+      "component": "33",
+      "tiles": 1
+    },
+    {
+      "component": "34",
+      "tiles": 1
+    },
+    {
+      "component": "35",
+      "tiles": 1
+    },
+    {
+      "component": "36",
+      "tiles": 1
+    },
+    {
+      "component": "37",
+      "tiles": 1
+    },
+    {
+      "component": "38",
+      "tiles": 1
+    },
+    {
+      "component": "39",
+      "tiles": 1
+    },
+    {
+      "component": "40",
+      "tiles": 1
+    },
+    {
+      "component": "41",
+      "tiles": 1
+    },
+    {
+      "component": "42",
+      "tiles": 1
+    },
+    {
+      "component": "43",
+      "tiles": 1
+    },
+    {
+      "component": "44",
+      "tiles": 1
+    },
+    {
+      "component": "45",
+      "tiles": 1
+    },
+    {
+      "component": "46",
+      "tiles": 1
+    },
+    {
+      "component": "47",
+      "tiles": 1
+    },
+    {
+      "component": "48",
+      "tiles": 1
+    },
+    {
+      "component": "49",
+      "tiles": 1
+    },
+    {
+      "component": "50",
+      "tiles": 1
+    },
+    {
+      "component": "51",
+      "tiles": 1
+    },
+    {
+      "component": "52",
+      "tiles": 1
+    },
+    {
+      "component": "53",
+      "tiles": 1
+    },
+    {
+      "component": "54",
+      "tiles": 1
+    },
+    {
+      "component": "55",
+      "tiles": 1
+    },
+    {
+      "component": "56",
+      "tiles": 1
+    },
+    {
+      "component": "57",
+      "tiles": 1
+    },
+    {
+      "component": "58",
+      "tiles": 1
+    },
+    {
+      "component": "59",
+      "tiles": 1
+    },
+    {
+      "component": "60",
+      "tiles": 1
+    },
+    {
+      "component": "61",
+      "tiles": 1
+    },
+    {
+      "component": "62",
+      "tiles": 1
+    },
+    {
+      "component": "63",
+      "tiles": 1
+    },
+    {
+      "component": "64",
+      "tiles": 1
+    },
+    {
+      "component": "65",
+      "tiles": 1
+    },
+    {
+      "component": "66",
+      "tiles": 1
+    },
+    {
+      "component": "67",
+      "tiles": 1
+    },
+    {
+      "component": "68",
+      "tiles": 1
+    },
+    {
+      "component": "69",
+      "tiles": 1
+    },
+    {
+      "component": "70",
+      "tiles": 1
+    },
+    {
+      "component": "71",
+      "tiles": 1
+    },
+    {
+      "component": "72",
+      "tiles": 1
+    },
+    {
+      "component": "73",
+      "tiles": 1
+    },
+    {
+      "component": "74",
+      "tiles": 1
+    },
+    {
+      "component": "75",
+      "tiles": 1
+    },
+    {
+      "component": "76",
+      "tiles": 1
+    },
+    {
+      "component": "77",
+      "tiles": 1
+    },
+    {
+      "component": "78",
+      "tiles": 1
+    },
+    {
+      "component": "79",
+      "tiles": 1
+    },
+    {
+      "component": "80",
+      "tiles": 1
+    },
+    {
+      "component": "81",
+      "tiles": 1
+    },
+    {
+      "component": "82",
+      "tiles": 1
+    },
+    {
+      "component": "83",
+      "tiles": 1
+    },
+    {
+      "component": "84",
+      "tiles": 1
+    },
+    {
+      "component": "85",
+      "tiles": 1
+    },
+    {
+      "component": "86",
+      "tiles": 1
+    },
+    {
+      "component": "87",
+      "tiles": 1
+    },
+    {
+      "component": "88",
+      "tiles": 1
+    },
+    {
+      "component": "89",
+      "tiles": 1
+    },
+    {
+      "component": "90",
+      "tiles": 1
+    },
+    {
+      "component": "91",
+      "tiles": 1
+    },
+    {
+      "component": "92",
+      "tiles": 1
+    },
+    {
+      "component": "93",
+      "tiles": 1
+    },
+    {
+      "component": "94",
+      "tiles": 1
+    },
+    {
+      "component": "95",
+      "tiles": 1
+    },
+    {
+      "component": "96",
+      "tiles": 1
+    },
+    {
+      "component": "97",
+      "tiles": 1
+    },
+    {
+      "component": "98",
+      "tiles": 1
+    },
+    {
+      "component": "99",
+      "tiles": 1
+    },
+    {
+      "component": "100",
+      "tiles": 1
+    },
+    {
+      "component": "101",
+      "tiles": 1
+    },
+    {
+      "component": "102",
+      "tiles": 1
+    },
+    {
+      "component": "103",
+      "tiles": 1
+    },
+    {
+      "component": "104",
+      "tiles": 1
+    },
+    {
+      "component": "105",
+      "tiles": 1
+    },
+    {
+      "component": "106",
+      "tiles": 1
+    },
+    {
+      "component": "107",
+      "tiles": 1
+    },
+    {
+      "component": "108",
+      "tiles": 1
+    },
+    {
+      "component": "109",
+      "tiles": 1
+    },
+    {
+      "component": "110",
+      "tiles": 1
+    },
+    {
+      "component": "111",
+      "tiles": 1
+    },
+    {
+      "component": "112",
+      "tiles": 1
+    },
+    {
+      "component": "113",
+      "tiles": 1
+    },
+    {
+      "component": "114",
+      "tiles": 1
+    },
+    {
+      "component": "115",
+      "tiles": 1
+    },
+    {
+      "component": "116",
+      "tiles": 1
+    },
+    {
+      "component": "117",
+      "tiles": 1
+    },
+    {
+      "component": "118",
+      "tiles": 1
+    },
+    {
+      "component": "119",
+      "tiles": 1
+    },
+    {
+      "component": "120",
+      "tiles": 1
+    },
+    {
+      "component": "121",
+      "tiles": 1
+    },
+    {
+      "component": "122",
+      "tiles": 1
+    },
+    {
+      "component": "123",
+      "tiles": 1
+    },
+    {
+      "component": "124",
+      "tiles": 1
+    },
+    {
+      "component": "125",
+      "tiles": 1
+    },
+    {
+      "component": "126",
+      "tiles": 1
+    },
+    {
+      "component": "127",
+      "tiles": 1
+    },
+    {
+      "component": "128",
+      "tiles": 1
+    },
+    {
+      "component": "129",
+      "tiles": 1
+    },
+    {
+      "component": "130",
+      "tiles": 1
+    },
+    {
+      "component": "131",
+      "tiles": 1
+    },
+    {
+      "component": "132",
+      "tiles": 1
+    },
+    {
+      "component": "133",
+      "tiles": 1
+    },
+    {
+      "component": "134",
+      "tiles": 1
+    },
+    {
+      "component": "135",
+      "tiles": 1
+    },
+    {
+      "component": "136",
+      "tiles": 1
+    },
+    {
+      "component": "137",
+      "tiles": 1
+    },
+    {
+      "component": "138",
+      "tiles": 1
+    },
+    {
+      "component": "139",
+      "tiles": 1
+    },
+    {
+      "component": "140",
+      "tiles": 1
+    },
+    {
+      "component": "141",
+      "tiles": 1
+    },
+    {
+      "component": "142",
+      "tiles": 1
+    },
+    {
+      "component": "143",
+      "tiles": 1
+    },
+    {
+      "component": "144",
+      "tiles": 1
+    },
+    {
+      "component": "145",
+      "tiles": 1
+    },
+    {
+      "component": "146",
+      "tiles": 1
+    },
+    {
+      "component": "147",
+      "tiles": 1
+    },
+    {
+      "component": "152",
+      "tiles": 1
+    },
+    {
+      "component": "163",
+      "tiles": 1
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "status": "candidate_only_not_approved",
+  "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+  "sampling_seed": 20261129,
+  "training_seeds_proposed": [
+    17,
+    42,
+    123
+  ],
+  "counts": {
+    "A": 234,
+    "B": 234,
+    "C": 234,
+    "D": 234
+  },
+  "source_quotas": [
+    {
+      "unit": "A",
+      "source": "Moxitaidi_UAV_0.6m",
+      "quota": 234
+    },
+    {
+      "unit": "B",
+      "source": "Moxitaidi_SAT",
+      "quota": 234
+    },
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "quota": 117
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "quota": 117
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "quota": 47
+    },
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "quota": 47
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "quota": 47
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "quota": 47
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "quota": 46
+    }
+  ],
+  "sampling": "Without replacement; source-proportional strata; largest remainder; ties follow stratum order; independent SHA256-derived seed per stratum.",
+  "stratification_variable": "provisional valid-region positive fraction",
+  "input_sha256": {
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+    "data/interim/splits/moxitaidi_sat_B_candidates_v1.csv": "d39d1f4322f9b8037ba83202eae30f549686ed249811cad6b391204fb632be68",
+    "reports/tables/e2_b_candidate_audit_v2/per_image.csv": "edc5b16f58f77606b0ecdd8e2c898a5acb9ecdc9e386dc6266ecd2d29d3b293f",
+    "reports/tables/e2_cd_candidate_audit_v1/per_image.csv": "ddc0eba7ecc953af3a1f86030857d8d8c5331b419ad107cd965c68732df30535",
+    "reports/tables/e2_cd_candidate_audit_v1/summary.json": "74ab2431c467666b0007c2a79f6143bb61884f0e6a6dabb90612ce51443a9146"
+  },
+  "source_sha256": {
+    "scripts/audit/e2_build_equal234_candidates_v1.py": "96e0dcf4df29c9a8779b6f924240c956fe2d23032e26a145ae720a2fbb864186",
+    "scripts/audit/e2_b_candidate_audit_v1.py": "54ab51b7ad19edc7d60bfbdf62cc0b997976eba6c353bca34801b21c11eca906",
+    "src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558"
+  },
+  "output_sha256": {
+    "A_candidates.csv": "07491562db3714fac1348487e91224b2d4ec9c1f5dfd44f77770fe949d70f6d9",
+    "B_candidates.csv": "b06018892e82e05809b61cb7dda95c831b00df360f8aa6ff69f6060c566abbe0",
+    "C_candidates.csv": "cc7368f4c8abfe629155b74c73060aa3fb872178181662c90726c873d0a8bf4a",
+    "D_candidates.csv": "51fadb7528ce70fe0cc91aa2066ea8b8ca7848eec19d2270a9acae0c585dd3d8",
+    "a_train_pool_audit.csv": "a50ce5942798ce0a44c2d8674cf75b69b08a8cb4ce8f47a65cf54ef6e021481b",
+    "all_candidates.csv": "cc4cd6c7dbc0d0c78d39997609804caea5a18b5547b3ced54e8259f169b689fd",
+    "allocation.csv": "30c2d645e6de75a3abed6f1804a91b0a3d8567d23812457b39273d8d85d108e3"
+  },
+  "limitations": [
+    "All models are proposed to share these candidate manifests.",
+    "B is retained in full; A/C/D are sampled without replacement.",
+    "Stratum proportions are not matched across units.",
+    "Positive-fraction distributions may differ between units.",
+    "Source quotas and N=234 are unapproved examples.",
+    "Existing A484 models are not A234 experiment results.",
+    "No spatial isolation or registration checks were repeated.",
+    "Four D sources lack assessed relative grids.",
+    "Equal tile counts do not establish equal independent coverage.",
+    "NoData applicability and label alignment remain qualifications.",
+    "No training budget, validation policy, or training protocol frozen.",
+    "No target validation/test imagery or labels read.",
+    "No formal training is authorized by this candidate manifest."
+  ]
+}

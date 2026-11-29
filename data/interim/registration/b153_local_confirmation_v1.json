@@ -1,0 +1,12 @@
+{
+  "component": "153",
+  "input_sha256": {
+    "data/interim/registration/b_incremental_groups_v1.json": "070bb92e0f5da575472212b6a0b982e6436891be15a9a5b790bc344011b69975"
+  },
+  "source_features": 1518,
+  "target_features": 1573,
+  "added_candidates": 0,
+  "candidate_approval_unchanged": true,
+  "unique_mutual_matches": 6,
+  "status": "no_reliable_local_confirmation_not_admitted"
+}

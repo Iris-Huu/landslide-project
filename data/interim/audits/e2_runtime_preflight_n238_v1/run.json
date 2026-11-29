@@ -1,0 +1,30 @@
+{
+  "candidate_count": 952,
+  "models_only": false,
+  "candidate_errors": 0,
+  "quota_counts": {
+    "A": {
+      "Moxitaidi_UAV_0.6m": 238
+    },
+    "B": {
+      "Moxitaidi_SAT": 238
+    },
+    "C": {
+      "Jiuzhai_UAV_0.5m": 119,
+      "Longxi_UAV": 119
+    },
+    "D": {
+      "Mengdong": 48,
+      "Hokkaido": 48,
+      "Palu": 48,
+      "Lombok": 47,
+      "Longxi_SAT": 47
+    }
+  },
+  "models": [],
+  "candidate_summary_sha256": "d124c916be21368db46fa2ec00d40e907dea0bee288413fea05611a10dd3b037",
+  "manifest_sha256": "ff258233954850f592b056b1285fe035c4fd63c7be5b9705ef588b55697617f0",
+  "per_candidate_sha256": "59a2998a58226537d9d68bc73e221d327ff604bc5a99af0a12eb11a360eed360",
+  "source_sha256": "863c3f61aeadf2ead5cafc6755c0c038288c32545ce1cbce12c6e413f220f8a4",
+  "scope": "Training candidates only; no test files or optimizer updates; N=238 remains unapproved."
+}

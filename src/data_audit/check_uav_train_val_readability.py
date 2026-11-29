@@ -20,7 +20,7 @@ from affine import Affine
 
 ROOT = Path(__file__).resolve().parents[2]
 MANIFEST = ROOT / 'data/interim/splits/moxitaidi_unified_spatial_manifest_v1.csv'
-AUDIT = ROOT / 'reports/tables/moxitaidi_nodata_audit_v1.csv'
+AUDIT = ROOT / 'data/interim/audits/moxitaidi_nodata_audit_v1.csv'
 DATA = ROOT / 'data/raw/CAS/Moxitaidi_UAV_0.6m'
 SPLITS = ('train_candidate', 'val_candidate')
 

@@ -36,7 +36,7 @@ GRID_PATH = (
 
 OUTPUT_PATH = (
     PROJECT
-    / "reports/tables"
+    / "data/interim/audits"
     / "sat001_uav_group_geometric_overlap.csv"
 )
 

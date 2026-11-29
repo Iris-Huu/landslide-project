@@ -6,8 +6,8 @@ import numpy as np
 
 root = Path.cwd()
 directory = root / "data/interim/registration/mosaics_v1"
-selection_path = root / "reports/figures/sat154_local_review_v1/selection.json"
-out = root / "reports/tables/sat154_local_offset_diagnostic_v1.json"
+selection_path = root / "data/interim/provenance/sat154_local_review_v1/selection.json"
+out = root / "data/interim/provenance/sat154_local_offset_diagnostic_v1.json"
 
 if out.exists():
     raise SystemExit(f"结果已存在，未覆盖：{out}")

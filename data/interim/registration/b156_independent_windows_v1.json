@@ -1,0 +1,375 @@
+{
+  "component": "156",
+  "input_sha256": {
+    "data/interim/registration/b_partial_search_v1/search.json": "2a23e06b61d29097fe7a4ff113229b76ea3c00d043efa4e9060557ec1ec902bd"
+  },
+  "initial_feature_evidence": {
+    "fit_inliers": 12,
+    "holdout_inliers": 6,
+    "holdout_total": 14,
+    "holdout_median_error_working": 3.479965853604375
+  },
+  "purpose": "Geometry at 512px-buffer scale; independent windows supplement feature outliers, not pixel-perfect registration.",
+  "matrix_sat_native_to_uav_native": [
+    [
+      0.9989163341189052,
+      -0.0034701469405801406,
+      8714.89525742992
+    ],
+    [
+      0.0034701469405801406,
+      0.9989163341189052,
+      12276.66397706953
+    ]
+  ],
+  "all_windows": [
+    {
+      "center_uav_native_xy": [
+        9024,
+        12608
+      ],
+      "gradient_ncc": 0.29260846972465515,
+      "zero_shift_ncc": 0.27189570665359497,
+      "second_peak": 0.18717503547668457,
+      "shift_native_xy": [
+        4,
+        0
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9280,
+        12608
+      ],
+      "gradient_ncc": 0.1874420940876007,
+      "zero_shift_ncc": 0.12625186145305634,
+      "second_peak": 0.16608667373657227,
+      "shift_native_xy": [
+        -20,
+        4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9536,
+        12608
+      ],
+      "gradient_ncc": 0.26660555601119995,
+      "zero_shift_ncc": 0.19881582260131836,
+      "second_peak": 0.18335218727588654,
+      "shift_native_xy": [
+        12,
+        4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9792,
+        12608
+      ],
+      "gradient_ncc": 0.3989720344543457,
+      "zero_shift_ncc": 0.31632834672927856,
+      "second_peak": 0.32470807433128357,
+      "shift_native_xy": [
+        8,
+        4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9024,
+        12864
+      ],
+      "gradient_ncc": 0.44319403171539307,
+      "zero_shift_ncc": 0.44319403171539307,
+      "second_peak": 0.22950194776058197,
+      "shift_native_xy": [
+        0,
+        0
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9280,
+        12864
+      ],
+      "gradient_ncc": 0.28628262877464294,
+      "zero_shift_ncc": 0.25535863637924194,
+      "second_peak": 0.17894601821899414,
+      "shift_native_xy": [
+        -4,
+        0
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9536,
+        12864
+      ],
+      "gradient_ncc": 0.21320372819900513,
+      "zero_shift_ncc": 0.20740856230258942,
+      "second_peak": 0.19986534118652344,
+      "shift_native_xy": [
+        0,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9792,
+        12864
+      ],
+      "gradient_ncc": 0.3279815912246704,
+      "zero_shift_ncc": 0.2399630844593048,
+      "second_peak": 0.2835638225078583,
+      "shift_native_xy": [
+        8,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9024,
+        13120
+      ],
+      "gradient_ncc": 0.4553789794445038,
+      "zero_shift_ncc": 0.4553789794445038,
+      "second_peak": 0.23440103232860565,
+      "shift_native_xy": [
+        0,
+        0
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9280,
+        13120
+      ],
+      "gradient_ncc": 0.41090643405914307,
+      "zero_shift_ncc": 0.41090643405914307,
+      "second_peak": 0.23911620676517487,
+      "shift_native_xy": [
+        0,
+        0
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9536,
+        13120
+      ],
+      "gradient_ncc": 0.2626905143260956,
+      "zero_shift_ncc": 0.24913471937179565,
+      "second_peak": 0.20037561655044556,
+      "shift_native_xy": [
+        -4,
+        0
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9792,
+        13120
+      ],
+      "gradient_ncc": 0.26299598813056946,
+      "zero_shift_ncc": 0.19335146248340607,
+      "second_peak": 0.2270759493112564,
+      "shift_native_xy": [
+        8,
+        8
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9024,
+        13376
+      ],
+      "gradient_ncc": 0.3195190727710724,
+      "zero_shift_ncc": 0.3195190727710724,
+      "second_peak": 0.2325998693704605,
+      "shift_native_xy": [
+        0,
+        0
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9280,
+        13376
+      ],
+      "gradient_ncc": 0.36437496542930603,
+      "zero_shift_ncc": 0.34680479764938354,
+      "second_peak": 0.19157825410366058,
+      "shift_native_xy": [
+        4,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9536,
+        13376
+      ],
+      "gradient_ncc": 0.24387016892433167,
+      "zero_shift_ncc": 0.22062057256698608,
+      "second_peak": 0.15451541543006897,
+      "shift_native_xy": [
+        0,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9792,
+        13376
+      ],
+      "gradient_ncc": 0.2423841655254364,
+      "zero_shift_ncc": 0.21490667760372162,
+      "second_peak": 0.20765119791030884,
+      "shift_native_xy": [
+        4,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9280,
+        13632
+      ],
+      "gradient_ncc": 0.29729342460632324,
+      "zero_shift_ncc": 0.2335667759180069,
+      "second_peak": 0.17218005657196045,
+      "shift_native_xy": [
+        4,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9536,
+        13632
+      ],
+      "gradient_ncc": 0.2753826975822449,
+      "zero_shift_ncc": 0.22685304284095764,
+      "second_peak": 0.15383130311965942,
+      "shift_native_xy": [
+        4,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9792,
+        13632
+      ],
+      "gradient_ncc": 0.27923527359962463,
+      "zero_shift_ncc": 0.2270108163356781,
+      "second_peak": 0.2300392985343933,
+      "shift_native_xy": [
+        12,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        10048,
+        13632
+      ],
+      "gradient_ncc": 0.32352888584136963,
+      "zero_shift_ncc": 0.30141836404800415,
+      "second_peak": 0.2883075177669525,
+      "shift_native_xy": [
+        12,
+        0
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9280,
+        13888
+      ],
+      "gradient_ncc": 0.207996666431427,
+      "zero_shift_ncc": 0.1558464914560318,
+      "second_peak": 0.15712249279022217,
+      "shift_native_xy": [
+        12,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9536,
+        13888
+      ],
+      "gradient_ncc": 0.23798678815364838,
+      "zero_shift_ncc": 0.21240898966789246,
+      "second_peak": 0.17977793514728546,
+      "shift_native_xy": [
+        4,
+        -4
+      ],
+      "at_search_boundary": false
+    },
+    {
+      "center_uav_native_xy": [
+        9792,
+        13888
+      ],
+      "gradient_ncc": 0.3348284661769867,
+      "zero_shift_ncc": 0.19068469107151031,
+      "second_peak": 0.27408984303474426,
+      "shift_native_xy": [
+        8,
+        -4
+      ],
+      "at_search_boundary": false
+    }
+  ],
+  "independent_good_windows": [
+    {
+      "center_uav_native_xy": [
+        9024,
+        13120
+      ],
+      "gradient_ncc": 0.4553789794445038,
+      "zero_shift_ncc": 0.4553789794445038,
+      "second_peak": 0.23440103232860565,
+      "shift_native_xy": [
+        0,
+        0
+      ],
+      "at_search_boundary": false
+    }
+  ],
+  "median_shift_native_xy": [
+    0.0,
+    0.0
+  ],
+  "support_span_native_xy": [
+    0.0,
+    0.0
+  ],
+  "reliable_local_location": false,
+  "approval_changed": false
+}

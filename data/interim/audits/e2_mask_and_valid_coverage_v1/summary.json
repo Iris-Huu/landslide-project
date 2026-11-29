@@ -1,0 +1,70 @@
+{
+  "mask_overlap_sources": {
+    "Jiuzhai_UAV_0.5m": {
+      "identical_pairs": 5510,
+      "different_pixels": 0,
+      "pairs": 5510
+    },
+    "Longxi_UAV": {
+      "identical_pairs": 8828,
+      "different_pixels": 0,
+      "pairs": 8828
+    },
+    "Mengdong": {
+      "identical_pairs": 4136,
+      "different_pixels": 0,
+      "pairs": 4136
+    },
+    "Hokkaido": {
+      "identical_pairs": 5363,
+      "different_pixels": 0,
+      "pairs": 5363
+    },
+    "Palu": {
+      "identical_pairs": 2393,
+      "different_pixels": 0,
+      "pairs": 2393
+    },
+    "Lombok": {
+      "identical_pairs": 1340,
+      "different_pixels": 0,
+      "pairs": 1340
+    },
+    "Longxi_SAT": {
+      "identical_pairs": 5374,
+      "different_pixels": 0,
+      "pairs": 5374
+    }
+  },
+  "candidate_tiles": 936,
+  "input_sha256": {
+    "reports/tables/e2_cd_candidate_audit_v1/per_image.csv": "ddc0eba7ecc953af3a1f86030857d8d8c5331b419ad107cd965c68732df30535",
+    "data/interim/splits/e2_equal234_candidates_v1/all_candidates.csv": "cc4cd6c7dbc0d0c78d39997609804caea5a18b5547b3ced54e8259f169b689fd",
+    "reports/tables/e2_candidate_spatial_review_v2/candidate_coordinates.csv": "a7e8dbd6f3abf373cfbe7bd30e01009c78aab1c51bc810b47aa69853632c9c7c",
+    "data/interim/reconstructed_grids/jiuzhai_uav_05_grid_coordinates_v1.csv": "f6484bfa26d8e922b37dfd2885650345d1a558877575fdd245cd956163ac3b1e",
+    "data/interim/reconstructed_grids/longxi_uav_grid_coordinates_v1.csv": "d24f7a5dd475dfc4a3a554474118c7cb4d7f3b142e163cb292244b77be6b0503",
+    "data/interim/reconstructed_grids/e2_mengdong_grid_coordinates_v1.csv": "32077a4af2db98d12233d6055b3317ee0f404269d76a0ccbbe65c7ee41ad7faa",
+    "data/interim/reconstructed_grids/e2_hokkaido_grid_coordinates_v1.csv": "b64c39078400b0a1b6b2ec6d3e37e915255d9902af715af29505e1e8d9cbd7c6",
+    "data/interim/reconstructed_grids/e2_palu_grid_coordinates_v1.csv": "897655fadf8353d0ff6c4e820b78c7e2b719ad3118219994d08ed5d7ac39882d",
+    "data/interim/reconstructed_grids/e2_lombok_grid_coordinates_v1.csv": "246b124a6d49964ef4b407cdccf3dfff20c65ddc5d2fb6a5a053ffe18a8ef6f0",
+    "data/interim/reconstructed_grids/longxi_sat_grid_coordinates_v1.csv": "0d6e43f08b2d6214e82d7c1d782b23167fcde8bd7fd9daf3a837eec65a1e041f"
+  },
+  "source_sha256": {
+    "scripts/audit/e2_mask_and_valid_coverage_v1.py": "957c36d02ee41e3e0f958cd662fbdb7a45435b89f69e39788099267a432ce771",
+    "src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "scripts/audit/e2_b_candidate_audit_v1.py": "54ab51b7ad19edc7d60bfbdf62cc0b997976eba6c353bca34801b21c11eca906",
+    "scripts/audit/e2_candidate_spatial_review_v2.py": "21de0d0f31aaadf0083f73f56d079593948f7e488c467fe12f13968afdb225cf"
+  },
+  "output_sha256": {
+    "mask_pairs.csv": "d1dbecf0f05d146f39883ce5d6e614932ba8ec1e480e9196a0d9b16e902382e2",
+    "candidate_coverage_by_component.csv": "d2f289bb51da0f4fb2e4041f1ecd823fa194245ee48be81a43fd182f437b8159",
+    "candidate_coverage_by_source.csv": "f36227c32ab47dbeb8ff09eafd6fdd8d2cd6f94929ee71412ad18050d6e364ab"
+  },
+  "limitations": [
+    "Within-component geometry only; cross-component overlap unknown.",
+    "Mask comparison is separate from image overlap validation.",
+    "valid_mask_v1 is provisional and retains positive labels; applicability is unconfirmed.",
+    "Group sums are not unique ground coverage, independent sample size, or physical area.",
+    "No target validation/test files read; no training approval."
+  ]
+}

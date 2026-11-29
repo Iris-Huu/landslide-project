@@ -42,7 +42,7 @@ PROJECT_DIR = Path(__file__).resolve().parents[2]
 
 FIGURE_PATH = (
     PROJECT_DIR
-    / "reports/figures"
+    / "data/interim/image_previews"
     / "moxitaidi_sift_registration_overlay.png"
 )
 

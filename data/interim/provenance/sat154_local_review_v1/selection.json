@@ -1,0 +1,42 @@
+{
+  "selection": "fixed coverage threshold and spatial spread; no labels",
+  "status": "visual review pending; no accuracy certification",
+  "locations": [
+    {
+      "location": 1,
+      "center_uav_working_xy": [
+        864,
+        928
+      ],
+      "window_working_pixels": 192,
+      "common_coverage_fraction": 0.9947916666666666
+    },
+    {
+      "location": 2,
+      "center_uav_working_xy": [
+        2272,
+        2976
+      ],
+      "window_working_pixels": 192,
+      "common_coverage_fraction": 0.9855685763888888
+    },
+    {
+      "location": 3,
+      "center_uav_working_xy": [
+        1280,
+        2144
+      ],
+      "window_working_pixels": 192,
+      "common_coverage_fraction": 0.9947374131944444
+    },
+    {
+      "location": 4,
+      "center_uav_working_xy": [
+        1312,
+        1440
+      ],
+      "window_working_pixels": 192,
+      "common_coverage_fraction": 1.0
+    }
+  ]
+}

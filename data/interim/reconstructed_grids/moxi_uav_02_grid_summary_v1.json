@@ -1,0 +1,23 @@
+{
+  "dataset": "moxi_uav_02",
+  "image_count": 1635,
+  "candidate_edges": 2666,
+  "used_edges": 2666,
+  "skipped_by_status": {},
+  "component_count": 19,
+  "largest_components": [
+    756,
+    411,
+    145,
+    74,
+    61,
+    26,
+    25,
+    25,
+    24,
+    21
+  ],
+  "isolated_images": 0,
+  "conflict_count": 0,
+  "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+}

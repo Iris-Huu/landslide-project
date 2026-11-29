@@ -1,0 +1,194 @@
+{
+  "input_sha256": {
+    "data/interim/provenance/satellite_B_geometry_candidates_v1.json": "24248ec5c2f47a4439fe6d5a131aa2b0a922f59ed887ea050f22ce5618371637",
+    "data/interim/registration/mosaic_similarity_diagnostic_v1.json": "b58ca8c145357523568e197b744e3fd6c40013fd9da55d7723b788d75ed702e4",
+    "data/raw/CAS/study_areas_shp.zip": "c0ddd3c270e94fe6b3789db7e98ac5f7f49f645354355358faa2ea9ec38e9453"
+  },
+  "native_conversion": "native_scale = working_scale * UAV_downsample / SAT_downsample; origins included",
+  "components": {
+    "154": {
+      "native_scale": 0.9996472067363046,
+      "working_scale": 0.4998236033681523,
+      "sat_downsample": 2,
+      "uav_downsample": 4,
+      "max_saved_corner_difference": 0.0,
+      "candidate_counts_by_extra_pixels": {
+        "0": 234,
+        "32": 234,
+        "64": 234,
+        "128": 234
+      },
+      "min_holdout_bbox_gap_pixels": 1275.33261128907,
+      "max_holdout_bbox_gap_pixels": 9733.689454585694
+    },
+    "158": {
+      "native_scale": 1.0011026938299157,
+      "working_scale": 0.5005513469149578,
+      "sat_downsample": 2,
+      "uav_downsample": 4,
+      "max_saved_corner_difference": 0.0,
+      "candidate_counts_by_extra_pixels": {
+        "0": 0,
+        "32": 0,
+        "64": 0,
+        "128": 0
+      },
+      "min_holdout_bbox_gap_pixels": 0,
+      "max_holdout_bbox_gap_pixels": 14.692476036692824
+    }
+  },
+  "study_areas": [
+    {
+      "member": "study areas shp/Hokkaido.shp",
+      "bbox": [
+        141.82550048828125,
+        42.57427978515619,
+        142.1229248046876,
+        42.895446777343864
+      ],
+      "dbf_fields": [
+        "Id"
+      ],
+      "prj": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]]"
+    },
+    {
+      "member": "study areas shp/Jiuzhai_valley.shp",
+      "bbox": [
+        393993.4758055975,
+        3665569.9774367,
+        401122.4230341831,
+        3681103.1823435267
+      ],
+      "dbf_fields": [
+        "Id"
+      ],
+      "prj": "PROJCS[\"WGS_1984_UTM_Zone_48N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",105.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+    },
+    {
+      "member": "study areas shp/Lombokt.shp",
+      "bbox": [
+        116.16304306728591,
+        -8.54267550066885,
+        116.62735033212357,
+        -8.234241904910107
+      ],
+      "dbf_fields": [
+        "Id"
+      ],
+      "prj": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]]"
+    },
+    {
+      "member": "study areas shp/Longxi_River.shp",
+      "bbox": [
+        356670.74600022315,
+        3432991.2445008913,
+        364884.5947257811,
+        3450649.2591097904
+      ],
+      "dbf_fields": [
+        "Id"
+      ],
+      "prj": "PROJCS[\"WGS_1984_UTM_Zone_48N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",105.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+    },
+    {
+      "member": "study areas shp/Mengdong.shp",
+      "bbox": [
+        466681.21771240234,
+        2527536.4381103516,
+        473012.1803588867,
+        2532203.6973876953
+      ],
+      "dbf_fields": [
+        "Id"
+      ],
+      "prj": "PROJCS[\"WGS_1984_UTM_Zone_48N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",105.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+    },
+    {
+      "member": "study areas shp/Moxitaidi.shp",
+      "bbox": [
+        796130.7923999997,
+        3277018.4112,
+        809016.0264999997,
+        3293131.5683999998
+      ],
+      "dbf_fields": [
+        "OBJECTID",
+        "SHAPE_Leng",
+        "SHAPE_Area"
+      ],
+      "prj": "PROJCS[\"WGS_1984_UTM_Zone_47N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",99.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+    },
+    {
+      "member": "study areas shp/Moxi_town.shp",
+      "bbox": [
+        800119.73828125,
+        3279643.659057617,
+        804435.6303100586,
+        3285786.2380981445
+      ],
+      "dbf_fields": [
+        "Id"
+      ],
+      "prj": "PROJCS[\"WGS_1984_UTM_Zone_47N\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Transverse_Mercator\"],PARAMETER[\"False_Easting\",500000.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",99.0],PARAMETER[\"Scale_Factor\",0.9996],PARAMETER[\"Latitude_Of_Origin\",0.0],UNIT[\"Meter\",1.0]]"
+    },
+    {
+      "member": "study areas shp/Palu.shp",
+      "bbox": [
+        119.73291015625,
+        -1.47601318359375,
+        120.12493896484375,
+        -0.6097412109375
+      ],
+      "dbf_fields": [
+        "Id"
+      ],
+      "prj": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]]"
+    },
+    {
+      "member": "study areas shp/Tiburon Peninsula (Planet).shp",
+      "bbox": [
+        -8264049.926879883,
+        2065424.8521118164,
+        -8169581.848876953,
+        2090433.8837280273
+      ],
+      "dbf_fields": [
+        "Id"
+      ],
+      "prj": "PROJCS[\"WGS_1984_World_Mercator\",GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]],PROJECTION[\"Mercator\"],PARAMETER[\"False_Easting\",0.0],PARAMETER[\"False_Northing\",0.0],PARAMETER[\"Central_Meridian\",0.0],PARAMETER[\"Standard_Parallel_1\",0.0],UNIT[\"Meter\",1.0]]"
+    },
+    {
+      "member": "study areas shp/Tiburon_Peninsula_(Sentinel)t.shp",
+      "bbox": [
+        -74.25506591796875,
+        18.216552734375,
+        -73.32940673828125,
+        18.5687255859375
+      ],
+      "dbf_fields": [
+        "Id"
+      ],
+      "prj": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137.0,298.257223563]],PRIMEM[\"Greenwich\",0.0],UNIT[\"Degree\",0.0174532925199433]]"
+    },
+    {
+      "member": "study areas shp/wenchuan.shp",
+      "bbox": [
+        103.07771462214843,
+        30.788437699863284,
+        103.68196266902343,
+        31.310288285800784
+      ],
+      "dbf_fields": [
+        "name",
+        "area",
+        "perimeter",
+        "desc"
+      ],
+      "prj": "GEOGCS[\"GCS_WGS_1984\",DATUM[\"D_WGS_1984\",SPHEROID[\"WGS_1984\",6378137,298.257223563]],PRIMEM[\"Greenwich\",0],UNIT[\"Degree\",0.017453292519943295]]"
+    }
+  ],
+  "study_area_use": "Area polygons only; no filename-to-tile geotransform. Cannot directly locate unreferenced TIFF tiles.",
+  "B_candidate_count": 234,
+  "training_approved": false,
+  "scope": "Geometry only; existing 154 local NCC offsets 4-16.49 native px are diagnostics, not global error bounds. 158 fails isolation even under existing transform; 148 remains unlocated, not admitted. Early SAT100 native scale about 2 is local evidence, not a universal ratio."
+}

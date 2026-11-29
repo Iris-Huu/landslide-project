@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "status": "transform_implemented_original_split_pending",
+  "execution_authorized": false,
+  "sources": {
+    "moxi_uav_02": {
+      "grid": "../../../data/interim/reconstructed_grids/moxi_uav_02_grid_coordinates_v1.csv",
+      "draft_blocks": "../../../data/interim/degradation/moxi_uav_02_spatial_blocks_draft.csv",
+      "preparation": "../../../data/interim/degradation/moxi_uav_02_preparation.json"
+    },
+    "jiuzhai_uav_02": {
+      "grid": "../../../data/interim/reconstructed_grids/jiuzhai_uav_02_grid_coordinates_v1.csv",
+      "draft_blocks": "../../../data/interim/degradation/jiuzhai_uav_02_spatial_blocks_draft.csv",
+      "preparation": "../../../data/interim/degradation/jiuzhai_uav_02_preparation.json"
+    }
+  },
+  "original_grid_step_pixels": 256,
+  "original_tile_size": 512,
+  "nominal_resolution_m": 0.2,
+  "absolute_resolution": "not independently validated",
+  "draft_block_side_pixels": 4096,
+  "block_size_status": "engineering candidate, not final scientific choice",
+  "split_ratios": null,
+  "buffer_pixels": null,
+  "downsample_factors": [
+    2.5,
+    5,
+    10,
+    20
+  ],
+  "gaussian_sigmas_original_pixels": [
+    1.14564392373896,
+    2.449489742783178,
+    4.9749371855331,
+    9.987492177719089
+  ],
+  "split_policy": "Freeze original-space groups/blocks first; remove crossing/buffer tiles before use. All degradation variants inherit parent_id and original split. No version-wise random splitting. Cross-component relation remains unknown.",
+  "mask_policy": "Keep original labels on original grid; blur/downsample/restore RGB only.",
+  "source_code": "src/data/degradation.py",
+  "E2_dependency": "Pre-factorial preparation per senior guidance; final curve parameters not yet selected",
+  "target_nominal_gsd_m": [
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "requested_scale_factors": [
+    2.5,
+    5,
+    10,
+    20
+  ],
+  "antialias_policy": "sigma_aa=0.5*sqrt(factor^2-1) original pixels; masked normalized Gaussian; engineering filter, not estimated sensor PSF",
+  "extra_blur_sigma_original_pixels": 0.0,
+  "operation": "reduce_RGB_detail_then_restore_original_grid",
+  "sampling": "masked area downsample numerator/support then bilinear restore and normalize",
+  "validity": "preserve original validity and mask exactly; no label interpolation; set original invalid RGB to zero only after filtering",
+  "actual_scale": "input dimension / rounded reduced dimension, recorded per sample",
+  "examples": "../../../data/interim/image_previews/degradation_examples_v1/parameters.json",
+  "gaussian_status": "engineering antialias filter, not measured sensor PSF"
+}

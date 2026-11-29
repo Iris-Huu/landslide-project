@@ -23,11 +23,11 @@ PROJECT = Path(__file__).resolve().parents[2]
 FOLDER = PROJECT / "data/raw/GDCLD/Lushan_extracted/test_data/Lushan"
 
 FIGURE = (
-    PROJECT / "reports/figures/"
+    PROJECT / "data/interim/image_previews/"
     "gdcld_lushan_crs_hypothesis.png"
 )
 RESULT = (
-    PROJECT / "reports/tables/"
+    PROJECT / "data/interim/audits/"
     "gdcld_lushan_crs_hypothesis.json"
 )
 

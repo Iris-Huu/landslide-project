@@ -18,10 +18,10 @@ from src.data.uav_data import select_samples, read_sample
 from src.data_audit.audit_nodata_candidate import find_candidate
 
 MANIFEST = ROOT / 'data/interim/splits/moxitaidi_unified_spatial_manifest_v1.csv'
-AUDIT = ROOT / 'reports/tables/moxitaidi_nodata_audit_v1.csv'
+AUDIT = ROOT / 'data/interim/audits/moxitaidi_nodata_audit_v1.csv'
 DATA = ROOT / 'data/raw/CAS/Moxitaidi_UAV_0.6m'
-OUT = ROOT / 'reports/figures/uav_train_val_review_v1'
-REPORT = ROOT / 'reports/tables/uav_train_val_review_selection_v1.json'
+OUT = ROOT / 'data/interim/image_previews/uav_train_val_review_v1'
+REPORT = ROOT / 'data/interim/audits/uav_train_val_review_selection_v1.json'
 
 
 def main():
@@ -84,7 +84,7 @@ def main():
               'colors': {'red': 'label', 'yellow': 'unverified suspected region', 'magenta': 'label and suspected overlap'},
               'parameters': {'dpi': 140, 'label_alpha': .5, 'suspected_alpha': .65, 'overlap_alpha': .85},
               'real_data_smoke_checks': smoke, 'figures': details,
-              'limitations': ['No georeference; visual inspection cannot prove geographic registration.', 'Suspected areas are not validated as invalid pixels.', 'Outputs include imagery and are ignored by git under reports/figures.']}
+              'limitations': ['No georeference; visual inspection cannot prove geographic registration.', 'Suspected areas are not validated as invalid pixels.', 'Outputs include imagery and are ignored by git under data/interim/image_previews.']}
     with REPORT.open('x', encoding='utf-8') as f: json.dump(report, f, indent=2, ensure_ascii=False); f.write('\n')
     print(json.dumps(report, indent=2, ensure_ascii=False))
 

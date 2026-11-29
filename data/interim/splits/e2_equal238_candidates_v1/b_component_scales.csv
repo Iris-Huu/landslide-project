@@ -1,0 +1,4 @@
+component,candidate_count,native_scale_estimates,scale_min,scale_max,interpretation
+154,234,0.9996472067363046,0.9996472067363046,0.9996472067363046,"SAT native pixel to UAV native pixel, local evidence only; no universal B scale"
+156,3,1.0003245484125225,1.0003245484125225,1.0003245484125225,"SAT native pixel to UAV native pixel, local evidence only; no universal B scale"
+100,1,2.0002999674484028|2.0001784106810874,2.0001784106810874,2.0002999674484028,"SAT native pixel to UAV native pixel, local evidence only; no universal B scale"

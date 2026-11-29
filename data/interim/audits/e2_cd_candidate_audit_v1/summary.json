@@ -1,0 +1,395 @@
+{
+  "created_utc": "2026-11-28T22:32:59.625614+00:00",
+  "status": "completed",
+  "scope": "Only listed C/D source images and masks; no target test data.",
+  "environment": {
+    "python": "3.12.3 | packaged by Anaconda, Inc. | (main, May  6 2024, 19:46:43) [GCC 11.2.0]",
+    "platform": "Linux-5.15.0-94-generic-x86_64-with-glibc2.35",
+    "numpy": "2.3.2",
+    "scipy": "1.17.1",
+    "rasterio": "1.4.4"
+  },
+  "source_sha256": {
+    "scripts/audit/e2_cd_candidate_audit_v1.py": "4f491bbb39b3d84cae527f73c2f46e89532a0b6590b1df37b5ee9037bb9118b8",
+    "scripts/audit/e2_b_candidate_audit_v1.py": "54ab51b7ad19edc7d60bfbdf62cc0b997976eba6c353bca34801b21c11eca906",
+    "src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "src/data_audit/audit_nodata_candidate.py": "836850122c3480033cc9084017410150736db0c089fe88efcbb7a320423a2597"
+  },
+  "per_image_csv_sha256": "ddc0eba7ecc953af3a1f86030857d8d8c5331b419ad107cd965c68732df30535",
+  "sources": [
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "expected_pairs": 1752,
+      "image_files": 1752,
+      "mask_files": 1752,
+      "paired_names": 1752,
+      "counts_match_expected": true,
+      "successful_pairs": 1752,
+      "failed_or_unpaired_names": 0,
+      "errors": [],
+      "labels": {
+        "0|1": 1752
+      },
+      "zero_positive_images": 0,
+      "pixel_totals": {
+        "total_pixels": 459276288,
+        "positive_pixels": 58363666,
+        "provisional_valid_pixels": 459038354,
+        "provisional_excluded_pixels": 237934,
+        "valid_positive_pixels": 58363666,
+        "suspect_black_white_pixels": 15044796,
+        "suspect_positive_overlap": 1568526
+      },
+      "pooled_full_positive_fraction": 0.12707746409934406,
+      "pooled_provisional_valid_positive_fraction": 0.12714333234124484,
+      "fraction_quantiles": {
+        "full_positive_fraction": {
+          "min": 0.0010223388671875,
+          "q25": 0.016699790954589844,
+          "median": 0.05647087097167969,
+          "q75": 0.1622323989868164,
+          "max": 0.9081153869628906
+        },
+        "valid_positive_fraction": {
+          "min": 0.0010223388671875,
+          "q25": 0.016699886605058396,
+          "median": 0.05647087097167969,
+          "q75": 0.16270674214738107,
+          "max": 0.9081604236049914
+        }
+      },
+      "relative_grid": {
+        "status": "existing_relative_grid_only",
+        "path": "data/interim/reconstructed_grids/jiuzhai_uav_05_grid_coordinates_v1.csv",
+        "sha256": "f6484bfa26d8e922b37dfd2885650345d1a558877575fdd245cd956163ac3b1e",
+        "successful_images_without_grid": [],
+        "coverage": {
+          "tiles": 1752,
+          "component_count": 23,
+          "sum_tile_pixels": 459276288,
+          "relative_grid_union_pixels": 154796032,
+          "union_over_sum": 0.3370433789954338,
+          "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+        },
+        "limitation": "Geometric coverage grouped by local component IDs; not a valid-pixel union, physical area, or proof that different components are geographically disjoint."
+      },
+      "training_approval": "not_established_by_this_audit"
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "expected_pairs": 2504,
+      "image_files": 2504,
+      "mask_files": 2504,
+      "paired_names": 2504,
+      "counts_match_expected": true,
+      "successful_pairs": 2504,
+      "failed_or_unpaired_names": 0,
+      "errors": [],
+      "labels": {
+        "0|1": 2503,
+        "1": 1
+      },
+      "zero_positive_images": 0,
+      "pixel_totals": {
+        "total_pixels": 656408576,
+        "positive_pixels": 95363054,
+        "provisional_valid_pixels": 656391673,
+        "provisional_excluded_pixels": 16903,
+        "valid_positive_pixels": 95363054,
+        "suspect_black_white_pixels": 2394800,
+        "suspect_positive_overlap": 388920
+      },
+      "pooled_full_positive_fraction": 0.1452800244949877,
+      "pooled_provisional_valid_positive_fraction": 0.14528376565800827,
+      "fraction_quantiles": {
+        "full_positive_fraction": {
+          "min": 0.0010223388671875,
+          "q25": 0.03888511657714844,
+          "median": 0.09955978393554688,
+          "q75": 0.1961841583251953,
+          "max": 1.0
+        },
+        "valid_positive_fraction": {
+          "min": 0.0010223388671875,
+          "q25": 0.03888511657714844,
+          "median": 0.09955978393554688,
+          "q75": 0.1961841583251953,
+          "max": 1.0
+        }
+      },
+      "relative_grid": {
+        "status": "existing_relative_grid_only",
+        "path": "data/interim/reconstructed_grids/longxi_uav_grid_coordinates_v1.csv",
+        "sha256": "d24f7a5dd475dfc4a3a554474118c7cb4d7f3b142e163cb292244b77be6b0503",
+        "successful_images_without_grid": [],
+        "coverage": {
+          "tiles": 2504,
+          "component_count": 9,
+          "sum_tile_pixels": 656408576,
+          "relative_grid_union_pixels": 194445312,
+          "union_over_sum": 0.2962260383386581,
+          "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+        },
+        "limitation": "Geometric coverage grouped by local component IDs; not a valid-pixel union, physical area, or proof that different components are geographically disjoint."
+      },
+      "training_approval": "not_established_by_this_audit"
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "expected_pairs": 1769,
+      "image_files": 1769,
+      "mask_files": 1769,
+      "paired_names": 1769,
+      "counts_match_expected": true,
+      "successful_pairs": 1769,
+      "failed_or_unpaired_names": 0,
+      "errors": [],
+      "labels": {
+        "0|1": 1769
+      },
+      "zero_positive_images": 0,
+      "pixel_totals": {
+        "total_pixels": 463732736,
+        "positive_pixels": 40849803,
+        "provisional_valid_pixels": 463597722,
+        "provisional_excluded_pixels": 135014,
+        "valid_positive_pixels": 40849803,
+        "suspect_black_white_pixels": 2427656,
+        "suspect_positive_overlap": 1918
+      },
+      "pooled_full_positive_fraction": 0.08808910786061047,
+      "pooled_provisional_valid_positive_fraction": 0.08811476213422809,
+      "fraction_quantiles": {
+        "full_positive_fraction": {
+          "min": 2.288818359375e-05,
+          "q25": 0.01666259765625,
+          "median": 0.045864105224609375,
+          "q75": 0.11121368408203125,
+          "max": 0.9955787658691406
+        },
+        "valid_positive_fraction": {
+          "min": 2.288818359375e-05,
+          "q25": 0.01666259765625,
+          "median": 0.04589268665266374,
+          "q75": 0.11121453258157793,
+          "max": 0.9955787658691406
+        }
+      },
+      "relative_grid": {
+        "status": "existing_relative_grid_only",
+        "path": "data/interim/reconstructed_grids/longxi_sat_grid_coordinates_v1.csv",
+        "sha256": "0d6e43f08b2d6214e82d7c1d782b23167fcde8bd7fd9daf3a837eec65a1e041f",
+        "successful_images_without_grid": [],
+        "coverage": {
+          "tiles": 1769,
+          "component_count": 32,
+          "sum_tile_pixels": 463732736,
+          "relative_grid_union_pixels": 162070528,
+          "union_over_sum": 0.3494912379875636,
+          "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+        },
+        "limitation": "Geometric coverage grouped by local component IDs; not a valid-pixel union, physical area, or proof that different components are geographically disjoint."
+      },
+      "training_approval": "not_established_by_this_audit"
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "expected_pairs": 1155,
+      "image_files": 1155,
+      "mask_files": 1155,
+      "paired_names": 1155,
+      "counts_match_expected": true,
+      "successful_pairs": 1155,
+      "failed_or_unpaired_names": 0,
+      "errors": [],
+      "labels": {
+        "0|1": 1155
+      },
+      "zero_positive_images": 0,
+      "pixel_totals": {
+        "total_pixels": 302776320,
+        "positive_pixels": 33157448,
+        "provisional_valid_pixels": 301713133,
+        "provisional_excluded_pixels": 1063187,
+        "valid_positive_pixels": 33157448,
+        "suspect_black_white_pixels": 2492765,
+        "suspect_positive_overlap": 391333
+      },
+      "pooled_full_positive_fraction": 0.10951136469324946,
+      "pooled_provisional_valid_positive_fraction": 0.10989726456488058,
+      "fraction_quantiles": {
+        "full_positive_fraction": {
+          "min": 0.001007080078125,
+          "q25": 0.031221389770507812,
+          "median": 0.07859420776367188,
+          "q75": 0.16045570373535156,
+          "max": 0.5990142822265625
+        },
+        "valid_positive_fraction": {
+          "min": 0.0010991275674933022,
+          "q25": 0.03123640620495923,
+          "median": 0.07859570685781207,
+          "q75": 0.1611970706523458,
+          "max": 0.5990188523777189
+        }
+      },
+      "relative_grid": {
+        "status": "no_grid_assessed"
+      },
+      "training_approval": "not_established_by_this_audit"
+    },
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "expected_pairs": 1484,
+      "image_files": 1484,
+      "mask_files": 1484,
+      "paired_names": 1484,
+      "counts_match_expected": true,
+      "successful_pairs": 1484,
+      "failed_or_unpaired_names": 0,
+      "errors": [],
+      "labels": {
+        "0|1": 1484
+      },
+      "zero_positive_images": 0,
+      "pixel_totals": {
+        "total_pixels": 389021696,
+        "positive_pixels": 39889545,
+        "provisional_valid_pixels": 389011302,
+        "provisional_excluded_pixels": 10394,
+        "valid_positive_pixels": 39889545,
+        "suspect_black_white_pixels": 3230162,
+        "suspect_positive_overlap": 34006
+      },
+      "pooled_full_positive_fraction": 0.10253809854348073,
+      "pooled_provisional_valid_positive_fraction": 0.10254083826078657,
+      "fraction_quantiles": {
+        "full_positive_fraction": {
+          "min": 0.001056671142578125,
+          "q25": 0.010580062866210938,
+          "median": 0.05538368225097656,
+          "q75": 0.15811920166015625,
+          "max": 0.6123619079589844
+        },
+        "valid_positive_fraction": {
+          "min": 0.0010566792044006683,
+          "q25": 0.010580113310694446,
+          "median": 0.0553841041222944,
+          "q75": 0.1581196537498692,
+          "max": 0.6123619079589844
+        }
+      },
+      "relative_grid": {
+        "status": "no_grid_assessed"
+      },
+      "training_approval": "not_established_by_this_audit"
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "expected_pairs": 817,
+      "image_files": 817,
+      "mask_files": 817,
+      "paired_names": 817,
+      "counts_match_expected": true,
+      "successful_pairs": 817,
+      "failed_or_unpaired_names": 0,
+      "errors": [],
+      "labels": {
+        "0|1": 817
+      },
+      "zero_positive_images": 0,
+      "pixel_totals": {
+        "total_pixels": 214171648,
+        "positive_pixels": 2594496,
+        "provisional_valid_pixels": 214142019,
+        "provisional_excluded_pixels": 29629,
+        "valid_positive_pixels": 2594496,
+        "suspect_black_white_pixels": 3603693,
+        "suspect_positive_overlap": 30
+      },
+      "pooled_full_positive_fraction": 0.012114096446603427,
+      "pooled_provisional_valid_positive_fraction": 0.012115772570538808,
+      "fraction_quantiles": {
+        "full_positive_fraction": {
+          "min": 0.001003265380859375,
+          "q25": 0.002277374267578125,
+          "median": 0.00540924072265625,
+          "q75": 0.01277923583984375,
+          "max": 0.18976974487304688
+        },
+        "valid_positive_fraction": {
+          "min": 0.001003265380859375,
+          "q25": 0.002281944354194458,
+          "median": 0.0054092819922026995,
+          "q75": 0.01277923583984375,
+          "max": 0.18977046878993525
+        }
+      },
+      "relative_grid": {
+        "status": "no_grid_assessed"
+      },
+      "training_approval": "not_established_by_this_audit"
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "expected_pairs": 436,
+      "image_files": 436,
+      "mask_files": 436,
+      "paired_names": 436,
+      "counts_match_expected": true,
+      "successful_pairs": 436,
+      "failed_or_unpaired_names": 0,
+      "errors": [],
+      "labels": {
+        "0|1": 436
+      },
+      "zero_positive_images": 0,
+      "pixel_totals": {
+        "total_pixels": 114294784,
+        "positive_pixels": 3503401,
+        "provisional_valid_pixels": 112807419,
+        "provisional_excluded_pixels": 1487365,
+        "valid_positive_pixels": 3503401,
+        "suspect_black_white_pixels": 4532627,
+        "suspect_positive_overlap": 284
+      },
+      "pooled_full_positive_fraction": 0.030652326181394244,
+      "pooled_provisional_valid_positive_fraction": 0.031056476879415176,
+      "fraction_quantiles": {
+        "full_positive_fraction": {
+          "min": 0.001003265380859375,
+          "q25": 0.0038328170776367188,
+          "median": 0.01010894775390625,
+          "q75": 0.03155708312988281,
+          "max": 0.6055412292480469
+        },
+        "valid_positive_fraction": {
+          "min": 0.001003265380859375,
+          "q25": 0.003833069375413208,
+          "median": 0.010623972615887104,
+          "q75": 0.03172243942072668,
+          "max": 0.6055504692149233
+        }
+      },
+      "relative_grid": {
+        "status": "no_grid_assessed"
+      },
+      "training_approval": "not_established_by_this_audit"
+    }
+  ],
+  "limitations": [
+    "NoData v1 is applied provisionally; applicability is not established.",
+    "Suspect black/white regions are diagnostics, not invalid-area truth.",
+    "Positive labels are preserved by the provisional validity rule.",
+    "Image/mask readability does not establish semantic alignment.",
+    "Tile pixel totals include overlap; no absolute area is inferred.",
+    "No formal training eligibility or sampling scheme is approved."
+  ]
+}

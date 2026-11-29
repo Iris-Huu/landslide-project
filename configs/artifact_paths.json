@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "legacy_paths": {
+    "reports/tables/cas_16_subsets_structure_v1.csv": "data/interim/audits/cas_16_subsets_structure_v1.csv",
+    "reports/tables/cas_archive_integrity_final_v1.json": "data/interim/audits/cas_archive_integrity_final_v1.json",
+    "reports/tables/cas_zip_audit_v1/cas_audit_metadata.json": "data/interim/audits/cas_zip_audit_v1/cas_audit_metadata.json",
+    "reports/tables/cas_zip_audit_v1/cas_sample_checks.csv": "data/interim/audits/cas_zip_audit_v1/cas_sample_checks.csv",
+    "reports/tables/cas_zip_audit_v1/cas_zip_inventory.csv": "data/interim/audits/cas_zip_audit_v1/cas_zip_inventory.csv",
+    "reports/tables/dinov3_frozen_feature_cache_v1.json": "experiments/results/dinov3_frozen_feature_cache_v1.json",
+    "reports/tables/dinov3_linear_A_v1_test_protocol.json": "configs/protocols/historical/dinov3_linear_A_v1_test_protocol.json",
+    "reports/tables/dinov3_linear_A_v1_test_spatial_blocks.npz": "experiments/results/dinov3_linear_A_v1_test_spatial_blocks.npz",
+    "reports/tables/dinov3_linear_A_v1_test_summary.json": "experiments/results/dinov3_linear_A_v1_test_summary.json",
+    "reports/tables/dinov3_linear_A_v1_training_protocol.json": "configs/protocols/historical/dinov3_linear_A_v1_training_protocol.json",
+    "reports/tables/dinov3_linear_A_v1_training_summary.json": "experiments/results/dinov3_linear_A_v1_training_summary.json",
+    "reports/tables/e2_b_candidate_audit_v2/missing_files.csv": "data/interim/audits/e2_b_candidate_audit_v2/missing_files.csv",
+    "reports/tables/e2_b_candidate_audit_v2/per_image.csv": "data/interim/audits/e2_b_candidate_audit_v2/per_image.csv",
+    "reports/tables/e2_b_candidate_audit_v2/summary.json": "data/interim/audits/e2_b_candidate_audit_v2/summary.json",
+    "reports/tables/e2_candidate_spatial_review_v2/candidate_coordinates.csv": "data/interim/audits/e2_candidate_spatial_review_v2/candidate_coordinates.csv",
+    "reports/tables/e2_candidate_spatial_review_v2/summary.json": "data/interim/audits/e2_candidate_spatial_review_v2/summary.json",
+    "reports/tables/e2_cd_candidate_audit_v1/per_image.csv": "data/interim/audits/e2_cd_candidate_audit_v1/per_image.csv",
+    "reports/tables/e2_cd_candidate_audit_v1/summary.json": "data/interim/audits/e2_cd_candidate_audit_v1/summary.json",
+    "reports/tables/e2_cd_strata_review_v1/summary.json": "data/interim/audits/e2_cd_strata_review_v1/summary.json",
+    "reports/tables/e2_d_grid_build_v1/run.json": "data/interim/audits/e2_d_grid_build_v1/run.json",
+    "reports/tables/e2_d_source_extraction_v1__dqjw1dc/members.csv": "data/interim/audits/e2_d_source_extraction_v1__dqjw1dc/members.csv",
+    "reports/tables/e2_d_source_extraction_v1__dqjw1dc/summary.json": "data/interim/audits/e2_d_source_extraction_v1__dqjw1dc/summary.json",
+    "reports/tables/e2_mask_and_valid_coverage_v1/candidate_coverage_by_component.csv": "data/interim/audits/e2_mask_and_valid_coverage_v1/candidate_coverage_by_component.csv",
+    "reports/tables/e2_mask_and_valid_coverage_v1/candidate_coverage_by_source.csv": "data/interim/audits/e2_mask_and_valid_coverage_v1/candidate_coverage_by_source.csv",
+    "reports/tables/e2_mask_and_valid_coverage_v1/mask_pairs.csv": "data/interim/audits/e2_mask_and_valid_coverage_v1/mask_pairs.csv",
+    "reports/tables/e2_mask_and_valid_coverage_v1/summary.json": "data/interim/audits/e2_mask_and_valid_coverage_v1/summary.json",
+    "reports/tables/e2_source_inventory_v1.json": "data/interim/audits/e2_source_inventory_v1.json",
+    "reports/tables/effective_resolution_audit_v1.csv": "data/interim/provenance/effective_resolution_audit_v1.csv",
+    "reports/tables/effective_resolution_comparison_v1.csv": "data/interim/provenance/effective_resolution_comparison_v1.csv",
+    "reports/tables/exploration_run_index_v1.json": "experiments/results/exploration_run_index_v1.json",
+    "reports/tables/gdcld_lushan_black_full_v1.csv": "data/interim/audits/gdcld_lushan_black_full_v1.csv",
+    "reports/tables/gdcld_lushan_crs_hypothesis.json": "data/interim/audits/gdcld_lushan_crs_hypothesis.json",
+    "reports/tables/gdcld_lushan_crs_label_overlap_v1.json": "data/interim/audits/gdcld_lushan_crs_label_overlap_v1.json",
+    "reports/tables/gdcld_lushan_crs_shift_controls_v1.json": "data/interim/audits/gdcld_lushan_crs_shift_controls_v1.json",
+    "reports/tables/gdcld_lushan_metadata_v1.csv": "data/interim/audits/gdcld_lushan_metadata_v1.csv",
+    "reports/tables/gdcld_lushan_nodata_samples_v1.csv": "data/interim/audits/gdcld_lushan_nodata_samples_v1.csv",
+    "reports/tables/gdcld_lushan_positive_alignment.json": "data/interim/audits/gdcld_lushan_positive_alignment.json",
+    "reports/tables/lushan_sensor_provenance_v1.csv": "data/interim/provenance/lushan_sensor_provenance_v1.csv",
+    "reports/tables/moxitaidi_basics_per_image.csv": "data/interim/audits/moxitaidi_basics_per_image.csv",
+    "reports/tables/moxitaidi_nodata_audit_v1.csv": "data/interim/audits/moxitaidi_nodata_audit_v1.csv",
+    "reports/tables/moxitaidi_uav_1m_image_extraction_v1.json": "data/interim/audits/moxitaidi_uav_1m_image_extraction_v1.json",
+    "reports/tables/sat001_uav_group_geometric_overlap.csv": "data/interim/provenance/sat001_uav_group_geometric_overlap.csv",
+    "reports/tables/sat100_uav0519_manual_validation_v1.csv": "data/interim/provenance/sat100_uav0519_manual_validation_v1.csv",
+    "reports/tables/sat100_uav0533_manual_validation_v1.csv": "data/interim/provenance/sat100_uav0533_manual_validation_v1.csv",
+    "reports/tables/sat154_local_offset_diagnostic_v1.json": "data/interim/provenance/sat154_local_offset_diagnostic_v1.json",
+    "reports/tables/satellite_B_geometry_candidates_v1.json": "data/interim/provenance/satellite_B_geometry_candidates_v1.json",
+    "reports/tables/uav_1m_relative_scale_v1.json": "data/interim/provenance/uav_1m_relative_scale_v1.json",
+    "reports/tables/uav_A_v1_test_protocol.json": "configs/protocols/historical/uav_A_v1_test_protocol.json",
+    "reports/tables/uav_A_v1_test_protocol_v2.json": "configs/protocols/historical/uav_A_v1_test_protocol_v2.json",
+    "reports/tables/uav_A_v1_test_summary.json": "experiments/results/uav_A_v1_test_summary.json",
+    "reports/tables/uav_A_v1_training_summary.json": "experiments/results/uav_A_v1_training_summary.json",
+    "reports/tables/uav_cpu_real_smoke_run_v1.json": "experiments/results/uav_cpu_real_smoke_run_v1.json",
+    "reports/tables/uav_multiseed_run_index_v1.json": "experiments/results/uav_multiseed_run_index_v1.json",
+    "reports/tables/uav_nodata_review_supplement_v1.json": "data/interim/audits/uav_nodata_review_supplement_v1.json",
+    "reports/tables/uav_nodata_v1_train_val_stats.json": "data/interim/audits/uav_nodata_v1_train_val_stats.json",
+    "reports/tables/uav_segformer_A_v1_test_protocol.json": "configs/protocols/historical/uav_segformer_A_v1_test_protocol.json",
+    "reports/tables/uav_segformer_A_v1_test_summary.json": "experiments/results/uav_segformer_A_v1_test_summary.json",
+    "reports/tables/uav_segformer_A_v1_training_protocol.json": "configs/protocols/historical/uav_segformer_A_v1_training_protocol.json",
+    "reports/tables/uav_segformer_A_v1_training_summary.json": "experiments/results/uav_segformer_A_v1_training_summary.json",
+    "reports/tables/uav_split_validation_recheck_v1.json": "data/interim/audits/uav_split_validation_recheck_v1.json",
+    "reports/tables/uav_train_val_file_check_v1.json": "data/interim/audits/uav_train_val_file_check_v1.json",
+    "reports/tables/uav_train_val_review_selection_v1.json": "data/interim/audits/uav_train_val_review_selection_v1.json",
+    "reports/figures/sat154_local_review_v1/selection.json": "data/interim/provenance/sat154_local_review_v1/selection.json"
+  },
+  "historical_sources_by_sha256": {
+    "4ceb2224afd2b904db5b8933bb56215222b10e24a2f36679cf24c3380c2d5bae": {
+      "original_path": "scripts/registration/check_uav_1m_scale_v1.py",
+      "path": "reproducibility/sources/4ceb2224afd2b904db5b8933bb56215222b10e24a2f36679cf24c3380c2d5bae/check_uav_1m_scale_v1.py",
+      "origin": "pre-migration workspace",
+      "git_head": "c3813795617979001c2f071d68a45335389266e6"
+    },
+    "77bf7ff8b31a315e94437565753c49cdea144baa07e8f9937d14e3ba02cb3fdd": {
+      "original_path": "scripts/training/cache_dinov3_features_v1.py",
+      "path": "reproducibility/sources/77bf7ff8b31a315e94437565753c49cdea144baa07e8f9937d14e3ba02cb3fdd/cache_dinov3_features_v1.py",
+      "origin": "pre-migration workspace",
+      "git_head": "c3813795617979001c2f071d68a45335389266e6"
+    },
+    "c190bb3079bf4500f3f55546e996ac1944aa9555d3f6949c424bac9f2b8915ba": {
+      "original_path": "scripts/training/dinov3_linear_a_v1.py",
+      "path": "reproducibility/sources/c190bb3079bf4500f3f55546e996ac1944aa9555d3f6949c424bac9f2b8915ba/dinov3_linear_a_v1.py",
+      "origin": "pre-migration workspace",
+      "git_head": "c3813795617979001c2f071d68a45335389266e6"
+    },
+    "47eaf2094ce54c70cf0882c4649071718b34e440e0f69144a88b50e9eb19761e": {
+      "original_path": "scripts/training/uav_a_test_v1.py",
+      "path": "reproducibility/sources/47eaf2094ce54c70cf0882c4649071718b34e440e0f69144a88b50e9eb19761e/uav_a_test_v1.py",
+      "origin": "pre-migration workspace",
+      "git_head": "c3813795617979001c2f071d68a45335389266e6"
+    },
+    "069d61230553f2fa5003326eefbb54c1773a2f1309eae773a197930b76f7f803": {
+      "original_path": "scripts/training/uav_segformer_a_test_v1.py",
+      "path": "reproducibility/sources/069d61230553f2fa5003326eefbb54c1773a2f1309eae773a197930b76f7f803/uav_segformer_a_test_v1.py",
+      "origin": "pre-migration workspace",
+      "git_head": "c3813795617979001c2f071d68a45335389266e6"
+    },
+    "9e1abd770d60a6cedf34092473117911e8f7cf8110dbe0b34a6ed0e211847bf9": {
+      "original_path": "scripts/training/dinov3_linear_a_test_v1.py",
+      "path": "reproducibility/sources/9e1abd770d60a6cedf34092473117911e8f7cf8110dbe0b34a6ed0e211847bf9/dinov3_linear_a_test_v1.py",
+      "origin": "pre-migration workspace",
+      "git_head": "c3813795617979001c2f071d68a45335389266e6"
+    },
+    "836850122c3480033cc9084017410150736db0c089fe88efcbb7a320423a2597": {
+      "original_path": "src/data_audit/audit_nodata_candidate.py",
+      "path": "reproducibility/sources/836850122c3480033cc9084017410150736db0c089fe88efcbb7a320423a2597/audit_nodata_candidate.py",
+      "origin": "pre-migration workspace",
+      "git_head": "c381379"
+    }
+  },
+  "note": "Relocation only; historical records and hashes are not rewritten. Snapshot origin is workspace, not claimed to match a commit."
+}

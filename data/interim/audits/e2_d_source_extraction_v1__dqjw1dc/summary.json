@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "sources": [
+    {
+      "source_zip": "data/raw/CAS/Mengdong Township.zip",
+      "source_zip_sha256": "a2d9a0b5c84b85443d16c7773ab275bbb26c6417aec1a14db1da389458e59e90",
+      "destination": "data/raw/CAS/Mengdong",
+      "pairs": 1155,
+      "extracted_files": 2310,
+      "verified_existing_files": 0,
+      "selected_members_crc": "passed"
+    },
+    {
+      "source_zip": "data/raw/CAS/Hokkaido Iburi-Tobu.zip",
+      "source_zip_sha256": "9b0e0d288350700062b43648412c971cf151fc7e99a493f3a86df6ad89ed0a22",
+      "destination": "data/raw/CAS/Hokkaido",
+      "pairs": 1484,
+      "extracted_files": 2968,
+      "verified_existing_files": 0,
+      "selected_members_crc": "passed"
+    },
+    {
+      "source_zip": "data/raw/CAS/palu.zip",
+      "source_zip_sha256": "4d869ac9ded04a7ce295b4055ccd1f10d8e187e09b32ec7aadec7123daabf8af",
+      "destination": "data/raw/CAS/Palu",
+      "pairs": 817,
+      "extracted_files": 1634,
+      "verified_existing_files": 0,
+      "selected_members_crc": "passed"
+    },
+    {
+      "source_zip": "data/raw/CAS/Lombok.zip",
+      "source_zip_sha256": "5028f482adeab16c97759d1f18ae55fb608f3fdcf6b74914255e1b572e49cf25",
+      "destination": "data/raw/CAS/Lombok",
+      "pairs": 436,
+      "extracted_files": 872,
+      "verified_existing_files": 0,
+      "selected_members_crc": "passed"
+    }
+  ],
+  "members_csv_sha256": "e71e3b6ad4fc637d32ae96c057af5e6df9c20d0181a85847f92f0c926726b0f9"
+}

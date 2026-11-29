@@ -36,7 +36,7 @@ TRANSFORM_PATH = (
 )
 
 FIGURE_PATH = (
-    PROJECT / "reports/figures/"
+    PROJECT / "data/interim/image_previews/"
     "sat001_uav0011_spectral_comparison.png"
 )
 RESULT_PATH = (

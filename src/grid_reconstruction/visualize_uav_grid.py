@@ -30,8 +30,7 @@ COORDINATE_PATH = (
 
 OUTPUT_PATH = (
     PROJECT_DIR
-    / "reports"
-    / "figures"
+    / "data/interim/image_previews"
     / "uav_grid_components.png"
 )
 

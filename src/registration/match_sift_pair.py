@@ -37,7 +37,7 @@ SAT_DIR = (
 UAV_DIR = (
     PROJECT_DIR / "data/raw/CAS/Moxitaidi_UAV_0.6m/img"
 )
-FIGURE_DIR = PROJECT_DIR / "reports/figures"
+FIGURE_DIR = PROJECT_DIR / "data/interim/image_previews"
 RESULT_DIR = PROJECT_DIR / "data/interim/registration"
 
 RATIO_THRESHOLD = 0.75

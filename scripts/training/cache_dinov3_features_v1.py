@@ -15,7 +15,7 @@ import torch.nn.functional as F
 from src.data.uav_formal_v1 import FormalUAVDataset
 from src.models.dinov3_segmentation import build_local_dinov3
 
-OUT = ROOT / "reports/tables/dinov3_frozen_feature_cache_v1.json"
+OUT = ROOT / "experiments/results/dinov3_frozen_feature_cache_v1.json"
 if OUT.exists():
     raise SystemExit("特征缓存索引已存在，未重复执行。")
 

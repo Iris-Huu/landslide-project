@@ -1,0 +1,61 @@
+{
+  "scope": "Limited search of only two previous positive anchor clues, original native scale near2; no masks/model scores",
+  "relations": [
+    {
+      "source": "sat_99",
+      "target": "uav_2_prior519_neighborhood",
+      "unique_matches": 23,
+      "status": "geometric_support_failed",
+      "scale": 1.0042588164081385,
+      "rotation_degrees": 0.2046289276136042,
+      "fit_inliers": 5,
+      "holdout_total": 8,
+      "holdout_inliers": 2,
+      "holdout_median_error_working": 107.61063215252632,
+      "support_span_working_xy": [
+        266.7251281738281,
+        357.43524169921875
+      ],
+      "matrix_working": [
+        [
+          1.0042524116315166,
+          -0.003586651050510159,
+          481.84293458534415
+        ],
+        [
+          0.003586651050510159,
+          1.0042524116315166,
+          897.7126311589349
+        ]
+      ]
+    },
+    {
+      "source": "sat_100",
+      "target": "uav_2_prior519_neighborhood",
+      "unique_matches": 22,
+      "status": "geometric_support_failed",
+      "scale": 1.009296561445248,
+      "rotation_degrees": 0.15239763479747598,
+      "fit_inliers": 6,
+      "holdout_total": 8,
+      "holdout_inliers": 2,
+      "holdout_median_error_working": 105.19566113248037,
+      "support_span_working_xy": [
+        319.1560974121094,
+        358.41046142578125
+      ],
+      "matrix_working": [
+        [
+          1.0092929911861808,
+          -0.0026845647046650663,
+          682.5417101650835
+        ],
+        [
+          0.0026845647046650663,
+          1.0092929911861808,
+          896.1695257097251
+        ]
+      ]
+    }
+  ]
+}

@@ -53,7 +53,7 @@ def main():
     torch.backends.cudnn.deterministic = True
     device = torch.device("cuda:0")
 
-    cache_path = ROOT / "reports/tables/dinov3_frozen_feature_cache_v1.json"
+    cache_path = ROOT / "experiments/results/dinov3_frozen_feature_cache_v1.json"
     cache = json.loads(cache_path.read_text(encoding="utf-8"))
     assert cache["status"] == "completed"
     manifest = ROOT / "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv"
@@ -105,7 +105,8 @@ def main():
             "A484 is not an equal-sample factorial result.",
         ],
     }
-    plan_path = ROOT / "reports/tables/dinov3_linear_A_v1_training_protocol.json"
+    plan_path = ROOT / "configs/protocols/current/dinov3_linear_A_training_protocol_v2.json"
+    plan_path.parent.mkdir(parents=True, exist_ok=True)
     if plan_path.exists():
         assert json.loads(plan_path.read_text(encoding="utf-8")) == plan, \
             "已固定方案与当前代码或缓存不同，停止"

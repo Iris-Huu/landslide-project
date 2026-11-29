@@ -1,0 +1,261 @@
+{
+  "created_utc": "2026-11-28T22:06:59.319185+00:00",
+  "host": "autodl-container-5adf499d08-afc0aac8",
+  "code_sha256": "6ed4b35b723dd39cc7a4e0fa4c6a46b364037929d49229d169a8f347ea177a8d",
+  "sources": [
+    {
+      "unit": "A",
+      "archive": "data/raw/CAS/Moxitaidi (UAV-0.6m).zip",
+      "archive_exists": true,
+      "archive_zip_directory_only": true,
+      "extracted_folder": "Moxitaidi_UAV_0.6m",
+      "training_eligibility": "484 train under existing A UAV protocol; not E2 approved",
+      "archive_bytes": 545905382,
+      "zip_tiff_folder_counts": {
+        "img": 984,
+        "label": 984,
+        "mask": 984
+      },
+      "extracted": {
+        "image_count": 984,
+        "mask_count": 984,
+        "paired_by_filename": 984,
+        "images_without_mask": [],
+        "masks_without_image": []
+      },
+      "relative_grid": {
+        "path": "data/interim/reconstructed_grids/uav_grid_coordinates_v2.csv",
+        "sha256": "91d15210c89580c548166c2a7e62b35bc971c24d90cf8bf9bd005acc41239f47",
+        "rows": 984,
+        "component_count": 8,
+        "largest_sizes": [
+          761,
+          87,
+          86,
+          14,
+          13,
+          11,
+          8,
+          4
+        ]
+      }
+    },
+    {
+      "unit": "B",
+      "archive": "data/raw/CAS/Moxitaidi (SAT).zip",
+      "archive_exists": true,
+      "archive_zip_directory_only": true,
+      "extracted_folder": "Moxitaidi_SAT",
+      "training_eligibility": "not established",
+      "archive_bytes": 398397815,
+      "zip_tiff_folder_counts": {
+        "img": 652,
+        "label": 652,
+        "mask": 652
+      },
+      "extracted": {
+        "image_count": 652,
+        "mask_count": 652,
+        "paired_by_filename": 652,
+        "images_without_mask": [],
+        "masks_without_image": []
+      },
+      "relative_grid": {
+        "path": "data/interim/reconstructed_grids/satellite_grid_coordinates_v2.csv",
+        "sha256": "32772da45cc166ae4435416a19fa811f451ad750159db7587985a933a82d5422",
+        "rows": 652,
+        "component_count": 164,
+        "largest_sizes": [
+          234,
+          81,
+          69,
+          29,
+          24,
+          13,
+          11,
+          9,
+          7,
+          6
+        ]
+      }
+    },
+    {
+      "unit": "C",
+      "archive": "data/raw/CAS/Jiuzhai valley (UAV-0.5m).zip",
+      "archive_exists": true,
+      "archive_zip_directory_only": true,
+      "extracted_folder": "Jiuzhai_UAV_0.5m",
+      "training_eligibility": "not established",
+      "archive_bytes": 777424021,
+      "zip_tiff_folder_counts": {
+        "img": 1752,
+        "label": 1752,
+        "mask": 1752
+      },
+      "extracted": {
+        "image_count": 1752,
+        "mask_count": 1752,
+        "paired_by_filename": 1752,
+        "images_without_mask": [],
+        "masks_without_image": []
+      },
+      "relative_grid": {
+        "path": "data/interim/reconstructed_grids/jiuzhai_uav_05_grid_coordinates_v1.csv",
+        "sha256": "f6484bfa26d8e922b37dfd2885650345d1a558877575fdd245cd956163ac3b1e",
+        "rows": 1752,
+        "component_count": 23,
+        "largest_sizes": [
+          666,
+          510,
+          112,
+          71,
+          71,
+          68,
+          67,
+          41,
+          32,
+          23
+        ]
+      }
+    },
+    {
+      "unit": "C",
+      "archive": "data/raw/CAS/Longxi River（UAV）.zip",
+      "archive_exists": true,
+      "archive_zip_directory_only": true,
+      "extracted_folder": "Longxi_UAV",
+      "training_eligibility": "not established",
+      "archive_bytes": 687025449,
+      "zip_tiff_folder_counts": {
+        "img": 2504,
+        "label": 2553,
+        "mask": 2504
+      },
+      "extracted": {
+        "image_count": 2504,
+        "mask_count": 2504,
+        "paired_by_filename": 2504,
+        "images_without_mask": [],
+        "masks_without_image": []
+      },
+      "relative_grid": {
+        "path": "data/interim/reconstructed_grids/longxi_uav_grid_coordinates_v1.csv",
+        "sha256": "d24f7a5dd475dfc4a3a554474118c7cb4d7f3b142e163cb292244b77be6b0503",
+        "rows": 2504,
+        "component_count": 9,
+        "largest_sizes": [
+          2417,
+          27,
+          16,
+          13,
+          8,
+          8,
+          7,
+          5,
+          3
+        ]
+      }
+    },
+    {
+      "unit": "D",
+      "archive": "data/raw/CAS/Mengdong Township.zip",
+      "archive_exists": true,
+      "archive_zip_directory_only": true,
+      "extracted_folder": null,
+      "training_eligibility": "not established",
+      "archive_bytes": 724135475,
+      "zip_tiff_folder_counts": {
+        "img": 1155,
+        "label": 1155,
+        "mask": 1155
+      }
+    },
+    {
+      "unit": "D",
+      "archive": "data/raw/CAS/Hokkaido Iburi-Tobu.zip",
+      "archive_exists": true,
+      "archive_zip_directory_only": true,
+      "extracted_folder": null,
+      "training_eligibility": "not established",
+      "archive_bytes": 745717976,
+      "zip_tiff_folder_counts": {
+        "img": 1484,
+        "label": 1484,
+        "mask": 1484
+      }
+    },
+    {
+      "unit": "D",
+      "archive": "data/raw/CAS/palu.zip",
+      "archive_exists": true,
+      "archive_zip_directory_only": true,
+      "extracted_folder": null,
+      "training_eligibility": "not established",
+      "archive_bytes": 408086146,
+      "zip_tiff_folder_counts": {
+        "img": 817,
+        "label": 817,
+        "mask": 817
+      }
+    },
+    {
+      "unit": "D",
+      "archive": "data/raw/CAS/Lombok.zip",
+      "archive_exists": true,
+      "archive_zip_directory_only": true,
+      "extracted_folder": null,
+      "training_eligibility": "not established",
+      "archive_bytes": 179943364,
+      "zip_tiff_folder_counts": {
+        "img": 436,
+        "label": 436,
+        "mask": 436
+      }
+    },
+    {
+      "unit": "D",
+      "archive": "data/raw/CAS/Longxi River(SAT).zip",
+      "archive_exists": true,
+      "archive_zip_directory_only": true,
+      "extracted_folder": "Longxi_SAT",
+      "training_eligibility": "not established",
+      "archive_bytes": 672812342,
+      "zip_tiff_folder_counts": {
+        "img": 1769,
+        "label": 1769,
+        "mask": 1769
+      },
+      "extracted": {
+        "image_count": 1769,
+        "mask_count": 1769,
+        "paired_by_filename": 1769,
+        "images_without_mask": [],
+        "masks_without_image": []
+      },
+      "relative_grid": {
+        "path": "data/interim/reconstructed_grids/longxi_sat_grid_coordinates_v1.csv",
+        "sha256": "0d6e43f08b2d6214e82d7c1d782b23167fcde8bd7fd9daf3a837eec65a1e041f",
+        "rows": 1769,
+        "component_count": 32,
+        "largest_sizes": [
+          451,
+          413,
+          327,
+          189,
+          67,
+          42,
+          35,
+          27,
+          20,
+          17
+        ]
+      }
+    }
+  ],
+  "missing_archives": [],
+  "limitations": [
+    "ZIP entry counts and filename pairing do not establish pixel readability, georeferencing, spatial independence or training eligibility.",
+    "ZIP CRC results are historical; this run reads only central directory.",
+    "C/D source location relative to Moxitaidi and cross-source leakage require documented verification."
+  ]
+}

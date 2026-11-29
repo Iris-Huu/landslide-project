@@ -1,0 +1,28 @@
+{
+  "archive": "data/raw/CAS/Moxi town\uff08UAV-0.2m\uff09.zip",
+  "archive_sha256": "4134470a51e6b5c8dcf3809bbc258340207f8f610cd5de99f89a38aeffc9853d",
+  "required_member_bytes": 1714850130,
+  "initial_total_required_bytes": 7929215280,
+  "initial_free_bytes": 18439331840,
+  "pairs": 1635,
+  "members_sha256": "1fa5508dd847a146e3a55ca2bcbb4c5b6cc1785f676a49c32ebce3ee9fde1d7a",
+  "grid_sha256": "77b127d7fa8a2c50611b6829385991c6922a7a6ed8a7bd09a4bc33db915f44c3",
+  "draft_block_side_pixels": 4096,
+  "split_status": "unassigned; block size and buffer require design confirmation",
+  "split_inheritance": "All degraded versions must inherit original parent_id split; boundary-crossing tiles need buffer exclusion before freezing.",
+  "overlap_validation": {
+    "pairs": 5066,
+    "status_counts": {
+      "identical": 5066
+    },
+    "path": "data/interim/reconstructed_grids/moxi_uav_02_grid_overlap_validation_v1.csv",
+    "sha256": "81495a4d77101ded1771c5c66136e7da6cf3ddc8174cb60f09bc03209ba3d06e"
+  },
+  "spatial_blocks_sha256": "f359b30159aeeeb27a069291b108886cd6975f87c7d1b86cc8e42ea2fbb220bb",
+  "source_sha256": {
+    "scripts/data/prepare_curve_sources.py": "115b6f1b17a4e8b1b75843ad649e75a1b2a998b2ea098b03301ddf14f0bb2f26",
+    "src/grid_reconstruction/find_source_hv_candidates.py": "5ec68127a36d0513210c598654e57caa944ebc0e9555f9be047b504df3d67e6e",
+    "src/grid_reconstruction/build_source_grid.py": "dc5f0fa4f7970c42b52d8f56cb2bcd5063c549bb4718f9d67f50a443dac69be9",
+    "src/grid_reconstruction/validate_source_grids.py": "52ad493c6e086f92196fd5fa7c8d060eff065a2cd52190a2dbdc800e08690961"
+  }
+}

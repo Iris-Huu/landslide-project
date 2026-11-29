@@ -1,0 +1,22 @@
+{
+  "dataset": "e2_lombok",
+  "image_count": 436,
+  "candidate_edges": 707,
+  "used_edges": 707,
+  "skipped_by_status": {},
+  "component_count": 9,
+  "largest_components": [
+    275,
+    73,
+    65,
+    9,
+    5,
+    5,
+    2,
+    1,
+    1
+  ],
+  "isolated_images": 2,
+  "conflict_count": 0,
+  "scope": "Relative horizontal/vertical 50% candidates only. Cross-component overlaps and diagonal links are unverified; not a data split."
+}

@@ -1,0 +1,303 @@
+{
+  "status": "candidate_spatial_review_only",
+  "candidate_summary_sha256": "b54a192ee13cd96e156a6bca5e8d58ac295482d2f65936f9e30993e6f20c7e4e",
+  "input_sha256": {
+    "data/interim/splits/e2_equal234_candidates_v1/summary.json": "b54a192ee13cd96e156a6bca5e8d58ac295482d2f65936f9e30993e6f20c7e4e",
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+    "data/interim/reconstructed_grids/satellite_grid_coordinates_v2.csv": "32772da45cc166ae4435416a19fa811f451ad750159db7587985a933a82d5422",
+    "data/interim/reconstructed_grids/jiuzhai_uav_05_grid_coordinates_v1.csv": "f6484bfa26d8e922b37dfd2885650345d1a558877575fdd245cd956163ac3b1e",
+    "data/interim/reconstructed_grids/longxi_uav_grid_coordinates_v1.csv": "d24f7a5dd475dfc4a3a554474118c7cb4d7f3b142e163cb292244b77be6b0503",
+    "data/interim/reconstructed_grids/e2_mengdong_grid_coordinates_v1.csv": "32077a4af2db98d12233d6055b3317ee0f404269d76a0ccbbe65c7ee41ad7faa",
+    "data/interim/reconstructed_grids/e2_hokkaido_grid_coordinates_v1.csv": "b64c39078400b0a1b6b2ec6d3e37e915255d9902af715af29505e1e8d9cbd7c6",
+    "data/interim/reconstructed_grids/e2_palu_grid_coordinates_v1.csv": "897655fadf8353d0ff6c4e820b78c7e2b719ad3118219994d08ed5d7ac39882d",
+    "data/interim/reconstructed_grids/e2_lombok_grid_coordinates_v1.csv": "246b124a6d49964ef4b407cdccf3dfff20c65ddc5d2fb6a5a053ffe18a8ef6f0",
+    "data/interim/reconstructed_grids/longxi_sat_grid_coordinates_v1.csv": "0d6e43f08b2d6214e82d7c1d782b23167fcde8bd7fd9daf3a837eec65a1e041f",
+    "reports/tables/satellite_B_geometry_candidates_v1.json": "24248ec5c2f47a4439fe6d5a131aa2b0a922f59ed887ea050f22ce5618371637"
+  },
+  "source_sha256": {
+    "scripts/audit/e2_candidate_spatial_review_v2.py": "21de0d0f31aaadf0083f73f56d079593948f7e488c467fe12f13968afdb225cf",
+    "scripts/audit/e2_b_candidate_audit_v1.py": "54ab51b7ad19edc7d60bfbdf62cc0b997976eba6c353bca34801b21c11eca906"
+  },
+  "sources": [
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "selected_tiles": 47,
+      "mapped_tiles": 47,
+      "unmapped_filenames": [],
+      "component_counts": {
+        "1": 46,
+        "5": 1
+      },
+      "geometric_relative_coverage": {
+        "tiles": 47,
+        "component_count": 2,
+        "sum_tile_pixels": 12320768,
+        "relative_grid_union_pixels": 11468800,
+        "union_over_sum": 0.9308510638297872,
+        "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+      },
+      "interpretation": "Local component coordinate accounting only; not independent ground area, effective sample size, or valid-pixel coverage."
+    },
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "selected_tiles": 117,
+      "mapped_tiles": 117,
+      "unmapped_filenames": [],
+      "component_counts": {
+        "1": 2,
+        "2": 26,
+        "3": 5,
+        "6": 10,
+        "8": 1,
+        "10": 8,
+        "9": 1,
+        "13": 4,
+        "14": 1,
+        "15": 1,
+        "16": 1,
+        "17": 41,
+        "18": 4,
+        "19": 1,
+        "20": 1,
+        "21": 1,
+        "22": 9
+      },
+      "geometric_relative_coverage": {
+        "tiles": 117,
+        "component_count": 17,
+        "sum_tile_pixels": 30670848,
+        "relative_grid_union_pixels": 27721728,
+        "union_over_sum": 0.9038461538461539,
+        "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+      },
+      "interpretation": "Local component coordinate accounting only; not independent ground area, effective sample size, or valid-pixel coverage."
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "selected_tiles": 47,
+      "mapped_tiles": 47,
+      "unmapped_filenames": [],
+      "component_counts": {
+        "1": 32,
+        "2": 5,
+        "5": 7,
+        "6": 2,
+        "9": 1
+      },
+      "geometric_relative_coverage": {
+        "tiles": 47,
+        "component_count": 5,
+        "sum_tile_pixels": 12320768,
+        "relative_grid_union_pixels": 11075584,
+        "union_over_sum": 0.898936170212766,
+        "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+      },
+      "interpretation": "Local component coordinate accounting only; not independent ground area, effective sample size, or valid-pixel coverage."
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "selected_tiles": 46,
+      "mapped_tiles": 46,
+      "unmapped_filenames": [],
+      "component_counts": {
+        "1": 10,
+        "5": 8,
+        "10": 16,
+        "17": 1,
+        "19": 3,
+        "21": 4,
+        "22": 1,
+        "24": 1,
+        "25": 1,
+        "31": 1
+      },
+      "geometric_relative_coverage": {
+        "tiles": 46,
+        "component_count": 10,
+        "sum_tile_pixels": 12058624,
+        "relative_grid_union_pixels": 11272192,
+        "union_over_sum": 0.9347826086956522,
+        "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+      },
+      "interpretation": "Local component coordinate accounting only; not independent ground area, effective sample size, or valid-pixel coverage."
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "selected_tiles": 117,
+      "mapped_tiles": 117,
+      "unmapped_filenames": [],
+      "component_counts": {
+        "1": 110,
+        "2": 1,
+        "3": 2,
+        "4": 2,
+        "7": 1,
+        "8": 1
+      },
+      "geometric_relative_coverage": {
+        "tiles": 117,
+        "component_count": 6,
+        "sum_tile_pixels": 30670848,
+        "relative_grid_union_pixels": 29163520,
+        "union_over_sum": 0.9508547008547008,
+        "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+      },
+      "interpretation": "Local component coordinate accounting only; not independent ground area, effective sample size, or valid-pixel coverage."
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "selected_tiles": 47,
+      "mapped_tiles": 47,
+      "unmapped_filenames": [],
+      "component_counts": {
+        "1": 46,
+        "2": 1
+      },
+      "geometric_relative_coverage": {
+        "tiles": 47,
+        "component_count": 2,
+        "sum_tile_pixels": 12320768,
+        "relative_grid_union_pixels": 11862016,
+        "union_over_sum": 0.9627659574468085,
+        "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+      },
+      "interpretation": "Local component coordinate accounting only; not independent ground area, effective sample size, or valid-pixel coverage."
+    },
+    {
+      "unit": "B",
+      "source": "Moxitaidi_SAT",
+      "selected_tiles": 234,
+      "mapped_tiles": 234,
+      "unmapped_filenames": [],
+      "component_counts": {
+        "154": 234
+      },
+      "geometric_relative_coverage": {
+        "tiles": 234,
+        "component_count": 1,
+        "sum_tile_pixels": 61341696,
+        "relative_grid_union_pixels": 21495808,
+        "union_over_sum": 0.3504273504273504,
+        "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+      },
+      "interpretation": "Local component coordinate accounting only; not independent ground area, effective sample size, or valid-pixel coverage."
+    },
+    {
+      "unit": "A",
+      "source": "Moxitaidi_UAV_0.6m",
+      "selected_tiles": 234,
+      "mapped_tiles": 234,
+      "unmapped_filenames": [],
+      "component_counts": {
+        "2": 234
+      },
+      "geometric_relative_coverage": {
+        "tiles": 234,
+        "component_count": 1,
+        "sum_tile_pixels": 61341696,
+        "relative_grid_union_pixels": 33882112,
+        "union_over_sum": 0.5523504273504274,
+        "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+      },
+      "interpretation": "Local component coordinate accounting only; not independent ground area, effective sample size, or valid-pixel coverage."
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "selected_tiles": 47,
+      "mapped_tiles": 47,
+      "unmapped_filenames": [],
+      "component_counts": {
+        "1": 4,
+        "6": 1,
+        "5": 1,
+        "7": 1,
+        "9": 1,
+        "10": 3,
+        "11": 34,
+        "13": 1,
+        "14": 1
+      },
+      "geometric_relative_coverage": {
+        "tiles": 47,
+        "component_count": 9,
+        "sum_tile_pixels": 12320768,
+        "relative_grid_union_pixels": 11730944,
+        "union_over_sum": 0.9521276595744681,
+        "assumption": "512 tile, 256 step; union only within each relative component; no absolute area"
+      },
+      "interpretation": "Local component coordinate accounting only; not independent ground area, effective sample size, or valid-pixel coverage."
+    }
+  ],
+  "A_selected_vs_frozen_holdouts": {
+    "val": {
+      "overlapping_tile_pairs_same_component": 0,
+      "minimum_chebyshev_footprint_gap_pixels_same_component": 512,
+      "minimum_gap_pair": [
+        "luding_UAV0596.tif",
+        "luding_UAV0650.tif"
+      ],
+      "limitation": "Geometric check within established components only; does not resolve unknown relationships across components."
+    },
+    "test": {
+      "overlapping_tile_pairs_same_component": 0,
+      "minimum_chebyshev_footprint_gap_pixels_same_component": 3840,
+      "minimum_gap_pair": [
+        "luding_UAV0596.tif",
+        "luding_UAV0846.tif"
+      ],
+      "limitation": "Geometric check within established components only; does not resolve unknown relationships across components."
+    }
+  },
+  "candidate_image_byte_duplicate_groups": [],
+  "unit_stratum_counts": {
+    "A": {
+      "[1%,5%)": 80,
+      "(0,1%)": 37,
+      "[10%,100%]": 74,
+      "[5%,10%)": 43
+    },
+    "B": {
+      "(0,1%)": 35,
+      "[1%,5%)": 91,
+      "[10%,100%]": 55,
+      "[5%,10%)": 53
+    },
+    "C": {
+      "[5%,10%)": 43,
+      "(0,1%)": 30,
+      "[1%,5%)": 61,
+      "[10%,100%]": 100
+    },
+    "D": {
+      "[1%,5%)": 71,
+      "(0,1%)": 78,
+      "[10%,100%]": 54,
+      "[5%,10%)": 31
+    }
+  },
+  "B_isolation": {
+    "status": "existing_evidence_referenced_not_recomputed",
+    "evidence_path": "reports/tables/satellite_B_geometry_candidates_v1.json",
+    "evidence_exists": true
+  },
+  "limitations": [
+    "No target validation/test imagery or masks opened.",
+    "No image files read; duplicate check uses candidate audit file hashes.",
+    "Different file hashes do not establish different pixel content.",
+    "Overlap coverage does not measure statistical independence.",
+    "Unknown local-component relationships remain unresolved.",
+    "D grids establish within-component relative geometry only; cross-component relations are unknown.",
+    "C/D geographical mixtures and label distributions differ.",
+    "Results do not identify a pure causal sensor/platform effect.",
+    "B isolation was not independently recomputed.",
+    "No training approval fields changed; no training launched."
+  ],
+  "coordinates_sha256": "a7e8dbd6f3abf373cfbe7bd30e01009c78aab1c51bc810b47aa69853632c9c7c"
+}

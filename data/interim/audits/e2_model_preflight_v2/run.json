@@ -1,0 +1,100 @@
+{
+  "candidate_count": 0,
+  "models_only": true,
+  "candidate_errors": 0,
+  "quota_counts": {
+    "A": {
+      "Moxitaidi_UAV_0.6m": 234
+    },
+    "B": {
+      "Moxitaidi_SAT": 234
+    },
+    "C": {
+      "Jiuzhai_UAV_0.5m": 117,
+      "Longxi_UAV": 117
+    },
+    "D": {
+      "Mengdong": 47,
+      "Hokkaido": 47,
+      "Palu": 47,
+      "Lombok": 47,
+      "Longxi_SAT": 46
+    }
+  },
+  "models": [
+    {
+      "model": "deeplab",
+      "spec": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "status": "ok",
+      "device": "cuda:0",
+      "output_shape": [
+        1,
+        1,
+        512,
+        512
+      ]
+    },
+    {
+      "model": "segformer",
+      "spec": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "status": "ok",
+      "device": "cuda:0",
+      "output_shape": [
+        1,
+        1,
+        512,
+        512
+      ]
+    },
+    {
+      "model": "dinov3_lvd1689m",
+      "spec": {
+        "architecture": "dinov3_linear",
+        "snapshot": "/root/autodl-tmp/landslide_project/weights/dinov3/dinov3-vitl16-pretrain-lvd1689m",
+        "snapshot_sha256": {
+          "model.safetensors": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+          "config.json": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5",
+          "preprocessor_config.json": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7"
+        }
+      },
+      "status": "ok",
+      "device": "cuda:0",
+      "output_shape": [
+        1,
+        1,
+        512,
+        512
+      ]
+    },
+    {
+      "model": "dinov3_sat493m",
+      "spec": {
+        "architecture": "dinov3_linear",
+        "snapshot": "/root/autodl-tmp/landslide_project/weights/dinov3/dinov3-vitl16-pretrain-sat493m",
+        "snapshot_sha256": {
+          "model.safetensors": "4e6356d992c1301b5e7c275f465e47296c5c4ad17052e262b29fc21e82ccc698",
+          "config.json": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5",
+          "preprocessor_config.json": "75df1d1f640a714fc160a5041554c5624e5d0cc4c81af2ca7695725f2c9d8c01"
+        }
+      },
+      "status": "ok",
+      "device": "cuda:0",
+      "output_shape": [
+        1,
+        1,
+        512,
+        512
+      ]
+    }
+  ],
+  "manifest_sha256": "cc4cd6c7dbc0d0c78d39997609804caea5a18b5547b3ced54e8259f169b689fd",
+  "per_candidate_sha256": "752aee67bfd3cd8d90d26f1857068dc8148c9fb13249d84d1144042f97b01d7c",
+  "source_sha256": "9eb8ea7368b08be626d6096f3d4f76110268bc0d0d5f973fe4220a7b22e4d218",
+  "scope": "Training candidates only; no test files; no optimizer updates; N234 unapproved."
+}

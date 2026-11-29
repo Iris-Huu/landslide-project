@@ -1,0 +1,1164 @@
+{
+  "original_candidates": 234,
+  "added_candidates": 7,
+  "total_candidates": 241,
+  "buffer_native_pixels": 512,
+  "new_counts_by_extra_pixels": {
+    "0": 7,
+    "32": 3,
+    "64": 3,
+    "128": 3
+  },
+  "total_counts_by_extra_pixels": {
+    "0": 241,
+    "32": 237,
+    "64": 237,
+    "128": 237
+  },
+  "source_group_screening": {
+    "156": {
+      "screened_full_group": 24,
+      "candidate_counts_by_extra_pixels": {
+        "0": 7,
+        "32": 3,
+        "64": 3,
+        "128": 3
+      },
+      "evidence": {
+        "source": "sat_156",
+        "target": "uav_2_local_native",
+        "unique_matches": 54,
+        "status": "supported_group_relation",
+        "scale": 1.0003245484125225,
+        "rotation_degrees": 0.06794073184365827,
+        "fit_inliers": 17,
+        "holdout_total": 18,
+        "holdout_inliers": 12,
+        "holdout_median_error_working": 1.9387278343164276,
+        "support_span_working_xy": [
+          593.1935424804688,
+          829.2677001953125
+        ],
+        "matrix_working": [
+          [
+            1.0003238451361018,
+            -0.0011861740349961877,
+            261.33766789810153
+          ],
+          [
+            0.0011861740349961877,
+            1.0003238451361018,
+            250.11669547592908
+          ]
+        ],
+        "independent_windows": [
+          {
+            "center_target_working_xy": [
+              320,
+              448
+            ],
+            "support_pixels": 15744,
+            "gray_ncc": 0.8959429055043043
+          },
+          {
+            "center_target_working_xy": [
+              320,
+              576
+            ],
+            "support_pixels": 15744,
+            "gray_ncc": 0.8920154926576805
+          },
+          {
+            "center_target_working_xy": [
+              960,
+              1088
+            ],
+            "support_pixels": 15764,
+            "gray_ncc": 0.8650358140780908
+          },
+          {
+            "center_target_working_xy": [
+              576,
+              832
+            ],
+            "support_pixels": 16384,
+            "gray_ncc": 0.8555153775722845
+          },
+          {
+            "center_target_working_xy": [
+              448,
+              704
+            ],
+            "support_pixels": 16384,
+            "gray_ncc": 0.8464289265351946
+          },
+          {
+            "center_target_working_xy": [
+              448,
+              576
+            ],
+            "support_pixels": 16384,
+            "gray_ncc": 0.8417218888485094
+          }
+        ],
+        "good_independent_windows": 6,
+        "overlap_working_pixels": 603974,
+        "source_coverage_fraction": 0.9956684061648968,
+        "matrix_native": [
+          [
+            1.0003238451361018,
+            -0.0011861740349961877,
+            8714.675335796202
+          ],
+          [
+            0.0011861740349961877,
+            1.0003238451361018,
+            12276.233390951858
+          ]
+        ],
+        "source_supported_points_native": [
+          [
+            42.012535095214844,
+            475.3995666503906
+          ],
+          [
+            75.07925415039062,
+            398.7510070800781
+          ],
+          [
+            152.8810272216797,
+            568.46337890625
+          ],
+          [
+            197.97068786621094,
+            632.8347778320312
+          ],
+          [
+            209.54782104492188,
+            704.6316528320312
+          ],
+          [
+            337.3766174316406,
+            705.7594604492188
+          ],
+          [
+            349.21905517578125,
+            746.383544921875
+          ],
+          [
+            383.093994140625,
+            927.9171752929688
+          ],
+          [
+            496.7824401855469,
+            1009.12109375
+          ],
+          [
+            540.404052734375,
+            935.3762817382812
+          ],
+          [
+            967.0847778320312,
+            441.3174743652344
+          ],
+          [
+            975.8486938476562,
+            1550.3138427734375
+          ],
+          [
+            1049.6300048828125,
+            1925.244140625
+          ],
+          [
+            1083.0614013671875,
+            1952.233154296875
+          ],
+          [
+            1194.158935546875,
+            607.0524291992188
+          ],
+          [
+            1228.02392578125,
+            2028.293701171875
+          ],
+          [
+            1228.399658203125,
+            1204.6475830078125
+          ],
+          [
+            526.7526245117188,
+            947.0418701171875
+          ],
+          [
+            800.0426635742188,
+            1459.0003662109375
+          ],
+          [
+            108.72488403320312,
+            511.0798034667969
+          ],
+          [
+            409.9248352050781,
+            942.0142822265625
+          ],
+          [
+            389.17633056640625,
+            723.1119384765625
+          ],
+          [
+            99.86319732666016,
+            527.2694702148438
+          ],
+          [
+            1034.5208740234375,
+            469.2695007324219
+          ],
+          [
+            1168.9698486328125,
+            611.6045532226562
+          ],
+          [
+            242.40939331054688,
+            677.4317016601562
+          ],
+          [
+            1007.3267211914062,
+            1873.891357421875
+          ],
+          [
+            52.02717971801758,
+            369.75836181640625
+          ],
+          [
+            42.10051727294922,
+            419.72576904296875
+          ]
+        ],
+        "target_supported_points_native": [
+          [
+            8755.477905273438,
+            12750.673217773438
+          ],
+          [
+            8788.406494140625,
+            12675.669860839844
+          ],
+          [
+            8868.661499023438,
+            12847.529296875
+          ],
+          [
+            8911.9375,
+            12910.047729492188
+          ],
+          [
+            8922.266052246094,
+            12981.987670898438
+          ],
+          [
+            9052.049865722656,
+            12983.37255859375
+          ],
+          [
+            9060.505249023438,
+            13022.112915039062
+          ],
+          [
+            9094.3564453125,
+            13206.898193359375
+          ],
+          [
+            9211.922485351562,
+            13285.757202148438
+          ],
+          [
+            9254.555541992188,
+            13212.922607421875
+          ],
+          [
+            9685.314819335938,
+            12718.665710449219
+          ],
+          [
+            9690.434692382812,
+            13827.207763671875
+          ],
+          [
+            9760.698608398438,
+            14202.56494140625
+          ],
+          [
+            9795.783325195312,
+            14230.110107421875
+          ],
+          [
+            9911.554321289062,
+            12882.354125976562
+          ],
+          [
+            9940.5693359375,
+            14305.680419921875
+          ],
+          [
+            9939.021240234375,
+            13484.066040039062
+          ],
+          [
+            9241.016235351562,
+            13224.568237304688
+          ],
+          [
+            9515.325317382812,
+            13736.107299804688
+          ],
+          [
+            8819.339477539062,
+            12788.861877441406
+          ],
+          [
+            9121.397216796875,
+            13218.516845703125
+          ],
+          [
+            9099.031005859375,
+            12999.916259765625
+          ],
+          [
+            8811.7197265625,
+            12802.676147460938
+          ],
+          [
+            9744.97900390625,
+            12747.522766113281
+          ],
+          [
+            9887.506225585938,
+            12889.720703125
+          ],
+          [
+            8953.719543457031,
+            12954.62646484375
+          ],
+          [
+            9720.469970703125,
+            14150.983642578125
+          ],
+          [
+            8768.966003417969,
+            12645.817932128906
+          ],
+          [
+            8754.255004882812,
+            12694.660217285156
+          ]
+        ],
+        "coarse_hypothesis": {
+          "scale_hypothesis": 1,
+          "rotation": 0,
+          "peak": 0.6708718538284302,
+          "second_peak": 0.34847989678382874,
+          "matrix_sat_native_to_uav_native": [
+            [
+              1.0,
+              0.0,
+              8720.0
+            ],
+            [
+              0.0,
+              1.0,
+              12272.0
+            ]
+          ]
+        },
+        "coarse_center_difference_native_pixels": 8.340145773232978
+      }
+    }
+  },
+  "tiles": [
+    {
+      "filename": "Moxitaidi_Satellite486.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          8970.758240151044,
+          12276.537051504818
+        ],
+        [
+          9482.924048860728,
+          12277.144372610735
+        ],
+        [
+          9482.316727754811,
+          12789.31018132042
+        ],
+        [
+          8970.150919045127,
+          12788.702860214502
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": -149.27329740119978,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 778.6898186795806,
+      "passes_by_extra_pixels": {
+        "0": true,
+        "32": true,
+        "64": true,
+        "128": true
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite487.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9226.841144505886,
+          12276.840712057776
+        ],
+        [
+          9739.00695321557,
+          12277.448033163695
+        ],
+        [
+          9738.399632109653,
+          12789.613841873379
+        ],
+        [
+          9226.233823399969,
+          12789.00652076746
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": -169.23201344732374,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 778.386158126621,
+      "passes_by_extra_pixels": {
+        "0": true,
+        "32": true,
+        "64": true,
+        "128": true
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite488.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9482.924048860728,
+          12277.144372610735
+        ],
+        [
+          9995.089857570412,
+          12277.751693716653
+        ],
+        [
+          9994.482536464495,
+          12789.917502426337
+        ],
+        [
+          9482.316727754811,
+          12789.31018132042
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": -193.8605396142767,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 778.0824975736632,
+      "passes_by_extra_pixels": {
+        "0": true,
+        "32": true,
+        "64": true,
+        "128": true
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite489.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          8714.371675243243,
+          12532.3162953067
+        ],
+        [
+          9226.537483952927,
+          12532.923616412618
+        ],
+        [
+          9225.93016284701,
+          13045.089425122304
+        ],
+        [
+          8713.764354137325,
+          13044.482104016384
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 125.90620135481907,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 522.9105748776965,
+      "passes_by_extra_pixels": {
+        "0": true,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite490.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          8970.454579598085,
+          12532.61995585966
+        ],
+        [
+          9482.620388307769,
+          12533.227276965577
+        ],
+        [
+          9482.013067201851,
+          13045.393085675261
+        ],
+        [
+          8969.847258492167,
+          13044.785764569344
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 105.94748887759121,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 522.6069143247387,
+      "passes_by_extra_pixels": {
+        "0": true,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite491.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9226.537483952927,
+          12532.923616412618
+        ],
+        [
+          9738.703292662613,
+          12533.530937518537
+        ],
+        [
+          9738.095971556693,
+          13045.696746228221
+        ],
+        [
+          9225.93016284701,
+          13045.089425122304
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 85.98877283146723,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 522.303253771779,
+      "passes_by_extra_pixels": {
+        "0": true,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite492.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9482.620388307769,
+          12533.227276965577
+        ],
+        [
+          9994.786197017454,
+          12533.834598071495
+        ],
+        [
+          9994.178875911535,
+          13046.000406781179
+        ],
+        [
+          9482.013067201851,
+          13045.393085675261
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 39.22226021765538,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 521.9995932188212,
+      "passes_by_extra_pixels": {
+        "0": true,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite495.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          8714.068014690285,
+          12788.399199661542
+        ],
+        [
+          9226.233823399969,
+          12789.00652076746
+        ],
+        [
+          9225.62650229405,
+          13301.172329477145
+        ],
+        [
+          8713.460693584366,
+          13300.565008371226
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 9.89136358032862,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 266.82767052285453,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite496.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          8970.150919045127,
+          12788.702860214502
+        ],
+        [
+          9482.316727754811,
+          12789.31018132042
+        ],
+        [
+          9481.709406648893,
+          13301.475990030103
+        ],
+        [
+          8969.543597939208,
+          13300.868668924186
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 220.57488089767907,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 266.5240099698967,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite497.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9226.233823399969,
+          12789.00652076746
+        ],
+        [
+          9738.399632109653,
+          12789.613841873379
+        ],
+        [
+          9737.792311003735,
+          13301.779650583063
+        ],
+        [
+          9225.62650229405,
+          13301.172329477145
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 341.2095591102582,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 266.2203494169371,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite498.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9482.316727754811,
+          12789.31018132042
+        ],
+        [
+          9994.482536464495,
+          12789.917502426337
+        ],
+        [
+          9993.875215358577,
+          13302.083311136023
+        ],
+        [
+          9481.709406648893,
+          13301.475990030103
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 179.08710168981034,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 265.91668886397747,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite503.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          8713.764354137325,
+          13044.482104016384
+        ],
+        [
+          9225.93016284701,
+          13045.089425122304
+        ],
+        [
+          9225.322841741092,
+          13557.255233831987
+        ],
+        [
+          8713.157033031408,
+          13556.647912726068
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": -135.53372205069206,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 10.744766168012575,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite504.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          8969.847258492167,
+          13044.785764569344
+        ],
+        [
+          9482.013067201851,
+          13045.393085675261
+        ],
+        [
+          9481.405746095934,
+          13557.558894384945
+        ],
+        [
+          8969.23993738625,
+          13556.951573279028
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 75.14979526665836,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 10.441105615054767,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite505.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9225.93016284701,
+          13045.089425122304
+        ],
+        [
+          9738.095971556693,
+          13045.696746228221
+        ],
+        [
+          9737.488650450776,
+          13557.862554937905
+        ],
+        [
+          9225.322841741092,
+          13557.255233831987
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 285.83331258400875,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 10.13744506209514,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite506.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9482.013067201851,
+          13045.393085675261
+        ],
+        [
+          9994.178875911535,
+          13046.000406781179
+        ],
+        [
+          9993.571554805618,
+          13558.166215490864
+        ],
+        [
+          9481.405746095934,
+          13557.558894384945
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 193.73124911239154,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 9.833784509135512,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite513.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          8969.543597939208,
+          13300.868668924186
+        ],
+        [
+          9481.709406648893,
+          13301.475990030103
+        ],
+        [
+          9481.102085542974,
+          13813.641798739787
+        ],
+        [
+          8968.93627683329,
+          13813.03447763387
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": -70.27529036436233,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 0.0,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite514.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9225.62650229405,
+          13301.172329477145
+        ],
+        [
+          9737.792311003735,
+          13301.779650583063
+        ],
+        [
+          9737.184989897816,
+          13813.945459292747
+        ],
+        [
+          9225.019181188132,
+          13813.33813818683
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 140.4082269529881,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 0.0,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite515.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9481.709406648893,
+          13301.475990030103
+        ],
+        [
+          9993.875215358577,
+          13302.083311136023
+        ],
+        [
+          9993.267894252658,
+          13814.249119845706
+        ],
+        [
+          9481.102085542974,
+          13813.641798739787
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 204.36526253264873,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 0.0,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite516.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9737.792311003735,
+          13301.779650583063
+        ],
+        [
+          10249.95811971342,
+          13302.38697168898
+        ],
+        [
+          10249.3507986075,
+          13814.552780398664
+        ],
+        [
+          9737.184989897816,
+          13813.945459292747
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": -51.63471083031306,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 0.0,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite522.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          8969.23993738625,
+          13556.951573279028
+        ],
+        [
+          9481.405746095934,
+          13557.558894384945
+        ],
+        [
+          9480.798424990015,
+          14069.724703094631
+        ],
+        [
+          8968.63261628033,
+          14069.117381988712
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": -215.700375995383,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 0.0,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite523.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9225.322841741092,
+          13557.255233831987
+        ],
+        [
+          9737.488650450776,
+          13557.862554937905
+        ],
+        [
+          9736.881329344858,
+          14070.028363647589
+        ],
+        [
+          9224.715520635173,
+          14069.421042541671
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": -5.016858678032599,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 0.0,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite524.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9481.405746095934,
+          13557.558894384945
+        ],
+        [
+          9993.571554805618,
+          13558.166215490864
+        ],
+        [
+          9992.9642336997,
+          14070.332024200548
+        ],
+        [
+          9480.798424990015,
+          14069.724703094631
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 204.24847998748723,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 0.0,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite525.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9737.488650450776,
+          13557.862554937905
+        ],
+        [
+          10249.65445916046,
+          13558.469876043822
+        ],
+        [
+          10249.047138054542,
+          14070.635684753506
+        ],
+        [
+          9736.881329344858,
+          14070.028363647589
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": -51.751493375474574,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 0.0,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    },
+    {
+      "filename": "Moxitaidi_Satellite530.tif",
+      "component": "156",
+      "corners_uav_native_xy": [
+        [
+          9481.102085542974,
+          13813.641798739787
+        ],
+        [
+          9993.267894252658,
+          13814.249119845706
+        ],
+        [
+          9992.66057314674,
+          14326.41492855539
+        ],
+        [
+          9480.494764437057,
+          14325.807607449471
+        ]
+      ],
+      "source_center_distance_to_support_hull_pixels": 60.24157300829714,
+      "local_support": true,
+      "min_holdout_bbox_gap_native_pixels": 0.0,
+      "passes_by_extra_pixels": {
+        "0": false,
+        "32": false,
+        "64": false,
+        "128": false
+      },
+      "approved_for_training": false
+    }
+  ],
+  "manifest": "data/interim/splits/moxitaidi_sat_B_candidates_v2.csv",
+  "manifest_sha256": "ce33fcc879df3477a4c8b3084288d9591abe82ff420fcd61521c36e040336e77",
+  "old_manifest_sha256": "d39d1f4322f9b8037ba83202eae30f549686ed249811cad6b391204fb632be68",
+  "new_evidence_sha256": "a0729750d42c7ee859b83103831938134ff8c1f16a8136a9874b8c2a31680432",
+  "scope": "Candidates only, no formal training approval; original split roles unchanged.",
+  "uncertainty": "Held-out and separated raster support are diagnostics, not guaranteed global error bounds. Extra margins remain sensitivity settings. Unlocated groups excluded, matching an unconnected UAV group alone is insufficient.",
+  "primary_robust_manifest": "data/interim/splits/moxitaidi_sat_B_candidates_v2_robust.csv",
+  "primary_robust_manifest_sha256": "331e1f204d2fe3329efc5024a12ae7d3428852e502744149accb5a1dfa6ccc2c",
+  "robust_added_candidates": 3,
+  "robust_total_candidates": 237,
+  "boundary_sensitive_not_admitted_to_robust": [
+    "Moxitaidi_Satellite489.tif",
+    "Moxitaidi_Satellite490.tif",
+    "Moxitaidi_Satellite491.tif",
+    "Moxitaidi_Satellite492.tif"
+  ],
+  "robust_rule": "Same 512px buffer plus existing 128px sensitivity margin; four ~10px-surplus tiles retained only as 512px geometric diagnostics, not robust additions. No field in original B234 or ABCD936 manifests modified."
+}

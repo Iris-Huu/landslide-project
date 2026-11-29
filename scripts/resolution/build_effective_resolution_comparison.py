@@ -4,12 +4,11 @@ import json
 import numpy as np
 
 ROOT = Path("/root/autodl-tmp/landslide_project")
-AUDIT = ROOT / "reports/tables/effective_resolution_audit_v1.csv"
+AUDIT = ROOT / "data/interim/provenance/effective_resolution_audit_v1.csv"
 MODEL_0519 = ROOT / "data/interim/registration/sat100_uav0519_anchor_check_result.json"
 MODEL_0533 = ROOT / "data/interim/registration/sat100_uav0533_neighbor_result.json"
 
-OUT_CSV = ROOT / "reports/tables/effective_resolution_comparison_v1.csv"
-OUT_MD = ROOT / "reports/effective_resolution_comparison_v1.md"
+OUT_CSV = ROOT / "data/interim/provenance/effective_resolution_comparison_v1.csv"
 
 with AUDIT.open(encoding="utf-8-sig", newline="") as f:
     audit_rows = list(csv.DictReader(f))
@@ -100,7 +99,6 @@ lines = [
     "",
 ]
 
-OUT_MD.write_text("\n".join(lines), encoding="utf-8")
 
 print("===== 第100步：有效分辨率对照表 =====")
 for row in rows:
@@ -113,4 +111,3 @@ for row in rows:
 print(f"局部相对尺度：{scale_min:.6f} - {scale_max:.6f}")
 print(f"探索性sigma：{sigma_min:.2f} - {sigma_max:.2f} UAV px")
 print("CSV保存：", OUT_CSV)
-print("报告保存：", OUT_MD)
