@@ -1,0 +1,19 @@
+{
+  "status": "candidate_budget_not_final",
+  "pretrained_profile": "configs/protocols/current/uav_a_resnet50_imagenet_v1.json",
+  "augmentation": {"enabled": true, "horizontal_flip_probability": 0.5, "vertical_flip_probability": 0.5, "rotation_degrees": [0, 90, 180, 270], "rotation_sampling": "uniform"},
+  "max_updates": 3000,
+  "micro_batch_size": 8,
+  "gradient_accumulation_steps": 1,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "loss": "BCE + batch-pooled soft Dice",
+  "dice_smooth": 1.0,
+  "bce_weight": 1.0,
+  "dice_weight": 1.0,
+  "amp_enabled": false,
+  "lr_scheduler": null,
+  "early_stopping": false,
+  "checkpoint_selection": "last",
+  "seed": 17
+}

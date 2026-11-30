@@ -7,6 +7,7 @@ import numpy as np
 import torch
 from src.data_audit.e2_common import sha
 from src.data.nodata_v1 import valid_mask_v1
+from src.data.preprocessing import preprocess_rgb_uint8, resolve_preprocessing
 from src.metrics.mosaic_v1 import ProbabilityMosaic
 from src.metrics.boundary_v1 import boundary_counts, boundary_metrics
 from src.metrics.spatial_bootstrap_v1 import METRICS, block_counts, bootstrap, metrics
@@ -82,6 +83,11 @@ def clean(values):
     return {name: float(x) if np.isfinite(x) else None for name, x in zip(METRICS, values)}
 
 
+def prepare_tile_input(image, preprocessing, device):
+    """The exact single-tile input path used for generic checkpoint inference."""
+    return torch.from_numpy(preprocess_rgb_uint8(image, preprocessing).copy()).unsqueeze(0).to(device)
+
+
 def evaluate_checkpoints(protocol_path, protocol_sha256, checkpoints, output, device='cpu'):
     protocol_path = current_path(protocol_path, Path.cwd())
     verified(protocol_path, protocol_sha256)
@@ -127,7 +133,8 @@ def evaluate_checkpoints(protocol_path, protocol_sha256, checkpoints, output, de
               'source_sha256':{str(p.relative_to(Path(__file__).resolve().parents[2])):sha(p) for p in
                   [Path(__file__).resolve(), Path(__file__).with_name('mosaic_v1.py'),
                    Path(__file__).with_name('boundary_v1.py'),Path(__file__).with_name('spatial_bootstrap_v1.py'),
-                   Path(__file__).parents[1]/'data/nodata_v1.py']},
+                   Path(__file__).parents[1]/'data/nodata_v1.py',
+                   Path(__file__).parents[1]/'data/preprocessing.py']},
               'environment':{'torch':torch.__version__,'numpy':np.__version__,'device':str(device)},
               'limitations':['Relative within-component coverage only; cross-component overlap unknown.',
                               'Spatial bootstrap conditional on fixed models and evaluation regions.']}
@@ -138,6 +145,9 @@ def evaluate_checkpoints(protocol_path, protocol_sha256, checkpoints, output, de
             # Trusted explicitly hash-verified local checkpoint, including optimizer/RNG metadata.
             checkpoint=torch.load(checkpoints[run['id']],map_location='cpu',weights_only=False)
             if checkpoint['config']['seed'] != run['seed']: raise ValueError('Checkpoint seed mismatch')
+            preprocessing=(resolve_preprocessing(checkpoint['config'], run.get('preprocessing'), require_explicit=True)
+                           if run['model']['architecture']=='deeplabv3plus'
+                           else resolve_preprocessing({}, run.get('preprocessing')))
             if 'checkpoint_config' in run and checkpoint['config'] != run['checkpoint_config']:
                 raise ValueError('Checkpoint config mismatch')
             if run['model']['architecture']=='dinov3_linear' and run.get('head_only',False):
@@ -154,7 +164,8 @@ def evaluate_checkpoints(protocol_path, protocol_sha256, checkpoints, output, de
                 with torch.inference_mode():
                     for row in tiles:
                         image,label,valid=read_tile(row,base,side)
-                        logits=model(torch.from_numpy(image.copy()).unsqueeze(0).to(device=device,dtype=torch.float32)/255.)
+                        tensor=prepare_tile_input(image,preprocessing,device)
+                        logits=model(tensor)
                         if logits.shape!=(1,1,side,side) or not bool(torch.isfinite(logits).all()):
                             raise ValueError('Invalid model logits')
                         probability=torch.sigmoid(logits)[0,0].cpu().numpy()
@@ -171,6 +182,7 @@ def evaluate_checkpoints(protocol_path, protocol_sha256, checkpoints, output, de
             total=counts.sum(axis=0)
             result['runs'].append({'id':run['id'],'configuration':run['configuration'],'seed':run['seed'],
                 'checkpoint_sha256':run['checkpoint_sha256'],'checkpoint':str(Path(checkpoints[run['id']]).resolve()),
+                'preprocessing':preprocessing,
                 'confusion':dict(zip(('tp','fp','fn','tn'),map(int,total))), 'metrics':clean(metrics(total)),
                 'boundary_counts':dict(boundary),'boundary_metrics':boundary_metrics(boundary),'components':components})
             all_counts.append(counts)

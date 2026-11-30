@@ -1,0 +1,15 @@
+{
+  "status": "adopted_data_manifests",
+  "scope": "E2 N237 data manifests adopted; training design and budget remain under development",
+  "sampling_seed": 17,
+  "shared_across_models_and_training_seeds": true,
+  "historical_candidate_rows": "Original candidate status retained in immutable CSVs and summary; this registry records subsequent data adoption only.",
+  "source_summary": "data/interim/splits/e2_equal237_candidates_v1/summary.json",
+  "source_summary_sha256": "5741d6083160ef1fe2926d5f8fc6ec790267673f35ff5a56952836a1e7fc2296",
+  "units": {
+    "A": {"path": "data/interim/splits/e2_equal237_candidates_v1/A_candidates.csv", "sha256": "126ca3cf4e7c2f2cf4d6d60791279409850840ba8b6abcf743cf1af8d432b8d7"},
+    "B": {"path": "data/interim/splits/e2_equal237_candidates_v1/B_candidates.csv", "sha256": "3dc08579b0fca2a28a8046978d46fdf7b38a4b664f315f2cbd4e5c2d3450c93b"},
+    "C": {"path": "data/interim/splits/e2_equal237_candidates_v1/C_candidates.csv", "sha256": "15c81c29843fc764e92d917860d4b5f3cb94bfe17354f6e897921b909bb87dc1"},
+    "D": {"path": "data/interim/splits/e2_equal237_candidates_v1/D_candidates.csv", "sha256": "2bc7a2f866a8b7239bfc2f2710f11fa39a4c99c1035009ad9a98f432d01eedf7"}
+  }
+}

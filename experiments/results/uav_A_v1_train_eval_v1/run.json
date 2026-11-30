@@ -1,0 +1,260 @@
+{
+  "status": "completed",
+  "created_utc": "2026-11-30T21:20:27.389647+00:00",
+  "scope": "A484 train metrics for historical best checkpoints; no test evaluation",
+  "historical_summary": "/root/autodl-tmp/landslide_project/experiments/results/uav_A_v1_training_summary.json",
+  "historical_summary_sha256": "2eae70ad62caee283e60930c5d0b1e3c68e161d5ca92451b35cc4c2a07a896c4",
+  "device": "cuda:0",
+  "torch": "2.8.0+cu128",
+  "runs": [
+    {
+      "seed": 17,
+      "training": {
+        "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_A_v1_seed17_73cm2c39/best.pt",
+        "checkpoint_sha256": "a671d35a3cb52a2bc730adf22ad44d90ee06e72e6a7f18f9daa4baa33201200f",
+        "epoch": 12,
+        "seed": 17,
+        "manifest": "/root/autodl-tmp/landslide_project/data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+        "manifest_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+        "split": "train",
+        "samples": 484,
+        "augmentation": "none",
+        "preprocessing": {
+          "input_space": "RGB",
+          "input_range_before_normalization": [
+            0,
+            1
+          ],
+          "mean": null,
+          "std": null
+        },
+        "valid_policy": "edge_connected_black_4_neighbors_keep_positive_v1",
+        "aggregation": "tile-pooled valid pixels; overlapping tiles are not deduplicated",
+        "evaluation": {
+          "loss": 0.37642049340262757,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 9925523,
+            "fp": 3157541,
+            "fn": 1331671,
+            "tn": 111440185,
+            "valid_pixels": 125854920,
+            "samples": 484,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 14414735,
+              "f1": 24340258,
+              "precision": 13083064,
+              "recall": 11257194
+            },
+            "metrics": {
+              "iou": 0.6885678439457957,
+              "f1": 0.815564321462821,
+              "precision": 0.7586543182850745,
+              "recall": 0.8817048902239759
+            }
+          }
+        }
+      },
+      "validation": {
+        "loss": 0.831505170366339,
+        "threshold": 0.5,
+        "confusion": {
+          "aggregation": "pooled_pixels",
+          "tp": 1066029,
+          "fp": 494093,
+          "fn": 1063908,
+          "tn": 15924913,
+          "valid_pixels": 18548943,
+          "samples": 71,
+          "empty_samples": 0,
+          "denominators": {
+            "iou": 2624030,
+            "f1": 3690059,
+            "precision": 1560122,
+            "recall": 2129937
+          },
+          "metrics": {
+            "iou": 0.4062564071294917,
+            "f1": 0.5777842576500809,
+            "precision": 0.683298485631252,
+            "recall": 0.500497902050624
+          }
+        }
+      },
+      "historical_run": "/root/autodl-tmp/landslide_project/experiments/uav_A_v1_seed17_73cm2c39/run.json",
+      "historical_run_sha256": "3b87eeacb3cf000ae3111fcbaf8a933ba026877eb0b98a053c7d69962d0b1d59",
+      "status": "completed"
+    },
+    {
+      "seed": 42,
+      "training": {
+        "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_A_v1_seed42_q9ok0ej8/best.pt",
+        "checkpoint_sha256": "ca4a861f5df20f5516d056bfbac37237ec551ade5725d69ad442502ba734cbcb",
+        "epoch": 6,
+        "seed": 42,
+        "manifest": "/root/autodl-tmp/landslide_project/data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+        "manifest_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+        "split": "train",
+        "samples": 484,
+        "augmentation": "none",
+        "preprocessing": {
+          "input_space": "RGB",
+          "input_range_before_normalization": [
+            0,
+            1
+          ],
+          "mean": null,
+          "std": null
+        },
+        "valid_policy": "edge_connected_black_4_neighbors_keep_positive_v1",
+        "aggregation": "tile-pooled valid pixels; overlapping tiles are not deduplicated",
+        "evaluation": {
+          "loss": 0.6014244301532018,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 9241531,
+            "fp": 5991071,
+            "fn": 2015663,
+            "tn": 108606655,
+            "valid_pixels": 125854920,
+            "samples": 484,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 17248265,
+              "f1": 26489796,
+              "precision": 15232602,
+              "recall": 11257194
+            },
+            "metrics": {
+              "iou": 0.5357948176236856,
+              "f1": 0.697742708173366,
+              "precision": 0.6066941813355329,
+              "recall": 0.8209444556076763
+            }
+          }
+        }
+      },
+      "validation": {
+        "loss": 0.8331225738086667,
+        "threshold": 0.5,
+        "confusion": {
+          "aggregation": "pooled_pixels",
+          "tp": 1120344,
+          "fp": 771345,
+          "fn": 1009593,
+          "tn": 15647661,
+          "valid_pixels": 18548943,
+          "samples": 71,
+          "empty_samples": 0,
+          "denominators": {
+            "iou": 2901282,
+            "f1": 4021626,
+            "precision": 1891689,
+            "recall": 2129937
+          },
+          "metrics": {
+            "iou": 0.3861548101839118,
+            "f1": 0.5571597159954705,
+            "precision": 0.5922453426541043,
+            "recall": 0.5259986562982849
+          }
+        }
+      },
+      "historical_run": "/root/autodl-tmp/landslide_project/experiments/uav_A_v1_seed42_q9ok0ej8/run.json",
+      "historical_run_sha256": "95d3f4d984b015d5d21024494663823d1ab4823f29f66f78b817eb40e58a035f",
+      "status": "completed"
+    },
+    {
+      "seed": 123,
+      "training": {
+        "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_A_v1_seed123_51b_xlmb/best.pt",
+        "checkpoint_sha256": "57fe093e3f88ba1578aaf210761592f7c05f52c78a05a09d817f3be631d21551",
+        "epoch": 14,
+        "seed": 123,
+        "manifest": "/root/autodl-tmp/landslide_project/data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+        "manifest_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+        "split": "train",
+        "samples": 484,
+        "augmentation": "none",
+        "preprocessing": {
+          "input_space": "RGB",
+          "input_range_before_normalization": [
+            0,
+            1
+          ],
+          "mean": null,
+          "std": null
+        },
+        "valid_policy": "edge_connected_black_4_neighbors_keep_positive_v1",
+        "aggregation": "tile-pooled valid pixels; overlapping tiles are not deduplicated",
+        "evaluation": {
+          "loss": 0.32827484207945345,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 9906712,
+            "fp": 2381835,
+            "fn": 1350482,
+            "tn": 112215891,
+            "valid_pixels": 125854920,
+            "samples": 484,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 13639029,
+              "f1": 23545741,
+              "precision": 12288547,
+              "recall": 11257194
+            },
+            "metrics": {
+              "iou": 0.726350240915244,
+              "f1": 0.8414865346560977,
+              "precision": 0.8061743996259281,
+              "recall": 0.8800338698968855
+            }
+          }
+        }
+      },
+      "validation": {
+        "loss": 0.8896313746466392,
+        "threshold": 0.5,
+        "confusion": {
+          "aggregation": "pooled_pixels",
+          "tp": 1041313,
+          "fp": 546289,
+          "fn": 1088624,
+          "tn": 15872717,
+          "valid_pixels": 18548943,
+          "samples": 71,
+          "empty_samples": 0,
+          "denominators": {
+            "iou": 2676226,
+            "f1": 3717539,
+            "precision": 1587602,
+            "recall": 2129937
+          },
+          "metrics": {
+            "iou": 0.389097557530642,
+            "f1": 0.5602163151482742,
+            "precision": 0.65590305378804,
+            "recall": 0.4888938029622472
+          }
+        }
+      },
+      "historical_run": "/root/autodl-tmp/landslide_project/experiments/uav_A_v1_seed123_51b_xlmb/run.json",
+      "historical_run_sha256": "9c5483ebcf1c0579b229df69574723b30cc2b23c6b3d7cfb32f752decd99493b",
+      "status": "completed"
+    }
+  ],
+  "source_sha256": {
+    "scripts/training/evaluate_a_training_checkpoints.py": "7304c20aa8078da948d10b5d1a15359ca3a991b29462ff47b6f1fa8160175a8f",
+    "src/metrics/training_evaluation.py": "de38dbcd15a7ab53af0c849e6512860b48970a8cb511bf21f384008a243b2e04",
+    "src/data/preprocessing.py": "33528ec45e7370c5ae12cbfdfa04ab398f8e4a2c9823d25d0c07a5587ae7742e",
+    "src/data/uav_formal_v1.py": "cc10e780e44f0d3d6830141a26a3f4e808ed0c33641f045abeb13ae99b89499e",
+    "src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "src/training/exploratory.py": "787936e339234469e7396c998f789a9a317fcaabb344b6f7a82d50150365e661",
+    "src/metrics/binary_segmentation.py": "c0695d2301ad0ee13f24e6272b373343bdbcdab3e6a7d9df4099719179642c5b"
+  }
+}

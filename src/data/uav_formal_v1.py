@@ -11,11 +11,13 @@ import torch
 from torch.utils.data import Dataset
 
 from src.data.nodata_v1 import valid_mask_v1
+from src.data.geometric_augmentation import apply_geometry, sample_geometry, validate_augmentation
+from src.data.preprocessing import normalize_rgb01
 from src.data.uav_data import Sample, read_sample
 
 
 class FormalUAVDataset(Dataset):
-    def __init__(self, manifest, data_dir, split):
+    def __init__(self, manifest, data_dir, split, normalization=None, augmentation=None, augmentation_seed=None):
         if split not in ("train", "val"):
             raise ValueError("Only train and val are allowed here")
 
@@ -62,6 +64,14 @@ class FormalUAVDataset(Dataset):
         self.manifest_sha256 = digest
         self.split = split
         self.data_dir = Path(data_dir)
+        self.normalization = normalization
+        self.augmentation = validate_augmentation(augmentation)
+        if self.augmentation and split != 'train':
+            raise ValueError('Augmentation is only permitted for training')
+        if self.augmentation and (not isinstance(augmentation_seed, int) or augmentation_seed < 0):
+            raise ValueError('A nonnegative augmentation seed is required')
+        self.augmentation_seed = augmentation_seed
+        self.augmentation_epoch = None
 
         # Reuse the validated TIFF reader without changing legacy experiments.
         candidate_split = {"train": "train_candidate", "val": "val_candidate"}[split]
@@ -76,6 +86,11 @@ class FormalUAVDataset(Dataset):
     def __len__(self):
         return len(self.samples)
 
+    def set_epoch(self, epoch):
+        if not isinstance(epoch, int) or epoch < 1:
+            raise ValueError('Training epoch must be a positive integer')
+        self.augmentation_epoch = epoch
+
     def __getitem__(self, index):
         item = read_sample(self.samples[index], self.data_dir)
 
@@ -89,6 +104,15 @@ class FormalUAVDataset(Dataset):
 
         if np.any((~valid) & (label == 1)):
             raise ValueError("Positive label incorrectly ignored")
+
+        if self.augmentation:
+            if self.augmentation_epoch is None:
+                raise ValueError('Set training epoch before using augmentation')
+            parameters = sample_geometry(self.augmentation_seed, self.augmentation_epoch, index)
+            image, label, valid = apply_geometry(image, label, valid, *parameters)
+
+        if self.normalization is not None:
+            image = normalize_rgb01(image, self.normalization)
 
         return (
             torch.from_numpy(image.copy()),

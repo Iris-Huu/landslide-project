@@ -1,0 +1,518 @@
+{
+  "status": "candidate_only_not_approved",
+  "created_utc": "2026-11-30T22:47:20.063441+00:00",
+  "counts": {
+    "A": 237,
+    "B": 237,
+    "C": 237,
+    "D": 237
+  },
+  "source_quotas": [
+    {
+      "unit": "A",
+      "source": "Moxitaidi_UAV_0.6m",
+      "quota": 237
+    },
+    {
+      "unit": "B",
+      "source": "Moxitaidi_SAT",
+      "quota": 237
+    },
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "quota": 119
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "quota": 118
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "quota": 48
+    },
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "quota": 48
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "quota": 47
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "quota": 47
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "quota": 47
+    }
+  ],
+  "sampling_seed": 17,
+  "training_seeds": "separate from sampling; future training seeds not frozen here",
+  "sharing": "All models and future training seeds reuse these exact manifests; no re-sampling",
+  "strata": [
+    "zero",
+    "(0,1%)",
+    "[1%,5%)",
+    "[5%,10%)",
+    "[10%,100%]"
+  ],
+  "stratification": "positive pixels within valid pixels per source; source-proportional largest remainder; ties follow stratum order; SHA256(seed|unit|source|stratum) first 8 bytes as deterministic Python Random subseed; sorted filenames; sampling without replacement; empty strata get zero",
+  "B_sampling": "all 237 robust tiles retained after removing Satellite100; no replacement or added tiles",
+  "allocations": [
+    {
+      "unit": "A",
+      "source": "Moxitaidi_UAV_0.6m",
+      "stratum": "zero",
+      "pool_count": 0,
+      "selected_count": 0,
+      "derived_sampling_seed": 10979064651108570724
+    },
+    {
+      "unit": "A",
+      "source": "Moxitaidi_UAV_0.6m",
+      "stratum": "(0,1%)",
+      "pool_count": 76,
+      "selected_count": 37,
+      "derived_sampling_seed": 10871640606524394712
+    },
+    {
+      "unit": "A",
+      "source": "Moxitaidi_UAV_0.6m",
+      "stratum": "[1%,5%)",
+      "pool_count": 166,
+      "selected_count": 81,
+      "derived_sampling_seed": 7725134815708379691
+    },
+    {
+      "unit": "A",
+      "source": "Moxitaidi_UAV_0.6m",
+      "stratum": "[5%,10%)",
+      "pool_count": 89,
+      "selected_count": 44,
+      "derived_sampling_seed": 14936279332365486029
+    },
+    {
+      "unit": "A",
+      "source": "Moxitaidi_UAV_0.6m",
+      "stratum": "[10%,100%]",
+      "pool_count": 153,
+      "selected_count": 75,
+      "derived_sampling_seed": 67328825452952635
+    },
+    {
+      "unit": "B",
+      "source": "Moxitaidi_SAT",
+      "stratum": "zero",
+      "pool_count": 0,
+      "selected_count": 0,
+      "derived_sampling_seed": null
+    },
+    {
+      "unit": "B",
+      "source": "Moxitaidi_SAT",
+      "stratum": "(0,1%)",
+      "pool_count": 35,
+      "selected_count": 35,
+      "derived_sampling_seed": null
+    },
+    {
+      "unit": "B",
+      "source": "Moxitaidi_SAT",
+      "stratum": "[1%,5%)",
+      "pool_count": 92,
+      "selected_count": 92,
+      "derived_sampling_seed": null
+    },
+    {
+      "unit": "B",
+      "source": "Moxitaidi_SAT",
+      "stratum": "[5%,10%)",
+      "pool_count": 55,
+      "selected_count": 55,
+      "derived_sampling_seed": null
+    },
+    {
+      "unit": "B",
+      "source": "Moxitaidi_SAT",
+      "stratum": "[10%,100%]",
+      "pool_count": 55,
+      "selected_count": 55,
+      "derived_sampling_seed": null
+    },
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "stratum": "zero",
+      "pool_count": 0,
+      "selected_count": 0,
+      "derived_sampling_seed": 17752595118937316802
+    },
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "stratum": "(0,1%)",
+      "pool_count": 298,
+      "selected_count": 20,
+      "derived_sampling_seed": 11510418826904176110
+    },
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "stratum": "[1%,5%)",
+      "pool_count": 525,
+      "selected_count": 36,
+      "derived_sampling_seed": 1191495178013937174
+    },
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "stratum": "[5%,10%)",
+      "pool_count": 300,
+      "selected_count": 20,
+      "derived_sampling_seed": 17324080584762341868
+    },
+    {
+      "unit": "C",
+      "source": "Jiuzhai_UAV_0.5m",
+      "stratum": "[10%,100%]",
+      "pool_count": 629,
+      "selected_count": 43,
+      "derived_sampling_seed": 17946473848070986338
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "stratum": "zero",
+      "pool_count": 0,
+      "selected_count": 0,
+      "derived_sampling_seed": 15452852170837239019
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "stratum": "(0,1%)",
+      "pool_count": 207,
+      "selected_count": 10,
+      "derived_sampling_seed": 5974384086669926895
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "stratum": "[1%,5%)",
+      "pool_count": 563,
+      "selected_count": 26,
+      "derived_sampling_seed": 18439666062464222168
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "stratum": "[5%,10%)",
+      "pool_count": 485,
+      "selected_count": 23,
+      "derived_sampling_seed": 5953250660196261751
+    },
+    {
+      "unit": "C",
+      "source": "Longxi_UAV",
+      "stratum": "[10%,100%]",
+      "pool_count": 1249,
+      "selected_count": 59,
+      "derived_sampling_seed": 13613736276626894594
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "stratum": "zero",
+      "pool_count": 0,
+      "selected_count": 0,
+      "derived_sampling_seed": 3831810561135713886
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "stratum": "(0,1%)",
+      "pool_count": 130,
+      "selected_count": 6,
+      "derived_sampling_seed": 14319383837643956661
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "stratum": "[1%,5%)",
+      "pool_count": 297,
+      "selected_count": 12,
+      "derived_sampling_seed": 6131665758942948210
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "stratum": "[5%,10%)",
+      "pool_count": 242,
+      "selected_count": 10,
+      "derived_sampling_seed": 7593864319953147370
+    },
+    {
+      "unit": "D",
+      "source": "Mengdong",
+      "stratum": "[10%,100%]",
+      "pool_count": 486,
+      "selected_count": 20,
+      "derived_sampling_seed": 11928530092384616317
+    },
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "stratum": "zero",
+      "pool_count": 0,
+      "selected_count": 0,
+      "derived_sampling_seed": 7282992956038638621
+    },
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "stratum": "(0,1%)",
+      "pool_count": 353,
+      "selected_count": 11,
+      "derived_sampling_seed": 4848162366750546529
+    },
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "stratum": "[1%,5%)",
+      "pool_count": 357,
+      "selected_count": 12,
+      "derived_sampling_seed": 8559810888645268386
+    },
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "stratum": "[5%,10%)",
+      "pool_count": 216,
+      "selected_count": 7,
+      "derived_sampling_seed": 8588396851877453552
+    },
+    {
+      "unit": "D",
+      "source": "Hokkaido",
+      "stratum": "[10%,100%]",
+      "pool_count": 558,
+      "selected_count": 18,
+      "derived_sampling_seed": 9541848202098951089
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "stratum": "zero",
+      "pool_count": 0,
+      "selected_count": 0,
+      "derived_sampling_seed": 517984159401943769
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "stratum": "(0,1%)",
+      "pool_count": 547,
+      "selected_count": 32,
+      "derived_sampling_seed": 15018203060419456745
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "stratum": "[1%,5%)",
+      "pool_count": 240,
+      "selected_count": 14,
+      "derived_sampling_seed": 4442404049666720860
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "stratum": "[5%,10%)",
+      "pool_count": 22,
+      "selected_count": 1,
+      "derived_sampling_seed": 7608148843806340738
+    },
+    {
+      "unit": "D",
+      "source": "Palu",
+      "stratum": "[10%,100%]",
+      "pool_count": 8,
+      "selected_count": 0,
+      "derived_sampling_seed": 7249257755582114139
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "stratum": "zero",
+      "pool_count": 0,
+      "selected_count": 0,
+      "derived_sampling_seed": 3070540780770398924
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "stratum": "(0,1%)",
+      "pool_count": 214,
+      "selected_count": 23,
+      "derived_sampling_seed": 17152318874589108591
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "stratum": "[1%,5%)",
+      "pool_count": 155,
+      "selected_count": 17,
+      "derived_sampling_seed": 14167287604842412674
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "stratum": "[5%,10%)",
+      "pool_count": 36,
+      "selected_count": 4,
+      "derived_sampling_seed": 2822441787624117927
+    },
+    {
+      "unit": "D",
+      "source": "Lombok",
+      "stratum": "[10%,100%]",
+      "pool_count": 31,
+      "selected_count": 3,
+      "derived_sampling_seed": 6868522657128010646
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "stratum": "zero",
+      "pool_count": 0,
+      "selected_count": 0,
+      "derived_sampling_seed": 3745731696859735511
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "stratum": "(0,1%)",
+      "pool_count": 285,
+      "selected_count": 8,
+      "derived_sampling_seed": 4864319031627649967
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "stratum": "[1%,5%)",
+      "pool_count": 646,
+      "selected_count": 17,
+      "derived_sampling_seed": 18297130946498440309
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "stratum": "[5%,10%)",
+      "pool_count": 348,
+      "selected_count": 9,
+      "derived_sampling_seed": 10142658942570393791
+    },
+    {
+      "unit": "D",
+      "source": "Longxi_SAT",
+      "stratum": "[10%,100%]",
+      "pool_count": 490,
+      "selected_count": 13,
+      "derived_sampling_seed": 13286840742000289953
+    }
+  ],
+  "validation": {
+    "A": {
+      "count": 237,
+      "valid_pixels": 61910607,
+      "valid_positive_pixels": 5420020,
+      "excluded_pixels": 217521,
+      "pooled_valid_positive_fraction": 0.08754590307925748
+    },
+    "B": {
+      "count": 237,
+      "valid_pixels": 62124418,
+      "valid_positive_pixels": 4265413,
+      "excluded_pixels": 3710,
+      "pooled_valid_positive_fraction": 0.06865920256991381
+    },
+    "C": {
+      "count": 237,
+      "valid_pixels": 62115785,
+      "valid_positive_pixels": 8258961,
+      "excluded_pixels": 12343,
+      "pooled_valid_positive_fraction": 0.1329607441973083
+    },
+    "D": {
+      "count": 237,
+      "valid_pixels": 61748732,
+      "valid_positive_pixels": 4135887,
+      "excluded_pixels": 379396,
+      "pooled_valid_positive_fraction": 0.0669793025061632
+    }
+  },
+  "input_checks": "all 948 files paired, present, original SHA256 verified; 512x512 RGB uint8 and binary mask; per-unit name/path/image SHA unique; NoData/positive fractions recomputed and match input audits",
+  "nodata": "valid_mask_v1: ignore edge-connected four-neighbour pure black except label-positive pixels; white retained",
+  "B_geometry": {
+    "counts_by_component": {
+      "154": 234,
+      "156": 3
+    },
+    "removed": "Moxitaidi_Satellite100.tif",
+    "holdout_counts": {
+      "val": 71,
+      "test": 149,
+      "buffer": 57
+    },
+    "min_val_gap_native_px": 778.0824975736632,
+    "min_test_gap_native_px": 4106.082497573663,
+    "passes_512": 237,
+    "passes_544": 237,
+    "passes_576": 237,
+    "passes_640": 237,
+    "buffer_intersecting_tiles": 0,
+    "buffer_method": "inclusive axis-aligned transformed bounding boxes against buffer tiles; conservative; touching counts as intersection",
+    "transform_method": "reuse separately measured 154 and 156 native-coordinate matrices; no registration search or 2x scaling",
+    "limitations": "Existing local transformations and sensitivity margins are not global registration error bounds."
+  },
+  "input_sha256": {
+    "data/interim/splits/e2_equal234_candidates_v1/summary.json": "b54a192ee13cd96e156a6bca5e8d58ac295482d2f65936f9e30993e6f20c7e4e",
+    "data/interim/splits/e2_equal234_candidates_v1/a_train_pool_audit.csv": "a50ce5942798ce0a44c2d8674cf75b69b08a8cb4ce8f47a65cf54ef6e021481b",
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+    "data/interim/splits/moxitaidi_sat_B_candidates_v3_robust.csv": "fdb1b25d8f7b93e2056655fbbfa44b24b0b6bccf2ea720fa53c4ef80fb875d5f",
+    "data/interim/provenance/satellite_B_geometry_candidates_v3.json": "6a650786d8f53556c368b88b618dd81fef252cebe869778e97aa4b998f420c2e",
+    "data/interim/audits/e2_b_candidate_audit_v2/per_image.csv": "edc5b16f58f77606b0ecdd8e2c898a5acb9ecdc9e386dc6266ecd2d29d3b293f",
+    "data/interim/audits/e2_b_added4_audit_v1/per_image.csv": "fd06d1d9f8239c620db86bfa078bf8313ccc924e9ce4ec8d0062540e98715349",
+    "data/interim/audits/e2_cd_candidate_audit_v1/per_image.csv": "ddc0eba7ecc953af3a1f86030857d8d8c5331b419ad107cd965c68732df30535",
+    "data/interim/audits/e2_cd_candidate_audit_v1/summary.json": "74ab2431c467666b0007c2a79f6143bb61884f0e6a6dabb90612ce51443a9146",
+    "data/interim/registration/mosaic_similarity_diagnostic_v1.json": "b58ca8c145357523568e197b744e3fd6c40013fd9da55d7723b788d75ed702e4",
+    "scripts/audit/e2_build_equal237_candidates_v1.py": "7d406281566dc5ec434674955c1cd79c0caa692fa7fc3e1f36e9b73b835878b5",
+    "src/data_audit/e2_common.py": "7a0371a2e551af3e65f711d85c7a34779b6777f1df38c9c9c39c21a498bc7f23",
+    "src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "src/metrics/checkpoint_evaluation.py": "7ba5ab8450870451495ebbde3c09a24b9ddbb63d49ce7ee0204d4994caf64320",
+    "src/registration/spatial_candidates.py": "6962416f322a2a0a4cf738c806f2328b7fced11ff3720b470eb419c75f4f175a",
+    "scripts/audit/e2_build_equal234_candidates_v1.py": "ce20c8616f3af020077ad137885030ac6ea329f835c3b1be3b0d2ef3cecfeff7",
+    "data/interim/reconstructed_grids/satellite_grid_coordinates_v2.csv": "32772da45cc166ae4435416a19fa811f451ad750159db7587985a933a82d5422",
+    "data/interim/registration/mosaics_v1/satellite_component_154.npz": "465cb4fef4cb18e5bc6145230e9b9f54bffef3f3f08bedca5582a3fa7760fbff",
+    "data/interim/registration/mosaics_v1/uav_component_2.npz": "c61c93242f3e260212a77b8601caae10bbf828e63b30d5da501297d6296a3f62"
+  },
+  "prior_summary_sha256": "d124c916be21368db46fa2ec00d40e907dea0bee288413fea05611a10dd3b037",
+  "output_sha256": {
+    "A_candidates.csv": "126ca3cf4e7c2f2cf4d6d60791279409850840ba8b6abcf743cf1af8d432b8d7",
+    "B_candidates.csv": "3dc08579b0fca2a28a8046978d46fdf7b38a4b664f315f2cbd4e5c2d3450c93b",
+    "C_candidates.csv": "15c81c29843fc764e92d917860d4b5f3cb94bfe17354f6e897921b909bb87dc1",
+    "D_candidates.csv": "2bc7a2f866a8b7239bfc2f2710f11fa39a4c99c1035009ad9a98f432d01eedf7"
+  },
+  "limitations": [
+    "Candidate manifests only; formal training protocol not frozen.",
+    "Existing NoData rule is label-assisted; white kept; all pixel totals include overlapping tiles.",
+    "No target validation/test/buffer imagery, labels, or model results were read."
+  ]
+}

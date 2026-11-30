@@ -1,0 +1,26 @@
+{
+  "profile": "resnet50_imagenet1k_v1",
+  "pretrained_required": true,
+  "weights": {
+    "path": "weights/resnet50/resnet50-0676ba61.pth",
+    "source_url": "https://download.pytorch.org/models/resnet50-0676ba61.pth",
+    "version": "torchvision ResNet50_Weights.IMAGENET1K_V1 (torchvision 0.23.0)",
+    "sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a"
+  },
+  "preprocessing": {
+    "input_space": "RGB",
+    "input_range_before_normalization": [0, 1],
+    "mean": [0.485, 0.456, 0.406],
+    "std": [0.229, 0.224, 0.225]
+  },
+  "augmentation": {
+    "enabled": true,
+    "horizontal_flip_probability": 0.5,
+    "vertical_flip_probability": 0.5,
+    "rotation_degrees": [0, 90, 180, 270],
+    "rotation_sampling": "uniform"
+  },
+  "spatial_preprocessing": "Full 512x512 segmentation tile; synchronized flips and quarter turns without interpolation, padding or crop",
+  "decoder_initialization": "random",
+  "segmentation_head_initialization": "random"
+}

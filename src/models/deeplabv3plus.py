@@ -20,8 +20,40 @@ def build_deeplabv3plus(encoder='resnet18', encoder_weights_path=None):
     if encoder_weights_path is not None:
         path=Path(encoder_weights_path)
         if not path.is_file(): raise FileNotFoundError(path)
+        digest=hashlib.sha256(path.read_bytes()).hexdigest()
         state=torch.load(path,map_location='cpu',weights_only=True)
+        if not isinstance(state, dict): raise ValueError('Expected encoder state dict')
+        # TorchVision classification weights carry a classifier which is not part
+        # of the SMP encoder. No other unexpected or missing key is accepted.
+        excluded=sorted(k for k in state if k in ('fc.weight','fc.bias'))
+        state={k:v for k,v in state.items() if k not in excluded}
+        expected=model.encoder.state_dict()
+        missing=sorted(set(expected)-set(state))
+        missing_in_original=missing.copy()
+        unexpected=sorted(set(state)-set(expected))
+        initialized_buffers=[]
+        # Official torchvision V1 predates BatchNorm's num_batches_tracked.
+        # Only this exact published file may have the complete set filled with
+        # zeros; learned parameters and running mean/variance may not be absent.
+        counters=sorted(k for k in expected if k.endswith('.num_batches_tracked'))
+        if (encoder == 'resnet50' and
+            digest == '0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a' and
+            missing == counters and not unexpected):
+            initialized_buffers=missing
+            state.update({k:torch.zeros_like(expected[k]) for k in initialized_buffers})
+            missing=[]
+        if missing or unexpected:
+            raise ValueError(f'Encoder keys mismatch: missing={missing}, unexpected={unexpected}')
         model.encoder.load_state_dict(state,strict=True)
+        unequal=[k for k,v in model.encoder.state_dict().items() if not torch.equal(v,state[k])]
+        if unequal: raise ValueError(f'Encoder values differ after loading: {unequal}')
         provenance={'status':'local_encoder_state_dict','source':str(path.resolve()),
-                    'sha256':hashlib.sha256(path.read_bytes()).hexdigest()}
+                    'sha256':digest,
+                    'missing_keys':missing,'unexpected_keys':unexpected,
+                    'missing_keys_in_original_file':missing_in_original,
+                    'excluded_classifier_keys':excluded,
+                    'initialized_zero_batchnorm_counters':initialized_buffers,
+                    'verified_equal_weight_keys':len(state)-len(initialized_buffers),
+                    'verified_zero_batchnorm_counters':len(initialized_buffers),
+                    'all_encoder_values_match':True}
     return model, provenance
