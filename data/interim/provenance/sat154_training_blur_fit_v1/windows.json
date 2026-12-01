@@ -1,0 +1,1598 @@
+{
+  "status": "windows_fixed_before_sigma_fitting",
+  "scope": "SAT154 versus UAV; frozen training tiles only",
+  "selection_fixed_in_advance": {
+    "max_windows": 8,
+    "window_px": 256,
+    "window_top_left_candidates": [
+      32,
+      224
+    ],
+    "min_center_separation_uav_px": 1024,
+    "common_valid_with_margin_px": 8,
+    "min_valid_fraction": 1.0,
+    "min_gradient_correlation": 0.15,
+    "min_grayscale_std": 8,
+    "position_rule": "first nearest median candidate center; next farthest from chosen centers; deterministic candidate-order tie break",
+    "no_sigma_used": true
+  },
+  "method_fixed_in_advance": {
+    "radial_method": "src/data_audit/compare_sample_spectra.py radial_power: mean subtract, 2D Hann, FFT power, 64 radial bins 0-0.5 cycles/pixel",
+    "reference_band": "0.02 <= f < 0.08 cycles/UAV pixel",
+    "fit_band": "0.04 <= f < 0.20 cycles/UAV pixel",
+    "objective": "mean squared difference of natural log low-frequency-normalized radial power",
+    "sigma_uav_original_pixels": {
+      "min": 0,
+      "max": 4,
+      "step": 0.1
+    },
+    "offset_sensitivity_xy_uav_pixels": [
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        -4,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        -4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "upsampling": "SAT warped once to UAV native pixel grid with bilinear interpolation; validity also bilinear requiring full support; UAV stays native",
+    "caveat": "Warp interpolation contributes blur; fitted extra Gaussian cannot be identified as absolute sensor PSF or GSD"
+  },
+  "inputs_sha256": {
+    "data/interim/splits/e2_equal234_candidates_v1/a_train_pool_audit.csv": "a50ce5942798ce0a44c2d8674cf75b69b08a8cb4ce8f47a65cf54ef6e021481b",
+    "data/interim/splits/e2_equal237_candidates_v1/B_candidates.csv": "3dc08579b0fca2a28a8046978d46fdf7b38a4b664f315f2cbd4e5c2d3450c93b",
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+    "data/interim/reconstructed_grids/satellite_grid_coordinates_v2.csv": "32772da45cc166ae4435416a19fa811f451ad750159db7587985a933a82d5422",
+    "data/interim/registration/mosaic_similarity_diagnostic_v1.json": "b58ca8c145357523568e197b744e3fd6c40013fd9da55d7723b788d75ed702e4",
+    "data/interim/provenance/sat154_local_offset_diagnostic_v1.json": "10e74c17b9dd779ad5868812a804a692f110ba1f701ab8a11cbd178a81c626d9",
+    "src/data_audit/fit_gaussian_spectra.py": "7c33bb3eb3ba5edb7507549cd62008f85e1730f0b170daed9b13b0d57dc98eea",
+    "src/data_audit/compare_sample_spectra.py": "ea7e97df8bd9a866db1a0e74a673ab9828a80bba412cb536c14ed7b13dfa2200"
+  },
+  "native_sat_to_uav_matrix": [
+    [
+      0.9996471097466235,
+      0.0004403531743355008,
+      2562.0545323340843
+    ],
+    [
+      -0.0004403531743355008,
+      0.9996471097466235,
+      3322.9421468745545
+    ]
+  ],
+  "native_scale": 0.9996472067363046,
+  "registration_limitation": "Held-out descriptor matches are a diagnostic, not independent manual registration validation.",
+  "selected": [
+    {
+      "satellite": "Moxitaidi_Satellite366.tif",
+      "uav": "luding_UAV0349.tif",
+      "satellite_row": {
+        "filename": "Moxitaidi_Satellite366.tif",
+        "component": "154",
+        "grid_row": "17",
+        "grid_col": "10",
+        "neighbor_count": "4"
+      },
+      "satellite_record": {
+        "unit": "B",
+        "source": "Moxitaidi_SAT",
+        "filename": "Moxitaidi_Satellite366.tif",
+        "img_path": "data/raw/CAS/Moxitaidi_SAT/img/Moxitaidi_Satellite366.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_SAT/mask/Moxitaidi_Satellite366.tif",
+        "img_sha256": "cd73e57e306867708e4f8f51e885e627b357102ee8b90464ea2aa6643259f50c",
+        "mask_sha256": "bbc7ba7a95e1dd18a10e2af369c8a1d3ad9b60fa1093f4b81d1550a15e7a6048",
+        "full_positive_fraction": "0.011936187744140625",
+        "provisional_valid_positive_fraction": "0.011936187744140625",
+        "stratum": "[1%,5%)",
+        "approved_for_training": "False",
+        "selection_status": "E2_equal237_candidate_v1",
+        "valid_pixels": "262144",
+        "valid_positive_pixels": "3129",
+        "excluded_pixels": "0",
+        "component": "154",
+        "min_val_gap_native_px": "5383.901615444167",
+        "min_test_gap_native_px": "8711.901615444167",
+        "buffer_intersection_count": "0",
+        "buffer_intersections": "",
+        "passes_512_and_extra128": "True"
+      },
+      "uav_record": {
+        "filename": "luding_UAV0349.tif",
+        "status": "ok",
+        "img_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/img/luding_UAV0349.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/mask/luding_UAV0349.tif",
+        "img_sha256": "e0a5741571a6241c0fa1eb714139d6703cc973bb11167bd7dab7970113c3f08c",
+        "mask_sha256": "34839a7b2caca721ff50d85b40c3d9f164fe8c37f4e6423dbd7bc2dc494543d5",
+        "full_positive_fraction": "0.01100921630859375",
+        "valid_positive_fraction": "0.01100921630859375",
+        "component": "2",
+        "grid_row": "30",
+        "grid_col": "20",
+        "valid_pixels": "262144"
+      },
+      "window_top_left_uav_tile_yx": [
+        224,
+        224
+      ],
+      "center_uav_global_xy": [
+        5472,
+        8032
+      ],
+      "satellite_to_uav_tile_matrix": [
+        [
+          0.9996471097466235,
+          0.0004403531743355008,
+          3.0675503001484685
+        ],
+        [
+          -0.0004403531743355008,
+          0.9996471097466235,
+          -7.720935634439229
+        ]
+      ],
+      "common_valid_fraction_with_8px_margin": 1.0,
+      "gradient_correlation_zero_offset": 0.1828038706920429,
+      "gray_std_uav_sat": [
+        41.69694137573242,
+        34.01264953613281
+      ],
+      "selection_reason": "frozen A train tile + adopted B154 tile; 256px window and 8px margin fully common valid; gradient correlation >=0.15; both grayscale std >=8; max-min 1024px spatial spacing; no spectral fit used"
+    },
+    {
+      "satellite": "Moxitaidi_Satellite482.tif",
+      "uav": "luding_UAV0576.tif",
+      "satellite_row": {
+        "filename": "Moxitaidi_Satellite482.tif",
+        "component": "154",
+        "grid_row": "33",
+        "grid_col": "23",
+        "neighbor_count": "3"
+      },
+      "satellite_record": {
+        "unit": "B",
+        "source": "Moxitaidi_SAT",
+        "filename": "Moxitaidi_Satellite482.tif",
+        "img_path": "data/raw/CAS/Moxitaidi_SAT/img/Moxitaidi_Satellite482.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_SAT/mask/Moxitaidi_Satellite482.tif",
+        "img_sha256": "29045b23c13798427770a820f576a12cff559a19a7c100c7043ea0c8a55adcf8",
+        "mask_sha256": "1020a925efcdc7cda3224bac62fbd45f8376e3aa3b98d1eea8100829109715b4",
+        "full_positive_fraction": "0.31139373779296875",
+        "provisional_valid_positive_fraction": "0.31139373779296875",
+        "stratum": "[10%,100%]",
+        "approved_for_training": "False",
+        "selection_status": "E2_equal237_candidate_v1",
+        "valid_pixels": "262144",
+        "valid_positive_pixels": "81630",
+        "excluded_pixels": "0",
+        "component": "154",
+        "min_val_gap_native_px": "1290.8125492861855",
+        "min_test_gap_native_px": "4618.8125492861855",
+        "buffer_intersection_count": "0",
+        "buffer_intersections": "",
+        "passes_512_and_extra128": "True"
+      },
+      "uav_record": {
+        "filename": "luding_UAV0576.tif",
+        "status": "ok",
+        "img_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/img/luding_UAV0576.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/mask/luding_UAV0576.tif",
+        "img_sha256": "a96967fb069b079d4cc164c850f2a8bcd8db683b3fdbeeaad80e8a9a7d584927",
+        "mask_sha256": "d21498defc842952b91cb5e2017d7e5b967eb1465a3baf4cb1fb66022a21b56b",
+        "full_positive_fraction": "0.3438377380371094",
+        "valid_positive_fraction": "0.3438377380371094",
+        "component": "2",
+        "grid_row": "46",
+        "grid_col": "33",
+        "valid_pixels": "262144"
+      },
+      "window_top_left_uav_tile_yx": [
+        224,
+        224
+      ],
+      "center_uav_global_xy": [
+        8800,
+        12128
+      ],
+      "satellite_to_uav_tile_matrix": [
+        [
+          0.9996471097466235,
+          0.0004403531743355008,
+          3.696818138989329
+        ],
+        [
+          -0.0004403531743355008,
+          0.9996471097466235,
+          -10.631869476455904
+        ]
+      ],
+      "common_valid_fraction_with_8px_margin": 1.0,
+      "gradient_correlation_zero_offset": 0.15651968251104678,
+      "gray_std_uav_sat": [
+        70.18988800048828,
+        75.8065414428711
+      ],
+      "selection_reason": "frozen A train tile + adopted B154 tile; 256px window and 8px margin fully common valid; gradient correlation >=0.15; both grayscale std >=8; max-min 1024px spatial spacing; no spectral fit used"
+    },
+    {
+      "satellite": "Moxitaidi_Satellite240.tif",
+      "uav": "luding_UAV0155.tif",
+      "satellite_row": {
+        "filename": "Moxitaidi_Satellite240.tif",
+        "component": "154",
+        "grid_row": "0",
+        "grid_col": "3",
+        "neighbor_count": "3"
+      },
+      "satellite_record": {
+        "unit": "B",
+        "source": "Moxitaidi_SAT",
+        "filename": "Moxitaidi_Satellite240.tif",
+        "img_path": "data/raw/CAS/Moxitaidi_SAT/img/Moxitaidi_Satellite240.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_SAT/mask/Moxitaidi_Satellite240.tif",
+        "img_sha256": "aabe3599431032373e4397986e29d86c7dbcf2a9392eb80638f805ef670f44aa",
+        "mask_sha256": "de619752d5a533806a7045651a4832f4cd830ec83c74e60956fa8220fa9f4cdb",
+        "full_positive_fraction": "0.0093994140625",
+        "provisional_valid_positive_fraction": "0.0093994140625",
+        "stratum": "(0,1%)",
+        "approved_for_training": "False",
+        "selection_status": "E2_equal237_candidate_v1",
+        "valid_pixels": "262144",
+        "valid_positive_pixels": "2464",
+        "excluded_pixels": "0",
+        "component": "154",
+        "min_val_gap_native_px": "9733.576724173065",
+        "min_test_gap_native_px": "13061.576724173065",
+        "buffer_intersection_count": "0",
+        "buffer_intersections": "",
+        "passes_512_and_extra128": "True"
+      },
+      "uav_record": {
+        "filename": "luding_UAV0155.tif",
+        "status": "ok",
+        "img_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/img/luding_UAV0155.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/mask/luding_UAV0155.tif",
+        "img_sha256": "f281547dc0b84f77d38f75e2a452052c052ed0a2b89efb0d9246bb384b74e6bb",
+        "mask_sha256": "2a52ec28347f450089e03cea42431b74b60ffffffe8dc7a7ee331ed08a02e655",
+        "full_positive_fraction": "0.02835845947265625",
+        "valid_positive_fraction": "0.028782716431779463",
+        "component": "2",
+        "grid_row": "13",
+        "grid_col": "13",
+        "valid_pixels": "258280"
+      },
+      "window_top_left_uav_tile_yx": [
+        224,
+        32
+      ],
+      "center_uav_global_xy": [
+        3488,
+        3680
+      ],
+      "satellite_to_uav_tile_matrix": [
+        [
+          0.9996471097466235,
+          0.0004403531743355008,
+          1.7835126194913755
+        ],
+        [
+          -0.0004403531743355008,
+          0.9996471097466235,
+          -5.396044363335022
+        ]
+      ],
+      "common_valid_fraction_with_8px_margin": 1.0,
+      "gradient_correlation_zero_offset": 0.20530055441016448,
+      "gray_std_uav_sat": [
+        29.25351333618164,
+        23.36243438720703
+      ],
+      "selection_reason": "frozen A train tile + adopted B154 tile; 256px window and 8px margin fully common valid; gradient correlation >=0.15; both grayscale std >=8; max-min 1024px spatial spacing; no spectral fit used"
+    },
+    {
+      "satellite": "Moxitaidi_Satellite300.tif",
+      "uav": "luding_UAV0269.tif",
+      "satellite_row": {
+        "filename": "Moxitaidi_Satellite300.tif",
+        "component": "154",
+        "grid_row": "10",
+        "grid_col": "3",
+        "neighbor_count": "4"
+      },
+      "satellite_record": {
+        "unit": "B",
+        "source": "Moxitaidi_SAT",
+        "filename": "Moxitaidi_Satellite300.tif",
+        "img_path": "data/raw/CAS/Moxitaidi_SAT/img/Moxitaidi_Satellite300.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_SAT/mask/Moxitaidi_Satellite300.tif",
+        "img_sha256": "b899e563827d1b5a41704c41b1d1563f24e2e2f585e7eb9e1882a9bcd5d9a4c7",
+        "mask_sha256": "4a6c920e8cbeb542727a53e20621ab3aa7a33a51e84b7281107a8fd9f93762ea",
+        "full_positive_fraction": "0.3480377197265625",
+        "provisional_valid_positive_fraction": "0.3480377197265625",
+        "stratum": "[10%,100%]",
+        "approved_for_training": "False",
+        "selection_status": "E2_equal237_candidate_v1",
+        "valid_pixels": "262144",
+        "valid_positive_pixels": "91236",
+        "excluded_pixels": "0",
+        "component": "154",
+        "min_val_gap_native_px": "7174.480123221708",
+        "min_test_gap_native_px": "10502.480123221707",
+        "buffer_intersection_count": "0",
+        "buffer_intersections": "",
+        "passes_512_and_extra128": "True"
+      },
+      "uav_record": {
+        "filename": "luding_UAV0269.tif",
+        "status": "ok",
+        "img_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/img/luding_UAV0269.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/mask/luding_UAV0269.tif",
+        "img_sha256": "2e8e0ef5fbda94b2531b5775a05e02ddb72c503752cb4151aac29c8e30fab09f",
+        "mask_sha256": "9c3ad1865eb54071f4b2139c31e2b21811e694bd55863fc8e56ba04fc520a1b7",
+        "full_positive_fraction": "0.3502540588378906",
+        "valid_positive_fraction": "0.3502567310846793",
+        "component": "2",
+        "grid_row": "23",
+        "grid_col": "13",
+        "valid_pixels": "262142"
+      },
+      "window_top_left_uav_tile_yx": [
+        224,
+        224
+      ],
+      "center_uav_global_xy": [
+        3680,
+        6240
+      ],
+      "satellite_to_uav_tile_matrix": [
+        [
+          0.9996471097466235,
+          0.0004403531743355008,
+          2.910816745789816
+        ],
+        [
+          -0.0004403531743355008,
+          0.9996471097466235,
+          -6.299443411979155
+        ]
+      ],
+      "common_valid_fraction_with_8px_margin": 1.0,
+      "gradient_correlation_zero_offset": 0.28805961168365074,
+      "gray_std_uav_sat": [
+        36.80121612548828,
+        25.075191497802734
+      ],
+      "selection_reason": "frozen A train tile + adopted B154 tile; 256px window and 8px margin fully common valid; gradient correlation >=0.15; both grayscale std >=8; max-min 1024px spatial spacing; no spectral fit used"
+    },
+    {
+      "satellite": "Moxitaidi_Satellite423.tif",
+      "uav": "luding_UAV0444.tif",
+      "satellite_row": {
+        "filename": "Moxitaidi_Satellite423.tif",
+        "component": "154",
+        "grid_row": "24",
+        "grid_col": "19",
+        "neighbor_count": "2"
+      },
+      "satellite_record": {
+        "unit": "B",
+        "source": "Moxitaidi_SAT",
+        "filename": "Moxitaidi_Satellite423.tif",
+        "img_path": "data/raw/CAS/Moxitaidi_SAT/img/Moxitaidi_Satellite423.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_SAT/mask/Moxitaidi_Satellite423.tif",
+        "img_sha256": "cff966119ecd0fae51ff8ec65bc23f895b6f766fa2e6e7b95e02da2aed00f1b1",
+        "mask_sha256": "eda7fe830874c3b0f883478a17ac85aea2779284b18a6336a4138802edb9a96b",
+        "full_positive_fraction": "0.004772186279296875",
+        "provisional_valid_positive_fraction": "0.004772568603289296",
+        "stratum": "(0,1%)",
+        "approved_for_training": "False",
+        "selection_status": "E2_equal237_candidate_v1",
+        "valid_pixels": "262123",
+        "valid_positive_pixels": "1251",
+        "excluded_pixels": "21",
+        "component": "154",
+        "min_val_gap_native_px": "3593.5485684918876",
+        "min_test_gap_native_px": "6921.548568491888",
+        "buffer_intersection_count": "0",
+        "buffer_intersections": "",
+        "passes_512_and_extra128": "True"
+      },
+      "uav_record": {
+        "filename": "luding_UAV0444.tif",
+        "status": "ok",
+        "img_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/img/luding_UAV0444.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/mask/luding_UAV0444.tif",
+        "img_sha256": "5f838a2686f7c0f4a5cd56f12b9af88f87138a64196c97eeaed4f3eddca1c3c3",
+        "mask_sha256": "9b2569952abed7b7c7bb4a575f6262d2b7741502a888bb3a6b2a66dbde653802",
+        "full_positive_fraction": "0.0400848388671875",
+        "valid_positive_fraction": "0.0400848388671875",
+        "component": "2",
+        "grid_row": "37",
+        "grid_col": "29",
+        "valid_pixels": "262144"
+      },
+      "window_top_left_uav_tile_yx": [
+        224,
+        224
+      ],
+      "center_uav_global_xy": [
+        7776,
+        9824
+      ],
+      "satellite_to_uav_tile_matrix": [
+        [
+          0.9996471097466235,
+          0.0004403531743355008,
+          3.0436040447784762
+        ],
+        [
+          -0.0004403531743355008,
+          0.9996471097466235,
+          -9.367888682158082
+        ]
+      ],
+      "common_valid_fraction_with_8px_margin": 1.0,
+      "gradient_correlation_zero_offset": 0.18105925938790815,
+      "gray_std_uav_sat": [
+        28.0598201751709,
+        20.438968658447266
+      ],
+      "selection_reason": "frozen A train tile + adopted B154 tile; 256px window and 8px margin fully common valid; gradient correlation >=0.15; both grayscale std >=8; max-min 1024px spatial spacing; no spectral fit used"
+    },
+    {
+      "satellite": "Moxitaidi_Satellite370.tif",
+      "uav": "luding_UAV0355.tif",
+      "satellite_row": {
+        "filename": "Moxitaidi_Satellite370.tif",
+        "component": "154",
+        "grid_row": "18",
+        "grid_col": "3",
+        "neighbor_count": "2"
+      },
+      "satellite_record": {
+        "unit": "B",
+        "source": "Moxitaidi_SAT",
+        "filename": "Moxitaidi_Satellite370.tif",
+        "img_path": "data/raw/CAS/Moxitaidi_SAT/img/Moxitaidi_Satellite370.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_SAT/mask/Moxitaidi_Satellite370.tif",
+        "img_sha256": "cf1dc8e4a754043c99297c989f7c48ee864e774d5a016cd8c4ad8c8fd02ec5ce",
+        "mask_sha256": "045a1222b6f34b40bf08ead57d6d343df1c2aea5199a933889627c347b4a1d0d",
+        "full_positive_fraction": "0.05605316162109375",
+        "provisional_valid_positive_fraction": "0.05605316162109375",
+        "stratum": "[5%,10%)",
+        "approved_for_training": "False",
+        "selection_status": "E2_equal237_candidate_v1",
+        "valid_pixels": "262144",
+        "valid_positive_pixels": "14694",
+        "excluded_pixels": "0",
+        "component": "154",
+        "min_val_gap_native_px": "5127.202842460623",
+        "min_test_gap_native_px": "8455.202842460623",
+        "buffer_intersection_count": "0",
+        "buffer_intersections": "",
+        "passes_512_and_extra128": "True"
+      },
+      "uav_record": {
+        "filename": "luding_UAV0355.tif",
+        "status": "ok",
+        "img_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/img/luding_UAV0355.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/mask/luding_UAV0355.tif",
+        "img_sha256": "94ba5b9bd2a2fe1b87e2f5729f8e677c216b0e9e512e0d2c0af4be37f2d4c3f4",
+        "mask_sha256": "b78d0f2f036fb3a81b6548b88af0f9a62d0037e315c306f87f9762784174f2fc",
+        "full_positive_fraction": "0.037670135498046875",
+        "valid_positive_fraction": "0.03767459072995235",
+        "component": "2",
+        "grid_row": "31",
+        "grid_col": "13",
+        "valid_pixels": "262113"
+      },
+      "window_top_left_uav_tile_yx": [
+        224,
+        32
+      ],
+      "center_uav_global_xy": [
+        3488,
+        8288
+      ],
+      "satellite_to_uav_tile_matrix": [
+        [
+          0.9996471097466235,
+          0.0004403531743355008,
+          3.8126600468290235
+        ],
+        [
+          -0.0004403531743355008,
+          0.9996471097466235,
+          -7.022162650893733
+        ]
+      ],
+      "common_valid_fraction_with_8px_margin": 1.0,
+      "gradient_correlation_zero_offset": 0.18416500292404223,
+      "gray_std_uav_sat": [
+        34.83059310913086,
+        36.26621627807617
+      ],
+      "selection_reason": "frozen A train tile + adopted B154 tile; 256px window and 8px margin fully common valid; gradient correlation >=0.15; both grayscale std >=8; max-min 1024px spatial spacing; no spectral fit used"
+    },
+    {
+      "satellite": "Moxitaidi_Satellite289.tif",
+      "uav": "luding_UAV0247.tif",
+      "satellite_row": {
+        "filename": "Moxitaidi_Satellite289.tif",
+        "component": "154",
+        "grid_row": "8",
+        "grid_col": "10",
+        "neighbor_count": "2"
+      },
+      "satellite_record": {
+        "unit": "B",
+        "source": "Moxitaidi_SAT",
+        "filename": "Moxitaidi_Satellite289.tif",
+        "img_path": "data/raw/CAS/Moxitaidi_SAT/img/Moxitaidi_Satellite289.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_SAT/mask/Moxitaidi_Satellite289.tif",
+        "img_sha256": "90a7c258c6a5730bb8795581b83a74f798df2dc9060e428fbcf96a6c6a7eb25a",
+        "mask_sha256": "e998c4d3df8552fe5556753d9385c99449150edf4a13287558d5382d68423277",
+        "full_positive_fraction": "0.0139007568359375",
+        "provisional_valid_positive_fraction": "0.01390134015938474",
+        "stratum": "[1%,5%)",
+        "approved_for_training": "False",
+        "selection_status": "E2_equal237_candidate_v1",
+        "valid_pixels": "262133",
+        "valid_positive_pixels": "3644",
+        "excluded_pixels": "11",
+        "component": "154",
+        "min_val_gap_native_px": "7687.0885563003885",
+        "min_test_gap_native_px": "11015.088556300389",
+        "buffer_intersection_count": "0",
+        "buffer_intersections": "",
+        "passes_512_and_extra128": "True"
+      },
+      "uav_record": {
+        "filename": "luding_UAV0247.tif",
+        "status": "ok",
+        "img_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/img/luding_UAV0247.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/mask/luding_UAV0247.tif",
+        "img_sha256": "0464028fdb4ac3a49afe2d1a3447bf2d902f0b2fa334697cfc416595e16d7efd",
+        "mask_sha256": "76c4101ad9c36d7784a2a6999da3666cd881f67fd04cc601574c9ffd8539c918",
+        "full_positive_fraction": "0.01369476318359375",
+        "valid_positive_fraction": "0.013700303009487174",
+        "component": "2",
+        "grid_row": "21",
+        "grid_col": "20",
+        "valid_pixels": "262038"
+      },
+      "window_top_left_uav_tile_yx": [
+        32,
+        224
+      ],
+      "center_uav_global_xy": [
+        5472,
+        5536
+      ],
+      "satellite_to_uav_tile_matrix": [
+        [
+          0.9996471097466235,
+          0.0004403531743355008,
+          2.052976586479417
+        ],
+        [
+          -0.0004403531743355008,
+          0.9996471097466235,
+          -6.907876490658964
+        ]
+      ],
+      "common_valid_fraction_with_8px_margin": 1.0,
+      "gradient_correlation_zero_offset": 0.2233266216446125,
+      "gray_std_uav_sat": [
+        109.67283630371094,
+        86.55000305175781
+      ],
+      "selection_reason": "frozen A train tile + adopted B154 tile; 256px window and 8px margin fully common valid; gradient correlation >=0.15; both grayscale std >=8; max-min 1024px spatial spacing; no spectral fit used"
+    },
+    {
+      "satellite": "Moxitaidi_Satellite457.tif",
+      "uav": "luding_UAV0543.tif",
+      "satellite_row": {
+        "filename": "Moxitaidi_Satellite457.tif",
+        "component": "154",
+        "grid_row": "31",
+        "grid_col": "17",
+        "neighbor_count": "3"
+      },
+      "satellite_record": {
+        "unit": "B",
+        "source": "Moxitaidi_SAT",
+        "filename": "Moxitaidi_Satellite457.tif",
+        "img_path": "data/raw/CAS/Moxitaidi_SAT/img/Moxitaidi_Satellite457.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_SAT/mask/Moxitaidi_Satellite457.tif",
+        "img_sha256": "23b70ef5c7f86d65b6aeebe82ef074d7cea5c70aece0d3ea62ced2fb924b3c88",
+        "mask_sha256": "4adf9c6645f2532ff6642f86395201e95ad0649601af88620eaddc99e3bae89d",
+        "full_positive_fraction": "0.0023956298828125",
+        "provisional_valid_positive_fraction": "0.0023958675100527243",
+        "stratum": "(0,1%)",
+        "approved_for_training": "False",
+        "selection_status": "E2_equal237_candidate_v1",
+        "valid_pixels": "262118",
+        "valid_positive_pixels": "628",
+        "excluded_pixels": "26",
+        "component": "154",
+        "min_val_gap_native_px": "1801.9554870006777",
+        "min_test_gap_native_px": "5129.955487000678",
+        "buffer_intersection_count": "0",
+        "buffer_intersections": "",
+        "passes_512_and_extra128": "True"
+      },
+      "uav_record": {
+        "filename": "luding_UAV0543.tif",
+        "status": "ok",
+        "img_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/img/luding_UAV0543.tif",
+        "mask_path": "data/raw/CAS/Moxitaidi_UAV_0.6m/mask/luding_UAV0543.tif",
+        "img_sha256": "fa84f26675b3f4f1dea296a69b1f11eaaf6dbe50931e5fcf176ee3ebd469d948",
+        "mask_sha256": "f36aab28198b656f02e673d6f09ea07f3c3d5be701a3662d57319cecbf2a3b2d",
+        "full_positive_fraction": "0.021209716796875",
+        "valid_positive_fraction": "0.021209716796875",
+        "component": "2",
+        "grid_row": "44",
+        "grid_col": "27",
+        "valid_pixels": "262144"
+      },
+      "window_top_left_uav_tile_yx": [
+        32,
+        32
+      ],
+      "center_uav_global_xy": [
+        7072,
+        11424
+      ],
+      "satellite_to_uav_tile_matrix": [
+        [
+          0.9996471097466235,
+          0.0004403531743355008,
+          4.013396742915575
+        ],
+        [
+          -0.0004403531743355008,
+          0.9996471097466235,
+          -9.774807190948195
+        ]
+      ],
+      "common_valid_fraction_with_8px_margin": 1.0,
+      "gradient_correlation_zero_offset": 0.1655690103371225,
+      "gray_std_uav_sat": [
+        59.72575378417969,
+        64.32202911376953
+      ],
+      "selection_reason": "frozen A train tile + adopted B154 tile; 256px window and 8px margin fully common valid; gradient correlation >=0.15; both grayscale std >=8; max-min 1024px spatial spacing; no spectral fit used"
+    }
+  ],
+  "rejected_examples": [
+    {
+      "satellite": "Moxitaidi_Satellite484.tif",
+      "uav": "luding_UAV0578.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.025865816112270602,
+      "gray_std": [
+        51.28652572631836,
+        61.53398895263672
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite484.tif",
+      "uav": "luding_UAV0578.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.015256486488299496,
+      "gray_std": [
+        57.62337875366211,
+        63.6045036315918
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite484.tif",
+      "uav": "luding_UAV0578.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.13671397019971993,
+      "gray_std": [
+        32.814491271972656,
+        41.59724807739258
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite483.tif",
+      "uav": "luding_UAV0577.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.10289039468637902,
+      "gray_std": [
+        60.59849166870117,
+        61.3465576171875
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite478.tif",
+      "uav": "luding_UAV0567.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.13952755543134196,
+      "gray_std": [
+        29.94853973388672,
+        40.49846649169922
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite484.tif",
+      "uav": "luding_UAV0578.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.02141566127174907,
+      "gray_std": [
+        58.52317810058594,
+        60.98635482788086
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite483.tif",
+      "uav": "luding_UAV0577.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.1377548448845407,
+      "gray_std": [
+        69.83966827392578,
+        68.75138092041016
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite483.tif",
+      "uav": "luding_UAV0577.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.004236756705595283,
+      "gray_std": [
+        59.78048324584961,
+        60.91828155517578
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite478.tif",
+      "uav": "luding_UAV0567.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.09252363230471107,
+      "gray_std": [
+        26.4057559967041,
+        37.54121398925781
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite478.tif",
+      "uav": "luding_UAV0567.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.042764120337268854,
+      "gray_std": [
+        59.93418502807617,
+        63.354068756103516
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite239.tif",
+      "uav": "luding_UAV0154.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.0021192685859310343,
+      "gray_std": [
+        59.02332305908203,
+        34.58927917480469
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite239.tif",
+      "uav": "luding_UAV0154.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.099810871235378,
+      "gray_std": [
+        27.57990074157715,
+        28.91116714477539
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite240.tif",
+      "uav": "luding_UAV0155.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.10626450625174735,
+      "gray_std": [
+        29.553438186645508,
+        30.60309600830078
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite239.tif",
+      "uav": "luding_UAV0154.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.034211553665198575,
+      "gray_std": [
+        54.32876205444336,
+        31.497081756591797
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite240.tif",
+      "uav": "luding_UAV0155.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 0.9892409169550173,
+      "gradient_ncc": 0.10431101486303879,
+      "gray_std": [
+        27.10268783569336,
+        31.36566162109375
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite241.tif",
+      "uav": "luding_UAV0156.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 0.9404600994809689,
+      "gradient_ncc": 0.09597451479114691,
+      "gray_std": [
+        27.103479385375977,
+        34.67289733886719
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite246.tif",
+      "uav": "luding_UAV0163.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.013317806541117068,
+      "gray_std": [
+        48.184940338134766,
+        29.527484893798828
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite239.tif",
+      "uav": "luding_UAV0154.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.1417291908395432,
+      "gray_std": [
+        23.692386627197266,
+        23.62712860107422
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite241.tif",
+      "uav": "luding_UAV0156.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 0.9115754757785467,
+      "gradient_ncc": 0.04521602600322933,
+      "gray_std": [
+        107.03848266601562,
+        74.96112060546875
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite466.tif",
+      "uav": "luding_UAV0555.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": -0.03060385629266368,
+      "gray_std": [
+        45.648616790771484,
+        46.33568572998047
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite466.tif",
+      "uav": "luding_UAV0555.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.03417261674126833,
+      "gray_std": [
+        96.82233428955078,
+        75.32994079589844
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite423.tif",
+      "uav": "luding_UAV0444.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.1401801818999426,
+      "gray_std": [
+        30.500347137451172,
+        22.706003189086914
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite423.tif",
+      "uav": "luding_UAV0444.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.07012078634946622,
+      "gray_std": [
+        29.560182571411133,
+        19.187015533447266
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite422.tif",
+      "uav": "luding_UAV0443.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.056809013559980935,
+      "gray_std": [
+        57.72418212890625,
+        36.4654541015625
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite425.tif",
+      "uav": "luding_UAV0457.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.022966977184199978,
+      "gray_std": [
+        61.255619049072266,
+        34.460121154785156
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite307.tif",
+      "uav": "luding_UAV0283.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.005856024657022545,
+      "gray_std": [
+        78.62586212158203,
+        71.17356872558594
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite423.tif",
+      "uav": "luding_UAV0444.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.0639370792340444,
+      "gray_std": [
+        54.08176040649414,
+        32.868839263916016
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite422.tif",
+      "uav": "luding_UAV0443.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.06832528309580269,
+      "gray_std": [
+        27.723255157470703,
+        18.48116111755371
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite424.tif",
+      "uav": "luding_UAV0456.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.053420636007564505,
+      "gray_std": [
+        50.153018951416016,
+        21.890840530395508
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite466.tif",
+      "uav": "luding_UAV0555.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.049442600391703985,
+      "gray_std": [
+        24.839336395263672,
+        32.22464370727539
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite454.tif",
+      "uav": "luding_UAV0540.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.038672619864628444,
+      "gray_std": [
+        20.15020179748535,
+        24.48561668395996
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite422.tif",
+      "uav": "luding_UAV0443.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.04009766843540325,
+      "gray_std": [
+        56.98724365234375,
+        35.40153503417969
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite424.tif",
+      "uav": "luding_UAV0456.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.037682962372026015,
+      "gray_std": [
+        59.211631774902344,
+        33.49292755126953
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite425.tif",
+      "uav": "luding_UAV0457.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.06372626067001728,
+      "gray_std": [
+        54.67869186401367,
+        36.198516845703125
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite299.tif",
+      "uav": "luding_UAV0268.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.058654172500705815,
+      "gray_std": [
+        40.1512336730957,
+        43.68722915649414
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite466.tif",
+      "uav": "luding_UAV0555.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.09183896456906941,
+      "gray_std": [
+        25.454845428466797,
+        31.029829025268555
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite299.tif",
+      "uav": "luding_UAV0268.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.0048719065635890015,
+      "gray_std": [
+        76.97430419921875,
+        65.0941390991211
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite300.tif",
+      "uav": "luding_UAV0269.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.02652664105657318,
+      "gray_std": [
+        71.2564697265625,
+        60.752342224121094
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite419.tif",
+      "uav": "luding_UAV0432.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.08446633603848078,
+      "gray_std": [
+        32.12704086303711,
+        21.354448318481445
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite424.tif",
+      "uav": "luding_UAV0456.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.05129293893738697,
+      "gray_std": [
+        52.574947357177734,
+        26.784210205078125
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite426.tif",
+      "uav": "luding_UAV0458.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.04225253271264504,
+      "gray_std": [
+        54.16497802734375,
+        35.89965057373047
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite454.tif",
+      "uav": "luding_UAV0540.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.07955127113348542,
+      "gray_std": [
+        23.45165252685547,
+        31.397754669189453
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite467.tif",
+      "uav": "luding_UAV0556.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.07047659219285156,
+      "gray_std": [
+        22.649961471557617,
+        30.274526596069336
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite421.tif",
+      "uav": "luding_UAV0442.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.0633789326327736,
+      "gray_std": [
+        55.82583236694336,
+        34.581520080566406
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite425.tif",
+      "uav": "luding_UAV0457.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.09175627325069596,
+      "gray_std": [
+        52.26078414916992,
+        26.21670913696289
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite467.tif",
+      "uav": "luding_UAV0556.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.13209622358985382,
+      "gray_std": [
+        25.801076889038086,
+        29.80429458618164
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite467.tif",
+      "uav": "luding_UAV0556.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.12256813224273352,
+      "gray_std": [
+        34.26755905151367,
+        45.10940170288086
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite467.tif",
+      "uav": "luding_UAV0556.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.11076096483035297,
+      "gray_std": [
+        30.119054794311523,
+        32.830299377441406
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite468.tif",
+      "uav": "luding_UAV0557.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.11845145921258438,
+      "gray_std": [
+        36.72324752807617,
+        51.39876174926758
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite468.tif",
+      "uav": "luding_UAV0557.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.09769451824876015,
+      "gray_std": [
+        39.377803802490234,
+        43.74397659301758
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite454.tif",
+      "uav": "luding_UAV0540.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.1236887660545394,
+      "gray_std": [
+        32.706703186035156,
+        33.63269805908203
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite455.tif",
+      "uav": "luding_UAV0541.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.11464445592617688,
+      "gray_std": [
+        39.214542388916016,
+        42.968807220458984
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite468.tif",
+      "uav": "luding_UAV0557.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.12139701272197609,
+      "gray_std": [
+        44.87985610961914,
+        53.25411605834961
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite455.tif",
+      "uav": "luding_UAV0541.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.12116750648374255,
+      "gray_std": [
+        49.996395111083984,
+        56.973175048828125
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite468.tif",
+      "uav": "luding_UAV0557.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.10284599805118325,
+      "gray_std": [
+        36.71457290649414,
+        51.66899108886719
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite383.tif",
+      "uav": "luding_UAV0370.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 0.9504352292387543,
+      "gradient_ncc": 0.1730678195142491,
+      "gray_std": [
+        32.60053634643555,
+        40.67885971069336
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite454.tif",
+      "uav": "luding_UAV0540.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.1387749515638935,
+      "gray_std": [
+        40.479610443115234,
+        42.21495056152344
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite469.tif",
+      "uav": "luding_UAV0558.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.13046880607789882,
+      "gray_std": [
+        47.788299560546875,
+        57.74958038330078
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite456.tif",
+      "uav": "luding_UAV0542.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.11993224571218135,
+      "gray_std": [
+        51.05949783325195,
+        58.14319610595703
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite383.tif",
+      "uav": "luding_UAV0370.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.10520577916056428,
+      "gray_std": [
+        28.90571403503418,
+        32.143680572509766
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite455.tif",
+      "uav": "luding_UAV0541.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.13037093676141004,
+      "gray_std": [
+        38.91472625732422,
+        44.11655807495117
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite469.tif",
+      "uav": "luding_UAV0558.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.07218955451939203,
+      "gray_std": [
+        34.27519607543945,
+        46.98244857788086
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite447.tif",
+      "uav": "luding_UAV0524.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.12296345248044964,
+      "gray_std": [
+        40.30498123168945,
+        46.327484130859375
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite455.tif",
+      "uav": "luding_UAV0541.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.11008649427650644,
+      "gray_std": [
+        52.5349235534668,
+        57.23113250732422
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite456.tif",
+      "uav": "luding_UAV0542.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.0915758708614053,
+      "gray_std": [
+        53.9098014831543,
+        58.40845489501953
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite456.tif",
+      "uav": "luding_UAV0542.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.08427680648104868,
+      "gray_std": [
+        49.939796447753906,
+        62.736175537109375
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite469.tif",
+      "uav": "luding_UAV0558.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.11448650639015687,
+      "gray_std": [
+        47.85530090332031,
+        62.36252975463867
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite447.tif",
+      "uav": "luding_UAV0524.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.08154857615997364,
+      "gray_std": [
+        46.851993560791016,
+        43.265594482421875
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite447.tif",
+      "uav": "luding_UAV0524.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.07805478304734664,
+      "gray_std": [
+        38.062076568603516,
+        50.96506118774414
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite448.tif",
+      "uav": "luding_UAV0525.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.07083186011086999,
+      "gray_std": [
+        52.33608627319336,
+        50.846763610839844
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite469.tif",
+      "uav": "luding_UAV0558.tif",
+      "top": 224,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.0990191773111353,
+      "gray_std": [
+        33.799781799316406,
+        49.0283203125
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite457.tif",
+      "uav": "luding_UAV0543.tif",
+      "top": 224,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.09619675185084646,
+      "gray_std": [
+        54.61308288574219,
+        66.06620788574219
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite382.tif",
+      "uav": "luding_UAV0369.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": -0.0005008868116369618,
+      "gray_std": [
+        44.37202453613281,
+        32.64651870727539
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite470.tif",
+      "uav": "luding_UAV0559.tif",
+      "top": 32,
+      "left": 32,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.10514028690984172,
+      "gray_std": [
+        48.831382751464844,
+        65.0286865234375
+      ]
+    },
+    {
+      "satellite": "Moxitaidi_Satellite456.tif",
+      "uav": "luding_UAV0542.tif",
+      "top": 32,
+      "left": 224,
+      "valid_fraction_with_margin": 1.0,
+      "gradient_ncc": 0.1111592108781392,
+      "gray_std": [
+        58.139808654785156,
+        63.202056884765625
+      ]
+    }
+  ]
+}

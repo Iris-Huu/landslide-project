@@ -1,0 +1,47 @@
+{
+  "status": "random_split_diagnostic",
+  "scope": "Fixed shared DeepLab baseline budget; not a claim of optimality",
+  "data_mode": "random_split_diagnostic",
+  "data_registry": "configs/protocols/current/e2_n237_data_manifest_v1.json",
+  "data_registry_sha256": "c7941eacb9c8eaa533787a9d1dae6bbd6290ac6937b938c183bcf271d5ba974f",
+  "sampling_seed": 17,
+  "pretrained_profile": "configs/protocols/current/uav_a_resnet50_imagenet_v1.json",
+  "augmentation": {
+    "enabled": true,
+    "horizontal_flip_probability": 0.5,
+    "vertical_flip_probability": 0.5,
+    "rotation_degrees": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "rotation_sampling": "uniform"
+  },
+  "max_updates": 400,
+  "budget_status": "frozen_shared_400_not_claimed_optimal",
+  "micro_batch_size": 8,
+  "gradient_accumulation_steps": 1,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "loss": "BCE + batch-pooled soft Dice",
+  "dice_smooth": 1.0,
+  "bce_weight": 1.0,
+  "dice_weight": 1.0,
+  "amp_enabled": false,
+  "lr_scheduler": null,
+  "early_stopping": false,
+  "checkpoint_selection": "last",
+  "seed": 17,
+  "training_seeds": [
+    17
+  ],
+  "validation": "diagnostic validation only after 400 updates",
+  "test_access": false,
+  "diagnostic_manifest": "data/interim/splits/a_random_split_diagnostic_v1/manifest.csv",
+  "diagnostic_manifest_sha256": "72512f4b243813c12332c656f126a7c96f7355a897ef1012d421e469ae4f22e3",
+  "diagnostic_adapter_sha256": "5311f5a3827d870f4b3c6defe999e5d6e8c489c5fc89d8855ec379ee1e2cef31",
+  "formal_training_config_sha256": "0655369039533cdc14da04b2ce1cd51fcb32c9dfb31d835d8f582dfe44b47fb4",
+  "A_prime_status": "deferred_no_reliable_uniform_sigma",
+  "resolution_explanatory_share": null
+}

@@ -1,0 +1,31 @@
+{
+  "status": "random_split_diagnostic",
+  "scope": "A frozen train + val only; not a formal partition or CAS multi-source replication",
+  "original_manifest": "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+  "original_manifest_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "manifest_sha256": "72512f4b243813c12332c656f126a7c96f7355a897ef1012d421e469ae4f22e3",
+  "pool_counts": {
+    "original_train": 484,
+    "original_val": 71
+  },
+  "random_counts": {
+    "train": 484,
+    "val": 71
+  },
+  "split_seed": 17,
+  "split_algorithm": "sort by filename, Python random.Random(17).shuffle 555 indices; first 71 validation; no replacement",
+  "training_seed": 17,
+  "A_prime_status": "deferred_no_reliable_uniform_sigma; resolution explanatory share not set",
+  "overlap": {
+    "method": "union of 512x512 rectangles on 256-pixel frozen component-2 grid; geometry only, includes any NoData",
+    "shared_unique_pixels": 16121856,
+    "val_unique_footprint_pixels": 16711680,
+    "train_unique_footprint_pixels": 47579136,
+    "fraction_of_val_unique_footprint": 0.9647058823529412,
+    "fraction_of_train_unique_footprint": 0.33884297520661155,
+    "val_tiles_with_any_train_overlap": 71,
+    "val_tiles": 71,
+    "tile_sum_val_denominator_pixels": 18612224,
+    "scope": "random_split_diagnostic; spatial overlap is allowed; not a no-leakage evaluation"
+  }
+}
