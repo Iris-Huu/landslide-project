@@ -9,6 +9,7 @@ from src.data.uav_formal_v1 import FormalUAVDataset
 from src.data.preprocessing import resolve_preprocessing
 from src.data_audit.e2_common import sha
 from src.models.deeplabv3plus import build_deeplabv3plus
+from src.models.segformer import build_segformer
 from src.training.exploratory import evaluate
 
 
@@ -21,7 +22,7 @@ def main():
     if a.output.exists():raise FileExistsError(a.output)
     if sha(a.checkpoint)!=a.checkpoint_sha256:raise ValueError('Checkpoint SHA256 mismatch')
     cp=torch.load(a.checkpoint,map_location='cpu',weights_only=False);cfg=cp['config']
-    if cfg['unit']!='A' or cfg['model']!='DeepLabV3Plus' or cp['successful_updates']!=a.expected_updates:
+    if cfg['unit']!='A' or cfg['model'] not in ('DeepLabV3Plus','SMP Segformer') or cp['successful_updates']!=a.expected_updates:
         raise ValueError('Unexpected A_N checkpoint or update count')
     preprocess=resolve_preprocessing(cfg,require_explicit=True)
     if a.split=='train':
@@ -36,7 +37,8 @@ def main():
             raise ValueError('Validation manifest mismatch')
         dataset=FormalUAVDataset(path,ROOT/'data/raw/CAS/Moxitaidi_UAV_0.6m','val',preprocess)
         if len(dataset)!=71:raise ValueError('Validation count mismatch')
-    torch.set_num_threads(2);model,_=build_deeplabv3plus('resnet50',None)
+    torch.set_num_threads(2)
+    model,_=(build_segformer('mit_b2',None) if cfg['model']=='SMP Segformer' else build_deeplabv3plus('resnet50',None))
     model.load_state_dict(cp['model'],strict=True);model.cuda()
     result=evaluate(model,DataLoader(dataset,batch_size=8,shuffle=False,num_workers=0),'cuda:0',
                     threshold=cfg['threshold'],loss_kind='dice_bce',dice_smooth=cfg['dice_smooth'],

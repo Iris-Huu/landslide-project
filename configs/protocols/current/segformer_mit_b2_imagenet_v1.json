@@ -1,0 +1,22 @@
+{
+  "profile": "smp_mit_b2_imagenet1k_encoder_v1",
+  "pretrained_required": true,
+  "architecture": "SMP Segformer",
+  "encoder": "mit_b2",
+  "weights": {
+    "path": "weights/mit_b2/model.safetensors",
+    "repository": "smp-hub/mit_b2.imagenet",
+    "source_url": "https://huggingface.co/smp-hub/mit_b2.imagenet/resolve/868ab6f13871dcf8c3d9f90ee4519403475b65ef/model.safetensors",
+    "revision": "868ab6f13871dcf8c3d9f90ee4519403475b65ef",
+    "sha256": "ab18b54f81748427bae1183160822903470bcca0e3121944c0d185b4b1816a95",
+    "source_config_sha256": "13c350b0a57ad271642f941fedd790491f9fa47c70e3aaddfa5cd18de212540d",
+    "provenance": "SMP-published ImageNet encoder; file includes unused ImageNet classification head, no segmentation-trained decoder",
+    "publisher_license_metadata": "other; upstream NVlabs SegFormer source license limits use to non-commercial research/evaluation",
+    "license_url": "https://github.com/NVlabs/SegFormer/blob/master/LICENSE"
+  },
+  "preprocessing": {"input_space":"RGB","input_range_before_normalization":[0,1],"mean":[0.485,0.456,0.406],"std":[0.229,0.224,0.225]},
+  "spatial_preprocessing": "Preserve 512x512 imagery, labels and NoData mask; no classification resize/crop",
+  "decoder_initialization": "random",
+  "segmentation_head_initialization": "random",
+  "budget_status": "not_developed_or_frozen"
+}

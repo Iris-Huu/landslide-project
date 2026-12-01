@@ -9,7 +9,7 @@ import torch
 from src.data.preprocessing import (IMAGENET, RGB_255, normalize_rgb01,
                                     preprocess_rgb_uint8, resolve_preprocessing)
 from src.data_audit.e2_common import sha
-from src.metrics.checkpoint_evaluation import evaluate_checkpoints
+from src.metrics.checkpoint_evaluation import evaluate_checkpoints,load_evaluation_checkpoint
 
 
 class PreprocessingProtocolTests(unittest.TestCase):
@@ -28,6 +28,20 @@ class PreprocessingProtocolTests(unittest.TestCase):
         self.assertTrue(np.array_equal(preprocess_rgb_uint8(raw, IMAGENET), normalize_rgb01(rgb01, IMAGENET)))
         with self.assertRaises(ValueError):
             normalize_rgb01(normalize_rgb01(rgb01, IMAGENET), IMAGENET)
+
+    def test_segformer_checkpoint_preprocessing_and_legacy(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path=Path(folder)/'model.pt'
+            run={'seed':17,'model':{'architecture':'segformer'}}
+            for value,expected in ((IMAGENET,IMAGENET),('RGB uint8 / 255',RGB_255)):
+                torch.save({'config':{'seed':17,'normalization':value},'model':{}},path)
+                run['checkpoint_sha256']=sha(path)
+                with patch('src.metrics.checkpoint_evaluation.build_model',return_value=torch.nn.Identity()):
+                    _,pre=load_evaluation_checkpoint(run,path,Path(folder))
+                self.assertEqual(pre,expected)
+            torch.save({'config':{'seed':17},'model':{}},path);run['checkpoint_sha256']=sha(path)
+            with patch('src.metrics.checkpoint_evaluation.build_model',return_value=torch.nn.Identity()):
+                with self.assertRaisesRegex(ValueError,'missing'):load_evaluation_checkpoint(run,path,Path(folder))
 
     def test_generic_deeplab_evaluation_uses_checkpoint_normalization(self):
         class Capture(torch.nn.Module):

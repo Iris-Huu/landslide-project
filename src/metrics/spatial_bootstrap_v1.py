@@ -54,7 +54,7 @@ def block_counts(prediction, truth, valid, top, left, side=833):
     return np.asarray(ids, dtype=np.int64), np.asarray(counts, dtype=np.int64)
 
 
-def bootstrap(counts, replicates=10000, seed=20261127):
+def bootstrap(counts, replicates=10000, seed=20261127, contrasts=None):
     c = np.asarray(counts)
     if c.ndim != 3 or c.shape[2] != 4 or min(c.shape[:2]) < 1:
         raise ValueError("Expected models x blocks x 4 counts")
@@ -100,7 +100,7 @@ def bootstrap(counts, replicates=10000, seed=20261127):
         np.where(np.isfinite(samples), samples, 0).sum(axis=1),
         c.shape[0], out=paired_mean, where=complete,
     )
-    return {
+    result = {
         "replicates": replicates,
         "seed": seed,
         "block_count": int(c.shape[1]),
@@ -108,3 +108,23 @@ def bootstrap(counts, replicates=10000, seed=20261127):
         "paired_seed_mean": interval(paired_mean),
         "limitation": "Conditional on fixed models and this test region.",
     }
+    if contrasts is not None:
+        result['paired_iou_contrasts'] = {}
+        point_iou = metrics(c.sum(axis=1))[:, 0]
+        for name, weights in contrasts.items():
+            w = np.asarray(weights, dtype=np.float64)
+            if w.shape != (c.shape[0],) or not np.isfinite(w).all():
+                raise ValueError('Contrast weights must match the model count')
+            active = w != 0
+            if not active.any():
+                vals = np.zeros(replicates); point = 0.0
+            else:
+                vals = (samples[:, active, 0] * w[active]).sum(axis=1)
+                point = float((point_iou[active] * w[active]).sum())
+            finite = vals[np.isfinite(vals)]
+            result['paired_iou_contrasts'][name] = {
+                'point_percentage_points': float(point*100) if np.isfinite(point) else None,
+                'percentile_95_percentage_points': (np.percentile(finite,[2.5,97.5])*100).tolist() if len(finite) else None,
+                'defined_replicates': int(len(finite)), 'undefined_replicates': int(replicates-len(finite)),
+            }
+    return result

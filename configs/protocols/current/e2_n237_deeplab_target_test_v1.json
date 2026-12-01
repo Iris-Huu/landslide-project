@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "approved_for_evaluation": true,
+  "status": "fixed_before_target_test_inference",
+  "scope": "DeepLab E2 N237 four units, 12 fixed 400-step last checkpoints",
+  "manifest": "../../../data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+  "manifest_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "manifest_format": "frozen_uav_split_v1",
+  "test_split": "test",
+  "test_count": 149,
+  "target_data_dir": "../../../data/raw/CAS/Moxitaidi_UAV_0.6m",
+  "grid_coordinates": "grid_row/grid_col in pinned frozen manifest; component 2; 256 native pixel step",
+  "target_tile_hash_policy": "Hash each source image and mask at actual evaluation time, before inference, and store hashes in run.json; no target contents read during preparation.",
+  "runs": [
+    {
+      "id": "A_17",
+      "configuration": "A",
+      "seed": 17,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_AN237_deeplab_fixed400_a0dildy8/seed17/training/last.pt",
+      "checkpoint_sha256": "82d7849e97fc39dbececfb30f5e0a06ee5e54bcb5bc31eb11cc846dd2151529b"
+    },
+    {
+      "id": "A_42",
+      "configuration": "A",
+      "seed": 42,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_AN237_seed42_400_qZQk3caH/training/last.pt",
+      "checkpoint_sha256": "378d752385cdea3bba1198336c883a7a3b10af3ad15b0b40b67f3ee37aa45f36"
+    },
+    {
+      "id": "A_123",
+      "configuration": "A",
+      "seed": 123,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_AN237_deeplab_fixed400_a0dildy8/seed123/training/last.pt",
+      "checkpoint_sha256": "f3a1b6860761a3f6a5274828646bcd3fb02479595a64f2bed9b56ba605f9d87d"
+    },
+    {
+      "id": "B_17",
+      "configuration": "B",
+      "seed": 17,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_B237_deeplab_fixed400_uRdxKNwz/seed17/training/last.pt",
+      "checkpoint_sha256": "1bc2af06baea30db47281e06d6890c2aae11424ed1fe3caafe51a6b8ad5992a8"
+    },
+    {
+      "id": "B_42",
+      "configuration": "B",
+      "seed": 42,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_B237_deeplab_fixed400_uRdxKNwz/seed42/training/last.pt",
+      "checkpoint_sha256": "2c1e9ddd646529125bff65ece8333e53af32305c1521185c1b546d07dd1d1be9"
+    },
+    {
+      "id": "B_123",
+      "configuration": "B",
+      "seed": 123,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_B237_deeplab_fixed400_uRdxKNwz/seed123/training/last.pt",
+      "checkpoint_sha256": "5553db43a5b1ee24bee066e65c368d86f858434a8d175ddbe452fc00478278a0"
+    },
+    {
+      "id": "C_17",
+      "configuration": "C",
+      "seed": 17,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_C237_deeplab_fixed400_KWGLx12u/seed17/training/last.pt",
+      "checkpoint_sha256": "aa292ea39a704a485817323856276b4b2078d5236a4a83cd20884a05dcb2a667"
+    },
+    {
+      "id": "C_42",
+      "configuration": "C",
+      "seed": 42,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_C237_deeplab_fixed400_KWGLx12u/seed42/training/last.pt",
+      "checkpoint_sha256": "87380f620406133854c3e7da0d0978635f78a3eeb41b33033eef7a0c32fc7236"
+    },
+    {
+      "id": "C_123",
+      "configuration": "C",
+      "seed": 123,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_C237_deeplab_fixed400_KWGLx12u/seed123/training/last.pt",
+      "checkpoint_sha256": "34bb044c6652dff65a556096c4c7d3b4f83cf6296adf65fa18da38e8eba53227"
+    },
+    {
+      "id": "D_17",
+      "configuration": "D",
+      "seed": 17,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+      "checkpoint_sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b"
+    },
+    {
+      "id": "D_42",
+      "configuration": "D",
+      "seed": 42,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed42/training/last.pt",
+      "checkpoint_sha256": "d7392f42441ea824ced8553abe6839b116476be3890b96f7470195684ec5a3d0"
+    },
+    {
+      "id": "D_123",
+      "configuration": "D",
+      "seed": 123,
+      "model": {
+        "architecture": "deeplabv3plus",
+        "encoder": "resnet50"
+      },
+      "checkpoint": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed123/training/last.pt",
+      "checkpoint_sha256": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50"
+    }
+  ],
+  "tile_size": 512,
+  "grid_step": 256,
+  "valid_policy": "valid_mask_v1",
+  "threshold": 0.5,
+  "max_mosaic_pixels": 100000000,
+  "inference": {
+    "augmentation": "none",
+    "model_mode": "eval",
+    "gradients": false,
+    "preprocessing": "Read and validate each checkpoint configuration; RGB uint8 / 255 then ImageNet mean/std once."
+  },
+  "mosaic": {
+    "fusion": "equal arithmetic mean of valid probabilities then threshold >= 0.5",
+    "validity": "union of valid contributions; invalid contributions do not vote; uncovered excluded",
+    "validity_disagreement": "take union; ignore invalid contributions, no silent substitution",
+    "label_conflict": "abort before mutation if two valid contributions disagree",
+    "deduplication": "score each covered valid mosaic pixel once"
+  },
+  "boundary_tolerance_pixels": 2,
+  "boundary": "Euclidean distance; 3x3 inner boundary; exclude 3-pixel erosion band of coverage edge; pool boundary counts",
+  "block_side_pixels": 833,
+  "physical_scale": "833 pixels * nominal 0.6 m = 499.8 m; approximate, absolute resolution not independently verified",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261127,
+  "bootstrap": "Shared global component block identities and identical resampling draws across all 12 models; sample blocks with replacement, sum TP/FP/FN/TN per model before IoU; 95% percentile intervals conditional on fixed models; report undefined replicates.",
+  "reporting": "Per-seed metrics and seed mean/sample SD separately from spatial confidence intervals; seeds and spatial blocks are not independent replicates.",
+  "effect_contrasts": {
+    "platform_satellite_minus_uav": {
+      "A": -0.5,
+      "B": 0.5,
+      "C": -0.5,
+      "D": 0.5
+    },
+    "geography_other_minus_target_region": {
+      "A": -0.5,
+      "B": -0.5,
+      "C": 0.5,
+      "D": 0.5
+    },
+    "interaction_satellite_by_other_geography": {
+      "A": 1.0,
+      "B": -1.0,
+      "C": -1.0,
+      "D": 1.0
+    }
+  },
+  "effect_definition": "Each cell is its three-seed mean IoU. Platform=((B-A)+(D-C))/2; geography=((C-A)+(D-B))/2; interaction=(D-C)-(B-A). Values in percentage points, positive directions named in keys. Other geography is a heterogeneous mixture. The taskbook original was unavailable; these are explicitly adopted definitions, not a verbatim taskbook quotation.",
+  "source_sha256": {
+    "../../../src/metrics/checkpoint_evaluation.py": "e964b5d1eaded4aed7b180d7344d78350d4bf66471ca4cc40d9358beb7febc91",
+    "../../../src/metrics/mosaic_v1.py": "3ef658e14c1790b4a645b2c9e3ac7be862915d1e7c2f136260e9e8dab601ce8c",
+    "../../../src/metrics/boundary_v1.py": "f018cf9511c17421a3fdc590a14360429b045760428c822f14c41a2b19383301",
+    "../../../src/metrics/spatial_bootstrap_v1.py": "efea3e1060953fc0c9633cf38c530e37baa48624435055fc2c5b4d6cc40aa7fb",
+    "../../../src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "../../../src/data/preprocessing.py": "33528ec45e7370c5ae12cbfdfa04ab398f8e4a2c9823d25d0c07a5587ae7742e",
+    "../../../src/models/deeplabv3plus.py": "4f107971dfaba4a1bd3b107553c14f3bbe88311cc8d24e177bc01c517911eb43",
+    "../../../scripts/training/evaluate_checkpoints.py": "39148d1805a6dc5bd8743429e9b13e3c7aa0fc5f10e0815f5c0aab4dfc867d2a"
+  },
+  "limitations": [
+    "Target test labels and imagery are not read during protocol preparation.",
+    "No tuning or selection using test results.",
+    "Spatial intervals are conditional on fixed models and this target region.",
+    "Seed 42 A_N participated in A-domain hyperparameter development."
+  ]
+}

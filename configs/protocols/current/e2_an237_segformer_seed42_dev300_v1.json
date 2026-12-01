@@ -1,0 +1,42 @@
+{
+  "status": "segformer_A_N_single_seed_development_candidate",
+  "scope": "A_N 237 only, seed42; 300 updates candidate fixed before run, not frozen or claimed optimal",
+  "data_mode": "e2_n237",
+  "data_registry": "configs/protocols/current/e2_n237_data_manifest_v1.json",
+  "data_registry_sha256": "c7941eacb9c8eaa533787a9d1dae6bbd6290ac6937b938c183bcf271d5ba974f",
+  "sampling_seed": 17,
+  "pretrained_profile": "configs/protocols/current/segformer_mit_b2_imagenet_v1.json",
+  "augmentation": {
+    "enabled": true,
+    "horizontal_flip_probability": 0.5,
+    "vertical_flip_probability": 0.5,
+    "rotation_degrees": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "rotation_sampling": "uniform"
+  },
+  "max_updates": 300,
+  "budget_status": "300_update_development_confirmation_not_frozen",
+  "micro_batch_size": 8,
+  "gradient_accumulation_steps": 1,
+  "optimizer": "Adam",
+  "learning_rate": 0.0001,
+  "loss": "BCE + batch-pooled soft Dice",
+  "dice_smooth": 1.0,
+  "bce_weight": 1.0,
+  "dice_weight": 1.0,
+  "amp_enabled": false,
+  "lr_scheduler": null,
+  "early_stopping": false,
+  "checkpoint_selection": "last",
+  "seed": 42,
+  "training_seeds": [
+    42
+  ],
+  "validation": "A development full 71 after each 100 updates; observation only; no selection",
+  "test_access": false,
+  "architecture": "segformer"
+}

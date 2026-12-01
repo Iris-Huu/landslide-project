@@ -88,6 +88,23 @@ def prepare_tile_input(image, preprocessing, device):
     return torch.from_numpy(preprocess_rgb_uint8(image, preprocessing).copy()).unsqueeze(0).to(device)
 
 
+def load_evaluation_checkpoint(run, checkpoint_path, base):
+    """Strictly load one trusted, hash-pinned checkpoint and its preprocessing."""
+    verified(Path(checkpoint_path), run['checkpoint_sha256'])
+    model = build_model(run['model'], base)
+    checkpoint = torch.load(checkpoint_path, map_location='cpu', weights_only=False)
+    if checkpoint['config']['seed'] != run['seed']: raise ValueError('Checkpoint seed mismatch')
+    preprocessing=(resolve_preprocessing(checkpoint['config'], run.get('preprocessing'), require_explicit=True)
+                   if run['model']['architecture'] in ('deeplabv3plus','segformer')
+                   else resolve_preprocessing({}, run.get('preprocessing')))
+    if 'checkpoint_config' in run and checkpoint['config'] != run['checkpoint_config']:
+        raise ValueError('Checkpoint config mismatch')
+    if run['model']['architecture']=='dinov3_linear' and run.get('head_only',False):
+        model.head.load_state_dict({k.removeprefix('head.'):v for k,v in checkpoint['model'].items()},strict=True)
+    else: model.load_state_dict(checkpoint['model'],strict=True)
+    return model, preprocessing
+
+
 def evaluate_checkpoints(protocol_path, protocol_sha256, checkpoints, output, device='cpu'):
     protocol_path = current_path(protocol_path, Path.cwd())
     verified(protocol_path, protocol_sha256)
@@ -100,6 +117,23 @@ def evaluate_checkpoints(protocol_path, protocol_sha256, checkpoints, output, de
     rows_path = verified(current_path(protocol['manifest'], base), protocol['manifest_sha256'])
     with rows_path.open(newline='', encoding='utf-8-sig') as stream:
         rows = list(csv.DictReader(stream))
+    tile_inputs = None
+    if protocol.get('manifest_format') == 'frozen_uav_split_v1':
+        rows = [r for r in rows if r.get('split_v1') == protocol['test_split']]
+        if len(rows) != protocol['test_count']:
+            raise ValueError('Frozen test count mismatch')
+        data_dir = current_path(protocol['target_data_dir'], base)
+        tile_inputs = []
+        for row in rows:
+            name = row['filename']
+            if Path(name).name != name or row.get('platform') != 'UAV':
+                raise ValueError('Invalid target filename or platform')
+            image = current_path('img/'+name, data_dir)
+            mask = current_path('mask/'+name, data_dir)
+            if not image.is_file() or not mask.is_file(): raise FileNotFoundError(name)
+            row.update(source='Moxitaidi_UAV_0.6m',img_path=str(image),mask_path=str(mask),
+                       img_sha256=sha(image),mask_sha256=sha(mask))
+            tile_inputs.append({'filename':name,'img_sha256':row['img_sha256'],'mask_sha256':row['mask_sha256']})
     runs = protocol['runs']
     if not rows or not runs or len({r['id'] for r in runs}) != len(runs):
         raise ValueError('Empty manifest/runs or duplicate run IDs')
@@ -138,21 +172,12 @@ def evaluate_checkpoints(protocol_path, protocol_sha256, checkpoints, output, de
               'environment':{'torch':torch.__version__,'numpy':np.__version__,'device':str(device)},
               'limitations':['Relative within-component coverage only; cross-component overlap unknown.',
                               'Spatial bootstrap conditional on fixed models and evaluation regions.']}
+    if tile_inputs is not None:
+        result['target_tile_hashes_at_evaluation'] = tile_inputs
     try:
         all_counts=[]; block_identity=None
         for run in runs:
-            model = build_model(run['model'],base)
-            # Trusted explicitly hash-verified local checkpoint, including optimizer/RNG metadata.
-            checkpoint=torch.load(checkpoints[run['id']],map_location='cpu',weights_only=False)
-            if checkpoint['config']['seed'] != run['seed']: raise ValueError('Checkpoint seed mismatch')
-            preprocessing=(resolve_preprocessing(checkpoint['config'], run.get('preprocessing'), require_explicit=True)
-                           if run['model']['architecture']=='deeplabv3plus'
-                           else resolve_preprocessing({}, run.get('preprocessing')))
-            if 'checkpoint_config' in run and checkpoint['config'] != run['checkpoint_config']:
-                raise ValueError('Checkpoint config mismatch')
-            if run['model']['architecture']=='dinov3_linear' and run.get('head_only',False):
-                model.head.load_state_dict({k.removeprefix('head.'):v for k,v in checkpoint['model'].items()},strict=True)
-            else: model.load_state_dict(checkpoint['model'],strict=True)
+            model,preprocessing = load_evaluation_checkpoint(run, checkpoints[run['id']], base)
             model.to(device).eval(); counts=[]; ids=[]; boundary=defaultdict(int); components=[]
             for group_index,(group,tiles) in enumerate(sorted(groups.items())):
                 top=min(int(r['grid_row']) for r in tiles)*step
@@ -199,6 +224,18 @@ def evaluate_checkpoints(protocol_path, protocol_sha256, checkpoints, output, de
                                 'seed_sample_sd':float(np.std(values,ddof=1)) if len(values)>1 and all(v is not None for v in values) else None}
             result['configurations'][config]={'run_ids':[runs[i]['id'] for i in indices],'seed_summary':summary,
                 'spatial_bootstrap':bootstrap(stacked[indices],replicates=protocol['bootstrap_replicates'],seed=protocol['bootstrap_seed'])}
+        if 'effect_contrasts' in protocol:
+            configs = {r['configuration'] for r in runs}
+            seed_sets = [{r['seed'] for r in runs if r['configuration']==c} for c in sorted(configs)]
+            if not seed_sets or any(x != seed_sets[0] for x in seed_sets):
+                raise ValueError('Effects require matched seed sets')
+            contrasts = {}
+            for name, coeffs in protocol['effect_contrasts'].items():
+                if set(coeffs) != configs or any(not np.isfinite(v) for v in coeffs.values()):
+                    raise ValueError('Invalid effect contrast')
+                contrasts[name]=[coeffs[r['configuration']]/len(seed_sets[0]) for r in runs]
+            result['paired_effect_bootstrap']=bootstrap(stacked,replicates=protocol['bootstrap_replicates'],
+                                                        seed=protocol['bootstrap_seed'],contrasts=contrasts)['paired_iou_contrasts']
         result['status']='completed'
     except BaseException as exc:
         result.update(status='failed',error=f'{type(exc).__name__}: {exc}')

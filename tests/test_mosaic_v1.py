@@ -38,6 +38,18 @@ class TestProbabilityMosaic(unittest.TestCase):
         np.testing.assert_array_equal(truth, [[1, 0]])
         self.assertTrue(valid.all())
 
+    def test_threshold_after_probability_fusion_and_validity_union(self):
+        m=ProbabilityMosaic(1,2)
+        m.add(np.array([[.9,.99]]),np.array([[1,0]],dtype=np.uint8),np.array([[True,False]]),0,0)
+        m.add(np.array([[0.,.99]]),np.array([[1,0]],dtype=np.uint8),np.array([[True,False]]),0,0)
+        p,y,v=m.result()
+        self.assertAlmostEqual(p[0,0],.45)
+        self.assertFalse((p>=.5)[0,0])
+        self.assertEqual(int(v.sum()),1)
+        self.assertFalse(v[0,1])
+        self.assertEqual(int(m.count[0,0]),2)
+        self.assertEqual(y[0,0],1)
+
     def test_order_invariance_and_uncovered_pixels(self):
         outputs = []
         for values in ((.25, .75), (.75, .25)):

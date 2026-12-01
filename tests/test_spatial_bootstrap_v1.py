@@ -32,6 +32,17 @@ class TestSpatialBootstrap(unittest.TestCase):
         self.assertEqual(a, b)
         self.assertEqual(a["per_seed"][0], a["paired_seed_mean"])
 
+    def test_self_difference_and_pooled_counts(self):
+        one = np.array([[8, 1, 1, 0], [1, 7, 9, 3]], dtype=np.int64)
+        counts = np.stack((one, one))
+        result = bootstrap(counts, replicates=10000, seed=7, contrasts={'self':[1,-1]})
+        diff = result['paired_iou_contrasts']['self']
+        self.assertEqual(diff['point_percentage_points'], 0.)
+        self.assertEqual(diff['percentile_95_percentage_points'], [0.,0.])
+        self.assertEqual(diff['defined_replicates'],10000)
+        # Pooled IoU differs from an unweighted mean of the block IoUs.
+        self.assertNotAlmostEqual(metrics(one.sum(axis=0))[0], np.mean(metrics(one)[:,0]))
+
     def test_mean_of_metrics_not_pooling_models(self):
         counts = np.array([[[1, 0, 0, 1]], [[1, 1, 0, 0]]], dtype=np.int64)
         result = bootstrap(counts, replicates=10)

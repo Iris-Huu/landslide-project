@@ -1,0 +1,88 @@
+{
+  "status": "passed",
+  "scope": "synthetic tests and checkpoint loading only; no real target image/label reads or inference",
+  "protocol": "configs/protocols/current/e2_n237_deeplab_target_test_v1.json",
+  "protocol_sha256": "61da248793e01ba8eab55a34198824bc5a627a80ee98950572b5e8b5e16f8a85",
+  "unit_tests": {
+    "command": ".venv/torch-gpu/bin/python -B -m unittest tests.test_mosaic_v1 tests.test_boundary_v1 tests.test_spatial_bootstrap_v1 tests.test_checkpoint_evaluation tests.test_preprocessing_protocol",
+    "count": 26,
+    "result": "passed"
+  },
+  "checkpoint_loads": [
+    {
+      "id": "A_17",
+      "checkpoint_sha256": "82d7849e97fc39dbececfb30f5e0a06ee5e54bcb5bc31eb11cc846dd2151529b",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "A_42",
+      "checkpoint_sha256": "378d752385cdea3bba1198336c883a7a3b10af3ad15b0b40b67f3ee37aa45f36",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "A_123",
+      "checkpoint_sha256": "f3a1b6860761a3f6a5274828646bcd3fb02479595a64f2bed9b56ba605f9d87d",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "B_17",
+      "checkpoint_sha256": "1bc2af06baea30db47281e06d6890c2aae11424ed1fe3caafe51a6b8ad5992a8",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "B_42",
+      "checkpoint_sha256": "2c1e9ddd646529125bff65ece8333e53af32305c1521185c1b546d07dd1d1be9",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "B_123",
+      "checkpoint_sha256": "5553db43a5b1ee24bee066e65c368d86f858434a8d175ddbe452fc00478278a0",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "C_17",
+      "checkpoint_sha256": "aa292ea39a704a485817323856276b4b2078d5236a4a83cd20884a05dcb2a667",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "C_42",
+      "checkpoint_sha256": "87380f620406133854c3e7da0d0978635f78a3eeb41b33033eef7a0c32fc7236",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "C_123",
+      "checkpoint_sha256": "34bb044c6652dff65a556096c4c7d3b4f83cf6296adf65fa18da38e8eba53227",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "D_17",
+      "checkpoint_sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "D_42",
+      "checkpoint_sha256": "d7392f42441ea824ced8553abe6839b116476be3890b96f7470195684ec5a3d0",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    },
+    {
+      "id": "D_123",
+      "checkpoint_sha256": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50",
+      "strict_load": "passed",
+      "preprocessing": "RGB uint8 /255, ImageNet mean/std once"
+    }
+  ],
+  "test_data_content_read": false,
+  "target_test_inference_run": false,
+  "elapsed_seconds": 10.27
+}

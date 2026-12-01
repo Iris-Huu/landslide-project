@@ -45,6 +45,24 @@ def model_state_sha256(model):
     return digest.hexdigest()
 
 
+def evaluate_segformer_development(model, loader, device, config, cursor):
+    """Fail if development validation alters training mode, RNG or buffers."""
+    from src.training.exploratory import evaluate
+    py=random.getstate(); npstate=np.random.get_state(); cpu=torch.get_rng_state().clone()
+    cuda=[x.clone() for x in torch.cuda.get_rng_state_all()] if torch.cuda.is_available() else []
+    buffers={k:v.detach().cpu().clone() for k,v in model.named_buffers()}; was_training=model.training
+    before_cursor=tuple(cursor)
+    value=evaluate(model,loader,device,loss_kind='dice_bce',dice_smooth=config['dice_smooth'],
+                   bce_weight=config['bce_weight'],dice_weight=config['dice_weight'])
+    n=np.random.get_state()
+    if random.getstate()!=py or n[0]!=npstate[0] or not np.array_equal(n[1],npstate[1]) or n[2:]!=npstate[2:]:raise ValueError('Validation changed Python/NumPy RNG')
+    if not torch.equal(cpu,torch.get_rng_state()) or any(not torch.equal(a,b) for a,b in zip(cuda,torch.cuda.get_rng_state_all() if torch.cuda.is_available() else [])):raise ValueError('Validation changed torch RNG')
+    if model.training!=was_training or not was_training:raise ValueError('Validation did not restore training mode')
+    if any(not torch.equal(v.detach().cpu(),buffers[k]) for k,v in model.named_buffers()):raise ValueError('Validation changed model buffers')
+    if tuple(cursor)!=before_cursor:raise ValueError('Validation changed training cursor')
+    return value,{'train_mode_restored':True,'python_numpy_torch_rng_unchanged':True,'buffers_unchanged':True,'cursor_unchanged':True}
+
+
 def train_fixed(config_path, output, stop_after, device='cuda:0', resume=None, unit=None, validation_every=None, checkpoint_every=None, training_seed=None):
     config_path=Path(config_path).resolve(); config=json.loads(config_path.read_text())
     e2=config.get('data_mode')=='e2_n237'
@@ -64,8 +82,17 @@ def train_fixed(config_path, output, stop_after, device='cuda:0', resume=None, u
     if not torch.cuda.is_available() or not str(device).startswith('cuda'):
         raise RuntimeError('CUDA required')
     augmentation=validate_augmentation(config['augmentation'])
+    architecture=config.get('architecture','deeplabv3plus')
+    if architecture not in ('deeplabv3plus','segformer'):raise ValueError('Unsupported architecture')
     profile_path=ROOT/config['pretrained_profile']
-    profile,weights=load_pretrained_config(profile_path)
+    if architecture=='segformer':
+        from src.data.preprocessing import canonical_preprocessing,IMAGENET
+        profile=json.loads(profile_path.read_text())
+        if profile.get('profile')!='smp_mit_b2_imagenet1k_encoder_v1' or profile.get('pretrained_required') is not True or canonical_preprocessing(profile['preprocessing'])!=IMAGENET:raise ValueError('Expected required MiT-B2 ImageNet profile')
+        weights=ROOT/profile['weights']['path']
+        if not weights.is_file():raise FileNotFoundError(weights)
+        if sha(weights)!=profile['weights']['sha256']:raise ValueError('MiT-B2 pretrained SHA256 mismatch')
+    else:profile,weights=load_pretrained_config(profile_path)
     seed=config['seed'] if training_seed is None else training_seed
     allowed_seeds=config.get('training_seeds',[config['seed']])
     if seed not in allowed_seeds:raise ValueError('Training seed is not registered in the protocol')
@@ -97,13 +124,18 @@ def train_fixed(config_path, output, stop_after, device='cuda:0', resume=None, u
     if e2:
         source_paths += [ROOT/'src/data/e2_training_v1.py',ROOT/'src/metrics/checkpoint_evaluation.py',
                          ROOT/'src/data_audit/e2_common.py']
+    if architecture=='segformer':source_paths.append(ROOT/'src/models/segformer.py')
     identity={'config_sha256':sha(config_path),'profile_sha256':sha(profile_path),
               'manifest_sha256':dataset.manifest_sha256,'weights_sha256':sha(weights),
               'source_sha256':{str(p.relative_to(ROOT)):sha(p) for p in source_paths}}
     if e2:
         identity.update(unit=unit,training_seed=seed,registry_sha256=dataset.registry_sha256,validation_every=validation_every,checkpoint_every=checkpoint_every,
                         validation_manifest_sha256=validation_data.manifest_sha256 if validation_every is not None else None)
-    model,provenance=build_deeplabv3plus('resnet50',weights if resume is None else None)
+    if architecture=='segformer':
+        from src.models.segformer import build_segformer
+        model,provenance=build_segformer('mit_b2',weights if resume is None else None,
+            pretrained_required=resume is None,expected_sha256=profile['weights']['sha256'] if resume is None else None)
+    else:model,provenance=build_deeplabv3plus('resnet50',weights if resume is None else None)
     if resume is None:
         provenance['initial_model_state_sha256']=model_state_sha256(model)
     model.to(device); optimizer=torch.optim.Adam(model.parameters(),lr=config['learning_rate'])
@@ -137,6 +169,7 @@ def train_fixed(config_path, output, stop_after, device='cuda:0', resume=None, u
         'micro_batch_size':config['micro_batch_size'],'gradient_accumulation_steps':config['gradient_accumulation_steps'],
         'effective_batch_size':config['micro_batch_size']*config['gradient_accumulation_steps'],
         'early_stopping':False,'scheduler':None,'checkpoint_selection':'last','amp_enabled':config['amp_enabled']}
+    if architecture=='segformer':checkpoint_config.update(model='SMP Segformer',architecture='segformer',encoder='mit_b2')
     if e2:
         checkpoint_config.update(unit=unit,data_registry_sha256=dataset.registry_sha256,
                                  manifest_path=str(dataset.manifest_path),validation_policy='A_N explicit development only' if validation_loader else 'none',
@@ -193,9 +226,13 @@ def train_fixed(config_path, output, stop_after, device='cuda:0', resume=None, u
                             'gradient_tensor_count':len(gradients),'valid_pixels':int(v.sum()),
                             'data_cursor_after':{'epoch':epoch,'position':position},'samples':transforms})
             if success and validation_loader is not None and updates % validation_every == 0:
-                from src.training.exploratory import evaluate
-                value=evaluate(model,validation_loader,device,loss_kind='dice_bce',
-                               dice_smooth=config['dice_smooth'],bce_weight=config['bce_weight'],dice_weight=config['dice_weight'])
+                if architecture=='segformer':
+                    value,safety=evaluate_segformer_development(model,validation_loader,device,config,(epoch,position))
+                    history[-1]['validation_safety']=safety
+                else:
+                    from src.training.exploratory import evaluate
+                    value=evaluate(model,validation_loader,device,loss_kind='dice_bce',
+                                   dice_smooth=config['dice_smooth'],bce_weight=config['bce_weight'],dice_weight=config['dice_weight'])
                 history[-1]['A_development_validation']=value
                 window=[h['loss'] for h in history if h['step_executed'] and updates-validation_every < h['successful_updates'] <= updates]
                 if len(window)!=validation_every:raise ValueError('Incomplete training-loss observation window')

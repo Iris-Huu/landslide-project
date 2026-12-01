@@ -14,6 +14,29 @@ from src.data_audit.e2_common import sha
 from src.metrics.checkpoint_evaluation import evaluate_checkpoints
 
 class CheckpointEvaluationTest(unittest.TestCase):
+    def test_frozen_uav_adapter_and_paired_effects_synthetic(self):
+        import rasterio
+        torch.set_num_threads(2)
+        with tempfile.TemporaryDirectory() as folder:
+            root=Path(folder);(root/'img').mkdir();(root/'mask').mkdir()
+            name='synthetic.tif'
+            for sub,arr in [('img',np.full((3,16,16),120,dtype=np.uint8)),('mask',np.ones((1,16,16),dtype=np.uint8))]:
+                with rasterio.open(root/sub/name,'w',driver='GTiff',width=16,height=16,count=arr.shape[0],dtype='uint8') as dst:dst.write(arr)
+            manifest=root/'split.csv'
+            with manifest.open('w',newline='') as f:
+                w=csv.DictWriter(f,fieldnames=['platform','filename','component','grid_row','grid_col','split_v1']);w.writeheader()
+                w.writerow(dict(platform='UAV',filename=name,component='2',grid_row=0,grid_col=0,split_v1='test'))
+            model=SmallUNet(2);cp=root/'m.pt'
+            save_checkpoint(cp,model,torch.optim.Adam(model.parameters()),1,{'seed':17},0)
+            runs=[dict(id=k,configuration=k,seed=17,model={'architecture':'small_unet','base_channels':2},checkpoint_sha256=sha(cp)) for k in ('A','B','C','D')]
+            protocol=dict(schema_version=1,approved_for_evaluation=True,manifest_format='frozen_uav_split_v1',test_split='test',test_count=1,target_data_dir=str(root),manifest=str(manifest),manifest_sha256=sha(manifest),runs=runs,tile_size=16,grid_step=8,valid_policy='valid_mask_v1',threshold=.5,block_side_pixels=8,boundary_tolerance_pixels=2,bootstrap_replicates=50,bootstrap_seed=7,max_mosaic_pixels=1024,effect_contrasts={'interaction':{'A':1,'B':-1,'C':-1,'D':1}})
+            path=root/'protocol.json';path.write_text(json.dumps(protocol))
+            result=evaluate_checkpoints(path,sha(path),{k:str(cp) for k in ('A','B','C','D')},root/'out')
+            effect=result['paired_effect_bootstrap']['interaction']
+            self.assertEqual(effect['point_percentage_points'],0.)
+            self.assertEqual(effect['percentile_95_percentage_points'],[0.,0.])
+            self.assertEqual(len(result['target_tile_hashes_at_evaluation']),1)
+
     def test_new_checkpoint_end_to_end(self):
         torch.set_num_threads(2)
         with tempfile.TemporaryDirectory() as folder:
