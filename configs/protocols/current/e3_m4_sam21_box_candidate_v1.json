@@ -1,0 +1,73 @@
+{
+  "status": "candidate_interface_check_not_adaptation_training",
+  "enabled": true,
+  "M2": false,
+  "ClassMix": false,
+  "MIC": false,
+  "SAM_model": "sam2.1_hiera_large",
+  "model_url": "https://dl.fbaipublicfiles.com/segment_anything_2/092824/sam2.1_hiera_large.pt",
+  "model_sha256_expected": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318",
+  "official_repo": "https://github.com/facebookresearch/sam2",
+  "official_repo_commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+  "sam_config": "configs/sam2.1/sam2.1_hiera_l.yaml",
+  "license": "Apache-2.0",
+  "teacher_checkpoint": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+  "teacher_sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b",
+  "target_manifest_sha256": "98ed4195dd1f03c3b9739f12f2e3affdfdcc8aa8e40e82d2d9e754444f939bfc",
+  "selection_seed": 17,
+  "selected": [
+    {
+      "index": 178,
+      "filename": "luding_UAV0286.tif",
+      "image_sha256": "c709b042d700326c1c5c0182a27e65b723954e880a58bce1f47b83f0ec276865"
+    },
+    {
+      "index": 268,
+      "filename": "luding_UAV0380.tif",
+      "image_sha256": "ac63565473f98073e6913faa81061f2da553971e635ecb94b94b3b4a0d058c17"
+    },
+    {
+      "index": 220,
+      "filename": "luding_UAV0331.tif",
+      "image_sha256": "c0b1fec3c67f01733a159a720c2d06470af0e4c238c45694ca01f97bd67de0a6"
+    },
+    {
+      "index": 77,
+      "filename": "luding_UAV0174.tif",
+      "image_sha256": "388499164caf2af1ea241c830782c61f20965c6b26197485ce7f478a70c673cc"
+    },
+    {
+      "index": 367,
+      "filename": "luding_UAV0480.tif",
+      "image_sha256": "3947559fc0abc5e3db91de191ef9c4f778c239b056953debc1833082b6220dd4"
+    },
+    {
+      "index": 51,
+      "filename": "luding_UAV0146.tif",
+      "image_sha256": "cd8a156071ead5493a915c33574ebc0bcbf3e01a83d4ee951284c2bf2bcce818"
+    },
+    {
+      "index": 403,
+      "filename": "luding_UAV0519.tif",
+      "image_sha256": "ad102b399c2d14b1168acf54f0cc31eaf86a02896f7b2d605a554e184bd4f014"
+    },
+    {
+      "index": 353,
+      "filename": "luding_UAV0466.tif",
+      "image_sha256": "6f798f7e1496a778ae85d988a92f04d250dfa7b72a17398f6e6205b428ad0ca3"
+    }
+  ],
+  "teacher_component": "p>=0.5, valid-only, 4-connected",
+  "min_component_pixels": 64,
+  "bbox": "original 512 grid, xyxy, max coordinate exclusive, no padding",
+  "sam_multimask": "three, choose highest valid-area IoU to teacher; lowest candidate index ties",
+  "candidate_tau_iou": 0.5,
+  "tau_scope": "interface check only, no optimization on eight images",
+  "rejected_and_small": "ignore teacher components and rejected SAM regions",
+  "conflict": "ignore support overlapping across components",
+  "baseline_background": "original FP32 EMA confidence 1-p>=0.95 and valid; accepted positive overrides background; uncertain ignored",
+  "original_ema_positive": "replace by accepted SAM positive; unrefined teacher positives ignored",
+  "target_labels": "forbidden",
+  "validation_test": "forbidden",
+  "source_code_sha256": "33ec1a683aad01474e0b1458106274387a1675788928dbff3b2f09081e534754"
+}

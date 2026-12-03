@@ -1,0 +1,29 @@
+{
+  "status": "data_interface_preparation_only_no_adaptation_training",
+  "scope": "E3 first phase D237 labeled source and frozen A484 unlabeled training images",
+  "source_registry": "configs/protocols/current/e2_n237_data_manifest_v1.json",
+  "source_registry_sha256": "c7941eacb9c8eaa533787a9d1dae6bbd6290ac6937b938c183bcf271d5ba974f",
+  "source_unit": "D",
+  "source_manifest": {
+    "path": "data/interim/splits/e2_equal237_candidates_v1/D_candidates.csv",
+    "sha256": "2bc7a2f866a8b7239bfc2f2710f11fa39a4c99c1035009ad9a98f432d01eedf7"
+  },
+  "target_manifest": "data/interim/splits/e3_d237_a484_unlabeled_v1/target_train_images.csv",
+  "target_manifest_sha256": "98ed4195dd1f03c3b9739f12f2e3affdfdcc8aa8e40e82d2d9e754444f939bfc",
+  "target_count": 484,
+  "target_membership_frozen_split": "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+  "target_membership_frozen_split_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "target_image_hash_source": "data/interim/splits/e2_equal234_candidates_v1/a_train_pool_audit.csv",
+  "target_image_hash_source_sha256": "a50ce5942798ce0a44c2d8674cf75b69b08a8cb4ce8f47a65cf54ef6e021481b",
+  "target_validity": "inference_valid_mask: ignore 4-connected edge-connected pure black; no labels consulted; white remains valid; black positives cannot be protected",
+  "source_validity": "existing valid_mask_v1 uses labels to retain positive pixels; labeled source only",
+  "target_geometry": "same horizontal/vertical flips and 90-degree rotation applied synchronously to RGB and valid mask; sample_geometry(seed,epoch,index)",
+  "normalization_profiles": [
+    "configs/protocols/current/uav_a_resnet50_imagenet_v1.json",
+    "configs/protocols/current/segformer_mit_b2_imagenet_v1.json"
+  ],
+  "target_labels_access": "forbidden",
+  "target_validation_test_buffer_excluded": "forbidden",
+  "pseudo_labels_generated": false,
+  "adaptation_training_performed": false
+}
