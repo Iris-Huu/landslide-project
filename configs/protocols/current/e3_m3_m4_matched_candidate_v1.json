@@ -1,0 +1,56 @@
+{
+  "status": "pending_confirmation_development_not_formal",
+  "baseline": "configs/protocols/current/e3_deeplab_four_methods_development_v1.json",
+  "sam_config": "configs/protocols/current/e3_m4_sam31_box_candidate_v1.json",
+  "seeds": [
+    17,
+    42,
+    123
+  ],
+  "methods": {
+    "M3": "existing EMA baseline, M2 and ClassMix off",
+    "M4": "online EMA plus SAM3.1 refinement, M2 and ClassMix off"
+  },
+  "m4": {
+    "tau_candidate": 0.5,
+    "tau_status": "pending selection, NOT frozen",
+    "min_component_pixels": 64,
+    "mode": "online candidate",
+    "teacher_view_difference": "M3 teacher on augmented view; M4 teacher on original view with refined labels transformed to student view"
+  },
+  "input_hashes": {
+    "configs/protocols/current/e3_deeplab_four_methods_development_v1.json": "42ab8d0ae663b3015a2dee4ac7b9b2814b851851b42ee659ee07de0531b13af8",
+    "configs/protocols/current/e3_d237_a484_unlabeled_data_v1.json": "bafa9cd6155d413c084722054bd49d9c06ea8f4d49c8f8585a6ed042bc92020b",
+    "configs/protocols/current/e3_m3_ema_self_training_candidate_v1.json": "87367192a46ed933796a458db5e0612ba124e5a739d646f966d864ed24b64d65",
+    "configs/protocols/current/e3_m4_sam31_box_candidate_v1.json": "84fbc89842ba391bb689b3bc2787f138c60d86c25cf36fa6d34adb680b0ccdc0",
+    "configs/protocols/current/uav_a_resnet50_imagenet_v1.json": "d14d5096a87a119497c8c4931e1ff7457efe4ba3ef2ce8b7194a99cdaedaeb3a",
+    "experiments/e3_deeplab_single_seed_development_v1/C/config.json": "86e26bacfec46d559ac49c46a9cefc08ee10524cedca5ab7e8b421479e0e2667",
+    "data/interim/splits/e2_equal237_candidates_v1/D_candidates.csv": "2bc7a2f866a8b7239bfc2f2710f11fa39a4c99c1035009ad9a98f432d01eedf7",
+    "data/interim/splits/e3_d237_a484_unlabeled_v1/target_train_images.csv": "98ed4195dd1f03c3b9739f12f2e3affdfdcc8aa8e40e82d2d9e754444f939bfc",
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba"
+  },
+  "code_hashes": {
+    "scripts/training/run_e3_m3_m4_matched_development.py": "e8339ed173cf09b853a234bc52378ebc52c24563b99147e8b2188985be6e5287",
+    "scripts/training/run_e3_deeplab_development.py": "43c55c4955bb842b593a7febf1d8773798efdfa5348754fd52261f9758598bae",
+    "src/training/e3_ema_self_training.py": "b05e691b8f9fd608419354294d3ede4242869fa941b757fc3f19775d7ce1f708",
+    "src/training/e3_m4_online.py": "5ff53208d3b72f9af1cab5f382bfa34ad47858bfaa8ae9918e5f9db2008cdc23",
+    "src/training/e3_sam2_refinement.py": "33ec1a683aad01474e0b1458106274387a1675788928dbff3b2f09081e534754",
+    "src/training/e3_sam31_box_adapter.py": "c65557e4fe9579a1d1fa0181981b80248d42538ff6951c5e8f31f3e5e2d85f30",
+    "src/training/e3_sam31_checkpoint.py": "515f829577516ace6ab5c53a6944eb505da05851a6a6ae5325bc37f468ea320b",
+    "src/training/e3_sam31_session.py": "444a3adf77374bd6bfb212eb222dee78538907320d1827f1b82f00b781a921b2",
+    "src/training/segmentation_steps.py": "04abaa97ded8d0ccd466785a4dbf0eb8f364a9bc8440c787bf67db4fe8771f37",
+    "src/training/exploratory.py": "787936e339234469e7396c998f789a9a317fcaabb344b6f7a82d50150365e661",
+    "src/data/e3_training_v1.py": "2a9ccb82db86cb8eb0d258ea45464382527aac97571e98788e6ac0833d4e68cf",
+    "src/data/e3_m4_target.py": "673dcae33bfa02b13313ae1b5576b05ccf707a71bc08790328425c9185f313e5",
+    "src/data/e3_m2_histogram.py": "77f38973cea1dd3af90c351ffa2f3278539b5e5808c63d1f48a4120b457b66ed",
+    "src/data/e2_training_v1.py": "7b91f4f9c899510d853908ff583651bd7cd0888b257fb5f7aa7c68e55008ee20",
+    "src/data/geometric_augmentation.py": "33f23efdfda832e25c1151112ccd91e6852508eb00fad7ffd48862f3ade45c99",
+    "src/data/preprocessing.py": "33528ec45e7370c5ae12cbfdfa04ab398f8e4a2c9823d25d0c07a5587ae7742e",
+    "src/data/inference_validity.py": "00775f37be130e09f0bcd7da46ecbbb9cd1f637eb406d263cc9ab56c0260e723",
+    "src/models/deeplabv3plus.py": "4f107971dfaba4a1bd3b107553c14f3bbe88311cc8d24e177bc01c517911eb43"
+  },
+  "runtime": "deterministic algorithms, cudnn deterministic, CUBLAS_WORKSPACE_CONFIG=:4096:8, FP32 student and teacher, SAM scoped BF16",
+  "evaluation": "final student; original D training and 71 development validation; no test",
+  "git_head_at_preparation": "19fcca99e411f7568aebc021002b94c5cf5cd52f",
+  "launch_note": "Preflight is read-only. Execution requires explicit --execute after candidate protocol decisions."
+}

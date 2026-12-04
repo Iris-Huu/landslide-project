@@ -1,0 +1,12 @@
+{
+  "status": "pending_confirmation_development_not_formal",
+  "shared_config": "configs/protocols/current/e3_m3_m4_matched_candidate_v1.json",
+  "shared_config_sha256": "6d6eb9b05e97e44d5647e76a4007ac05716efc8fe205211a3c1223c6b0fd7eff",
+  "method": "M4",
+  "seeds": [
+    17,
+    42,
+    123
+  ],
+  "seed17_preflight": ".venv/torch-gpu/bin/python -m scripts.training.run_e3_m3_m4_matched_development --method M4 --seed 17"
+}

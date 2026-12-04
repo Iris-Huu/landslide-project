@@ -1,0 +1,55 @@
+{
+  "status": "single_global_sensitivity_candidate_not_frozen",
+  "reference_protocol": "configs/protocols/current/e3_deeplab_four_methods_development_v1.json",
+  "reference_protocol_sha256": "42ab8d0ae663b3015a2dee4ac7b9b2814b851851b42ee659ee07de0531b13af8",
+  "reference_summary_sha256": "25ef42a67ea33ee43b5f7dbce1cc13b44877a0bbe48aa4dfa9476c970725beeb",
+  "only_experiment_variable": "positive teacher probability threshold .95 -> .90",
+  "negative_probability_threshold": 0.05,
+  "positive_probability_threshold": 0.9,
+  "positive_rule": "p>=0.90",
+  "negative_rule": "Reuse original negative mask: 1-p >= 0.95 in FP32, mathematically p<=0.05; retains identical floating-point boundary behavior",
+  "other_pixels": "ignored and intersect target validity",
+  "initial_D": {
+    "17": {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+      "sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b"
+    },
+    "42": {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed42/training/last.pt",
+      "sha256": "d7392f42441ea824ced8553abe6839b116476be3890b96f7470195684ec5a3d0"
+    },
+    "123": {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed123/training/last.pt",
+      "sha256": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50"
+    }
+  },
+  "seeds": [
+    17,
+    42,
+    123
+  ],
+  "updates": 200,
+  "batch_source": 8,
+  "batch_target": 8,
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "precision": "FP32",
+  "bn": "frozen running stats; trainable affine",
+  "ema": 0.99,
+  "target_weight": 1,
+  "warmup": 0,
+  "evaluation_endpoint": "last student",
+  "m2": false,
+  "classmix": false,
+  "source_trace": "identical baseline",
+  "target_sampling": "same seed, iterator and target augmentation as baseline",
+  "loss": "unchanged valid-pixel BCE + batch-pooled Dice",
+  "source_code_sha256": {
+    "scripts/training/run_e3_ema_positive090_sensitivity.py": "cdb710957378c37a2288212c02e071818461c4a56e8c378c8481f908cecc941c",
+    "src/training/e3_asymmetric_pseudo.py": "3656fdf125e3b1c6baae420f788cc33e4e24f2a91335fa0ef2433f6d39dd99e1",
+    "src/training/e3_ema_self_training.py": "b05e691b8f9fd608419354294d3ede4242869fa941b757fc3f19775d7ce1f708",
+    "src/data/e3_training_v1.py": "2a9ccb82db86cb8eb0d258ea45464382527aac97571e98788e6ac0833d4e68cf",
+    "src/data/e3_m2_histogram.py": "77f38973cea1dd3af90c351ffa2f3278539b5e5808c63d1f48a4120b457b66ed",
+    "scripts/training/run_e3_four_methods_three_seeds.py": "63b9f6458c49e323775bca8b3d807ac16ebaff8dbbaf596f87476ab46455a7c4"
+  }
+}

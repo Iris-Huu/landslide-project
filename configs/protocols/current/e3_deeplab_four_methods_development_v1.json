@@ -1,0 +1,158 @@
+{
+  "status": "frozen_e3_limited_development_not_optimal",
+  "methods": {
+    "A": "source-only",
+    "B": "source-only + M2",
+    "C": "EMA self-training",
+    "D": "DACS-style simplified binary ClassMix"
+  },
+  "seeds": [
+    17,
+    42,
+    123
+  ],
+  "initial_D": {
+    "17": {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+      "sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b"
+    },
+    "42": {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed42/training/last.pt",
+      "sha256": "d7392f42441ea824ced8553abe6839b116476be3890b96f7470195684ec5a3d0"
+    },
+    "123": {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed123/training/last.pt",
+      "sha256": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50"
+    }
+  },
+  "seed17_reuse": {
+    "A": {
+      "checkpoint": "experiments/e3_deeplab_single_seed_development_v1/A/last.pt",
+      "sha256": "1d053a81fd8a9a7466339dd55bd538698e0fcf1db0b4654731cd51722dadf5c0",
+      "evaluation": "experiments/e3_deeplab_single_seed_development_v1/A/evaluation.json",
+      "endpoint": "student; verified prior evaluation code evaluates model, not teacher",
+      "source_trace_sha256": "2c56a6186144cb92b4413a94b7f10698470e24f66bc9d29cbe93398997424f73"
+    },
+    "B": {
+      "checkpoint": "experiments/e3_deeplab_single_seed_development_v1/B/last.pt",
+      "sha256": "73d232dabe07843052d6425633bf0cb2a63a5078599d066eae961ea3d5201647",
+      "evaluation": "experiments/e3_deeplab_single_seed_development_v1/B/evaluation.json",
+      "endpoint": "student; verified prior evaluation code evaluates model, not teacher",
+      "source_trace_sha256": "2c56a6186144cb92b4413a94b7f10698470e24f66bc9d29cbe93398997424f73"
+    },
+    "C": {
+      "checkpoint": "experiments/e3_deeplab_single_seed_development_v1/C/last.pt",
+      "sha256": "30d0faf3b764ec3d0f3c2c742703826e5a2f913ef5f8b45d9ac3414bb8b2e793",
+      "evaluation": "experiments/e3_deeplab_single_seed_development_v1/C/evaluation.json",
+      "endpoint": "student; verified prior evaluation code evaluates model, not teacher",
+      "source_trace_sha256": "2c56a6186144cb92b4413a94b7f10698470e24f66bc9d29cbe93398997424f73"
+    },
+    "D": {
+      "checkpoint": "experiments/e3_deeplab_classmix_development_v1/last.pt",
+      "sha256": "1f1bcf7c29bff259e8717df6658a0571b4387abf256511e860664703085fc9c0",
+      "evaluation": "experiments/e3_deeplab_classmix_development_v1/evaluation.json",
+      "endpoint": "student; verified prior evaluation code evaluates model, not teacher",
+      "source_trace_sha256": "2c56a6186144cb92b4413a94b7f10698470e24f66bc9d29cbe93398997424f73"
+    }
+  },
+  "planned_runs": {
+    "A_42": {
+      "initial_D_seed": 42,
+      "output": "experiments/e3_deeplab_four_methods_three_seeds_v1/A/seed42/last.pt",
+      "checkpoint_sha256": null
+    },
+    "B_42": {
+      "initial_D_seed": 42,
+      "output": "experiments/e3_deeplab_four_methods_three_seeds_v1/B/seed42/last.pt",
+      "checkpoint_sha256": null
+    },
+    "C_42": {
+      "initial_D_seed": 42,
+      "output": "experiments/e3_deeplab_four_methods_three_seeds_v1/C/seed42/last.pt",
+      "checkpoint_sha256": null
+    },
+    "D_42": {
+      "initial_D_seed": 42,
+      "output": "experiments/e3_deeplab_four_methods_three_seeds_v1/D/seed42/last.pt",
+      "checkpoint_sha256": null
+    },
+    "A_123": {
+      "initial_D_seed": 123,
+      "output": "experiments/e3_deeplab_four_methods_three_seeds_v1/A/seed123/last.pt",
+      "checkpoint_sha256": null
+    },
+    "B_123": {
+      "initial_D_seed": 123,
+      "output": "experiments/e3_deeplab_four_methods_three_seeds_v1/B/seed123/last.pt",
+      "checkpoint_sha256": null
+    },
+    "C_123": {
+      "initial_D_seed": 123,
+      "output": "experiments/e3_deeplab_four_methods_three_seeds_v1/C/seed123/last.pt",
+      "checkpoint_sha256": null
+    },
+    "D_123": {
+      "initial_D_seed": 123,
+      "output": "experiments/e3_deeplab_four_methods_three_seeds_v1/D/seed123/last.pt",
+      "checkpoint_sha256": null
+    }
+  },
+  "updates": 200,
+  "batch_source": 8,
+  "batch_target": 8,
+  "FP32": true,
+  "Adam_lr": 0.0001,
+  "bn": "student BN eval after every train; affine trainable; teacher eval",
+  "ema": 0.99,
+  "confidence": 0.95,
+  "target_weight": 1,
+  "warmup": 0,
+  "loss": "valid BCE + batch-pooled Dice; source plus target or ClassMix where applicable",
+  "source_seed": "training seed",
+  "source_augmentation_seed": "training seed",
+  "target_sampling_seed": "100 * training seed + 1",
+  "target_augmentation_seed": "100 * training seed + 2",
+  "classmix_seed": "100 * training seed + 17",
+  "m2_reference_seed": 17,
+  "evaluation_endpoint": "final student only",
+  "evaluation": "D original images and 71 frozen validation, no augmentation or M2; valid-pixel-weighted mean batch loss; no test",
+  "input": {
+    "status": "data_interface_preparation_only_no_adaptation_training",
+    "scope": "E3 first phase D237 labeled source and frozen A484 unlabeled training images",
+    "source_registry": "configs/protocols/current/e2_n237_data_manifest_v1.json",
+    "source_registry_sha256": "c7941eacb9c8eaa533787a9d1dae6bbd6290ac6937b938c183bcf271d5ba974f",
+    "source_unit": "D",
+    "source_manifest": {
+      "path": "data/interim/splits/e2_equal237_candidates_v1/D_candidates.csv",
+      "sha256": "2bc7a2f866a8b7239bfc2f2710f11fa39a4c99c1035009ad9a98f432d01eedf7"
+    },
+    "target_manifest": "data/interim/splits/e3_d237_a484_unlabeled_v1/target_train_images.csv",
+    "target_manifest_sha256": "98ed4195dd1f03c3b9739f12f2e3affdfdcc8aa8e40e82d2d9e754444f939bfc",
+    "target_count": 484,
+    "target_membership_frozen_split": "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+    "target_membership_frozen_split_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+    "target_image_hash_source": "data/interim/splits/e2_equal234_candidates_v1/a_train_pool_audit.csv",
+    "target_image_hash_source_sha256": "a50ce5942798ce0a44c2d8674cf75b69b08a8cb4ce8f47a65cf54ef6e021481b",
+    "target_validity": "inference_valid_mask: ignore 4-connected edge-connected pure black; no labels consulted; white remains valid; black positives cannot be protected",
+    "source_validity": "existing valid_mask_v1 uses labels to retain positive pixels; labeled source only",
+    "target_geometry": "same horizontal/vertical flips and 90-degree rotation applied synchronously to RGB and valid mask; sample_geometry(seed,epoch,index)",
+    "normalization_profiles": [
+      "configs/protocols/current/uav_a_resnet50_imagenet_v1.json",
+      "configs/protocols/current/segformer_mit_b2_imagenet_v1.json"
+    ],
+    "target_labels_access": "forbidden",
+    "target_validation_test_buffer_excluded": "forbidden",
+    "pseudo_labels_generated": false,
+    "adaptation_training_performed": false
+  },
+  "validation_split_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "source_code_sha256": {
+    "scripts/training/run_e3_four_methods_three_seeds.py": "63b9f6458c49e323775bca8b3d807ac16ebaff8dbbaf596f87476ab46455a7c4",
+    "src/training/e3_ema_self_training.py": "b05e691b8f9fd608419354294d3ede4242869fa941b757fc3f19775d7ce1f708",
+    "src/training/e3_classmix.py": "75f8047f627b2589048d73ea5461ea878d748be30b20ce66eeb34e665e727f53",
+    "src/data/e3_training_v1.py": "2a9ccb82db86cb8eb0d258ea45464382527aac97571e98788e6ac0833d4e68cf",
+    "src/data/e3_m2_histogram.py": "77f38973cea1dd3af90c351ffa2f3278539b5e5808c63d1f48a4120b457b66ed",
+    "scripts/training/run_e3_deeplab_development.py": "43c55c4955bb842b593a7febf1d8773798efdfa5348754fd52261f9758598bae"
+  },
+  "prior_scope": "seed17 participated in development, formal test absent"
+}

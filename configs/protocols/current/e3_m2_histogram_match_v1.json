@@ -1,0 +1,16 @@
+{
+  "status": "module_ready_not_adaptation_training",
+  "method": "per-channel empirical CDF matching",
+  "enabled": false,
+  "reference_selection": "numpy SeedSequence([reference_seed, epoch, source_index]); uniformly select one of the 484 frozen A training images",
+  "reference_seed": 17,
+  "source": "D237 training image and label-assisted source validity",
+  "target": "A484 training RGB and label-free edge-connected-black validity; no target mask",
+  "input_output": "uint8 RGB CHW, [0,255]; invalid source pixels unchanged",
+  "sequence": "source image+label+valid read -> target RGB+label-free valid read -> valid-only RGB CDF match -> synchronized source geometry -> RGB/255 and model mean/std",
+  "empty_validity_policy": "skip matching and return identical source image with recorded reason",
+  "constant_channel_policy": "leave affected source channel unchanged and record whether source or reference is constant",
+  "rounding": "linear interpolation of reference quantile values at source empirical CDF, round-to-nearest and clamp to [0,255]",
+  "target_labels": "forbidden",
+  "test_access": false
+}

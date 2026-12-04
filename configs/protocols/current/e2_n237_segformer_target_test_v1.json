@@ -1,0 +1,218 @@
+{
+  "schema_version": 1,
+  "approved_for_evaluation": true,
+  "status": "fixed_before_segformer_target_test_inference",
+  "scope": "SegFormer-B2 E2 N237 four units, 12 fixed 200-step last checkpoints",
+  "manifest": "../../../data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+  "manifest_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "manifest_format": "frozen_uav_split_v1",
+  "test_split": "test",
+  "test_count": 149,
+  "target_data_dir": "../../../data/raw/CAS/Moxitaidi_UAV_0.6m",
+  "grid_coordinates": "grid_row/grid_col in pinned frozen manifest; component 2; 256 native pixel step",
+  "target_tile_hash_policy": "Hash each source image and mask at actual evaluation time, before inference, and store hashes in run.json; no target contents read during preparation.",
+  "runs": [
+    {
+      "id": "A_17",
+      "configuration": "A",
+      "seed": 17,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/uav_AN237_segformer_formal200_Qo2x6Vtf/seed17/training/last.pt",
+      "checkpoint_sha256": "35cbcb7c2ad5f7336649618449739597219aa97b8ffebe9e446e1451eeb2fccc"
+    },
+    {
+      "id": "A_42",
+      "configuration": "A",
+      "seed": 42,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/uav_AN237_segformer_formal200_Qo2x6Vtf/seed42/training/last.pt",
+      "checkpoint_sha256": "551d1b3cff62acdd81c6369bcc8da826e706c5f67b9b12a9430f092309a1b201"
+    },
+    {
+      "id": "A_123",
+      "configuration": "A",
+      "seed": 123,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/uav_AN237_segformer_formal200_Qo2x6Vtf/seed123/training/last.pt",
+      "checkpoint_sha256": "b68a7921eab05465f64a73508b1e877a0b5adf9d200e8eb61c4161363a0e316f"
+    },
+    {
+      "id": "B_17",
+      "configuration": "B",
+      "seed": 17,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/segformer_BCD_n237_formal200_FRk96biE/B/seed17/training/last.pt",
+      "checkpoint_sha256": "5b9c804b69665cae1b8b75f5cea788415895aa6ef3d5e1bc38d5809147040f0d"
+    },
+    {
+      "id": "B_42",
+      "configuration": "B",
+      "seed": 42,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/segformer_BCD_n237_formal200_FRk96biE/B/seed42/training/last.pt",
+      "checkpoint_sha256": "3b570d200107dbfeb53bf77a414a10f2d63ddb78dfc2b1e2e477a9fbf1f27738"
+    },
+    {
+      "id": "B_123",
+      "configuration": "B",
+      "seed": 123,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/segformer_BCD_n237_formal200_FRk96biE/B/seed123/training/last.pt",
+      "checkpoint_sha256": "ec494a27a7e5e5f14ae73dee67ea40e64f17d63f5a60d3d66cbf7a75475d611c"
+    },
+    {
+      "id": "C_17",
+      "configuration": "C",
+      "seed": 17,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/segformer_BCD_n237_formal200_FRk96biE/C/seed17/training/last.pt",
+      "checkpoint_sha256": "7b1314a70f98ee8b554932a1fb410842f694dcd666a3d5baa72e30813a2b9048"
+    },
+    {
+      "id": "C_42",
+      "configuration": "C",
+      "seed": 42,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/segformer_BCD_n237_formal200_FRk96biE/C/seed42/training/last.pt",
+      "checkpoint_sha256": "62339f1f7de0182f38845d94c14da35107087f79aa6a322f4db652baf7069593"
+    },
+    {
+      "id": "C_123",
+      "configuration": "C",
+      "seed": 123,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/segformer_BCD_n237_formal200_FRk96biE/C/seed123/training/last.pt",
+      "checkpoint_sha256": "3513eea1594928d850086001b454c837c75b4c9937be71f2c152f47f9f84b484"
+    },
+    {
+      "id": "D_17",
+      "configuration": "D",
+      "seed": 17,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/segformer_BCD_n237_formal200_FRk96biE/D/seed17/training/last.pt",
+      "checkpoint_sha256": "025e29b80d2cde56fd02246a1a48760f976d83ae88829479209e31b23cd14052"
+    },
+    {
+      "id": "D_42",
+      "configuration": "D",
+      "seed": 42,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/segformer_BCD_n237_formal200_FRk96biE/D/seed42/training/last.pt",
+      "checkpoint_sha256": "781b59419b4cf90bdbf6fe79926579d8878163febb0c136340678bbafdfa2e46"
+    },
+    {
+      "id": "D_123",
+      "configuration": "D",
+      "seed": 123,
+      "model": {
+        "architecture": "segformer",
+        "encoder": "mit_b2"
+      },
+      "checkpoint": "experiments/segformer_BCD_n237_formal200_FRk96biE/D/seed123/training/last.pt",
+      "checkpoint_sha256": "45d3499d3e9e554d95c3b33f675ffb6359d849d35d323a35bcd8b05a89aa2f78"
+    }
+  ],
+  "tile_size": 512,
+  "grid_step": 256,
+  "valid_policy": "valid_mask_v1",
+  "threshold": 0.5,
+  "max_mosaic_pixels": 100000000,
+  "inference": {
+    "augmentation": "none",
+    "model_mode": "eval",
+    "gradients": false,
+    "preprocessing": "Read and validate each checkpoint configuration; RGB uint8 / 255 then ImageNet mean/std once."
+  },
+  "mosaic": {
+    "fusion": "equal arithmetic mean of valid probabilities then threshold >= 0.5",
+    "validity": "union of valid contributions; invalid contributions do not vote; uncovered excluded",
+    "validity_disagreement": "take union; ignore invalid contributions, no silent substitution",
+    "label_conflict": "abort before mutation if two valid contributions disagree",
+    "deduplication": "score each covered valid mosaic pixel once"
+  },
+  "boundary_tolerance_pixels": 2,
+  "boundary": "Euclidean distance; 3x3 inner boundary; exclude 3-pixel erosion band of coverage edge; pool boundary counts",
+  "block_side_pixels": 833,
+  "physical_scale": "833 pixels * nominal 0.6 m = 499.8 m; approximate, absolute resolution not independently verified",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261127,
+  "bootstrap": "Shared global component block identities and identical resampling draws across all 12 models; sample blocks with replacement, sum TP/FP/FN/TN per model before IoU; 95% percentile intervals conditional on fixed models; report undefined replicates.",
+  "reporting": "Per-seed metrics and seed mean/sample SD separately from spatial confidence intervals; seeds and spatial blocks are not independent replicates.",
+  "effect_contrasts": {
+    "platform_satellite_minus_uav": {
+      "A": -0.5,
+      "B": 0.5,
+      "C": -0.5,
+      "D": 0.5
+    },
+    "geography_other_minus_target_region": {
+      "A": -0.5,
+      "B": -0.5,
+      "C": 0.5,
+      "D": 0.5
+    },
+    "interaction_satellite_by_other_geography": {
+      "A": 1.0,
+      "B": -1.0,
+      "C": -1.0,
+      "D": 1.0
+    }
+  },
+  "effect_definition": "Each cell is its three-seed mean IoU. Platform=((B-A)+(D-C))/2; geography=((C-A)+(D-B))/2; interaction=(D-C)-(B-A). Values in percentage points, positive directions named in keys. Other geography is a heterogeneous mixture. The taskbook original was unavailable; these are explicitly adopted definitions, not a verbatim taskbook quotation.",
+  "source_sha256": {
+    "../../../src/metrics/checkpoint_evaluation.py": "dd5bdc7fc7df0c18d3d8939acc04fabbf94616584d0a037eb1d8d1e807288b72",
+    "../../../src/metrics/mosaic_v1.py": "3ef658e14c1790b4a645b2c9e3ac7be862915d1e7c2f136260e9e8dab601ce8c",
+    "../../../src/metrics/boundary_v1.py": "f018cf9511c17421a3fdc590a14360429b045760428c822f14c41a2b19383301",
+    "../../../src/metrics/spatial_bootstrap_v1.py": "efea3e1060953fc0c9633cf38c530e37baa48624435055fc2c5b4d6cc40aa7fb",
+    "../../../src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "../../../src/data/preprocessing.py": "33528ec45e7370c5ae12cbfdfa04ab398f8e4a2c9823d25d0c07a5587ae7742e",
+    "../../../src/models/deeplabv3plus.py": "4f107971dfaba4a1bd3b107553c14f3bbe88311cc8d24e177bc01c517911eb43",
+    "../../../scripts/training/evaluate_checkpoints.py": "39148d1805a6dc5bd8743429e9b13e3c7aa0fc5f10e0815f5c0aab4dfc867d2a",
+    "../../../src/models/segformer.py": "230af15b38ce0f2e00d6a7fbbdfb2425554245c1128453ec6b347f5b274ee450",
+    "../../../scripts/training/run_deeplab_n237_target_test.py": "be28c1fcc37da92987dae89a077c34fbf0bfd8f8106da68c7d91da97ab32e57f",
+    "../../../scripts/training/run_segformer_n237_target_test.py": "1d3bbbb04fd5d2ab2f3e7466b2ff1fb59c849b0483abc5320df1d74639b769f5"
+  },
+  "limitations": [
+    "No model, budget, threshold or sample selection from test results.",
+    "Spatial intervals conditional on fixed models and this target region.",
+    "A_N seeds 17 and 42 participated in A-domain development."
+  ],
+  "base_deeplab_protocol_sha256": "61da248793e01ba8eab55a34198824bc5a627a80ee98950572b5e8b5e16f8a85",
+  "reference_target_manifest": "experiments/deeplab_n237_target_test_xYpsv4Wh/target_manifest_verified.csv",
+  "reference_target_manifest_sha256": "1aaa646125630f56d2e030a67c2218a648242d4b3530ae56364f55077281f91c",
+  "training_config_sha256": "d9aa539363d549e2987db037cba36e25fe822b6f472d6af930ac7138caeeee42",
+  "cross_model_comparison": "descriptive only; no predeclared cross-model paired significance test"
+}

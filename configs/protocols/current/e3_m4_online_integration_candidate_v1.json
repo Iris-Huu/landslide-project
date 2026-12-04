@@ -1,0 +1,89 @@
+{
+  "status": "online_integration_check_candidate_not_formal",
+  "enabled": true,
+  "sam_tau": 0.5,
+  "sam_tau_status": "integration_check_only_not_frozen",
+  "min_component_pixels": 64,
+  "data": "D237 labeled source and fixed eight A484 image-only targets",
+  "fixed_targets": [
+    {
+      "index": 178,
+      "filename": "luding_UAV0286.tif",
+      "image_sha256": "c709b042d700326c1c5c0182a27e65b723954e880a58bce1f47b83f0ec276865"
+    },
+    {
+      "index": 268,
+      "filename": "luding_UAV0380.tif",
+      "image_sha256": "ac63565473f98073e6913faa81061f2da553971e635ecb94b94b3b4a0d058c17"
+    },
+    {
+      "index": 220,
+      "filename": "luding_UAV0331.tif",
+      "image_sha256": "c0b1fec3c67f01733a159a720c2d06470af0e4c238c45694ca01f97bd67de0a6"
+    },
+    {
+      "index": 77,
+      "filename": "luding_UAV0174.tif",
+      "image_sha256": "388499164caf2af1ea241c830782c61f20965c6b26197485ce7f478a70c673cc"
+    },
+    {
+      "index": 367,
+      "filename": "luding_UAV0480.tif",
+      "image_sha256": "3947559fc0abc5e3db91de191ef9c4f778c239b056953debc1833082b6220dd4"
+    },
+    {
+      "index": 51,
+      "filename": "luding_UAV0146.tif",
+      "image_sha256": "cd8a156071ead5493a915c33574ebc0bcbf3e01a83d4ee951284c2bf2bcce818"
+    },
+    {
+      "index": 403,
+      "filename": "luding_UAV0519.tif",
+      "image_sha256": "ad102b399c2d14b1168acf54f0cc31eaf86a02896f7b2d605a554e184bd4f014"
+    },
+    {
+      "index": 353,
+      "filename": "luding_UAV0466.tif",
+      "image_sha256": "6f798f7e1496a778ae85d988a92f04d250dfa7b72a17398f6e6205b428ad0ca3"
+    }
+  ],
+  "seed": 17,
+  "source_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "batch_source": 2,
+  "batch_target": 4,
+  "updates": 2,
+  "student_and_teacher": "DeepLab D seed17 E2 last independently initialized",
+  "initial_D": {
+    "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+    "sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b"
+  },
+  "ema_decay": 0.99,
+  "confidence_threshold": 0.95,
+  "target_weight": 1.0,
+  "warmup": 0,
+  "optimizer": "Adam",
+  "lr": 0.0001,
+  "precision": "FP32",
+  "bn": "student statistics frozen, teacher eval, SAM eval",
+  "M2": false,
+  "ClassMix": false,
+  "MIC": false,
+  "teacher_and_sam_view": "original 512 grid; teacher RGB/255 and ImageNet normalization; SAM raw uint8 RGB",
+  "student_view": "same RGB with synchronized horizontal/vertical flips and quarter turns then ImageNet normalization",
+  "geometry": "exact flips and 90 degree turns; no resize, crop or interpolation",
+  "loss": "source BCE+batch-pooled Dice plus target weight times retained-pixel BCE mean and batch-pooled Dice; all ignored zero",
+  "resume_test": "save after step1; run step2, restore, replay step2 and compare state, losses, RNG and source/target cursor",
+  "source_sha256": {
+    "src/data/e3_m4_target.py": "673dcae33bfa02b13313ae1b5576b05ccf707a71bc08790328425c9185f313e5",
+    "src/training/e3_m4_online.py": "5ff53208d3b72f9af1cab5f382bfa34ad47858bfaa8ae9918e5f9db2008cdc23",
+    "src/training/e3_ema_self_training.py": "b05e691b8f9fd608419354294d3ede4242869fa941b757fc3f19775d7ce1f708",
+    "src/training/e3_sam2_refinement.py": "33ec1a683aad01474e0b1458106274387a1675788928dbff3b2f09081e534754"
+  },
+  "sam_autocast": "exit the two nested global SAM autocast contexts in reverse order; SAM prompts use local BF16, student and teacher FP32",
+  "replay_determinism": "integration check only: deterministic algorithms enabled, cuDNN deterministic, CUBLAS_WORKSPACE_CONFIG=:4096:8"
+}
