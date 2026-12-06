@@ -1,0 +1,97 @@
+{
+  "created_utc": "2026-12-04T20:36:22.009288+00:00",
+  "scope": "manifest and E3 initialization/checkpoint files only; no target image or label opened",
+  "checks": [
+    {
+      "path": "data/interim/splits/moxitaidi_unified_spatial_manifest_v1.csv",
+      "expected": "54ab9a9fd80ab321bc4f0a18ad259b5a467b3a5502c1c70a0c184e4a7c3b281a",
+      "actual": "54ab9a9fd80ab321bc4f0a18ad259b5a467b3a5502c1c70a0c184e4a7c3b281a",
+      "match": true
+    },
+    {
+      "path": "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+      "expected": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+      "actual": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+      "match": true
+    },
+    {
+      "path": "data/interim/splits/e2_equal237_candidates_v1/summary.json",
+      "expected": "5741d6083160ef1fe2926d5f8fc6ec790267673f35ff5a56952836a1e7fc2296",
+      "actual": "5741d6083160ef1fe2926d5f8fc6ec790267673f35ff5a56952836a1e7fc2296",
+      "match": true
+    },
+    {
+      "path": "data/interim/splits/e2_equal237_candidates_v1/A_candidates.csv",
+      "expected": "126ca3cf4e7c2f2cf4d6d60791279409850840ba8b6abcf743cf1af8d432b8d7",
+      "actual": "126ca3cf4e7c2f2cf4d6d60791279409850840ba8b6abcf743cf1af8d432b8d7",
+      "match": true
+    },
+    {
+      "path": "data/interim/splits/e2_equal237_candidates_v1/B_candidates.csv",
+      "expected": "3dc08579b0fca2a28a8046978d46fdf7b38a4b664f315f2cbd4e5c2d3450c93b",
+      "actual": "3dc08579b0fca2a28a8046978d46fdf7b38a4b664f315f2cbd4e5c2d3450c93b",
+      "match": true
+    },
+    {
+      "path": "data/interim/splits/e2_equal237_candidates_v1/C_candidates.csv",
+      "expected": "15c81c29843fc764e92d917860d4b5f3cb94bfe17354f6e897921b909bb87dc1",
+      "actual": "15c81c29843fc764e92d917860d4b5f3cb94bfe17354f6e897921b909bb87dc1",
+      "match": true
+    },
+    {
+      "path": "data/interim/splits/e2_equal237_candidates_v1/D_candidates.csv",
+      "expected": "2bc7a2f866a8b7239bfc2f2710f11fa39a4c99c1035009ad9a98f432d01eedf7",
+      "actual": "2bc7a2f866a8b7239bfc2f2710f11fa39a4c99c1035009ad9a98f432d01eedf7",
+      "match": true
+    },
+    {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+      "expected": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b",
+      "actual": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b",
+      "match": true
+    },
+    {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed42/training/last.pt",
+      "expected": "d7392f42441ea824ced8553abe6839b116476be3890b96f7470195684ec5a3d0",
+      "actual": "d7392f42441ea824ced8553abe6839b116476be3890b96f7470195684ec5a3d0",
+      "match": true
+    },
+    {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed123/training/last.pt",
+      "expected": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50",
+      "actual": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50",
+      "match": true
+    },
+    {
+      "path": "experiments/e3_deeplab_single_seed_development_v1/A/last.pt",
+      "expected": "1d053a81fd8a9a7466339dd55bd538698e0fcf1db0b4654731cd51722dadf5c0",
+      "actual": "1d053a81fd8a9a7466339dd55bd538698e0fcf1db0b4654731cd51722dadf5c0",
+      "match": true
+    },
+    {
+      "path": "experiments/e3_deeplab_single_seed_development_v1/B/last.pt",
+      "expected": "73d232dabe07843052d6425633bf0cb2a63a5078599d066eae961ea3d5201647",
+      "actual": "73d232dabe07843052d6425633bf0cb2a63a5078599d066eae961ea3d5201647",
+      "match": true
+    },
+    {
+      "path": "experiments/e3_deeplab_single_seed_development_v1/C/last.pt",
+      "expected": "30d0faf3b764ec3d0f3c2c742703826e5a2f913ef5f8b45d9ac3414bb8b2e793",
+      "actual": "30d0faf3b764ec3d0f3c2c742703826e5a2f913ef5f8b45d9ac3414bb8b2e793",
+      "match": true
+    },
+    {
+      "path": "experiments/e3_deeplab_classmix_development_v1/last.pt",
+      "expected": "1f1bcf7c29bff259e8717df6658a0571b4387abf256511e860664703085fc9c0",
+      "actual": "1f1bcf7c29bff259e8717df6658a0571b4387abf256511e860664703085fc9c0",
+      "match": true
+    }
+  ],
+  "unit_rows": {
+    "A": 237,
+    "B": 237,
+    "C": 237,
+    "D": 237
+  },
+  "all_pass": true
+}

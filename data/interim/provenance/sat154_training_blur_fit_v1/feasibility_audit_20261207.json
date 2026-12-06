@@ -1,0 +1,200 @@
+{
+  "status": "completed_from_existing_records",
+  "conclusion": "C_not_identifiable",
+  "component_154": "component identifier not count; 8 selected windows, B154 has 234 adopted tiles",
+  "selection_sha256_matches": true,
+  "windows_sha256": "be2f24809906439e82465c66ef80b98375c66539e24f6eb22c5803c31c5be1c0",
+  "fit_sha256": "fd1258703193de375b0475978ada315b03dbe4dc2d733b675bfe08e58da33bff",
+  "method": {
+    "radial_method": "src/data_audit/compare_sample_spectra.py radial_power: mean subtract, 2D Hann, FFT power, 64 radial bins 0-0.5 cycles/pixel",
+    "reference_band": "0.02 <= f < 0.08 cycles/UAV pixel",
+    "fit_band": "0.04 <= f < 0.20 cycles/UAV pixel",
+    "objective": "mean squared difference of natural log low-frequency-normalized radial power",
+    "sigma_uav_original_pixels": {
+      "min": 0,
+      "max": 4,
+      "step": 0.1
+    },
+    "offset_sensitivity_xy_uav_pixels": [
+      [
+        0,
+        0
+      ],
+      [
+        -2,
+        0
+      ],
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        -2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        -4,
+        0
+      ],
+      [
+        4,
+        0
+      ],
+      [
+        0,
+        -4
+      ],
+      [
+        0,
+        4
+      ]
+    ],
+    "upsampling": "SAT warped once to UAV native pixel grid with bilinear interpolation; validity also bilinear requiring full support; UAV stays native",
+    "caveat": "Warp interpolation contributes blur; fitted extra Gaussian cannot be identified as absolute sensor PSF or GSD"
+  },
+  "selection": {
+    "max_windows": 8,
+    "window_px": 256,
+    "window_top_left_candidates": [
+      32,
+      224
+    ],
+    "min_center_separation_uav_px": 1024,
+    "common_valid_with_margin_px": 8,
+    "min_valid_fraction": 1.0,
+    "min_gradient_correlation": 0.15,
+    "min_grayscale_std": 8,
+    "position_rule": "first nearest median candidate center; next farthest from chosen centers; deterministic candidate-order tie break",
+    "no_sigma_used": true
+  },
+  "registration_limitation": "Held-out descriptor matches are a diagnostic, not independent manual registration validation.",
+  "fit_summary": {
+    "windows": 8,
+    "median_sigma_uav_pixels": 0.0,
+    "q25_sigma": 0.0,
+    "q75_sigma": 0.3,
+    "mad_sigma": 0.0,
+    "at_lower_boundary": 5,
+    "at_upper_boundary": 0,
+    "stable_nonboundary_5pct_improvement_count": 1,
+    "criterion": "stable if max sigma change under +/-4px <=0.3, interior optimum, >=5% objective improvement versus zero; diagnostic, not sensor-PSF certification"
+  },
+  "windows": [
+    {
+      "window": 1,
+      "uav": "luding_UAV0349.tif",
+      "uav_split": "train",
+      "satellite": "Moxitaidi_Satellite366.tif",
+      "satellite_in_adopted_B": true,
+      "component": "154",
+      "sigma_uav_pixel": 0.3,
+      "objective": 0.09963585935138321,
+      "improvement_vs_zero": 0.0026936953812621875,
+      "offset_sigma_change_max": 0.3,
+      "common_valid_margin_fraction": 1.0
+    },
+    {
+      "window": 2,
+      "uav": "luding_UAV0576.tif",
+      "uav_split": "train",
+      "satellite": "Moxitaidi_Satellite482.tif",
+      "satellite_in_adopted_B": true,
+      "component": "154",
+      "sigma_uav_pixel": 0.0,
+      "objective": 0.053644363221744346,
+      "improvement_vs_zero": 0.0,
+      "offset_sigma_change_max": 0.0,
+      "common_valid_margin_fraction": 1.0
+    },
+    {
+      "window": 3,
+      "uav": "luding_UAV0155.tif",
+      "uav_split": "train",
+      "satellite": "Moxitaidi_Satellite240.tif",
+      "satellite_in_adopted_B": true,
+      "component": "154",
+      "sigma_uav_pixel": 0.8,
+      "objective": 0.06042553641417257,
+      "improvement_vs_zero": 0.8257538739048876,
+      "offset_sigma_change_max": 0.09999999999999998,
+      "common_valid_margin_fraction": 1.0
+    },
+    {
+      "window": 4,
+      "uav": "luding_UAV0269.tif",
+      "uav_split": "train",
+      "satellite": "Moxitaidi_Satellite300.tif",
+      "satellite_in_adopted_B": true,
+      "component": "154",
+      "sigma_uav_pixel": 0.0,
+      "objective": 0.0704172034243794,
+      "improvement_vs_zero": 0.0,
+      "offset_sigma_change_max": 0.0,
+      "common_valid_margin_fraction": 1.0
+    },
+    {
+      "window": 5,
+      "uav": "luding_UAV0444.tif",
+      "uav_split": "train",
+      "satellite": "Moxitaidi_Satellite423.tif",
+      "satellite_in_adopted_B": true,
+      "component": "154",
+      "sigma_uav_pixel": 0.3,
+      "objective": 0.03447183994316305,
+      "improvement_vs_zero": 0.0030683206212961858,
+      "offset_sigma_change_max": 0.3,
+      "common_valid_margin_fraction": 1.0
+    },
+    {
+      "window": 6,
+      "uav": "luding_UAV0355.tif",
+      "uav_split": "train",
+      "satellite": "Moxitaidi_Satellite370.tif",
+      "satellite_in_adopted_B": true,
+      "component": "154",
+      "sigma_uav_pixel": 0.0,
+      "objective": 0.018999168622840422,
+      "improvement_vs_zero": 0.0,
+      "offset_sigma_change_max": 0.0,
+      "common_valid_margin_fraction": 1.0
+    },
+    {
+      "window": 7,
+      "uav": "luding_UAV0247.tif",
+      "uav_split": "train",
+      "satellite": "Moxitaidi_Satellite289.tif",
+      "satellite_in_adopted_B": true,
+      "component": "154",
+      "sigma_uav_pixel": 0.0,
+      "objective": 0.06416657902744907,
+      "improvement_vs_zero": 0.0,
+      "offset_sigma_change_max": 0.0,
+      "common_valid_margin_fraction": 1.0
+    },
+    {
+      "window": 8,
+      "uav": "luding_UAV0543.tif",
+      "uav_split": "train",
+      "satellite": "Moxitaidi_Satellite457.tif",
+      "satellite_in_adopted_B": true,
+      "component": "154",
+      "sigma_uav_pixel": 0.0,
+      "objective": 0.3516730574392178,
+      "improvement_vs_zero": 0.0,
+      "offset_sigma_change_max": 0.0,
+      "common_valid_margin_fraction": 1.0
+    }
+  ],
+  "limitations": [
+    "Nominal alignment is diagnostic and may vary locally; no registration search performed.",
+    "Bilinear warping itself changes spectral power.",
+    "Common validity is conservative edge-connected black ignoring labels only where negative; no test/validation/buffer images used.",
+    "Window samples may still share scene characteristics; not statistically independent."
+  ],
+  "interpretation": "low nominal optima are descriptive; no general upper bound, zero is boundary, fit confounded by alignment and resampling; not equivalent to zero blur or zero resolution contribution; do not choose universal sigma",
+  "no_new_image_access": true
+}

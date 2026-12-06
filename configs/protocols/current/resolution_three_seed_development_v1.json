@@ -1,0 +1,67 @@
+{
+  "status": "frozen_before_execution",
+  "scope": "two-source seed17-exploration-followed repeat-seed development; no main 149 test imagery/labels; no GDCLD E4",
+  "sources": [
+    "Moxi_UAV_0.2m",
+    "Jiuzhai_UAV_0.2m"
+  ],
+  "train_scales_m": [
+    0.2,
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "seeds": [
+    17,
+    42,
+    123
+  ],
+  "new_seeds": [
+    42,
+    123
+  ],
+  "sample_count_train": 237,
+  "sample_count_dev": 71,
+  "weights": "weights/resnet50/resnet50-0676ba61.pth",
+  "seed17_initial_model_sha256": "27bfa812af99f0e7b724c9c84cd45de23b4dd0c022ffc9ac391eacf7b58f6465",
+  "architecture": "DeepLabV3+ ResNet50 pretrained; encoder and randomly initialized head/decoder trainable; same full model state per seed across scales",
+  "preprocessing": "uint8 RGB /255, ImageNet mean/std; invalid source pixels zero",
+  "degradation": "original 0.2; other scales from original masked normalized Gaussian -> area downsample -> bilinear restoration; original labels and validity; existing cache",
+  "sampling": "seed-dependent shuffled permutations and keyed geometry; identical index order and geometry per source/seed across all training scales",
+  "optimizer": "Adam lr 0.0001, no scheduler",
+  "batch": 8,
+  "successful_updates": 400,
+  "loss": "valid BCE + batch-pooled soft Dice",
+  "geometry": "same seeded horizontal/vertical flips, 90-degree rotations",
+  "precision": "FP32",
+  "checkpoint": "last only, no early stopping; full optimizer, sampler and RNG state",
+  "evaluation": "original train: 0.2,0.5,1,2,4; other train scales: original 0.2 and matching scale; threshold 0.5, pooled valid pixels; save IoU/F1/precision/recall/confusion, undefined precision null",
+  "comparisons": [
+    "IoU(0.2 train,0.2 input)-IoU(0.2 train,r input)",
+    "IoU(r train,r input)-IoU(0.2 train,r input)",
+    "IoU(r train,r input)-IoU(r train,0.2 input)"
+  ],
+  "summary": "per source, r and seed: seed values, mean, sample SD and sign consistency; no significance claim",
+  "reuse": "seed17 10 existing models and 26 evaluations",
+  "new_work": "seed42 and seed123: 20 trainings, 52 evaluations, no other conditions",
+  "limitations": "after observing seed17; no independent region or blind selection",
+  "input_sha256": {
+    "experiments/resolution_original_reference_v1/summary.json": "f0b9f74f57168cd01636cba49196b367d8ad37a7bb344a1f0c9c2e7f3020ac0a",
+    "experiments/resolution_paired_development_v1/summary.json": "04b28fdd497efe17281fe7e2af0057a6da41a29ffb05f8b81456d6f012068c1e",
+    "experiments/resolution_endpoints_exploration_v1/config.json": "a206bdd26862a09009f51b2d75db93ef9f0ef40dc7b44f28e9335458e36c2bdd",
+    "data/interim/degradation/endpoints_exploration_v1/split_audit.json": "41aa6a111b7568d7aca75e6a4e316741be61ce83f83f13058a4cf5309421caa8",
+    "data/interim/degradation/endpoints_exploration_v1/cache_audit.json": "97d66811177fa152d25f0ad91d08f5190125b1dc4f5dfdfebb8a51424a99e26a",
+    "weights/resnet50/resnet50-0676ba61.pth": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+    "src/data/geometric_augmentation.py": "33f23efdfda832e25c1151112ccd91e6852508eb00fad7ffd48862f3ade45c99",
+    "src/data/degradation.py": "2b9771d32076c5ebb6aacb09e5146fa1446b8c26d5db04a147c99b53c78d0dd5",
+    "src/data/preprocessing.py": "33528ec45e7370c5ae12cbfdfa04ab398f8e4a2c9823d25d0c07a5587ae7742e",
+    "src/training/fixed_updates.py": "a1f541d5f752213d0b203c15862914f860c1e302caca2ea0a2b22ca582895ed0",
+    "src/training/segmentation_steps.py": "04abaa97ded8d0ccd466785a4dbf0eb8f364a9bc8440c787bf67db4fe8771f37",
+    "src/models/deeplabv3plus.py": "4f107971dfaba4a1bd3b107553c14f3bbe88311cc8d24e177bc01c517911eb43",
+    "src/training/exploratory.py": "787936e339234469e7396c998f789a9a317fcaabb344b6f7a82d50150365e661",
+    "scripts/training/run_resolution_three_seed_development_v1.py": "7680193766522c79251dfa7c9b0e5d339639214d8b4170bfa1476e2e22a4c08e",
+    "scripts/training/run_resolution_endpoints_exploration_v1.py": "ea6d6526fc3a9293ffab04475aa36847f88e4e42714b3b5a397c90f9dfa4a4fd",
+    "scripts/training/run_resolution_paired_development_v1.py": "f2cb3b32fa709d42d70bee7f464684dd888267c378e87ec1c2feae8a334b5e42"
+  }
+}

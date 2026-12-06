@@ -1,0 +1,57 @@
+{
+  "status": "frozen_before_diagnostic_and_training",
+  "scope": "only existing CAS train/development manifests; no main test or E4",
+  "sources": [
+    "Moxi_UAV_0.2m",
+    "Jiuzhai_UAV_0.2m"
+  ],
+  "diagnostic_selection": "lexicographically first and last in each train and val split, fixed before inspection",
+  "diagnostic_samples": {
+    "Moxi_UAV_0.2m": [
+      {
+        "split": "train",
+        "filename": "moxizheng_0.2m_UAV0179.tif"
+      },
+      {
+        "split": "train",
+        "filename": "moxizheng_0.2m_UAV1023.tif"
+      },
+      {
+        "split": "val",
+        "filename": "moxizheng_0.2m_UAV1115.tif"
+      },
+      {
+        "split": "val",
+        "filename": "moxizheng_0.2m_UAV1600.tif"
+      }
+    ],
+    "Jiuzhai_UAV_0.2m": [
+      {
+        "split": "train",
+        "filename": "jiuzzhaigou_0.2m_UVA2210.tif"
+      },
+      {
+        "split": "train",
+        "filename": "jiuzzhaigou_0.2m_UVA3614.tif"
+      },
+      {
+        "split": "val",
+        "filename": "jiuzzhaigou_0.2m_UVA3758.tif"
+      },
+      {
+        "split": "val",
+        "filename": "jiuzzhaigou_0.2m_UVA4536.tif"
+      }
+    ]
+  },
+  "cache_audit_sha256": "97d66811177fa152d25f0ad91d08f5190125b1dc4f5dfdfebb8a51424a99e26a",
+  "split_audit_sha256": "41aa6a111b7568d7aca75e6a4e316741be61ce83f83f13058a4cf5309421caa8",
+  "old_config_sha256": "a206bdd26862a09009f51b2d75db93ef9f0ef40dc7b44f28e9335458e36c2bdd",
+  "weights": "weights/resnet50/resnet50-0676ba61.pth",
+  "weights_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+  "initial_model_sha256": "27bfa812af99f0e7b724c9c84cd45de23b4dd0c022ffc9ac391eacf7b58f6465",
+  "training": "source original RGB, invalid pixels zeroed; original labels/validity; same 237/71 manifests, seed17, same preprocessing, augmentation, model and initial state, batch8 Adam 1e-4 no scheduler FP32 BCE+batch Dice, 400 successful updates last checkpoint",
+  "evaluation": "original .2 and cached .5/1/2/4 on same 71 val tiles, threshold .5, pooled pixels",
+  "run_count": "2 train, 10 development evaluations; no additional cross-evaluation",
+  "diagnostic_runner_sha256": "ae2d24c08a8290be9f8c108bf2e24a61212e494360687f238b03202529bb09a6"
+}

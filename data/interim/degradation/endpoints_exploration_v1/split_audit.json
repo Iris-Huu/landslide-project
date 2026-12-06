@@ -1,0 +1,33 @@
+{
+  "config_sha256": "a206bdd26862a09009f51b2d75db93ef9f0ef40dc7b44f28e9335458e36c2bdd",
+  "sources": {
+    "Moxi_UAV_0.2m": {
+      "grid_sha256": "77b127d7fa8a2c50611b6829385991c6922a7a6ed8a7bd09a4bc33db915f44c3",
+      "members_sha256": "1fa5508dd847a146e3a55ca2bcbb4c5b6cc1785f676a49c32ebce3ee9fde1d7a",
+      "selected_manifest": "data/interim/degradation/endpoints_exploration_v1/Moxi_UAV_0.2m.csv",
+      "manifest_sha256": "71e20fe20e78c3fc7e90f247930ab46f33b680d628aa13f5c94e47f22020bbe0",
+      "train": 237,
+      "val": 71,
+      "eligible_before_sampling_train": 384,
+      "eligible_nonoverlapping_val": 77,
+      "minimum_train_val_row_gap_original_pixels": 512,
+      "validation_overlapping_pairs": 0,
+      "other_components_excluded": true
+    },
+    "Jiuzhai_UAV_0.2m": {
+      "grid_sha256": "be9fa5089eda3f5e1b243c49182268ca13bc8c7b5f09a9245e46003a4edd6426",
+      "members_sha256": "c23367494f0c9938de3a8387c58a66798933eda5771c25355c3f9736231d3d95",
+      "selected_manifest": "data/interim/degradation/endpoints_exploration_v1/Jiuzhai_UAV_0.2m.csv",
+      "manifest_sha256": "55879fafc61b06c0d07cc3be2869a1f1fa1a0e7dbcf7d1559f8949bb447c9189",
+      "train": 237,
+      "val": 71,
+      "eligible_before_sampling_train": 699,
+      "eligible_nonoverlapping_val": 142,
+      "minimum_train_val_row_gap_original_pixels": 512,
+      "validation_overlapping_pairs": 0,
+      "other_components_excluded": true
+    }
+  },
+  "scope": "metadata only; no raster pixels/labels opened",
+  "cross_component": "excluded, relative coordinate systems not comparable"
+}

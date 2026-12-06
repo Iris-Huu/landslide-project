@@ -1,0 +1,365 @@
+{
+  "created_utc": "2026-12-04T20:37:38.238555+00:00",
+  "scope": "Read previously saved aggregate summaries only; no test images, masks, or inference",
+  "results": {
+    "DeepLab": {
+      "source": "experiments/deeplab_n237_target_test_xYpsv4Wh/summary.json",
+      "source_sha256": "f1a107f0d74f8a25cc53af17e641e444944e1851ed8d7dc0d2dc94bb0f0df545",
+      "status": "completed",
+      "configurations": {
+        "A": {
+          "seed_summary": {
+            "iou": {
+              "seed_mean": 0.28123874431087686,
+              "seed_sample_sd": 0.024984483672950118
+            },
+            "f1": {
+              "seed_mean": 0.43861173740668286,
+              "seed_sample_sd": 0.03068827104667166
+            },
+            "precision": {
+              "seed_mean": 0.6368713982113683,
+              "seed_sample_sd": 0.04687401465322858
+            },
+            "recall": {
+              "seed_mean": 0.33542564041993783,
+              "seed_sample_sd": 0.032256059048268775
+            },
+            "boundary_f1": {
+              "seed_mean": 0.0870434122682358,
+              "seed_sample_sd": 0.015357814654693457
+            }
+          },
+          "iou_spatial_ci_95": [
+            0.18814377365612653,
+            0.36317389388751264
+          ]
+        },
+        "B": {
+          "seed_summary": {
+            "iou": {
+              "seed_mean": 0.2516987333975422,
+              "seed_sample_sd": 0.03695583508859292
+            },
+            "f1": {
+              "seed_mean": 0.4012562466572547,
+              "seed_sample_sd": 0.046497341103737294
+            },
+            "precision": {
+              "seed_mean": 0.4374317991091867,
+              "seed_sample_sd": 0.08449012933584388
+            },
+            "recall": {
+              "seed_mean": 0.3737217745854695,
+              "seed_sample_sd": 0.0257021653921763
+            },
+            "boundary_f1": {
+              "seed_mean": 0.06602663168459201,
+              "seed_sample_sd": 0.010476737660052731
+            }
+          },
+          "iou_spatial_ci_95": [
+            0.18802134136305246,
+            0.3081895550690103
+          ]
+        },
+        "C": {
+          "seed_summary": {
+            "iou": {
+              "seed_mean": 0.280170248079848,
+              "seed_sample_sd": 0.0615774162681746
+            },
+            "f1": {
+              "seed_mean": 0.4352394667893315,
+              "seed_sample_sd": 0.07698411449289927
+            },
+            "precision": {
+              "seed_mean": 0.42539438098235866,
+              "seed_sample_sd": 0.028055021951500905
+            },
+            "recall": {
+              "seed_mean": 0.46705938948334563,
+              "seed_sample_sd": 0.1520303922236718
+            },
+            "boundary_f1": {
+              "seed_mean": 0.07974193635561773,
+              "seed_sample_sd": 0.007800522291812148
+            }
+          },
+          "iou_spatial_ci_95": [
+            0.20804244249349466,
+            0.34895170039286466
+          ]
+        },
+        "D": {
+          "seed_summary": {
+            "iou": {
+              "seed_mean": 0.05521219064545722,
+              "seed_sample_sd": 0.011101475436969663
+            },
+            "f1": {
+              "seed_mean": 0.10450733956563997,
+              "seed_sample_sd": 0.019857353429351014
+            },
+            "precision": {
+              "seed_mean": 0.6017703383675896,
+              "seed_sample_sd": 0.05013829998334398
+            },
+            "recall": {
+              "seed_mean": 0.05741774905356508,
+              "seed_sample_sd": 0.0120536504581019
+            },
+            "boundary_f1": {
+              "seed_mean": 0.02356923846066143,
+              "seed_sample_sd": 0.00554477536981675
+            }
+          },
+          "iou_spatial_ci_95": [
+            0.022260161829481824,
+            0.10194763606636653
+          ]
+        }
+      },
+      "paired_iou_effects_percentage_points": {
+        "platform_satellite_minus_uav": {
+          "point_percentage_points": -12.72490341738627,
+          "percentile_95_percentage_points": [
+            -17.268735295845254,
+            -7.316383956392038
+          ],
+          "defined_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "geography_other_minus_target_region": {
+          "point_percentage_points": -9.87775194915569,
+          "percentile_95_percentage_points": [
+            -12.995703401077401,
+            -6.363145119224855
+          ],
+          "defined_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "interaction_satellite_by_other_geography": {
+          "point_percentage_points": -19.54180465210561,
+          "percentile_95_percentage_points": [
+            -32.62488166767083,
+            -5.463922311945073
+          ],
+          "defined_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "same_site_A_minus_B": {
+          "point_percentage_points": 2.954001091333469,
+          "percentile_95_percentage_points": [
+            -6.276871083716243,
+            11.276208193296554
+          ],
+          "defined_replicates": 10000,
+          "undefined_replicates": 0
+        }
+      }
+    },
+    "SegFormer": {
+      "source": "experiments/segformer_n237_target_test_J6T3HoXi/summary.json",
+      "source_sha256": "356feb70180fada768a21089f4d8a13c722f56a7893c99a5a88ae44458ff20fb",
+      "status": "completed",
+      "configurations": {
+        "A": {
+          "seed_summary": {
+            "iou": {
+              "seed_mean": 0.27166997167893,
+              "seed_sample_sd": 0.030487571099096528
+            },
+            "f1": {
+              "seed_mean": 0.4266615382766603,
+              "seed_sample_sd": 0.03775392545179391
+            },
+            "precision": {
+              "seed_mean": 0.6408226266089255,
+              "seed_sample_sd": 0.07125616680712933
+            },
+            "recall": {
+              "seed_mean": 0.32584969985986495,
+              "seed_sample_sd": 0.0614100749271666
+            },
+            "boundary_f1": {
+              "seed_mean": 0.09616031481344263,
+              "seed_sample_sd": 0.0018974500378108735
+            }
+          },
+          "iou_spatial_ci_95": [
+            0.18435350223255756,
+            0.36129181467346033
+          ]
+        },
+        "B": {
+          "seed_summary": {
+            "iou": {
+              "seed_mean": 0.29890077385959984,
+              "seed_sample_sd": 0.08174726567351867
+            },
+            "f1": {
+              "seed_mean": 0.4560633836244335,
+              "seed_sample_sd": 0.09950069517040601
+            },
+            "precision": {
+              "seed_mean": 0.6154268933991792,
+              "seed_sample_sd": 0.08487155431592752
+            },
+            "recall": {
+              "seed_mean": 0.3872165770367882,
+              "seed_sample_sd": 0.1433060149105816
+            },
+            "boundary_f1": {
+              "seed_mean": 0.0811553338578917,
+              "seed_sample_sd": 0.018722320335899288
+            }
+          },
+          "iou_spatial_ci_95": [
+            0.22156360946366205,
+            0.3684037736229275
+          ]
+        },
+        "C": {
+          "seed_summary": {
+            "iou": {
+              "seed_mean": 0.32348119067394504,
+              "seed_sample_sd": 0.02648075669664329
+            },
+            "f1": {
+              "seed_mean": 0.48843497328491714,
+              "seed_sample_sd": 0.029901826032409543
+            },
+            "precision": {
+              "seed_mean": 0.5281326057906458,
+              "seed_sample_sd": 0.08315552373028279
+            },
+            "recall": {
+              "seed_mean": 0.46465383919772335,
+              "seed_sample_sd": 0.05832213687757722
+            },
+            "boundary_f1": {
+              "seed_mean": 0.10462712691831326,
+              "seed_sample_sd": 0.006680139215154727
+            }
+          },
+          "iou_spatial_ci_95": [
+            0.21942632263219797,
+            0.41853650532344394
+          ]
+        },
+        "D": {
+          "seed_summary": {
+            "iou": {
+              "seed_mean": 0.11066822244072794,
+              "seed_sample_sd": 0.10565227261904073
+            },
+            "f1": {
+              "seed_mean": 0.18891334073452926,
+              "seed_sample_sd": 0.16351543443091926
+            },
+            "precision": {
+              "seed_mean": 0.7011167780307644,
+              "seed_sample_sd": 0.02061425754768376
+            },
+            "recall": {
+              "seed_mean": 0.12042958364245492,
+              "seed_sample_sd": 0.1206406665501983
+            },
+            "boundary_f1": {
+              "seed_mean": 0.0483935734048932,
+              "seed_sample_sd": 0.022044491858864382
+            }
+          },
+          "iou_spatial_ci_95": [
+            0.07268415757437523,
+            0.15014670460354212
+          ]
+        }
+      },
+      "paired_iou_effects_percentage_points": {
+        "platform_satellite_minus_uav": {
+          "point_percentage_points": -9.279108302627366,
+          "percentile_95_percentage_points": [
+            -13.329386384990693,
+            -4.651630129115669
+          ],
+          "defined_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "geography_other_minus_target_region": {
+          "point_percentage_points": -6.821066621192844,
+          "percentile_95_percentage_points": [
+            -9.486860170316557,
+            -3.891582498478667
+          ],
+          "defined_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "interaction_satellite_by_other_geography": {
+          "point_percentage_points": -24.004377041388693,
+          "percentile_95_percentage_points": [
+            -34.8387325942989,
+            -12.45228936281067
+          ],
+          "defined_replicates": 10000,
+          "undefined_replicates": 0
+        },
+        "same_site_A_minus_B": {
+          "point_percentage_points": -2.723080218066977,
+          "percentile_95_percentage_points": [
+            -8.1862940724205,
+            2.6870982862537236
+          ],
+          "defined_replicates": 10000,
+          "undefined_replicates": 0
+        }
+      }
+    },
+    "DeepLab_A484": {
+      "source": "experiments/uav_A484_fixed400_target_test_DSgeMsXa/summary.json",
+      "source_sha256": "0383f2b10f8f7f899cfb0595cce2e9fe242f4905c50f2686afaf96f1711b5a3a",
+      "status": "completed",
+      "seed_summary": {
+        "iou": {
+          "seed_mean": 0.3006233147643131,
+          "seed_sample_sd": 0.06077450253546523
+        },
+        "f1": {
+          "seed_mean": 0.4599796953917868,
+          "seed_sample_sd": 0.0737125616019476
+        },
+        "precision": {
+          "seed_mean": 0.5673896569511602,
+          "seed_sample_sd": 0.09894063466114829
+        },
+        "recall": {
+          "seed_mean": 0.38694787195169217,
+          "seed_sample_sd": 0.05907225832996545
+        },
+        "boundary_f1": {
+          "seed_mean": 0.09712771792022971,
+          "seed_sample_sd": 0.015580356642987788
+        }
+      },
+      "iou_spatial_ci_95": [
+        0.22769754746722407,
+        0.3685842586827341
+      ],
+      "paired_iou_difference_percentage_points": {
+        "point_percentage_points": 1.9384570453436223,
+        "percentile_95_percentage_points": [
+          -0.9711030581527058,
+          5.46248547246155
+        ],
+        "defined_replicates": 10000,
+        "undefined_replicates": 0
+      },
+      "limitations": [
+        "Fixed 400 updates result in different example exposure counts across sample sizes.",
+        "Spatial intervals are conditional on this region and fixed models, not cross-region generalization.",
+        "A_N seed42 participated in A-domain development."
+      ]
+    }
+  }
+}

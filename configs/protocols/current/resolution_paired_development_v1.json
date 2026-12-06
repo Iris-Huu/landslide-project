@@ -1,0 +1,38 @@
+{
+  "status": "frozen_before_execution",
+  "scope": "two CAS sources, original train/development split only; no main task test image or label, no GDCLD",
+  "sources": [
+    "Moxi_UAV_0.2m",
+    "Jiuzhai_UAV_0.2m"
+  ],
+  "old_config_sha256": "a206bdd26862a09009f51b2d75db93ef9f0ef40dc7b44f28e9335458e36c2bdd",
+  "split_audit_sha256": "41aa6a111b7568d7aca75e6a4e316741be61ce83f83f13058a4cf5309421caa8",
+  "cache_audit_sha256": "97d66811177fa152d25f0ad91d08f5190125b1dc4f5dfdfebb8a51424a99e26a",
+  "weights": "weights/resnet50/resnet50-0676ba61.pth",
+  "weights_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+  "initial_model_sha256": "27bfa812af99f0e7b724c9c84cd45de23b4dd0c022ffc9ac391eacf7b58f6465",
+  "train_scales_m": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "evaluation_scales": "0.2 original and matched training scale",
+  "normalization": "RGB/255 ImageNet; zero originally invalid image pixels, preserve original labels/valid mask",
+  "architecture": "DeepLabV3+ ResNet50 pretrained as old run, train all",
+  "seed": 17,
+  "train_count": 237,
+  "val_count": 71,
+  "batch": 8,
+  "updates": 400,
+  "optimizer": "Adam 0.0001, no scheduler",
+  "loss": "valid BCE + batch pooled Dice",
+  "augmentation": "same keyed flip/90-degree geometry as old run",
+  "precision": "FP32",
+  "endpoint": "last; no early stopping or selection",
+  "downsample": "masked normalized Gaussian antialias then area resize and bilinear restore; old cache reused, no mixing",
+  "old_reuse": "0.5 and 4.0 models and matched metrics; verify source hashes, protocol, checkpoint, state",
+  "new_runs": "two sources times 1m and 2m; 4 training and 12 evaluations total",
+  "freeze_before_execution": true,
+  "runner_sha256": "f2cb3b32fa709d42d70bee7f464684dd888267c378e87ec1c2feae8a334b5e42"
+}
