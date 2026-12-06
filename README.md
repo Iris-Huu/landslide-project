@@ -55,14 +55,14 @@
 
 ## 4. 已完成工作
 
-- **数据审计与配准：**完成冻结空间清单、E2等样本清单、NoData规则及B局部配准/缓冲审计；证据见[清单汇总](data/interim/splits/e2_equal237_candidates_v1/summary.json)、[配准目录](data/interim/registration/)及[已有哈希核验](data/interim/audits/e0_e3_inventory_hash_check_20261205.json)。
-- **预训练基线及实现诊断：**DeepLab/ResNet-50、SegFormer/MiT-B2均使用ImageNet预训练编码器、随机分割头、基础几何增强、Adam 1e-4和末次检查点；固定预算分别为400、200次成功更新，batch8、FP32。早期A484单种子3000步无增强/增强对照和随机划分重叠诊断是历史开发证据，不等于当前E2协议。详见[3000步对照](experiments/uav_A484_pretrain_compare_Lusxvnfp/summary.json)和[随机划分诊断](experiments/uav_A_random_split_diagnostic_gBuidxzm/summary.json)。
-- **E2两骨干：**完成A/B/C/D各三种子训练、既有正式目标测试及配对空间统计；原始结果为[DeepLab汇总](experiments/deeplab_n237_target_test_xYpsv4Wh/summary.json)和[SegFormer汇总](experiments/segformer_n237_target_test_J6T3HoXi/summary.json)。
-- **DINO两版本：**LVD1689M、SAT493M分别完成A/B/C/D × 17/42/123共24个冻结编码器线性头训练组合，其中LVD A seed17复用经恢复审计的开发运行。仅A有开发验证；该矩阵正式测试和空间统计未执行。见[矩阵清单](experiments/dinov3_n237_controlled_800_v1/matrix_inventory.json)及[来源记录](experiments/dinov3_n237_controlled_800_v1/matrix_provenance.json)。
-- **分辨率：**已完成Moxi town、Jiuzhai各五训练档、三种子的预定匹配/失配开发比较，seed17探索后固定重复方案；见[比较结果](experiments/resolution_three_seed_development_v1/paired_comparisons.json)及[逐种子CSV](experiments/resolution_three_seed_development_v1/paired_comparisons.csv)。A′的统一额外模糊σ当前**不可辨识**，不是σ=0，也不是贡献为零，见[A′可行性审计](data/interim/provenance/sat154_training_blur_fit_v1/feasibility_audit_20261207.json)。
-- **E3开发：**从对应种子的D237模型出发，完成额外400步的源域续训、M2逐通道CDF匹配、基础EMA和简化二分类ClassMix三种子开发；结果见[seed17](experiments/e3_seed17_budget_400_continuation_v1/summary.json)及[seed42/123](experiments/e3_seed42_123_budget_400_continuation_v1/summary.json)。M2不是FDA，基础EMA及简化ClassMix不是完整DACS或MIC。
-- **SAM 3.1：**固定8张A训练影像的GPU推理检查产生7个提示框、5个候选掩码，4个接受、3个拒绝；两次成功更新及恢复重放检查通过。见[推理检查](experiments/e3_m4_sam31_smoke_v1/summary.json)和[训练集成检查](experiments/e3_m4_online_integration_smoke_v1/summary.json)。这只支持接口可运行，不代表正式M4或质量提升。
-- **组织与复现：**本README为唯一维护的项目文字说明；配置、清单、指标、日志和源码快照保留机器可读证据。原始数据、权重和大型运行产物不随Git分发；历史运行入口及配置因哈希和恢复语义保留。
+- 数据审计与配准：完成冻结空间清单、E2等样本清单、NoData规则及B局部配准/缓冲审计；证据见[清单汇总](data/interim/splits/e2_equal237_candidates_v1/summary.json)、[配准目录](data/interim/registration/)及[已有哈希核验](data/interim/audits/e0_e3_inventory_hash_check_20261205.json)。
+- 预训练基线及实现诊断：DeepLab/ResNet-50、SegFormer/MiT-B2均使用ImageNet预训练编码器、随机分割头、基础几何增强、Adam 1e-4和末次检查点；固定预算分别为400、200次成功更新，batch8、FP32。早期A484单种子3000步无增强/增强对照和随机划分重叠诊断是历史开发证据，不等于当前E2协议。详见[3000步对照](experiments/uav_A484_pretrain_compare_Lusxvnfp/summary.json)和[随机划分诊断](experiments/uav_A_random_split_diagnostic_gBuidxzm/summary.json)。
+- E2两骨干：完成A/B/C/D各三种子训练、既有正式目标测试及配对空间统计；原始结果为[DeepLab汇总](experiments/deeplab_n237_target_test_xYpsv4Wh/summary.json)和[SegFormer汇总](experiments/segformer_n237_target_test_J6T3HoXi/summary.json)。
+- DINO两版本：LVD1689M、SAT493M分别完成A/B/C/D × 17/42/123共24个冻结编码器线性头训练组合，其中LVD A seed17复用经恢复审计的开发运行。仅A有开发验证；该矩阵正式测试和空间统计未执行。见[矩阵清单](experiments/dinov3_n237_controlled_800_v1/matrix_inventory.json)及[来源记录](experiments/dinov3_n237_controlled_800_v1/matrix_provenance.json)。
+- 分辨率：已完成Moxi town、Jiuzhai各五训练档、三种子的预定匹配/失配开发比较，seed17探索后固定重复方案；见[比较结果](experiments/resolution_three_seed_development_v1/paired_comparisons.json)及[逐种子CSV](experiments/resolution_three_seed_development_v1/paired_comparisons.csv)。A′的统一额外模糊σ当前不可辨识，不是σ=0，也不是贡献为零，见[A′可行性审计](data/interim/provenance/sat154_training_blur_fit_v1/feasibility_audit_20261207.json)。
+- E3开发：从对应种子的D237模型出发，完成额外400步的源域续训、M2逐通道CDF匹配、基础EMA和简化二分类ClassMix三种子开发；结果见[seed17](experiments/e3_seed17_budget_400_continuation_v1/summary.json)及[seed42/123](experiments/e3_seed42_123_budget_400_continuation_v1/summary.json)。M2不是FDA，基础EMA及简化ClassMix不是完整DACS或MIC。
+- SAM 3.1：固定8张A训练影像的GPU推理检查产生7个提示框、5个候选掩码，4个接受、3个拒绝；两次成功更新及恢复重放检查通过。见[推理检查](experiments/e3_m4_sam31_smoke_v1/summary.json)和[训练集成检查](experiments/e3_m4_online_integration_smoke_v1/summary.json)。这只支持接口可运行，不代表正式M4或质量提升。
+- 组织与复现：本README为唯一维护的项目文字说明；配置、清单、指标、日志和源码快照保留机器可读证据。原始数据、权重和大型运行产物不随Git分发；历史运行入口及配置因哈希和恢复语义保留。
 
 ## 5. 主要结果与结论边界
 
@@ -129,9 +129,9 @@ M2相对同预算对照三个种子均下降；EMA和简化ClassMix相对原始D
 
 ### 证据支持与不能推出的结论
 
-**现有证据支持：**在当前数据组成和固定目标测试区，两骨干的四单元平台、地域和交互比较具有所列空间统计；合成退化与训练/输入匹配会改变当前开发域预测；M2有一致的开发负结果，EMA与简化ClassMix存在种子差异。
+现有证据支持：在当前数据组成和固定目标测试区，两骨干的四单元平台、地域和交互比较具有所列空间统计；合成退化与训练/输入匹配会改变当前开发域预测；M2有一致的开发负结果，EMA与简化ClassMix存在种子差异。
 
-**尚不能推出：**同址平台差距方向已确定，或区间跨零意味着等效；平台与地域效应可脱离交互解释成单一纯因果因素；合成退化能换算真实传感器对平台差距的贡献；分辨率或适配结果已跨地区推广。A′统一σ不可辨识，不将未估计的贡献写为零；也不将开发验证包装成正式测试。
+尚不能推出：同址平台差距方向已确定，或区间跨零意味着等效；平台与地域效应可脱离交互解释成单一纯因果因素；合成退化能换算真实传感器对平台差距的贡献；分辨率或适配结果已跨地区推广。A′统一σ不可辨识，不将未估计的贡献写为零；也不将开发验证包装成正式测试。
 
 ## 6. 当前问题与限制
 
@@ -159,7 +159,7 @@ M2相对同预算对照三个种子均下降；EMA和简化ClassMix相对原始D
 4. **M4正式适配。** 先确定M3/M4教师视图、在线/离线伪标签、阈值与公平对照；交付冻结方案、训练记录及评价。现有两步检查不满足正式完成标准。
 5. **E4外部事件。** 核实GDCLD影像/标签对齐、CRS和有效区，冻结独立事件及整景评价；交付IoU、误报面积和限制说明。仅有资产或探索性对齐不算完成。
 
-**可选增强：**在明确科学问题与资源后扩展独立地理区域、分辨率条件或环境恢复检查。已有两来源分辨率三种子开发已完成，不重复列为待启动；A′已有不可辨识结论，不继续无边界追σ。
+可选增强：**在明确科学问题与资源后扩展独立地理区域、分辨率条件或环境恢复检查。已有两来源分辨率三种子开发已完成，不重复列为待启动；A′已有不可辨识结论，不继续无边界追σ。
 
 ## 8. 代码结构与复现指南
 
