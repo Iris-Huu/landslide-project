@@ -1,6 +1,6 @@
 # 卫星到无人机的跨平台滑坡分割
 
-本项目研究跨平台、跨地域滑坡分割的**性能差距及无目标训练标签适配**。DeepLab/SegFormer 已完成 N237 四单元三种子训练、既有目标测试和空间统计；DINO 两版本 24 个训练组合完成但尚未进行该矩阵的正式测试；分辨率匹配/失配和 E3 四方法完成三种子开发。SAM 3.1 已通过接口与两步训练集成检查，正式 M4 和 E4 外部评价尚未完成。
+本项目研究跨平台、跨地域滑坡分割的**性能差距及无目标训练标签适配**。DeepLab/SegFormer 与 DINO 两版本 N237 四单元三种子已完成既有目标测试和空间统计；分辨率匹配/失配、DACS、MIC及M4匹配对照已完成三种子开发。零样本对照及适配正式评价尚未完成，E4外部评价留待下周。
 
 ## 1. 项目概述
 
@@ -14,15 +14,16 @@
 
 ## 2. 当前状态摘要
 
-**核验日期：2026-12-07。** 下表的“开发验证”不等于最终测试；模型训练、评价和统计分别计数。历史配置的 `status` 记录其冻结或编写时状态，后续成果以对应运行结果为准，不反向改写历史配置。
+**核验日期：2026-12-09。** 下表的“开发验证”不等于最终测试；模型训练、评价和统计分别计数。历史配置的 `status` 记录其冻结或编写时状态，后续成果以对应运行结果为准，不反向改写历史配置。
 
 | 阶段 | 目标 | 已完成成果 | 当前完成层级 | 剩余工作 |
 |---|---|---|---|---|
 | E0 | 数据质量、空间划分、配准及有效区 | 冻结主任务划分与N237清单；已有NoData、局部配准、哈希和缓冲审计 | 实现、既有数据检查 | 披露局部配准与跨来源地理覆盖限制 |
-| E1 | 目标域有监督参考 | DeepLab A_N237/A484、SegFormer A_N237各三种子及既有目标测试 | 训练、最终评价、统计 | 参考不是保证达到的数值上界；DINO新矩阵评价另计 |
-| E2 | 分离平台与地域差异，探索分辨率 | DeepLab/SegFormer四单元各三种子既有目标测试及析因统计；DINO两版本24/24训练；分辨率两来源三种子开发 | 两骨干最终评价与统计；DINO训练；分辨率开发 | DINO矩阵最终评价和空间统计未完成；分辨率地理外推及正式评价方案未冻结 |
-| E3 | 无目标训练人工标签适配 | M2、基础EMA、简化ClassMix及同预算源域对照完成400步三种子开发；SAM 3.1接口检查 | 实现、真实GPU检查、三种子开发 | 完整DACS/MIC对照、M4正式训练及最终评价未完成 |
-| E4 | 独立事件外部验证 | 保留GDCLD Lushan资产与探索性对齐审计 | 数据准备和探索检查 | 核实CRS、有效区及独立事件；正式整景评价和统计未完成 |
+| E1 | 目标域有监督参考 | DeepLab A_N237/A484、SegFormer A_N237各三种子及既有目标测试 | 训练、最终评价、统计 | 参考不是保证达到的数值上界 |
+| E2 | 分离平台与地域差异，探索分辨率 | DeepLab/SegFormer及DINO两版本四单元三种子目标测试和统计；分辨率两来源三种子开发完成 | 目标评价与统计；分辨率开发 | A′统一σ不可辨识，后续处理待学长确认；模型计算预算不同 |
+| E3 | 无目标训练人工标签适配 | 项目条件下DACS及DACS+MIC三种子开发完成；[数值设置匹配的源域续训和基础EMA共同对照](experiments/e3_dacs_matched_controls_v1/summary.json)各三种子完成；M2、简化ClassMix有既有开发记录 | 400步固定端点开发验证与共同对照 | 零样本对照及适配最终评价和空间统计待完成 |
+| M4 / 零样本 | M4三种子匹配开发完成，零样本待开展 | 原图教师EMA与SAM在线精修配对；τ由seed17开发集选择 | 开发完成 | 同一区域开发重复，正式评价待统一安排 |
+| E4 | 独立事件外部验证 | 保留GDCLD Lushan资产与探索性对齐审计 | 数据准备和探索检查 | 留待下周；核实CRS、有效区及独立事件，正式整景评价和统计未完成 |
 
 ## 3. 数据与评价协议
 
@@ -46,8 +47,8 @@
 
 - **E1/E2 A有监督训练**允许读取冻结A训练人工标签。**E3目标训练**仅使用A484影像及无标签推理有效区，禁止读取A训练人工标签；少量超参数可按预先规定的开发协议使用71张验证及其标签。
 - 有标签源域与允许的评价采用标签辅助离线有效区：忽略与边缘四连通的纯黑背景、保留标签正类和白色。E3目标训练的有效区不依赖标签，不能保护无法辨认的边缘黑色正类。
-- 149张主任务测试图块在开发期间暂时封存；最终模型、参数、检查点与评价规则冻结并事前写定后统一评价，不根据测试成绩返回调参。E4保留区也不作为开发数据。
-- **测试访问已有历史。** 历史A484和当前DeepLab/SegFormer结果曾使用主任务测试；DeepLab结果早于SegFormer预算冻结已公布，整个研究不能称为全程盲测。记录中未发现新DINO矩阵或E3开发正式测试。既有记录不是对所有历史操作系统访问的完整审计。
+- 149张主任务测试图块已用于既有正式评价；今后的适配评价须先冻结模型、参数、检查点与评价规则，不根据测试成绩返回调参。E4保留区不作为开发数据。
+- **测试访问已有历史。** 历史A484、DeepLab/SegFormer和其他既有评价曾使用主任务测试；DINO矩阵本轮在冻结方案后评价，整个研究不能称为全程盲测。DACS、MIC及M4仍为开发验证，正式评价与空间统计待统一安排。既有记录不是对所有历史操作系统访问的完整审计。
 
 ### 指标和不确定性
 
@@ -58,10 +59,10 @@
 - **数据审计与配准：**完成冻结空间清单、E2等样本清单、NoData规则及B局部配准/缓冲审计；证据见[清单汇总](data/interim/splits/e2_equal237_candidates_v1/summary.json)、[配准目录](data/interim/registration/)及[已有哈希核验](data/interim/audits/e0_e3_inventory_hash_check_20261205.json)。
 - **预训练基线及实现诊断：**DeepLab/ResNet-50、SegFormer/MiT-B2均使用ImageNet预训练编码器、随机分割头、基础几何增强、Adam 1e-4和末次检查点；固定预算分别为400、200次成功更新，batch8、FP32。早期A484单种子3000步无增强/增强对照和随机划分重叠诊断是历史开发证据，不等于当前E2协议。详见[3000步对照](experiments/uav_A484_pretrain_compare_Lusxvnfp/summary.json)和[随机划分诊断](experiments/uav_A_random_split_diagnostic_gBuidxzm/summary.json)。
 - **E2两骨干：**完成A/B/C/D各三种子训练、既有正式目标测试及配对空间统计；原始结果为[DeepLab汇总](experiments/deeplab_n237_target_test_xYpsv4Wh/summary.json)和[SegFormer汇总](experiments/segformer_n237_target_test_J6T3HoXi/summary.json)。
-- **DINO两版本：**LVD1689M、SAT493M分别完成A/B/C/D × 17/42/123共24个冻结编码器线性头训练组合，其中LVD A seed17复用经恢复审计的开发运行。仅A有开发验证；该矩阵正式测试和空间统计未执行。见[矩阵清单](experiments/dinov3_n237_controlled_800_v1/matrix_inventory.json)及[来源记录](experiments/dinov3_n237_controlled_800_v1/matrix_provenance.json)。
+- **DINO两版本：**LVD1689M、SAT493M分别完成A/B/C/D × 17/42/123共24个冻结编码器线性头训练与目标测试及空间统计，其中LVD A seed17参与过预算开发并复用经恢复审计的运行。见[矩阵清单](experiments/dinov3_n237_controlled_800_v1/matrix_inventory.json)、[测试冻结方案](configs/protocols/current/dinov3_n237_target_test_frozen_v1.json)和[测试结果](experiments/dinov3_n237_target_test_final_v1/summary.json)。
 - **分辨率：**已完成Moxi town、Jiuzhai各五训练档、三种子的预定匹配/失配开发比较，seed17探索后固定重复方案；见[比较结果](experiments/resolution_three_seed_development_v1/paired_comparisons.json)及[逐种子CSV](experiments/resolution_three_seed_development_v1/paired_comparisons.csv)。A′的统一额外模糊σ当前**不可辨识**，不是σ=0，也不是贡献为零，见[A′可行性审计](data/interim/provenance/sat154_training_blur_fit_v1/feasibility_audit_20261207.json)。
 - **E3开发：**从对应种子的D237模型出发，完成额外400步的源域续训、M2逐通道CDF匹配、基础EMA和简化二分类ClassMix三种子开发；结果见[seed17](experiments/e3_seed17_budget_400_continuation_v1/summary.json)及[seed42/123](experiments/e3_seed42_123_budget_400_continuation_v1/summary.json)。M2不是FDA，基础EMA及简化ClassMix不是完整DACS或MIC。
-- **SAM 3.1：**固定8张A训练影像的GPU推理检查产生7个提示框、5个候选掩码，4个接受、3个拒绝；两次成功更新及恢复重放检查通过。见[推理检查](experiments/e3_m4_sam31_smoke_v1/summary.json)和[训练集成检查](experiments/e3_m4_online_integration_smoke_v1/summary.json)。这只支持接口可运行，不代表正式M4或质量提升。
+- **M4匹配开发：**八组400步固定端点已完成。τ=0.5由seed17及同一区域开发集按预定规则选择；原图教师匹配M3与M4的对照及限制见第5节。[逐种子结果与运行统计](experiments/e3_m3_original_m4_400_v1/comparison.json)、[中断重启记录](experiments/e3_m3_original_m4_restart_v1/restart.json)。
 - **组织与复现：**本README为唯一维护的项目文字说明；配置、清单、指标、日志和源码快照保留机器可读证据。原始数据、权重和大型运行产物不随Git分发；历史运行入口及配置因哈希和恢复语义保留。
 
 ## 5. 主要结果与结论边界
@@ -86,6 +87,24 @@
 
 DeepLab A484正式测试为30.06±6.08%，比A_N高1.94个百分点，配对空间区间[−0.97,+5.46]；固定更新次数带来不同重复曝光，不能当成纯样本量因果效应。[样本量对照](experiments/uav_A484_fixed400_target_test_DSgeMsXa/summary.json)
 
+### DINO矩阵目标测试及析因统计
+
+下表为149张主测试的去重拼图IoU（%），三种子均值±样本标准差；逐种子的IoU/F1/Precision/Recall/Boundary F1和访问记录见[完整结果](experiments/dinov3_n237_target_test_final_v1/summary.json)。使用对应编码器归一化、0.5阈值、原28个空间块和10,000次配对空间bootstrap；LVD A seed17参与预算开发，主测试此前也已有访问，不能称为全程盲测。
+
+| 编码器 | A | B | C | D |
+|---|---:|---:|---:|---:|
+| LVD1689M | 16.50±0.71 | 5.51±0.71 | 17.96±0.35 | 10.84±1.24 |
+| SAT493M | 11.71±0.88 | 3.01±0.46 | 19.42±0.23 | 2.76±0.56 |
+
+| 对比，IoU百分点 | LVD及95%空间区间 | SAT及95%空间区间 |
+|---|---:|---:|
+| 同址A−B | +10.99 [5.78,16.09] | +8.70 [4.40,12.63] |
+| 平台：卫星−无人机 | −9.05 [−14.20,−4.67] | −12.68 [−17.71,−7.77] |
+| 地域：其他−目标 | +3.40 [0.14,7.47] | +3.73 [−0.14,7.78] |
+| 平台×地域交互 | +3.87 [−0.97,8.51] | −7.96 [−14.95,−2.23] |
+
+空间区间条件于当前区域和固定模型，不代表跨事件不确定性；种子样本标准差另列。DINO冻结编码器、只训练线性头800×4，DeepLab/SegFormer训练全网络且分别为400×8/200×8；曝光量相近不代表计算或优化预算相同。原DeepLab评价器的冻结源码与当前版本仅有SegFormer预处理检查差异；本轮使用原快照的读图及输入函数、原拼图/边界/统计实现，适配本批DINO头检查点格式。
+
 ### DINO A单元开发验证
 
 下表为**71张开发验证图块**的有效像素池化IoU（%），三个种子的均值±样本标准差；完整逐种子和训练身份见[矩阵清单](experiments/dinov3_n237_controlled_800_v1/matrix_inventory.json)。
@@ -95,7 +114,7 @@ DeepLab A484正式测试为30.06±6.08%，比A_N高1.94个百分点，配对空�
 | LVD1689M | 27.72 / 29.74 / 29.40 | 28.95±1.08 |
 | SAT493M | 16.18 / 20.00 / 21.81 | 19.33±2.87 |
 
-800步在LVD A seed17开发观察后确定；冻结编码器线性头、batch4与全网络DeepLab/SegFormer训练不构成相同计算或优化预算。B/C/D只训练，没有目标开发验证；该新矩阵**尚未正式测试或计算四单元效应**。
+800步在LVD A seed17开发观察后确定；冻结编码器线性头、batch4与全网络DeepLab/SegFormer训练不构成相同计算或优化预算。该表仅报告A单元开发验证；B/C/D未进行对应目标开发验证。四单元的正式目标测试与析因统计已完成，见上一节。
 
 ### 分辨率三种子开发比较
 
@@ -114,18 +133,65 @@ DeepLab A484正式测试为30.06±6.08%，比A_N高1.94个百分点，配对空�
 
 Moxi三个差值在四档均为三个种子同向正；Jiuzhai的U均为正，L和M在0.5m随种子改变方向。合成处理为掩膜加权高斯抗混叠→面积降采样→双线性恢复原网格，标签与有效区不变；标称0.5/1/2/4m中间尺寸分别为205/102/51/26像素。它不是实测传感器PSF。三种子方案在观察seed17后固定，不是独立区域或完全盲选确认。
 
-### E3四方法400步开发
+### E3 400步开发汇总
 
-下表为**71张开发验证图块**的有效像素池化IoU（%）及相对同种子、同预算源域续训的配对差值（百分点）；均为三个种子的均值±样本标准差。完整逐种子、0/200/400步指标和恢复记录见上节E3结果。
+以下均为71张开发验证图块的有效像素池化IoU（%），三个种子的均值±**种子样本标准差**；差值使用同种子配对的IoU百分点。各组均从对应E2 D初始化并训练额外400步，取最终学生；400步不代表训练充分。
 
-| 方法 | 400步IoU | 相对同预算源域续训 |
+**共同数值设置的DACS/MIC比较：**采用匹配的源域续训和基础EMA共同对照；DACS另外使用类别混合、强增强、置信权重和自适应EMA，MIC在DACS上增加掩码一致性损失。
+
+| 方法 | 开发IoU（%，均值±种子样本标准差） | 主要比较 |
+|---|---:|---|
+| 匹配源域续训 | 14.13±7.55 | 共同数值设置的源域对照 |
+| 匹配基础EMA | 11.15±4.54 | 共同数值设置的基础EMA对照 |
+| DACS | 24.77±5.21 | 相对匹配源域续训+10.64个百分点；相对匹配基础EMA+13.62个百分点 |
+| DACS+MIC | 28.91±7.33 | 相对DACS+4.14个百分点；seed17为−0.56个百分点 |
+
+DACS相对匹配源域续训在seed42为−1.02个百分点；MIC相对DACS在seed17下降，不能称为所有种子稳定提升。[匹配对照及历史比较](experiments/e3_dacs_matched_controls_v1/summary.json)、[DACS逐种子](experiments/e3_dacs_mechanism_development_v1/summary.json)和[MIC逐种子](experiments/e3_mic_development_v1/summary.json)保留配置、运行成本和访问证据。历史对照与新对照的设置不同，只作历史说明。
+
+**原图教师M3/M4比较：**M3以原图作为教师输入，M4在相同EMA基础上增加SAM3.1在线精修；标签和有效区的变化属于M4方法差异。历史增强视图EMA及DACS/MIC不作为该组的完全匹配对照。
+
+| 方法 | 开发IoU（%，均值±种子样本标准差） | 相对匹配M3 |
 |---|---:|---:|
-| 仅源域续训 | 9.76±4.67 | 0 |
-| M2逐通道CDF匹配 | 2.81±2.90 | −6.94±1.99 |
-| 基础EMA | 10.49±2.86 | +0.74±7.50 |
-| 简化ClassMix | 13.64±4.67 | +3.88±9.34 |
+| 原图教师匹配M3 | 11.98±1.16 | — |
+| M4，τ=0.5 | 17.31±4.66 | +5.33个百分点，三种子均为正 |
 
-M2相对同预算对照三个种子均下降；EMA和简化ClassMix相对原始D模型均为正，但相对同预算对照在seed17/42为正、seed123为负，不能声称净收益跨种子稳定。SAM检查没有目标标签精度结论，也不能证明适配提升。
+M4三个种子的Precision均下降。τ由seed17及同一区域开发集从0.4/0.5/0.6中按预定规则选出，seed42/123也是同一区域开发重复，不能代表独立区域或正式测试收益。seed42 M4中断时没有完整恢复点，之后从原始E2 D重新初始化训练，**不是完整续训**；[结果及运行统计](experiments/e3_m3_original_m4_400_v1/comparison.json)、[τ选择](experiments/e3_m3_original_m4_400_v1/tau_selection.json)、[重启记录](experiments/e3_m3_original_m4_restart_v1/restart.json)。
+
+**历史开发对照：**原源域续训、M2逐通道CDF匹配、增强视图基础EMA及简化ClassMix的结果保留在[seed17](experiments/e3_seed17_budget_400_continuation_v1/summary.json)和[seed42/123](experiments/e3_seed42_123_budget_400_continuation_v1/summary.json)。M2在三个种子均低于当时源域对照；EMA和简化ClassMix的配对差值跨种子方向不一。这些历史数值不与上面两组混排为完全匹配比较。
+
+### DACS机制核对与实现状态
+
+依据[DACS原论文](https://openaccess.thecvf.com/content/WACV2021/papers/Tranheden_DACS_Domain_Adaptation_via_Cross-Domain_Mixed_Sampling_WACV_2021_paper.pdf)及[官方代码固定版本 `cc6a87f`](https://github.com/vikolss/DACS/tree/cc6a87f23b1c81ae32edad767b9772258774a974)：源标签选取约一半出现的类别，粘贴到目标伪标签图；源监督损失与混合损失共同训练，混合图使用颜色扰动及高斯模糊。论文伪代码写当前网络产生伪标签；该官方版本实际使用EMA教师，更新系数前期为 `min(1-1/(迭代+1), 0.99)`。官方实现以0.968阈值下的高置信比例给目标伪标签统一加权，源标签区域权重为1，并非逐像素丢弃所有低置信预测。
+
+现有EMA实现覆盖教师和伪标签，简化ClassMix覆盖源类别混合，但使用逐像素置信筛选，缺少上述统一置信权重和混合后强增强，不能直接改名为DACS。新增独立[机制实现](src/training/e3_dacs.py)采用EMA、二分类ClassMix、统一置信加权和颜色/模糊增强，源/目标有效区随混合传播；原实现未改动。它有意沿用项目DeepLabV3+/ResNet-50、ImageNet初始化、BCE+Dice、冻结学生BN和现有E3数据设置，不同于论文的多类交叉熵、DeepLab-v2/ResNet-101、SGD与长预算。候选实现使用现有0.95阈值、逐图有效目标像素置信比例、教师eval及EMA浮点缓冲；官方代码采用0.968、批次比例且教师处于train模式。二分类加权Dice及NoData处理是项目扩展，故只能称为项目条件下的DACS机制复现，不是论文成绩复现。
+
+[候选配置](configs/protocols/current/e3_dacs_mechanism_candidate_v1.json)经CPU合成及真实GPU小批恢复重放检查后，固定为[本轮开发方案](experiments/e3_dacs_mechanism_development_v1/frozen_config.json)：三个种子各从对应E2 D末次模型开始，额外400次成功更新，D237有标签源域与A484无标签影像，固定0.5阈值仅在终点评价71张开发验证图块。训练入口为[run_e3_dacs_development_v1.py](scripts/training/run_e3_dacs_development_v1.py)，[恢复入口](scripts/training/resume_e3_dacs_development_v1.py)核验并跳过已完成种子；若评价中断，访问标记阻止自动重复评价。[检查记录](experiments/e3_dacs_mechanism_checks_v1/result.json)和[结果汇总](experiments/e3_dacs_mechanism_development_v1/summary.json)保留恢复、访问、损失、覆盖和资源证据。三个种子均完成，未打开主测试或E4。400步只是受控开发端点。
+
+| 种子 | 开发验证 IoU / F1 / Precision / Recall（%） | 相对初始IoU | 相对匹配源域续训IoU | 相对匹配基础EMA IoU |
+|---|---:|---:|---:|---:|
+| 17 | 30.39 / 46.61 / 41.61 / 52.98 | +18.92点 | +24.27点 | +17.51点 |
+| 42 | 20.10 / 33.47 / 46.62 / 26.11 | +9.01点 | −1.02点 | +5.53点 |
+| 123 | 23.83 / 38.48 / 69.51 / 26.61 | +19.05点 | +8.66点 | +17.83点 |
+| 均值±样本标准差 | 24.77±5.21 / 39.52±6.63 / 52.58±14.87 / 35.23±15.37 | +15.66±5.76点 | +10.64±12.76点 | +13.62±7.01点 |
+
+上述主比较使用[新匹配共同对照](experiments/e3_dacs_matched_controls_v1/summary.json)：相对源域续训均值+10.64点，seed42为−1.02点；相对基础EMA均值+13.62点，三个种子均为正。历史对照对应的旧差值分别为+15.01和+14.28点，仅作历史记录。历史/新源域续训seed42分别为7.51%和21.12%；差异原因未确定，不推测归因。历史对照在200步评价后续训且未完整记录确定性/TF32开关；新共同对照与DACS共享确定性FP32、禁用TF32、初始化及源域轨迹。方法特有的混合、强增强、置信权重和自适应EMA仍不同；强模糊会影响有效区边缘附近的影像值。这是开发集结果，不能据此选择测试方案或宣称普遍收益。
+
+### MIC机制与项目适配
+
+依据[MIC论文](https://openaccess.thecvf.com/content/CVPR2023/papers/Hoyer_MIC_Masked_Image_Consistency_for_Context-Enhanced_Domain_Adaptation_CVPR_2023_paper.pdf)及[官方代码固定版本 `2f932a9`](https://github.com/lhoyer/MIC/tree/2f932a98b5dd9f598aaeb32411863ceea0809314)：MIC作为基础UDA的附加损失，教师用完整目标影像生成伪标签和置信权重，学生对先颜色增强再进行64像素块随机遮挡的目标影像预测；参考配置遮挡概率0.7、损失权重1，并在整个有效目标区域计算一致性，而非只对遮挡像素计算。遮挡值为归一化后的0。
+
+本项目的[独立MIC分支](src/training/e3_mic.py)叠加在既有DACS损失上，复用其完整图EMA教师、二分类伪标签和仅基于有效像素的逐图置信比例；保留原DACS混合、强增强、权重及损失。MIC的掩码/颜色增强使用独立随机流，额外学生前向保存并恢复Torch随机状态；关闭MIC时走原DACS路径。项目使用二分类加权BCE+Dice、置信阈值0.95、DACS教师上限0.99和冻结学生BN，区别于参考配置中的多类交叉熵、0.968阈值与0.999教师；采用DeepLabV3+/ResNet-50、D237/A484及400步预算，不声称复现论文成绩。颜色模糊可能影响有效区边缘附近的影像值。
+
+[固定开发方案](experiments/e3_mic_development_v1/frozen_config.json)从对应E2 D初始模型和新优化器开始，三个种子各额外400步，最后一次学生模型仅评价既定71张开发验证块；[检查记录](experiments/e3_mic_checks_v1/result.json)和[结果汇总](experiments/e3_mic_development_v1/summary.json)保留恢复、访问、损失、掩码和资源证据。MIC关闭时与DACS更新一致，MIC额外前向不改变基础随机流；三种子源/目标采样轨迹及逐段基础混合像素计数核对通过。未打开主测试或E4。
+
+| 种子 | DACS+MIC开发验证 IoU / F1 / Precision / Recall（%） | 相对DACS IoU | 相对匹配源域续训 IoU | 相对匹配基础EMA IoU |
+|---|---:|---:|---:|---:|
+| 17 | 29.83 / 45.95 / 35.71 / 64.42 | −0.56点 | +23.71点 | +16.95点 |
+| 42 | 21.17 / 34.94 / 54.13 / 25.79 | +1.07点 | +0.05点 | +6.60点 |
+| 123 | 35.74 / 52.66 / 55.64 / 49.98 | +11.91点 | +20.57点 | +29.74点 |
+| 均值±样本标准差 | 28.91±7.33 / 44.52±8.95 / 48.49±11.09 / 46.73±19.52 | +4.14±6.78点 | +14.78±12.85点 | +17.76±11.59点 |
+
+相对DACS的开发集差值跨种子方向不一致，平均增益主要来自seed123；本结果不证明稳定收益或跨域泛化。400步只是受控开发端点，没有依据中间结果调整参数。
 
 ### 证据支持与不能推出的结论
 
@@ -139,7 +205,7 @@ M2相对同预算对照三个种子均下降；EMA和简化ClassMix相对原始D
 |---|---|---|---|
 | 工程：环境与历史资产 | 环境版本有记录但未完整锁定；历史DeepLab/SegFormer的6个 `best.pt` 原路径及早期3000步无增强端点原路径未找到 | 历史汇总不等于完整可重放运行 | 核对备份，记录依赖与源码快照；不伪称文件不存在于所有备份 |
 | 工程：源码和恢复兼容 | 共享训练器后来变化，历史运行含源码哈希保护；SegFormer从零完成，端到端中断恢复证据有限 | 直接用当前代码重放可能失败 | 使用各运行对应快照和哈希；不绕过保护 |
-| 实验：DINO及适配正式评价 | DINO 24训练完成但未正式测试；E3仅开发，完整DACS/MIC与M4未完成 | 不能报告完整矩阵效应或适配正式收益 | 先冻结检查点、对照与评价方案，再按方案执行 |
+| 实验：适配正式评价 | DINO 24模型目标测试及统计已完成；DACS/MIC与M4均完成三种子开发 | 不能把适配开发结果当正式测试收益 | 适配评价方案统一冻结后再执行 |
 | 不可辨识：A′与真实分辨率 | 154是连通组编号；8个训练窗口中5个最优值在零边界，局部配准和插值影响拟合 | 统一σ及真实平台差距解释比例未知 | 保留不可辨识结论，不无边界追σ或填零 |
 | 必须披露：预算和开发选择 | DeepLab 400×8、SegFormer 200×8、冻结DINO头800×4；部分种子及分辨率方案参与开发 | 曝光次数不等于相同计算/收敛；验证不是独立确认 | 分骨干报告预算与选择历史，不把开发结果用于无条件跨骨干排序 |
 | 必须披露：测试历史与地理外推 | 主测试已有历史访问；分辨率两来源各一个相对连通组，跨来源重叠和GDCLD CRS未完全确认 | 不能称全程盲测或跨事件泛化已证实 | 保留访问历史；正式方案冻结后评价，E4先核对数据与有效区 |
@@ -148,16 +214,9 @@ M2相对同预算对照三个种子均下降；EMA和简化ClassMix相对原始D
 
 以下是待规划任务，不代表本次运行授权。DACS/MIC是已确认的任务书要求；原任务书与反馈原件仍需归档，以核对细则和排期。
 
-**本周及此前待收束：**
+**本周剩余事项：**整理GitHub上传范围和轻量结果，核对环境、权重及历史缺失检查点的可追溯性；A′统一σ不可辨识，后续处理待学长确认。零样本对照以及适配方法的最终评价和空间统计尚未完成，须先冻结具体方案。
 
-1. **复现资产与协议核对。** 交付依赖/权重/源码快照对应关系及历史缺失检查点的备份核查；完成标准是关键结果可定位其配置、清单、输入哈希和可用检查点，无法恢复者明确标注。
-2. **DINO最终评价方案。** 交付事前登记的24个模型、预处理、目标集、指标及配对空间统计方案；完成标准是冻结记录经核对后完成评价与统计，不能把训练完成直接称为评价完成。
-3. **E3完整对照设计。** DACS/MIC按任务要求补齐机制与共同对照；交付方法覆盖、源域续训基线、标签授权和预算说明。完成标准取决于冻结方案及对应结果，不以现有简化ClassMix冒充完整实现。
-
-**下一阶段：**
-
-4. **M4正式适配。** 先确定M3/M4教师视图、在线/离线伪标签、阈值与公平对照；交付冻结方案、训练记录及评价。现有两步检查不满足正式完成标准。
-5. **E4外部事件。** 核实GDCLD影像/标签对齐、CRS和有效区，冻结独立事件及整景评价；交付IoU、误报面积和限制说明。仅有资产或探索性对齐不算完成。
+**下周及后续：**E4留待下周，先核实GDCLD影像/标签对齐、CRS和有效区，再冻结独立事件及整景评价。已有探索性对齐不等于完成外部评价。
 
 **可选增强：**在明确科学问题与资源后扩展独立地理区域、分辨率条件或环境恢复检查。已有两来源分辨率三种子开发已完成，不重复列为待启动；A′已有不可辨识结论，不继续无边界追σ。
 
@@ -179,13 +238,15 @@ M2相对同预算对照三个种子均下降；EMA和简化ClassMix相对原始D
 |---|---|---|
 | E0 | [N237清单构建](scripts/audit/e2_build_equal237_candidates_v1.py)、[NoData实现](src/data/nodata_v1.py) | 现有清单已冻结，不需为读取结果重建 |
 | E1/E2 | [固定步入口](scripts/training/uav_fixed_updates.py)、[DeepLab配置](configs/protocols/current/e2_n237_deeplab_formal_v1.json)、[SegFormer配置](configs/protocols/current/e2_n237_segformer_formal_v1.json) | 新运行须指定新输出路径；历史测试结果见第5节 |
-| DINO | [矩阵入口](scripts/training/run_dinov3_n237_controlled_800_v1.py)、[配置](configs/protocols/current/dinov3_n237_controlled_800_v1.json) | 训练和A开发验证已完成；DINO头需对应LVD/SAT冻结编码器和各自归一化 |
+| DINO | [矩阵入口](scripts/training/run_dinov3_n237_controlled_800_v1.py)、[测试冻结方案](configs/protocols/current/dinov3_n237_target_test_frozen_v1.json) | 24模型目标测试和统计已完成；头需对应LVD/SAT冻结编码器和各自归一化 |
 | 分辨率 | [三种子入口](scripts/training/run_resolution_three_seed_development_v1.py)、[冻结配置](configs/protocols/current/resolution_three_seed_development_v1.json) | 固定运行已完成且拒绝覆盖；[只读结果](experiments/resolution_three_seed_development_v1/paired_comparisons.json)优先 |
-| E3/M4 | [EMA实现](src/training/e3_ema_self_training.py)、[ClassMix实现](src/training/e3_classmix.py)、[M3/M4候选入口](scripts/training/run_e3_m3_m4_matched_development.py) | 候选入口与已完成E3历史续训不同；M4正式方案未定 |
-| 正式目标评价 | [评价入口](scripts/training/evaluate_checkpoints.py) | 须先冻结获准的协议、SHA256、模型与输出位置；DINO正式命令待方案确定后补充 |
+| E3/M4 | [EMA实现](src/training/e3_ema_self_training.py)、[ClassMix实现](src/training/e3_classmix.py)、[M3/M4开发入口](scripts/training/run_e3_m4_matched_400_v1.py) | 原图教师匹配三种子开发已完成；正式评价方案待定 |
+| 正式目标评价 | [通用入口](scripts/training/evaluate_checkpoints.py)、[本批DINO入口](scripts/training/evaluate_dinov3_n237_final_v1.py) | 固定方案和输出后执行；本批DINO结果已完成并保留逐模型记录 |
 | E4 | [GDCLD CRS假设](data/interim/audits/gdcld_lushan_crs_hypothesis.json)、[对齐探索](data/interim/audits/gdcld_lushan_positive_alignment.json) | 正式整景评价入口和协议待补 |
 
 原始影像和标签位于本机 `data/raw/`，ResNet-50、MiT-B2与DINO预训练权重位于 `weights/`，SAM代码及依赖位于 `/root/autodl-tmp/sam3_m4_assets/`；这些资产、虚拟环境和大型检查点不随Git分发。运行记录使用本机绝对路径，迁移时须逐项核对。现有环境记录包括Python 3.12.3、PyTorch 2.8.0+cu128、SMP 0.5.0；SAM另用NumPy 1.26.4、SciPy 1.15.3、timm 1.0.24。环境尚未完整锁定。
+
+**上传准备：**本页部分结果链接指向本机被Git忽略的 `experiments/` 目录，直接上传README不会同时发布这些结果；需先单独审阅并选择轻量JSON/CSV及其引用依赖。权重、原始影像、缓存和完整恢复状态不作为上传内容；仓库现有忽略规则不能代替对拟暂存文件及凭据的逐项检查。
 
 以下命令已核对为参数帮助或**只读已有结果**，不训练、不打开影像：
 

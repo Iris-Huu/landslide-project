@@ -1,0 +1,1425 @@
+{
+  "status": "completed",
+  "protocol": "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_n237_deeplab_target_test_v1.json",
+  "protocol_sha256": "61da248793e01ba8eab55a34198824bc5a627a80ee98950572b5e8b5e16f8a85",
+  "target_manifest_sha256": "1aaa646125630f56d2e030a67c2218a648242d4b3530ae56364f55077281f91c",
+  "runs": [
+    {
+      "id": "A_17",
+      "configuration": "A",
+      "seed": 17,
+      "checkpoint_sha256": "82d7849e97fc39dbececfb30f5e0a06ee5e54bcb5bc31eb11cc846dd2151529b",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_AN237_deeplab_fixed400_a0dildy8/seed17/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 500447,
+        "fp": 303467,
+        "fn": 854198,
+        "tn": 10608583
+      },
+      "metrics": {
+        "iou": 0.30181736818743243,
+        "f1": 0.46368619064848354,
+        "precision": 0.6225131046355705,
+        "recall": 0.3694303673656198
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 46738,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 4618,
+        "matched_true_pixels": 4504,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.08699328242569125,
+        "boundary_precision": 0.0988061106594206,
+        "boundary_recall": 0.07770340211165551
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "A_42",
+      "configuration": "A",
+      "seed": 42,
+      "checkpoint_sha256": "378d752385cdea3bba1198336c883a7a3b10af3ad15b0b40b67f3ee37aa45f36",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_AN237_seed42_400_qZQk3caH/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 449179,
+        "fp": 202518,
+        "fn": 905466,
+        "tn": 10709532
+      },
+      "metrics": {
+        "iou": 0.2884598465285908,
+        "f1": 0.4477591557172207,
+        "precision": 0.6892451553405954,
+        "recall": 0.3315842896109313
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 44347,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 5317,
+        "matched_true_pixels": 5182,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.10242623048278249,
+        "boundary_precision": 0.11989537060004059,
+        "boundary_recall": 0.08940031743841005
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "A_123",
+      "configuration": "A",
+      "seed": 123,
+      "checkpoint_sha256": "f3a1b6860761a3f6a5274828646bcd3fb02479595a64f2bed9b56ba605f9d87d",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_AN237_deeplab_fixed400_a0dildy8/seed123/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 413522,
+        "fp": 276998,
+        "fn": 941123,
+        "tn": 10635052
+      },
+      "metrics": {
+        "iou": 0.2534390182166074,
+        "f1": 0.4043898658543443,
+        "precision": 0.598855934657939,
+        "recall": 0.3052622642832624
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 48870,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 3848,
+        "matched_true_pixels": 3816,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.0717107238962336,
+        "boundary_precision": 0.07873951299365664,
+        "boundary_recall": 0.0658339659098751
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "B_17",
+      "configuration": "B",
+      "seed": 17,
+      "checkpoint_sha256": "1bc2af06baea30db47281e06d6890c2aae11424ed1fe3caafe51a6b8ad5992a8",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_B237_deeplab_fixed400_uRdxKNwz/seed17/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 507793,
+        "fp": 902913,
+        "fn": 846852,
+        "tn": 10009137
+      },
+      "metrics": {
+        "iou": 0.22493021220274295,
+        "f1": 0.3672539218348774,
+        "precision": 0.35995664582131215,
+        "recall": 0.3748531903192349
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 49785,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 3112,
+        "matched_true_pixels": 3102,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.05766387551639472,
+        "boundary_precision": 0.0625087877874862,
+        "boundary_recall": 0.0535159754330274
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "B_42",
+      "configuration": "B",
+      "seed": 42,
+      "checkpoint_sha256": "2c1e9ddd646529125bff65ece8333e53af32305c1521185c1b546d07dd1d1be9",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_B237_deeplab_fixed400_uRdxKNwz/seed42/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 540286,
+        "fp": 483916,
+        "fn": 814359,
+        "tn": 10428134
+      },
+      "metrics": {
+        "iou": 0.2938635160867657,
+        "f1": 0.45424190794952346,
+        "precision": 0.5275189855126234,
+        "recall": 0.39883954836876084
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 58581,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 4574,
+        "matched_true_pixels": 4491,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.07777836405042846,
+        "boundary_precision": 0.07807992352469231,
+        "boundary_recall": 0.07747912497412186
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "B_123",
+      "configuration": "B",
+      "seed": 123,
+      "checkpoint_sha256": "5553db43a5b1ee24bee066e65c368d86f858434a8d175ddbe452fc00478278a0",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_B237_deeplab_fixed400_uRdxKNwz/seed123/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 470702,
+        "fp": 637302,
+        "fn": 883943,
+        "tn": 10274748
+      },
+      "metrics": {
+        "iou": 0.2363024719031179,
+        "f1": 0.38227291018736326,
+        "precision": 0.4248197659936246,
+        "recall": 0.3474725850684128
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 59557,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 3692,
+        "matched_true_pixels": 3669,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.06263765548695287,
+        "boundary_precision": 0.06199103379955337,
+        "boundary_recall": 0.06329790904699469
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "C_17",
+      "configuration": "C",
+      "seed": 17,
+      "checkpoint_sha256": "aa292ea39a704a485817323856276b4b2078d5236a4a83cd20884a05dcb2a667",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_C237_deeplab_fixed400_KWGLx12u/seed17/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 743834,
+        "fp": 910695,
+        "fn": 610811,
+        "tn": 10001355
+      },
+      "metrics": {
+        "iou": 0.3283542426302454,
+        "f1": 0.49437752685620706,
+        "precision": 0.4495744710428164,
+        "recall": 0.5490988413938708
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 108798,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 7425,
+        "matched_true_pixels": 7296,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.08850514440562998,
+        "boundary_precision": 0.06824573981139359,
+        "boundary_recall": 0.12587123041888068
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "C_42",
+      "configuration": "C",
+      "seed": 42,
+      "checkpoint_sha256": "87380f620406133854c3e7da0d0978635f78a3eeb41b33033eef7a0c32fc7236",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_C237_deeplab_fixed400_KWGLx12u/seed42/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 395058,
+        "fp": 519482,
+        "fn": 959587,
+        "tn": 10392568
+      },
+      "metrics": {
+        "iou": 0.2107957464995702,
+        "f1": 0.3481937347549891,
+        "precision": 0.43197454457978873,
+        "recall": 0.2916321250216847
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 62519,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 4471,
+        "matched_true_pixels": 4389,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.07355678401431716,
+        "boundary_precision": 0.07151425966506182,
+        "boundary_recall": 0.07571941204885792
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "C_123",
+      "configuration": "C",
+      "seed": 123,
+      "checkpoint_sha256": "34bb044c6652dff65a556096c4c7d3b4f83cf6296adf65fa18da38e8eba53227",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_C237_deeplab_fixed400_KWGLx12u/seed123/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 759207,
+        "fp": 1164618,
+        "fn": 595438,
+        "tn": 9747432
+      },
+      "metrics": {
+        "iou": 0.30136075510972854,
+        "f1": 0.46314713875679814,
+        "precision": 0.3946341273244708,
+        "recall": 0.5604472020344814
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 94003,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 5867,
+        "matched_true_pixels": 5857,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.07716388064690602,
+        "boundary_precision": 0.062412901715902684,
+        "boundary_recall": 0.10104547650265683
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "D_17",
+      "configuration": "D",
+      "seed": 17,
+      "checkpoint_sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 73419,
+        "fp": 59677,
+        "fn": 1281226,
+        "tn": 10852373
+      },
+      "metrics": {
+        "iou": 0.05191109238207424,
+        "f1": 0.09869863101171508,
+        "precision": 0.5516243914167218,
+        "recall": 0.05419796330403907
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 10082,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 796,
+        "matched_true_pixels": 796,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.023395938041912822,
+        "boundary_precision": 0.07895258877206904,
+        "boundary_recall": 0.0137326616520599
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "D_42",
+      "configuration": "D",
+      "seed": 42,
+      "checkpoint_sha256": "d7392f42441ea824ced8553abe6839b116476be3890b96f7470195684ec5a3d0",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed42/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 95847,
+        "fp": 63424,
+        "fn": 1258798,
+        "tn": 10848626
+      },
+      "metrics": {
+        "iou": 0.06758979993216127,
+        "f1": 0.12662129206640263,
+        "precision": 0.601785635803128,
+        "recall": 0.07075433047034463
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 12795,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 1047,
+        "matched_true_pixels": 1030,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.029198632496460746,
+        "boundary_precision": 0.08182883939038688,
+        "boundary_recall": 0.01776965012766545
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "D_123",
+      "configuration": "D",
+      "seed": 123,
+      "checkpoint_sha256": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed123/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 64076,
+        "fp": 34215,
+        "fn": 1290569,
+        "tn": 10877835
+      },
+      "metrics": {
+        "iou": 0.04613567962213614,
+        "f1": 0.0882020956188022,
+        "precision": 0.6519009878829191,
+        "recall": 0.047300953386311545
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 7602,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 600,
+        "matched_true_pixels": 593,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.01811314484361071,
+        "boundary_precision": 0.07892659826361484,
+        "boundary_recall": 0.010230487889034573
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    }
+  ],
+  "configurations": {
+    "A": {
+      "run_ids": [
+        "A_17",
+        "A_42",
+        "A_123"
+      ],
+      "seed_summary": {
+        "iou": {
+          "seed_mean": 0.28123874431087686,
+          "seed_sample_sd": 0.024984483672950118
+        },
+        "f1": {
+          "seed_mean": 0.43861173740668286,
+          "seed_sample_sd": 0.03068827104667166
+        },
+        "precision": {
+          "seed_mean": 0.6368713982113683,
+          "seed_sample_sd": 0.04687401465322858
+        },
+        "recall": {
+          "seed_mean": 0.33542564041993783,
+          "seed_sample_sd": 0.032256059048268775
+        },
+        "boundary_f1": {
+          "seed_mean": 0.0870434122682358,
+          "seed_sample_sd": 0.015357814654693457
+        }
+      },
+      "spatial_bootstrap": {
+        "replicates": 10000,
+        "seed": 20261127,
+        "block_count": 28,
+        "per_seed": [
+          {
+            "iou": {
+              "percentile_95": [
+                0.1927338332738454,
+                0.39344487546242085
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.3231799549822576,
+                0.5647082025131394
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.46050596082186146,
+                0.7227922166576564
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.2395705172610197,
+                0.48140237912844386
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.1965163950229169,
+                0.3694173375540914
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.3284809064714273,
+                0.5395248437759438
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.5676663977317585,
+                0.7660968742991386
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.2257871050669427,
+                0.4260136410584385
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.16350403768828997,
+                0.3401239409730283
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.2810545215106251,
+                0.5076007234430864
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.4662982078735424,
+                0.6946594075228476
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.19317650798942632,
+                0.42001401841827946
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          }
+        ],
+        "paired_seed_mean": {
+          "iou": {
+            "percentile_95": [
+              0.18814377365612653,
+              0.36317389388751264
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "f1": {
+            "percentile_95": [
+              0.3163359480128297,
+              0.5324132359720379
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "precision": {
+            "percentile_95": [
+              0.5126435065595788,
+              0.7156250608173012
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "recall": {
+            "percentile_95": [
+              0.22411509754635664,
+              0.4370469454510315
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          }
+        },
+        "limitation": "Conditional on fixed models and this test region."
+      }
+    },
+    "B": {
+      "run_ids": [
+        "B_17",
+        "B_42",
+        "B_123"
+      ],
+      "seed_summary": {
+        "iou": {
+          "seed_mean": 0.2516987333975422,
+          "seed_sample_sd": 0.03695583508859292
+        },
+        "f1": {
+          "seed_mean": 0.4012562466572547,
+          "seed_sample_sd": 0.046497341103737294
+        },
+        "precision": {
+          "seed_mean": 0.4374317991091867,
+          "seed_sample_sd": 0.08449012933584388
+        },
+        "recall": {
+          "seed_mean": 0.3737217745854695,
+          "seed_sample_sd": 0.0257021653921763
+        },
+        "boundary_f1": {
+          "seed_mean": 0.06602663168459201,
+          "seed_sample_sd": 0.010476737660052731
+        }
+      },
+      "spatial_bootstrap": {
+        "replicates": 10000,
+        "seed": 20261127,
+        "block_count": 28,
+        "per_seed": [
+          {
+            "iou": {
+              "percentile_95": [
+                0.1447856367724928,
+                0.30479762977813946
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.25294803152406553,
+                0.467195253603571
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.2349076693278962,
+                0.49638879201857156
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.25897036410840557,
+                0.46902506685363415
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.23212621688331556,
+                0.3466077893549397
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.3767896725197343,
+                0.5147865503235125
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.4252182380997723,
+                0.6299234279407304
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.31504064610799654,
+                0.4689274469611864
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.1774646127465122,
+                0.2925291252358354
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.301435152822924,
+                0.4526460866886955
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.30363863566119753,
+                0.5543963828382181
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.2719004906002642,
+                0.4196589774302073
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          }
+        ],
+        "paired_seed_mean": {
+          "iou": {
+            "percentile_95": [
+              0.18802134136305246,
+              0.3081895550690103
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "f1": {
+            "percentile_95": [
+              0.31509729595684816,
+              0.4707896929767102
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "precision": {
+            "percentile_95": [
+              0.3299433508217686,
+              0.5480431209642824
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "recall": {
+            "percentile_95": [
+              0.2861552577721735,
+              0.44517726756361686
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          }
+        },
+        "limitation": "Conditional on fixed models and this test region."
+      }
+    },
+    "C": {
+      "run_ids": [
+        "C_17",
+        "C_42",
+        "C_123"
+      ],
+      "seed_summary": {
+        "iou": {
+          "seed_mean": 0.280170248079848,
+          "seed_sample_sd": 0.0615774162681746
+        },
+        "f1": {
+          "seed_mean": 0.4352394667893315,
+          "seed_sample_sd": 0.07698411449289927
+        },
+        "precision": {
+          "seed_mean": 0.42539438098235866,
+          "seed_sample_sd": 0.028055021951500905
+        },
+        "recall": {
+          "seed_mean": 0.46705938948334563,
+          "seed_sample_sd": 0.1520303922236718
+        },
+        "boundary_f1": {
+          "seed_mean": 0.07974193635561773,
+          "seed_sample_sd": 0.007800522291812148
+        }
+      },
+      "spatial_bootstrap": {
+        "replicates": 10000,
+        "seed": 20261127,
+        "block_count": 28,
+        "per_seed": [
+          {
+            "iou": {
+              "percentile_95": [
+                0.2562948630536768,
+                0.3955490862046778
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.40801705066352406,
+                0.566872337345313
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.3645462159377259,
+                0.5371264093286885
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.4435529726343191,
+                0.6355003920784199
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.13682191199000482,
+                0.28618471925966815
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.2407094905673811,
+                0.44501340258373395
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.28634848935961654,
+                0.6066963192798102
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.19177188164245157,
+                0.3756187719960581
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.21486259252371032,
+                0.38633091039479106
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.3537232831846096,
+                0.5573429942719134
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.2793137055376001,
+                0.5130694487213439
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.43936735050572456,
+                0.6551092575677341
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          }
+        ],
+        "paired_seed_mean": {
+          "iou": {
+            "percentile_95": [
+              0.20804244249349466,
+              0.34895170039286466
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "f1": {
+            "percentile_95": [
+              0.34060804736635863,
+              0.5151032577175559
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "precision": {
+            "percentile_95": [
+              0.31979313667648024,
+              0.5381663213641275
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "recall": {
+            "percentile_95": [
+              0.3640134830074639,
+              0.5483710182628446
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          }
+        },
+        "limitation": "Conditional on fixed models and this test region."
+      }
+    },
+    "D": {
+      "run_ids": [
+        "D_17",
+        "D_42",
+        "D_123"
+      ],
+      "seed_summary": {
+        "iou": {
+          "seed_mean": 0.05521219064545722,
+          "seed_sample_sd": 0.011101475436969663
+        },
+        "f1": {
+          "seed_mean": 0.10450733956563997,
+          "seed_sample_sd": 0.019857353429351014
+        },
+        "precision": {
+          "seed_mean": 0.6017703383675896,
+          "seed_sample_sd": 0.05013829998334398
+        },
+        "recall": {
+          "seed_mean": 0.05741774905356508,
+          "seed_sample_sd": 0.0120536504581019
+        },
+        "boundary_f1": {
+          "seed_mean": 0.02356923846066143,
+          "seed_sample_sd": 0.00554477536981675
+        }
+      },
+      "spatial_bootstrap": {
+        "replicates": 10000,
+        "seed": 20261127,
+        "block_count": 28,
+        "per_seed": [
+          {
+            "iou": {
+              "percentile_95": [
+                0.023289372814035984,
+                0.09166297209737984
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.04551864493535251,
+                0.16793273094647676
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.3204591052085659,
+                0.7807787636015838
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.02421402233219083,
+                0.09689407628983457
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.03195317381021811,
+                0.10787600404646305
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.06192756534705239,
+                0.19474382222687975
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.40849396967326185,
+                0.7637768888921808
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.032976006326785635,
+                0.11558170559267751
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.008858760448904114,
+                0.11294982989485847
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.017561943831006812,
+                0.2029738032109827
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.3765662299453115,
+                0.7468425636476529
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.00896687028826568,
+                0.11878919835201585
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          }
+        ],
+        "paired_seed_mean": {
+          "iou": {
+            "percentile_95": [
+              0.022260161829481824,
+              0.10194763606636653
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "f1": {
+            "percentile_95": [
+              0.0434447209564709,
+              0.1848321480422551
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "precision": {
+            "percentile_95": [
+              0.4041362743780416,
+              0.7233106941702683
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "recall": {
+            "percentile_95": [
+              0.0230195616460099,
+              0.10793932980927605
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          }
+        },
+        "limitation": "Conditional on fixed models and this test region."
+      }
+    }
+  },
+  "paired_iou_effects_percentage_points": {
+    "platform_satellite_minus_uav": {
+      "point_percentage_points": -12.72490341738627,
+      "percentile_95_percentage_points": [
+        -17.268735295845254,
+        -7.316383956392038
+      ],
+      "defined_replicates": 10000,
+      "undefined_replicates": 0
+    },
+    "geography_other_minus_target_region": {
+      "point_percentage_points": -9.87775194915569,
+      "percentile_95_percentage_points": [
+        -12.995703401077401,
+        -6.363145119224855
+      ],
+      "defined_replicates": 10000,
+      "undefined_replicates": 0
+    },
+    "interaction_satellite_by_other_geography": {
+      "point_percentage_points": -19.54180465210561,
+      "percentile_95_percentage_points": [
+        -32.62488166767083,
+        -5.463922311945073
+      ],
+      "defined_replicates": 10000,
+      "undefined_replicates": 0
+    },
+    "same_site_A_minus_B": {
+      "point_percentage_points": 2.954001091333469,
+      "percentile_95_percentage_points": [
+        -6.276871083716243,
+        11.276208193296554
+      ],
+      "defined_replicates": 10000,
+      "undefined_replicates": 0
+    }
+  },
+  "spatial_block_count": 28,
+  "all_spatial_block_counts_sha256": "e6de3e16e9cfa65af4df919f6e852175e15c8403c97324e6f32f5fdb68a8f462",
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20261127,
+    "draws": "same component grid blocks and draws for all models",
+    "interval": "95% percentile; conditional on fixed models and this target test region"
+  },
+  "limitations": [
+    "Spatial intervals do not guarantee generalization to other regions.",
+    "Seed variation is separate from spatial uncertainty.",
+    "A_N seed 42 participated in A-domain development."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "status": "candidate_not_frozen_gpu_checks_and_runner_pending_no_training",
+  "scope": "binary DACS mechanism adaptation; D237 labelled source, A484 unlabelled target; no A training labels, main test, E4 or MIC",
+  "reference_paper": "https://openaccess.thecvf.com/content/WACV2021/papers/Tranheden_DACS_Domain_Adaptation_via_Cross-Domain_Mixed_Sampling_WACV_2021_paper.pdf",
+  "reference_code": "https://github.com/vikolss/DACS/tree/cc6a87f23b1c81ae32edad767b9772258774a974",
+  "reference_commit": "cc6a87f23b1c81ae32edad767b9772258774a974",
+  "proposed_initial_models_and_common_settings": "configs/protocols/current/e3_deeplab_four_methods_development_v1.json",
+  "proposed_seeds": [17, 42, 123],
+  "proposed_successful_updates": 400,
+  "proposed_batch_source": 8,
+  "proposed_batch_target": 8,
+  "proposed_optimizer": "Adam lr=0.0001, no schedule, FP32",
+  "proposed_teacher": "copy D initialization; EMA parameter/float-buffer updates after successful optimizer step; decay=min(1-1/(step+1),0.99), integer buffers copied; inference eval",
+  "proposed_confidence": "0.95 existing project threshold; per target image confident fraction of valid pixels, not the official code batch-wide 0.968; all valid target pseudo pixels share this scalar",
+  "proposed_mix": "random half of valid present binary source classes; one present class selected; source validity and target validity follow their respective pixels",
+  "proposed_strong_augmentation": "after mixing, RGB color jitter brightness/contrast/saturation/hue 0.25 probability 0.8, Gaussian blur kernel 23 sigma 0.15-1.15 probability 0.5; project geometry already synchronized",
+  "proposed_loss": "source masked BCE plus Dice, plus confidence-weighted mixed BCE plus binary Dice; BCE divided by valid mixed-pixel count, weighted Dice scaled by mean valid weight; all-ignored/zero-weight mixed loss zero",
+  "proposed_bn": "student BN frozen, affine trainable; teacher eval and floating buffer EMA, integer buffers copied",
+  "evaluation": "after final step only: existing 71 validation tiles, student endpoint, fixed 0.5, pooled valid pixels; no test",
+  "unresolved": ["Complete and verify dedicated no-overwrite runner and raster-access guard", "GPU synthetic/small-batch numerical, gradients, EMA and uninterrupted-versus-resumed checks", "Confirm source/target sampling and deterministic numerical settings against old 400-update controls before freezing", "Train and evaluate three seeds only after all checks pass"]
+}

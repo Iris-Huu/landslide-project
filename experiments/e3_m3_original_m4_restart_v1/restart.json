@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-12-08T23:43:36.338797+00:00",
+  "status": "frozen_before_restart",
+  "prior_completed": 5,
+  "remaining": [
+    "M4_tau_0.5/seed42",
+    "M3/seed123",
+    "M4_tau_0.5/seed123"
+  ],
+  "seed42_m4": "prior attempt interrupted before first complete checkpoint; new run starts from original E2 D seed42 with fresh optimizer, teacher and RNG; not a continuation",
+  "prior_log_preserved": "experiments/e3_m3_original_m4_400_v1/run.log",
+  "tau": 0.5,
+  "selection": "existing selection record reused unchanged",
+  "checkpoint_policy_amendment": "full rolling atomically replaced last.pt every 50 successful updates, no additional model states",
+  "space": {
+    "free_bytes": 4590288896,
+    "three_states_plus_atomic_copy_bytes": 1711434096,
+    "safety_reserve_bytes": 2147483648,
+    "other_allowance_bytes": 67108864,
+    "required_bytes": 3926026608
+  },
+  "hashes": {
+    "configs/protocols/current/e3_m3_original_m4_400_frozen_v1.json": "2160fc85d82c0574588a41028b92a06f36013f99a15ad5624fe325fde9c216e4",
+    "experiments/e3_m3_original_m4_400_v1/tau_selection.json": "2ae1a43a508a9bf1cb4ee91107f0809667b0d4a5634f8f8f6b56773039bdd62f",
+    "experiments/e3_m3_original_m4_400_v1/run.log": "dbd83d3742eb9587e7f0e91fb06f06bdaec20cb930714247d5fbfd619ae3e473",
+    "scripts/training/run_e3_m4_matched_400_v1.py": "078af4e64b17e45ead778a3153fa7ec247c9030f05a92b457bad89d532bf18af",
+    "scripts/training/run_e3_m4_resume_50_v1.py": "c9300e063bed7b72a77a7ec2ac08958fe344f1b22495b461bf3e86d115eefd47",
+    "scripts/training/queue_e3_m4_restart_v1.py": "c9f18d95bd436d44c649b7eeef2572a777e36a8d0eab1d581982370d47184f82",
+    "scripts/training/summarize_e3_m3_m4_400_v1.py": "45052adf43a4406905ec2a2667959c85016ba7c688bd34929d7d9fc63c838f77"
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "status": "completed",
+  "config_sha256": "84fbc89842ba391bb689b3bc2787f138c60d86c25cf36fa6d34adb680b0ccdc0",
+  "checkpoint_sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+  "code_commit": "31cb7e624e4fe95301b1be1d4e809111593d2e45",
+  "images": 8,
+  "teacher_components": 9,
+  "valid_boxes": 7,
+  "candidate_masks": 5,
+  "accepted": 4,
+  "rejected": 3,
+  "iou_quantiles": [
+    0.6842969984202212,
+    0.7619833405141462,
+    0.7909785374656568,
+    0.7987023350996809,
+    0.8125744792411459
+  ],
+  "area_change_quantiles": [
+    -3154.0,
+    -1190.5,
+    -456.5,
+    138.25,
+    1684.0
+  ],
+  "seconds": 26.197419706732035,
+  "peak_gpu_bytes": 4870191616,
+  "frozen_eval_no_grad": true,
+  "buffers_unchanged": true,
+  "access": {
+    "image_opens": 8,
+    "denied": 1,
+    "probe": true
+  },
+  "torch_version": "2.8.0+cu128",
+  "device": "NVIDIA GeForce RTX 5090",
+  "load_check": [
+    {
+      "original_missing_derived_buffers": [
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.0.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.0.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.0.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.0.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.1.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.1.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.1.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.1.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.10.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.10.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.10.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.10.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.11.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.11.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.11.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.11.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.12.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.12.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.12.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.12.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.13.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.13.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.13.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.13.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.14.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.14.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.14.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.14.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.15.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.15.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.15.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.15.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.16.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.16.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.16.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.16.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.17.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.17.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.17.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.17.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.18.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.18.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.18.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.18.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.19.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.19.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.19.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.19.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.2.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.2.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.2.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.2.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.20.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.20.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.20.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.20.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.21.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.21.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.21.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.21.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.22.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.22.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.22.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.22.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.23.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.23.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.23.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.23.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.24.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.24.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.24.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.24.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.25.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.25.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.25.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.25.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.26.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.26.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.26.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.26.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.27.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.27.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.27.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.27.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.28.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.28.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.28.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.28.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.29.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.29.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.29.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.29.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.3.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.3.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.3.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.3.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.30.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.30.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.30.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.30.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.31.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.31.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.31.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.31.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.4.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.4.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.4.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.4.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.5.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.5.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.5.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.5.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.6.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.6.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.6.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.6.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.7.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.7.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.7.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.7.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.8.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.8.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.8.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.8.attn.freqs_cis",
+          "part": "real"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.9.attn.freqs_cis_imag",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.9.attn.freqs_cis",
+          "part": "imag"
+        },
+        {
+          "buffer": "detector.backbone.vision_backbone.trunk.blocks.9.attn.freqs_cis_real",
+          "source": "detector.backbone.vision_backbone.trunk.blocks.9.attn.freqs_cis",
+          "part": "real"
+        }
+      ],
+      "original_unexpected": [],
+      "loaded_original_keys": 1623,
+      "verified_keys": 1687,
+      "unequal_keys": [],
+      "final_missing": [],
+      "final_unexpected": []
+    }
+  ],
+  "session_compatibility": "omit_unsupported_false_offload_state_to_cpu",
+  "attention_backend": "official use_fa3=False PyTorch fallback",
+  "limitations": [
+    "teacher agreement is not accuracy",
+    "no boxes means missing objects cannot be recovered",
+    "candidate count varies by official SAM 3.1 interface"
+  ]
+}

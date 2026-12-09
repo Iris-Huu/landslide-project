@@ -1,0 +1,3651 @@
+{
+  "status": "completed",
+  "scope": "two fixed train and two fixed val tiles per source, original and four cached variants; .5 model inference on original and .5 only",
+  "config_sha256": "a5f9312650afaa2c28350b3fb3b25f2b1e5d4b1421164d13ebe4833069ad907f",
+  "runner_sha256": "ae2d24c08a8290be9f8c108bf2e24a61212e494360687f238b03202529bb09a6",
+  "normalization": {
+    "input_space": "RGB",
+    "input_range_before_normalization": [
+      0,
+      1
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "source_image_dtype": "uint8 RGB CHW",
+  "original_invalid_pixels": "zeroed identically to degraded cache",
+  "model_mode": "eval, no_grad, logits threshold 0 (probability 0.5)",
+  "samples": [
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV0179.tif",
+      "split": "train",
+      "input_m": 0.2,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          106.43076488786654,
+          101.9744833926521,
+          96.58740839923249
+        ],
+        "channel_std_valid": [
+          75.75625161984279,
+          73.07733417782538,
+          75.35997985796537
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.2953141927719116,
+          -0.25036224722862244,
+          -0.12095300853252411
+        ],
+        "channel_std_valid": [
+          1.2974865436553955,
+          1.2792870998382568,
+          1.3134410381317139
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262143,
+      "positive_label_pixels": 12743,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -4.904496192932129,
+          "p01": -4.679868431091308,
+          "p50": -4.207462310791016,
+          "p99": -3.2082899332046595,
+          "max": -1.671207308769226
+        },
+        "positive_prediction_fraction": 0.0,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12743,
+          "tn": 249400
+        }
+      }
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV0179.tif",
+      "split": "train",
+      "input_m": 0.5,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          106.4725092792865,
+          102.02079017940589,
+          96.63411954543894
+        ],
+        "channel_std_valid": [
+          70.62241376785397,
+          66.87296027341318,
+          69.8982956074061
+        ],
+        "channel_min_valid": [
+          8,
+          2,
+          10
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.2945902943611145,
+          -0.2496216595172882,
+          -0.12018708139657974
+        ],
+        "channel_std_valid": [
+          1.2093682289123535,
+          1.1710292100906372,
+          1.2182306051254272
+        ],
+        "channel_min_valid": [
+          -1.9809060096740723,
+          -2.0007002353668213,
+          -1.6301524639129639
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262143,
+      "positive_label_pixels": 12743,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.248055934906006,
+          "p01": -4.8957767677307125,
+          "p50": -4.419567108154297,
+          "p99": 6.918052511215201,
+          "max": 9.29184627532959
+        },
+        "positive_prediction_fraction": 0.04945773871512876,
+        "confusion": {
+          "tp": 11909,
+          "fp": 1056,
+          "fn": 834,
+          "tn": 248344
+        }
+      }
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV0179.tif",
+      "split": "train",
+      "input_m": 1.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          106.43121120914921,
+          101.9628408921848,
+          96.58024055572722
+        ],
+        "channel_std_valid": [
+          69.2921812505135,
+          65.33425858026155,
+          68.4759712367247
+        ],
+        "channel_min_valid": [
+          15,
+          7,
+          17
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.29530131816864014,
+          -0.25063061714172363,
+          -0.1211187019944191
+        ],
+        "channel_std_valid": [
+          1.186745524406433,
+          1.1438432931900024,
+          1.1936308145523071
+        ],
+        "channel_min_valid": [
+          -1.8610327243804932,
+          -1.9131652116775513,
+          -1.508148193359375
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262143,
+      "positive_label_pixels": 12743,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV0179.tif",
+      "split": "train",
+      "input_m": 2.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          106.43673109714926,
+          101.96597658529886,
+          96.58329613989311
+        ],
+        "channel_std_valid": [
+          68.09985324189884,
+          64.048157803833,
+          67.25880092854578
+        ],
+        "channel_min_valid": [
+          23,
+          17,
+          24
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.2952146828174591,
+          -0.25056618452072144,
+          -0.12105707824230194
+        ],
+        "channel_std_valid": [
+          1.1662683486938477,
+          1.1213176250457764,
+          1.1723214387893677
+        ],
+        "channel_min_valid": [
+          -1.7240346670150757,
+          -1.7380951642990112,
+          -1.3861438035964966
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262143,
+      "positive_label_pixels": 12743,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV0179.tif",
+      "split": "train",
+      "input_m": 4.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          254.0
+        ],
+        "channel_mean_valid": [
+          106.46213707785445,
+          101.98196785723823,
+          96.59533155567763
+        ],
+        "channel_std_valid": [
+          66.67102839731655,
+          62.65746952597222,
+          65.88336470145275
+        ],
+        "channel_min_valid": [
+          34,
+          33,
+          32
+        ],
+        "channel_max_valid": [
+          254,
+          254,
+          254
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.6225709915161133
+        ],
+        "channel_mean_valid": [
+          -0.29477909207344055,
+          -0.250277578830719,
+          -0.12085331231355667
+        ],
+        "channel_std_valid": [
+          1.1416864395141602,
+          1.0969913005828857,
+          1.1482270956039429
+        ],
+        "channel_min_valid": [
+          -1.5356624126434326,
+          -1.4579830169677734,
+          -1.2467100620269775
+        ],
+        "channel_max_valid": [
+          2.231783390045166,
+          2.4110641479492188,
+          2.6225709915161133
+        ]
+      },
+      "valid_pixels": 262143,
+      "positive_label_pixels": 12743,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1023.tif",
+      "split": "train",
+      "input_m": 0.2,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          89.53661002464577,
+          90.5824107067917,
+          81.79866775525153
+        ],
+        "channel_std_valid": [
+          85.12071441910919,
+          85.60438678579361,
+          87.94420833653574
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.5846977829933167,
+          -0.4498569965362549,
+          -0.37863820791244507
+        ],
+        "channel_std_valid": [
+          1.4577780961990356,
+          1.4981985092163086,
+          1.5330816507339478
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262114,
+      "positive_label_pixels": 24046,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -4.807877540588379,
+          "p01": -4.391505575180053,
+          "p50": -3.8266035318374634,
+          "p99": -3.0758734154701237,
+          "max": -1.3548020124435425
+        },
+        "positive_prediction_fraction": 0.0,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 24046,
+          "tn": 238068
+        }
+      }
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1023.tif",
+      "split": "train",
+      "input_m": 0.5,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          89.58690493449416,
+          90.6323088427173,
+          81.84941285089694
+        ],
+        "channel_std_valid": [
+          81.40594847275183,
+          81.13688198441493,
+          84.50699600391363
+        ],
+        "channel_min_valid": [
+          5,
+          0,
+          3
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.583854079246521,
+          -0.4489872455596924,
+          -0.377808541059494
+        ],
+        "channel_std_valid": [
+          1.3941453695297241,
+          1.4201289415359497,
+          1.4726338386535645
+        ],
+        "channel_min_valid": [
+          -2.032280206680298,
+          -2.0357141494750977,
+          -1.7521568536758423
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262114,
+      "positive_label_pixels": 24046,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -4.962525844573975,
+          "p01": -4.688412170410157,
+          "p50": -4.232285022735596,
+          "p99": 3.950029411315915,
+          "max": 5.569448471069336
+        },
+        "positive_prediction_fraction": 0.043183500309025846,
+        "confusion": {
+          "tp": 11319,
+          "fp": 0,
+          "fn": 12727,
+          "tn": 238068
+        }
+      }
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1023.tif",
+      "split": "train",
+      "input_m": 1.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          89.51166667938378,
+          90.55328978993873,
+          81.77393042721869
+        ],
+        "channel_std_valid": [
+          80.36770961991465,
+          79.9257648789134,
+          83.62459625045904
+        ],
+        "channel_min_valid": [
+          9,
+          3,
+          7
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.5851205587387085,
+          -0.45036977529525757,
+          -0.3791329562664032
+        ],
+        "channel_std_valid": [
+          1.3764883279800415,
+          1.3985636234283447,
+          1.4574579000473022
+        ],
+        "channel_min_valid": [
+          -1.9637812376022339,
+          -1.983193278312683,
+          -1.6824400424957275
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262114,
+      "positive_label_pixels": 24046,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1023.tif",
+      "split": "train",
+      "input_m": 2.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          89.50396773922797,
+          90.54685747422877,
+          81.76456808869423
+        ],
+        "channel_std_valid": [
+          78.9676364568509,
+          78.36834681089742,
+          82.35889535849604
+        ],
+        "channel_min_valid": [
+          18,
+          13,
+          16
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.585248589515686,
+          -0.45047828555107117,
+          -0.3793241083621979
+        ],
+        "channel_std_valid": [
+          1.352485179901123,
+          1.37127685546875,
+          1.4350696802139282
+        ],
+        "channel_min_valid": [
+          -1.809658408164978,
+          -1.808123230934143,
+          -1.5255773067474365
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262114,
+      "positive_label_pixels": 24046,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1023.tif",
+      "split": "train",
+      "input_m": 4.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          89.4724966999092,
+          90.51641270592185,
+          81.72763377766925
+        ],
+        "channel_std_valid": [
+          76.67861980459159,
+          75.95058105867152,
+          80.14133974795335
+        ],
+        "channel_min_valid": [
+          28,
+          24,
+          25
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.5857672095298767,
+          -0.4510127902030945,
+          -0.3799971640110016
+        ],
+        "channel_std_valid": [
+          1.3131028413772583,
+          1.3293479681015015,
+          1.3964345455169678
+        ],
+        "channel_min_valid": [
+          -1.6384109258651733,
+          -1.6155462265014648,
+          -1.3687145709991455
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262114,
+      "positive_label_pixels": 24046,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1115.tif",
+      "split": "val",
+      "input_m": 0.2,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          81.743408203125,
+          89.39957809448242,
+          71.11947250366211
+        ],
+        "channel_std_valid": [
+          45.512024542239814,
+          41.70533457397321,
+          41.34633079974039
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.7181263566017151,
+          -0.47053155303001404,
+          -0.5648307800292969
+        ],
+        "channel_std_valid": [
+          0.7793796062469482,
+          0.7301814556121826,
+          0.7206178307533264
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 27823,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.442050457000732,
+          "p01": -5.1884429025650025,
+          "p50": -4.523092985153198,
+          "p99": -3.678177912235258,
+          "max": -2.252060651779175
+        },
+        "positive_prediction_fraction": 0.0,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 27823,
+          "tn": 234321
+        }
+      }
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1115.tif",
+      "split": "val",
+      "input_m": 0.5,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          11.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          81.7307243347168,
+          89.38483428955078,
+          71.10736846923828
+        ],
+        "channel_std_valid": [
+          40.63500351516773,
+          35.9295527233248,
+          36.49553621825265
+        ],
+        "channel_min_valid": [
+          11,
+          18,
+          21
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -1.9295316934585571,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -0.7182559370994568,
+          -0.4708923101425171,
+          -0.5650157928466797
+        ],
+        "channel_std_valid": [
+          0.6958537697792053,
+          0.6289125084877014,
+          0.6362465023994446
+        ],
+        "channel_min_valid": [
+          -1.9295316934585571,
+          -1.720588207244873,
+          -1.4384313821792603
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 27823,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.4602742195129395,
+          "p01": -5.0637824964523315,
+          "p50": -4.318785905838013,
+          "p99": 2.3640878963470477,
+          "max": 4.024048805236816
+        },
+        "positive_prediction_fraction": 0.030941009521484375,
+        "confusion": {
+          "tp": 8111,
+          "fp": 0,
+          "fn": 19712,
+          "tn": 234321
+        }
+      }
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1115.tif",
+      "split": "val",
+      "input_m": 1.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          21.0,
+          254.0
+        ],
+        "channel_mean_valid": [
+          81.74810028076172,
+          89.40917205810547,
+          71.12161254882812
+        ],
+        "channel_std_valid": [
+          38.01340138163577,
+          33.29656013545363,
+          34.06578840390677
+        ],
+        "channel_min_valid": [
+          21,
+          27,
+          28
+        ],
+        "channel_max_valid": [
+          254,
+          254,
+          253
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -1.7582842111587524,
+          2.6051416397094727
+        ],
+        "channel_mean_valid": [
+          -0.7179392576217651,
+          -0.470476359128952,
+          -0.5647433400154114
+        ],
+        "channel_std_valid": [
+          0.6509096026420593,
+          0.582757830619812,
+          0.5939004421234131
+        ],
+        "channel_min_valid": [
+          -1.7582842111587524,
+          -1.5630252361297607,
+          -1.3164269924163818
+        ],
+        "channel_max_valid": [
+          2.231783390045166,
+          2.4110641479492188,
+          2.6051416397094727
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 27823,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1115.tif",
+      "split": "val",
+      "input_m": 2.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          36.0,
+          231.0
+        ],
+        "channel_mean_valid": [
+          81.74320602416992,
+          89.40617370605469,
+          71.11576843261719
+        ],
+        "channel_std_valid": [
+          34.000509280687744,
+          29.242042975149182,
+          30.028701319130082
+        ],
+        "channel_min_valid": [
+          37,
+          42,
+          36
+        ],
+        "channel_max_valid": [
+          231,
+          227,
+          220
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -1.4842880964279175,
+          2.0299782752990723
+        ],
+        "channel_mean_valid": [
+          -0.7180672287940979,
+          -0.4705636203289032,
+          -0.5648671388626099
+        ],
+        "channel_std_valid": [
+          0.5822059512138367,
+          0.511887788772583,
+          0.5234280824661255
+        ],
+        "channel_min_valid": [
+          -1.4842880964279175,
+          -1.3004200458526611,
+          -1.1769933700561523
+        ],
+        "channel_max_valid": [
+          1.8379141092300415,
+          1.9383753538131714,
+          2.0299782752990723
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 27823,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1115.tif",
+      "split": "val",
+      "input_m": 4.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          42.0,
+          203.0
+        ],
+        "channel_mean_valid": [
+          81.73173522949219,
+          89.40816497802734,
+          71.10588073730469
+        ],
+        "channel_std_valid": [
+          28.376686788767323,
+          23.664010847833328,
+          24.315809886498336
+        ],
+        "channel_min_valid": [
+          46,
+          56,
+          42
+        ],
+        "channel_max_valid": [
+          203,
+          200,
+          193
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -1.3301653861999512,
+          1.5593901872634888
+        ],
+        "channel_mean_valid": [
+          -0.7181636095046997,
+          -0.4705619513988495,
+          -0.565178394317627
+        ],
+        "channel_std_valid": [
+          0.4858418107032776,
+          0.4142632484436035,
+          0.4236231744289398
+        ],
+        "channel_min_valid": [
+          -1.3301653861999512,
+          -1.0553220510482788,
+          -1.072418212890625
+        ],
+        "channel_max_valid": [
+          1.3584210872650146,
+          1.465686321258545,
+          1.5593901872634888
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 27823,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1600.tif",
+      "split": "val",
+      "input_m": 0.2,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          171.44651794433594,
+          172.02115631103516,
+          167.04368209838867
+        ],
+        "channel_std_valid": [
+          89.09606892418272,
+          86.0758223774121,
+          90.92644208112102
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          0.8183833956718445,
+          0.9747715592384338,
+          1.1066349744796753
+        ],
+        "channel_std_valid": [
+          1.525173306465149,
+          1.5084930658340454,
+          1.5857737064361572
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 79820,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -4.84710693359375,
+          "p01": -4.485675959587097,
+          "p50": -3.9200013875961304,
+          "p99": -2.0588255286216723,
+          "max": -1.3353445529937744
+        },
+        "positive_prediction_fraction": 0.0,
+        "confusion": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 79820,
+          "tn": 182324
+        }
+      }
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1600.tif",
+      "split": "val",
+      "input_m": 0.5,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          13.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          171.44400787353516,
+          172.02165985107422,
+          167.04383850097656
+        ],
+        "channel_std_valid": [
+          87.44911157449454,
+          84.1217636466994,
+          89.25634559741928
+        ],
+        "channel_min_valid": [
+          14,
+          13,
+          19
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -1.878157377243042,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          0.8183568716049194,
+          0.9747559428215027,
+          1.10659921169281
+        ],
+        "channel_std_valid": [
+          1.4966049194335938,
+          1.4742522239685059,
+          1.5562962293624878
+        ],
+        "channel_min_valid": [
+          -1.878157377243042,
+          -1.808123230934143,
+          -1.4732897281646729
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 79820,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -4.8850932121276855,
+          "p01": -4.48619460105896,
+          "p50": -3.3737382888793945,
+          "p99": 11.184697074890144,
+          "max": 14.622530937194824
+        },
+        "positive_prediction_fraction": 0.18855667114257812,
+        "confusion": {
+          "tp": 40056,
+          "fp": 9373,
+          "fn": 39764,
+          "tn": 172951
+        }
+      }
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1600.tif",
+      "split": "val",
+      "input_m": 1.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          27.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          171.3681755065918,
+          171.95473861694336,
+          166.9682502746582
+        ],
+        "channel_std_valid": [
+          86.80305020935013,
+          83.44868911899924,
+          88.64728249332738
+        ],
+        "channel_min_valid": [
+          27,
+          27,
+          32
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -1.6555356979370117,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          0.817048192024231,
+          0.9735919833183289,
+          1.105283498764038
+        ],
+        "channel_std_valid": [
+          1.4881540536880493,
+          1.4619804620742798,
+          1.5450507402420044
+        ],
+        "channel_min_valid": [
+          -1.6555356979370117,
+          -1.5630252361297607,
+          -1.2467100620269775
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 79820,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1600.tif",
+      "split": "val",
+      "input_m": 2.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          36.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          171.35820770263672,
+          171.9476318359375,
+          166.95651245117188
+        ],
+        "channel_std_valid": [
+          85.75003397829964,
+          82.41579998115698,
+          87.65454979507285
+        ],
+        "channel_min_valid": [
+          36,
+          38,
+          39
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -1.5014128684997559,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          0.8168590068817139,
+          0.9734872579574585,
+          1.105076789855957
+        ],
+        "channel_std_valid": [
+          1.469956398010254,
+          1.4439592361450195,
+          1.5274771451950073
+        ],
+        "channel_min_valid": [
+          -1.5014128684997559,
+          -1.3704479932785034,
+          -1.1247057914733887
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 79820,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Moxi_UAV_0.2m",
+      "filename": "moxizheng_0.2m_UAV1600.tif",
+      "split": "val",
+      "input_m": 4.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          44.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          171.3714714050293,
+          171.96099472045898,
+          166.97167205810547
+        ],
+        "channel_std_valid": [
+          83.91918257969927,
+          80.68337196454958,
+          85.92364087568298
+        ],
+        "channel_min_valid": [
+          44,
+          46,
+          45
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -1.3644148111343384,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          0.8170769214630127,
+          0.9737693071365356,
+          1.105326533317566
+        ],
+        "channel_std_valid": [
+          1.4386084079742432,
+          1.4135550260543823,
+          1.4971556663513184
+        ],
+        "channel_min_valid": [
+          -1.3644148111343384,
+          -1.2303919792175293,
+          -1.0201306343078613
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262144,
+      "positive_label_pixels": 79820,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA2210.tif",
+      "split": "train",
+      "input_m": 0.2,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          47.34145856438105,
+          55.91116295078206,
+          35.08969367853455
+        ],
+        "channel_std_valid": [
+          29.373975692791436,
+          34.50581300691897,
+          23.418391926886468
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -1.307465672492981,
+          -1.0570026636123657,
+          -1.1928640604019165
+        ],
+        "channel_std_valid": [
+          0.5028594136238098,
+          0.6042170524597168,
+          0.4081396460533142
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 261490,
+      "positive_label_pixels": 452,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.377909183502197,
+          "p01": -5.143811688423157,
+          "p50": -4.6462225914001465,
+          "p99": -1.9187716734409346,
+          "max": 3.4675564765930176
+        },
+        "positive_prediction_fraction": 0.0026463727102374853,
+        "confusion": {
+          "tp": 452,
+          "fp": 240,
+          "fn": 0,
+          "tn": 260798
+        }
+      }
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA2210.tif",
+      "split": "train",
+      "input_m": 0.5,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          254.0
+        ],
+        "channel_mean_valid": [
+          47.34966920341122,
+          55.91904470534246,
+          35.09786989942254
+        ],
+        "channel_std_valid": [
+          25.710750771848513,
+          30.20529139908188,
+          19.155098317531877
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          254,
+          251,
+          251
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.5702831745147705
+        ],
+        "channel_mean_valid": [
+          -1.3069515228271484,
+          -1.0566997528076172,
+          -1.1927356719970703
+        ],
+        "channel_std_valid": [
+          0.44019973278045654,
+          0.5287963151931763,
+          0.33384329080581665
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.231783390045166,
+          2.3585433959960938,
+          2.5702831745147705
+        ]
+      },
+      "valid_pixels": 261490,
+      "positive_label_pixels": 452,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.48716402053833,
+          "p01": -5.142917294502258,
+          "p50": -4.75817608833313,
+          "p99": -2.2337883949279806,
+          "max": 2.823605537414551
+        },
+        "positive_prediction_fraction": 0.0026578454242992084,
+        "confusion": {
+          "tp": 450,
+          "fp": 245,
+          "fn": 2,
+          "tn": 260793
+        }
+      }
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA2210.tif",
+      "split": "train",
+      "input_m": 1.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          236.0
+        ],
+        "channel_mean_valid": [
+          47.32919805728709,
+          55.90059658113121,
+          35.0716356266014
+        ],
+        "channel_std_valid": [
+          22.283145192903035,
+          26.286798056494185,
+          15.851029808083062
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          1
+        ],
+        "channel_max_valid": [
+          236,
+          225,
+          228
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.1694118976593018
+        ],
+        "channel_mean_valid": [
+          -1.307288408279419,
+          -1.05702805519104,
+          -1.1932342052459717
+        ],
+        "channel_std_valid": [
+          0.38149258494377136,
+          0.46020177006721497,
+          0.27627915143966675
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.7870151996612549
+        ],
+        "channel_max_valid": [
+          1.9235379695892334,
+          1.9033613204956055,
+          2.1694118976593018
+        ]
+      },
+      "valid_pixels": 261490,
+      "positive_label_pixels": 452,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA2210.tif",
+      "split": "train",
+      "input_m": 2.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          166.0
+        ],
+        "channel_mean_valid": [
+          47.30901755325252,
+          55.87381544227313,
+          35.0570996978852
+        ],
+        "channel_std_valid": [
+          17.863272703233395,
+          21.30650526663065,
+          12.374914771449307
+        ],
+        "channel_min_valid": [
+          0,
+          1,
+          3
+        ],
+        "channel_max_valid": [
+          166,
+          155,
+          149
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          0.7925056219100952
+        ],
+        "channel_mean_valid": [
+          -1.3076765537261963,
+          -1.0575169324874878,
+          -1.1935065984725952
+        ],
+        "channel_std_valid": [
+          0.3058954179286957,
+          0.37299519777297974,
+          0.21565714478492737
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.018207311630249,
+          -1.7521568536758423
+        ],
+        "channel_max_valid": [
+          0.7248052358627319,
+          0.6778712272644043,
+          0.7925056219100952
+        ]
+      },
+      "valid_pixels": 261490,
+      "positive_label_pixels": 452,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA2210.tif",
+      "split": "train",
+      "input_m": 4.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          124.0
+        ],
+        "channel_mean_valid": [
+          47.24665187961299,
+          55.801510574018124,
+          35.00945734062488
+        ],
+        "channel_std_valid": [
+          13.443674725488174,
+          16.45141328912825,
+          9.315457535698835
+        ],
+        "channel_min_valid": [
+          5,
+          7,
+          9
+        ],
+        "channel_max_valid": [
+          124,
+          101,
+          108
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          0.07790856808423996
+        ],
+        "channel_mean_valid": [
+          -1.3088020086288452,
+          -1.0587202310562134,
+          -1.1942992210388184
+        ],
+        "channel_std_valid": [
+          0.2302362471818924,
+          0.28800344467163086,
+          0.1623745709657669
+        ],
+        "channel_min_valid": [
+          -2.032280206680298,
+          -1.9131652116775513,
+          -1.647581696510315
+        ],
+        "channel_max_valid": [
+          0.005565485917031765,
+          -0.2675069570541382,
+          0.07790856808423996
+        ]
+      },
+      "valid_pixels": 261490,
+      "positive_label_pixels": 452,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3614.tif",
+      "split": "train",
+      "input_m": 0.2,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          55.54185869067603,
+          59.26424156874714,
+          48.825446360445596
+        ],
+        "channel_std_valid": [
+          54.84180100265274,
+          51.00061335237298,
+          46.11755109802691
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -1.1668298244476318,
+          -0.998376727104187,
+          -0.953235387802124
+        ],
+        "channel_std_valid": [
+          0.939041793346405,
+          0.8931999206542969,
+          0.8036678433418274
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262120,
+      "positive_label_pixels": 67770,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.414709568023682,
+          "p01": -5.02804895401001,
+          "p50": -4.403847694396973,
+          "p99": 5.000131998062133,
+          "max": 6.561732769012451
+        },
+        "positive_prediction_fraction": 0.0890775217457653,
+        "confusion": {
+          "tp": 23246,
+          "fp": 103,
+          "fn": 44524,
+          "tn": 194247
+        }
+      }
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3614.tif",
+      "split": "train",
+      "input_m": 0.5,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          55.58309171371891,
+          59.306031588585384,
+          48.866351289485735
+        ],
+        "channel_std_valid": [
+          53.708544792206204,
+          49.3791718210756,
+          44.7344289819738
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -1.165974497795105,
+          -0.9974572658538818,
+          -0.9527738690376282
+        ],
+        "channel_std_valid": [
+          0.9194846153259277,
+          0.864591658115387,
+          0.7795105576515198
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262120,
+      "positive_label_pixels": 67770,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.2071123123168945,
+          "p01": -4.949765963554382,
+          "p50": -4.318523168563843,
+          "p99": 7.4839639711379995,
+          "max": 8.33063793182373
+        },
+        "positive_prediction_fraction": 0.26416526781626737,
+        "confusion": {
+          "tp": 64737,
+          "fp": 4506,
+          "fn": 3033,
+          "tn": 189844
+        }
+      }
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3614.tif",
+      "split": "train",
+      "input_m": 1.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          55.52414542957424,
+          59.254902334808484,
+          48.797642301236074
+        ],
+        "channel_std_valid": [
+          52.25822629707991,
+          47.48152369824914,
+          43.281900197681836
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          2
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -1.1670100688934326,
+          -0.9983915090560913,
+          -0.9539743661880493
+        ],
+        "channel_std_valid": [
+          0.8945483565330505,
+          0.8313840627670288,
+          0.7542586326599121
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.7695860862731934
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 262120,
+      "positive_label_pixels": 67770,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3614.tif",
+      "split": "train",
+      "input_m": 2.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          55.52477491225393,
+          59.26128872272242,
+          48.7977758278651
+        ],
+        "channel_std_valid": [
+          50.09400963468926,
+          44.76521092941942,
+          41.43072204929872
+        ],
+        "channel_min_valid": [
+          2,
+          2,
+          7
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          254
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.6225709915161133
+        ],
+        "channel_mean_valid": [
+          -1.1670246124267578,
+          -0.9982692003250122,
+          -0.9539735913276672
+        ],
+        "channel_std_valid": [
+          0.8575358986854553,
+          0.7837064862251282,
+          0.7219527363777161
+        ],
+        "channel_min_valid": [
+          -2.0836544036865234,
+          -2.0007002353668213,
+          -1.6824400424957275
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.6225709915161133
+        ]
+      },
+      "valid_pixels": 262120,
+      "positive_label_pixels": 67770,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3614.tif",
+      "split": "train",
+      "input_m": 4.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          55.50522661376469,
+          59.23476270410499,
+          48.778139783305356
+        ],
+        "channel_std_valid": [
+          46.91068838142208,
+          41.24090915933816,
+          38.70691285523719
+        ],
+        "channel_min_valid": [
+          8,
+          13,
+          15
+        ],
+        "channel_max_valid": [
+          255,
+          254,
+          252
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.5877127647399902
+        ],
+        "channel_mean_valid": [
+          -1.167434573173523,
+          -0.9987490177154541,
+          -0.9541148543357849
+        ],
+        "channel_std_valid": [
+          0.8030226230621338,
+          0.7220292687416077,
+          0.6745377779006958
+        ],
+        "channel_min_valid": [
+          -1.9809060096740723,
+          -1.808123230934143,
+          -1.5430065393447876
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4110641479492188,
+          2.5877127647399902
+        ]
+      },
+      "valid_pixels": 262120,
+      "positive_label_pixels": 67770,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3758.tif",
+      "split": "val",
+      "input_m": 0.2,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          17.379504909983634,
+          23.488539279869066,
+          10.682344517184942
+        ],
+        "channel_std_valid": [
+          30.90606323095612,
+          29.78170853478766,
+          24.852862412949015
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -1.8209929466247559,
+          -1.6240592002868652,
+          -1.6185526847839355
+        ],
+        "channel_std_valid": [
+          0.5292561054229736,
+          0.5213418006896973,
+          0.43318891525268555
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 244400,
+      "positive_label_pixels": 10298,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.291457653045654,
+          "p01": -5.084880719184875,
+          "p50": -4.7158424854278564,
+          "p99": 3.0733054304122938,
+          "max": 4.778515338897705
+        },
+        "positive_prediction_fraction": 0.037328150572831426,
+        "confusion": {
+          "tp": 8400,
+          "fp": 723,
+          "fn": 1898,
+          "tn": 233379
+        }
+      }
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3758.tif",
+      "split": "val",
+      "input_m": 0.5,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          17.406112929623568,
+          23.524619476268413,
+          10.694357610474631
+        ],
+        "channel_std_valid": [
+          30.018525762975116,
+          28.537380650165467,
+          23.98157245867687
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          246
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.483137607574463
+        ],
+        "channel_mean_valid": [
+          -1.8201639652252197,
+          -1.6236457824707031,
+          -1.6177242994308472
+        ],
+        "channel_std_valid": [
+          0.5140485167503357,
+          0.4995832145214081,
+          0.41800427436828613
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.483137607574463
+        ]
+      },
+      "valid_pixels": 244400,
+      "positive_label_pixels": 10298,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.308938503265381,
+          "p01": -5.1200648164749145,
+          "p50": -4.736246347427368,
+          "p99": 3.0937984156608587,
+          "max": 4.648855686187744
+        },
+        "positive_prediction_fraction": 0.051448445171849426,
+        "confusion": {
+          "tp": 9843,
+          "fp": 2731,
+          "fn": 455,
+          "tn": 231371
+        }
+      }
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3758.tif",
+      "split": "val",
+      "input_m": 1.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          252.0
+        ],
+        "channel_mean_valid": [
+          17.36345744680851,
+          23.496112929623568,
+          10.65996317512275
+        ],
+        "channel_std_valid": [
+          28.714787547340865,
+          26.990999007888917,
+          22.850713139792553
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          252,
+          248,
+          227
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.3060221672058105
+        ],
+        "channel_mean_valid": [
+          -1.8205918073654175,
+          -1.6241563558578491,
+          -1.6183360815048218
+        ],
+        "channel_std_valid": [
+          0.49167609214782715,
+          0.4725143015384674,
+          0.3982502818107605
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.1975338459014893,
+          2.3060221672058105,
+          2.1519827842712402
+        ]
+      },
+      "valid_pixels": 244400,
+      "positive_label_pixels": 10298,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3758.tif",
+      "split": "val",
+      "input_m": 2.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          233.0
+        ],
+        "channel_mean_valid": [
+          17.362847790507367,
+          23.495617839607203,
+          10.667459083469721
+        ],
+        "channel_std_valid": [
+          26.726185282954123,
+          24.75727350237323,
+          21.207357175561324
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          233,
+          221,
+          200
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          1.8721636533737183
+        ],
+        "channel_mean_valid": [
+          -1.8203332424163818,
+          -1.6241707801818848,
+          -1.618322730064392
+        ],
+        "channel_std_valid": [
+          0.4576452970504761,
+          0.43340936303138733,
+          0.36959773302078247
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          1.8721636533737183,
+          1.8333332538604736,
+          1.6813944578170776
+        ]
+      },
+      "valid_pixels": 244400,
+      "positive_label_pixels": 10298,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA3758.tif",
+      "split": "val",
+      "input_m": 4.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          181.0
+        ],
+        "channel_mean_valid": [
+          17.35571194762684,
+          23.48154255319149,
+          10.666722585924713
+        ],
+        "channel_std_valid": [
+          24.370142331531742,
+          22.376744666637702,
+          19.33611443436626
+        ],
+        "channel_min_valid": [
+          0,
+          1,
+          0
+        ],
+        "channel_max_valid": [
+          181,
+          169,
+          152
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          0.9816765189170837
+        ],
+        "channel_mean_valid": [
+          -1.820441484451294,
+          -1.624645709991455,
+          -1.6182243824005127
+        ],
+        "channel_std_valid": [
+          0.4173212945461273,
+          0.39173051714897156,
+          0.33698853850364685
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.018207311630249,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          0.9816765189170837,
+          0.9229692220687866,
+          0.8447932004928589
+        ]
+      },
+      "valid_pixels": 244400,
+      "positive_label_pixels": 10298,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA4536.tif",
+      "split": "val",
+      "input_m": 0.2,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          255.0
+        ],
+        "channel_mean_valid": [
+          25.261362114166523,
+          29.98312570564709,
+          22.15160074248426
+        ],
+        "channel_std_valid": [
+          28.366732458089196,
+          26.52955329597434,
+          23.564139451592023
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          255,
+          255,
+          255
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.640000104904175
+        ],
+        "channel_mean_valid": [
+          -1.6857922077178955,
+          -1.5104029178619385,
+          -1.4186458587646484
+        ],
+        "channel_std_valid": [
+          0.485744446516037,
+          0.4645410478115082,
+          0.410660982131958
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.248908281326294,
+          2.4285714626312256,
+          2.640000104904175
+        ]
+      },
+      "valid_pixels": 261285,
+      "positive_label_pixels": 42936,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.326868534088135,
+          "p01": -5.090460681915284,
+          "p50": -4.722370147705078,
+          "p99": 1.9547253513336194,
+          "max": 4.140290260314941
+        },
+        "positive_prediction_fraction": 0.03759113611573569,
+        "confusion": {
+          "tp": 9822,
+          "fp": 0,
+          "fn": 33114,
+          "tn": 218349
+        }
+      }
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA4536.tif",
+      "split": "val",
+      "input_m": 0.5,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          243.0
+        ],
+        "channel_mean_valid": [
+          25.276051055361005,
+          29.99621868840538,
+          22.164594217042694
+        ],
+        "channel_std_valid": [
+          26.826693018869964,
+          24.34415162714872,
+          21.671336553786787
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          243,
+          233,
+          237
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          2.3262743949890137
+        ],
+        "channel_mean_valid": [
+          -1.6851662397384644,
+          -1.5103951692581177,
+          -1.4180881977081299
+        ],
+        "channel_std_valid": [
+          0.4592605233192444,
+          0.42617401480674744,
+          0.377837210893631
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          2.0434112548828125,
+          2.04341721534729,
+          2.3262743949890137
+        ]
+      },
+      "valid_pixels": 261285,
+      "positive_label_pixels": 42936,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": {
+        "model_training": false,
+        "logit_quantiles": {
+          "min": -5.371174335479736,
+          "p01": -5.060279216766357,
+          "p50": -4.667485237121582,
+          "p99": 5.805481166839599,
+          "max": 6.7930169105529785
+        },
+        "positive_prediction_fraction": 0.12508946169891116,
+        "confusion": {
+          "tp": 32643,
+          "fp": 41,
+          "fn": 10293,
+          "tn": 218308
+        }
+      }
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA4536.tif",
+      "split": "val",
+      "input_m": 1.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          219.0
+        ],
+        "channel_mean_valid": [
+          25.26254855808791,
+          29.986769236657288,
+          22.15295175765926
+        ],
+        "channel_std_valid": [
+          25.293655633862848,
+          22.252206439750285,
+          20.214988123241127
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          0
+        ],
+        "channel_max_valid": [
+          219,
+          200,
+          207
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          1.803398847579956
+        ],
+        "channel_mean_valid": [
+          -1.685196876525879,
+          -1.5106455087661743,
+          -1.4183231592178345
+        ],
+        "channel_std_valid": [
+          0.43297943472862244,
+          0.3895416557788849,
+          0.35237640142440796
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.804444432258606
+        ],
+        "channel_max_valid": [
+          1.63241708278656,
+          1.465686321258545,
+          1.803398847579956
+        ]
+      },
+      "valid_pixels": 261285,
+      "positive_label_pixels": 42936,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA4536.tif",
+      "split": "val",
+      "input_m": 2.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          191.0
+        ],
+        "channel_mean_valid": [
+          25.266984327458523,
+          29.984032761161185,
+          22.15923991044262
+        ],
+        "channel_std_valid": [
+          23.0606564146908,
+          19.141362780177413,
+          18.379620099095
+        ],
+        "channel_min_valid": [
+          0,
+          0,
+          2
+        ],
+        "channel_max_valid": [
+          191,
+          156,
+          161
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          1.1529240608215332
+        ],
+        "channel_mean_valid": [
+          -1.685110330581665,
+          -1.510621190071106,
+          -1.4181139469146729
+        ],
+        "channel_std_valid": [
+          0.39471232891082764,
+          0.3352820873260498,
+          0.3203611373901367
+        ],
+        "channel_min_valid": [
+          -2.1179039478302,
+          -2.0357141494750977,
+          -1.7695860862731934
+        ],
+        "channel_max_valid": [
+          1.1529240608215332,
+          0.6953782439231873,
+          1.00165593624115
+        ]
+      },
+      "valid_pixels": 261285,
+      "positive_label_pixels": 42936,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "filename": "jiuzzhaigou_0.2m_UVA4536.tif",
+      "split": "val",
+      "input_m": 4.0,
+      "color_interpretation": [
+        "3",
+        "4",
+        "5"
+      ],
+      "rgb": {
+        "dtype": "uint8",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          0.0,
+          159.0
+        ],
+        "channel_mean_valid": [
+          25.269173507855406,
+          29.97790535239298,
+          22.161233901678244
+        ],
+        "channel_std_valid": [
+          20.921935495539334,
+          16.132264167655983,
+          16.72620128756379
+        ],
+        "channel_min_valid": [
+          3,
+          3,
+          6
+        ],
+        "channel_max_valid": [
+          159,
+          128,
+          128
+        ]
+      },
+      "tensor": {
+        "dtype": "float32",
+        "shape": [
+          3,
+          512,
+          512
+        ],
+        "range_all": [
+          -2.1179039478302,
+          0.6049319505691528
+        ],
+        "channel_mean_valid": [
+          -1.6851786375045776,
+          -1.5108023881912231,
+          -1.417981743812561
+        ],
+        "channel_std_valid": [
+          0.3583076000213623,
+          0.2824917733669281,
+          0.291542112827301
+        ],
+        "channel_min_valid": [
+          -2.0665297508239746,
+          -1.983193278312683,
+          -1.6998692750930786
+        ],
+        "channel_max_valid": [
+          0.6049319505691528,
+          0.20518219470977783,
+          0.4264925718307495
+        ]
+      },
+      "valid_pixels": 261285,
+      "positive_label_pixels": 42936,
+      "label_values": [
+        0,
+        1
+      ],
+      "common_normalization_exact": true,
+      "same_label_valid": true,
+      "eval": null
+    }
+  ],
+  "clear_implementation_error_found": false,
+  "limitations": [
+    "8 sampled tiles and two models do not prove all inputs or components correct",
+    "cross-dataset ground overlap not independently mapped",
+    "logit diagnostics are not formal evaluation"
+  ],
+  "elapsed_seconds": 5.278067659586668
+}

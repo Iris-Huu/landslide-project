@@ -1,0 +1,479 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_test_access",
+  "created_utc": "2026-12-08T21:42:12.923961+00:00",
+  "project_timezone": "Asia/Shanghai UTC+08:00",
+  "scope": "DINO LVD and SAT, A/B/C/D x 17/42/123, 24 fixed heads, once",
+  "history": "Main 149 test already accessed for earlier models and other experiments; not blind. LVD A seed17 participated in budget development; 800 selected after development.",
+  "dino_training_config": "configs/protocols/current/dinov3_n237_controlled_800_v1.json",
+  "dino_training_config_sha256": "49c1c1ab4be7dda591696c3ca7f69fe1aa9b130a73b108af20acf19a8b820144",
+  "matrix_inventory": "experiments/dinov3_n237_controlled_800_v1/matrix_inventory.json",
+  "matrix_inventory_sha256": "6293802b245107bdaf119563875cecd1de87cc048e0654387e5d0c4d821d49cd",
+  "original_protocol": "configs/protocols/current/e2_n237_deeplab_target_test_v1.json",
+  "original_protocol_sha256": "61da248793e01ba8eab55a34198824bc5a627a80ee98950572b5e8b5e16f8a85",
+  "original_evaluator_snapshot": "reproducibility/sources/e964b5d1eaded4aed7b180d7344d78350d4bf66471ca4cc40d9358beb7febc91/checkpoint_evaluation.py",
+  "original_evaluator_sha256": "e964b5d1eaded4aed7b180d7344d78350d4bf66471ca4cc40d9358beb7febc91",
+  "current_evaluator_difference": "sole line extends explicit preprocessing validation to segformer; old snapshot read_tile and prepare_tile_input identical. DINO head uses checkpoint head field rather than generic config/model fields; adapter loads strictly.",
+  "manifest": "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+  "manifest_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "test_rows": 149,
+  "test_names_sha256": "43fead0cc6b68de2b829c2a3a799e8869c9d8a2d16369ba3119fc3b43a79afa2",
+  "target_data_dir": "data/raw/CAS/Moxitaidi_UAV_0.6m",
+  "variants": {
+    "lvd1689m": {
+      "snapshot": "weights/dinov3/dinov3-vitl16-pretrain-lvd1689m",
+      "sha256": {
+        "model.safetensors": "dcb2e45127cccbf1601e5f42fef165eea275c8e5213197e8dcf3f48822718179",
+        "config.json": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5",
+        "preprocessor_config.json": "960c41d1f3a7778b936365769a2d90550b318a6c0a53a0296957adacfe5e0dd7"
+      },
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "input": "RGB uint8 /255, no resize; encoder applies mean/std once"
+    },
+    "sat493m": {
+      "snapshot": "weights/dinov3/dinov3-vitl16-pretrain-sat493m",
+      "sha256": {
+        "model.safetensors": "4e6356d992c1301b5e7c275f465e47296c5c4ad17052e262b29fc21e82ccc698",
+        "config.json": "135ecd23e34a70b6fbed8b083fdecb319b7e3a54e3d849258bbe4ddcf1783bb5",
+        "preprocessor_config.json": "75df1d1f640a714fc160a5041554c5624e5d0cc4c81af2ca7695725f2c9d8c01"
+      },
+      "mean": [
+        0.43,
+        0.411,
+        0.296
+      ],
+      "std": [
+        0.213,
+        0.156,
+        0.143
+      ],
+      "input": "RGB uint8 /255, no resize; encoder applies mean/std once"
+    }
+  },
+  "runs": [
+    {
+      "id": "lvd1689m_A_17",
+      "variant": "lvd1689m",
+      "unit": "A",
+      "seed": 17,
+      "checkpoint": "experiments/dino_lvd_an237_seed17_continuation_800_v1/checkpoint_800.pt",
+      "checkpoint_sha256": "98559fe0f81440caaaf111c2d3f6e1a40ec6a3b59981195c1fe24fe3ba892854",
+      "updates": 800,
+      "proof": {
+        "reuse_audit": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/A/seed17/reuse_audit.json",
+        "sha256": "86ffdb58faeafbceded803fa83d6ed8f83b4d6a1e20e9c7c43dd25ef76dfe2da"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_A_42",
+      "variant": "lvd1689m",
+      "unit": "A",
+      "seed": 42,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/A/seed42/last.pt",
+      "checkpoint_sha256": "b4341cd50ede8730103fc54d2aaf46e120edc02dd229ca3cee0d3fe9cb3e9798",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/A/seed42/identity.json",
+        "sha256": "ddaacebb567ee851546ebef9839176a48deddc4d27659d86ff357152e173e1cf"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_A_123",
+      "variant": "lvd1689m",
+      "unit": "A",
+      "seed": 123,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/A/seed123/last.pt",
+      "checkpoint_sha256": "e53f57d949db34a650ba36fc5e529ed622a438de7f6a839b0a41e0828437b259",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/A/seed123/identity.json",
+        "sha256": "b95fa4aec61cc6ac57040091f47f6993fa9fcfcbc8952a5ce7ff1b3a84e62b9e"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_B_17",
+      "variant": "lvd1689m",
+      "unit": "B",
+      "seed": 17,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/B/seed17/last.pt",
+      "checkpoint_sha256": "3dd08e14a4b20311647912d7d53fc7e37dbbd31a18f03ba4f2ee18d673db0f00",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/B/seed17/identity.json",
+        "sha256": "d0fbc60891f3410543f232dd55413b3e6a4a4ddfc293c952b3eea6f69b4aa689"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_B_42",
+      "variant": "lvd1689m",
+      "unit": "B",
+      "seed": 42,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/B/seed42/last.pt",
+      "checkpoint_sha256": "2c12a1206b1265c2c8aa4413eed4cba6a7bd376bfd72e2a6eb3494d85a8cf687",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/B/seed42/identity.json",
+        "sha256": "34ec0960d2ec890485d58ef800474f26a493d4e3867826fd6ed2b5cea9c514b5"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_B_123",
+      "variant": "lvd1689m",
+      "unit": "B",
+      "seed": 123,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/B/seed123/last.pt",
+      "checkpoint_sha256": "a0d018cd5faa4a7fabcb90dfdf464b0ae03dc51b8e0ccc3984a1586db3c213a4",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/B/seed123/identity.json",
+        "sha256": "7a25caed5e36e15eee28afaff7a2b688b167888bb010065af04a58cf797ee2f9"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_C_17",
+      "variant": "lvd1689m",
+      "unit": "C",
+      "seed": 17,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/C/seed17/last.pt",
+      "checkpoint_sha256": "809ee7a377b8ac799c0adebf6c5cd6f13759193f7b07ed6ace30570c4bfdc70b",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/C/seed17/identity.json",
+        "sha256": "c7f84f63be4e4b0572334d20d437a00e2bbf9162eda3420026a0a0f3c67c248e"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_C_42",
+      "variant": "lvd1689m",
+      "unit": "C",
+      "seed": 42,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/C/seed42/last.pt",
+      "checkpoint_sha256": "0d5b5bb8b2100ec6662dbb19c5740608403998fcd8574f9bb0e6b9660647846a",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/C/seed42/identity.json",
+        "sha256": "7fa808bb71a9cda0273a360813def2da326cd22ad0c37f5c4f153febd7133ca0"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_C_123",
+      "variant": "lvd1689m",
+      "unit": "C",
+      "seed": 123,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/C/seed123/last.pt",
+      "checkpoint_sha256": "da5f39e8732ed55d1e69cd314946518429ba69d76e4d50662864656f2e91bc38",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/C/seed123/identity.json",
+        "sha256": "711c97aae8ce9ff5d5b153ba401372a7a6c0e17e414121e29e6c60de37bdcde7"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_D_17",
+      "variant": "lvd1689m",
+      "unit": "D",
+      "seed": 17,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/D/seed17/last.pt",
+      "checkpoint_sha256": "57e20190f0609b81ff95f7ceefa19a942a4d91e91b8a734ea25e4b236368fc40",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/D/seed17/identity.json",
+        "sha256": "dce9a8694e53551a58efd7b52ec547346b74006cc6bd1b74a6aca5e9956ded67"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_D_42",
+      "variant": "lvd1689m",
+      "unit": "D",
+      "seed": 42,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/D/seed42/last.pt",
+      "checkpoint_sha256": "671c37ea3ee0ad28446e8d79dcafb76bb8ae76cbf14fc0112a2197b0a26855bf",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/D/seed42/identity.json",
+        "sha256": "3e64f7d95a4cdf926de34d37d435cd9c581f7075c2f117fdd7ba139ba1b0bf59"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "lvd1689m_D_123",
+      "variant": "lvd1689m",
+      "unit": "D",
+      "seed": 123,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/D/seed123/last.pt",
+      "checkpoint_sha256": "f3da4723195eafb397b1b91d55834ad1ac8899c5271eff975c0a16be4dd69849",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/lvd1689m/D/seed123/identity.json",
+        "sha256": "ebc6998014dda6f93f621929af551fd4607edc76ef1d52590b63e461d4f63235"
+      },
+      "encoder_state_sha256": "0e35f53539f0915475f6d40ab40ba1d46fcc6b3259d10204b22f8bd5b3650025"
+    },
+    {
+      "id": "sat493m_A_17",
+      "variant": "sat493m",
+      "unit": "A",
+      "seed": 17,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/A/seed17/last.pt",
+      "checkpoint_sha256": "a57af8f09aac7f3101faa3c46a8b77ecb45df9644d0c4df1f4773a85aa6eeb71",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/A/seed17/identity.json",
+        "sha256": "396e0ee89bfdac638f10000c104a768dec7e3a08d551ca6ec31e358b3b5abc61"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_A_42",
+      "variant": "sat493m",
+      "unit": "A",
+      "seed": 42,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/A/seed42/last.pt",
+      "checkpoint_sha256": "0392f007e74170100cf33e3b9d2b7bfe449d6523961e34608bd06a0e9a624f44",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/A/seed42/identity.json",
+        "sha256": "ae5c6cd6e2765173af48143ab6a528c16cf52584728f5152f260147c13503d35"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_A_123",
+      "variant": "sat493m",
+      "unit": "A",
+      "seed": 123,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/A/seed123/last.pt",
+      "checkpoint_sha256": "fdbcfcad05bc8e9903e7cb4b9645a5c2a64f12b7ae402098bd145cb3a3b7839f",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/A/seed123/identity.json",
+        "sha256": "217ac6d3c41c89896775c424046cb95334411375ac8180cdd53606ba831915b9"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_B_17",
+      "variant": "sat493m",
+      "unit": "B",
+      "seed": 17,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/B/seed17/last.pt",
+      "checkpoint_sha256": "33a3fa946c3921c35914c14b09b79b085ff1819fe5c7ea34a6748cb27d8e3948",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/B/seed17/identity.json",
+        "sha256": "b2cf3ce734323950851cda7c4e85d2e35cb05122af47ec0fcb17173f7a64ec94"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_B_42",
+      "variant": "sat493m",
+      "unit": "B",
+      "seed": 42,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/B/seed42/last.pt",
+      "checkpoint_sha256": "8295a644eb7dd9147fc79ca85401637464a4beae8ff228b605f3199ed6830436",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/B/seed42/identity.json",
+        "sha256": "24990dd3dc5aede554c450bcacb067dfff92b9b5bfc33ea1c1781b7a1b4f3018"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_B_123",
+      "variant": "sat493m",
+      "unit": "B",
+      "seed": 123,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/B/seed123/last.pt",
+      "checkpoint_sha256": "1a01f4108127802044c90974dd784ca988064c17301eeb9e1f802fdc7f73c00f",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/B/seed123/identity.json",
+        "sha256": "4a76296fc264b11b196a29c276c6f08a9e81e69020ef0590a00f5c436542ed81"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_C_17",
+      "variant": "sat493m",
+      "unit": "C",
+      "seed": 17,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/C/seed17/last.pt",
+      "checkpoint_sha256": "09408a416106b68e807441c2d18fe66320a205528373bed38a80b65bdb489094",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/C/seed17/identity.json",
+        "sha256": "6b21f326c9528d7b050ec7faf35e9f8cbf65937e953eeb8c6a21755985fdf9a8"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_C_42",
+      "variant": "sat493m",
+      "unit": "C",
+      "seed": 42,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/C/seed42/last.pt",
+      "checkpoint_sha256": "4034450a0d5e0fd683898030bd7d63fc6ac04e5feebea2afd8f04483ad8df111",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/C/seed42/identity.json",
+        "sha256": "df8ca982f81b2af55329d3e217b6a7d5ac160354e48066c815db925f21551056"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_C_123",
+      "variant": "sat493m",
+      "unit": "C",
+      "seed": 123,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/C/seed123/last.pt",
+      "checkpoint_sha256": "74f4df3f0a870e79f07dca773b4cf8a5db0abd6c6cafde5374c9680d2811ca1e",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/C/seed123/identity.json",
+        "sha256": "4497bf1f7ade774230e6074aedc30d2201f596b715194fe8a2b77332ffacd300"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_D_17",
+      "variant": "sat493m",
+      "unit": "D",
+      "seed": 17,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/D/seed17/last.pt",
+      "checkpoint_sha256": "f47b84179083cc123d27a4ad5993fd084f55733299bc52fe61ac0b4a89f34726",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/D/seed17/identity.json",
+        "sha256": "b7c11c8f35e52c7e7e1b148ca165b506d41715a68c5cb2ef86925796b8d2ebbd"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_D_42",
+      "variant": "sat493m",
+      "unit": "D",
+      "seed": 42,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/D/seed42/last.pt",
+      "checkpoint_sha256": "628f85dcf099d9c46d51314330629f2e57f92ef3e8486f7e961657722bb96b19",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/D/seed42/identity.json",
+        "sha256": "700f3a6e37d5d858b5637147577fe327732b81a6248770a981f06154c0d57fb2"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    },
+    {
+      "id": "sat493m_D_123",
+      "variant": "sat493m",
+      "unit": "D",
+      "seed": 123,
+      "checkpoint": "experiments/dinov3_n237_controlled_800_v1/sat493m/D/seed123/last.pt",
+      "checkpoint_sha256": "2a70fda97ac035ee55892180a2788b3cb6d45db45413daf88e3acb7c436d6e11",
+      "updates": 800,
+      "proof": {
+        "identity": "experiments/dinov3_n237_controlled_800_v1/sat493m/D/seed123/identity.json",
+        "sha256": "b2c5587841347720715c19a7c5728786da0f9953073c95a25febdc871ed61b4e"
+      },
+      "encoder_state_sha256": "f31e4aafcec2b0eb5200a60f04d62f613244722ffe444f5dbaa3c099b446c41b"
+    }
+  ],
+  "inference": {
+    "threshold": 0.5,
+    "tile_size": 512,
+    "grid_step": 256,
+    "mode": "eval/no_grad",
+    "preprocess": "uint8 RGB /255; per-snapshot normalization inside model; no resize",
+    "head": "Conv2d 1024->1, upsample bilinear align_corners=False"
+  },
+  "mosaic": {
+    "fusion": "equal arithmetic mean of valid probabilities then threshold >= 0.5",
+    "validity": "union of valid contributions; invalid contributions do not vote; uncovered excluded",
+    "validity_disagreement": "take union; ignore invalid contributions, no silent substitution",
+    "label_conflict": "abort before mutation if two valid contributions disagree",
+    "deduplication": "score each covered valid mosaic pixel once"
+  },
+  "valid_policy": "valid_mask_v1",
+  "boundary_tolerance_pixels": 2,
+  "boundary": "Euclidean distance; 3x3 inner boundary; exclude 3-pixel erosion band of coverage edge; pool boundary counts",
+  "block_side_pixels": 833,
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261127,
+  "bootstrap": "Shared global component block identities and identical resampling draws across all 12 models; sample blocks with replacement, sum TP/FP/FN/TN per model before IoU; 95% percentile intervals conditional on fixed models; report undefined replicates.",
+  "effect_contrasts": {
+    "platform_satellite_minus_uav": {
+      "A": -0.5,
+      "B": 0.5,
+      "C": -0.5,
+      "D": 0.5
+    },
+    "geography_other_minus_target_region": {
+      "A": -0.5,
+      "B": -0.5,
+      "C": 0.5,
+      "D": 0.5
+    },
+    "interaction_satellite_by_other_geography": {
+      "A": 1.0,
+      "B": -1.0,
+      "C": -1.0,
+      "D": 1.0
+    },
+    "same_site_A_minus_B": {
+      "A": 1.0,
+      "B": -1.0,
+      "C": 0.0,
+      "D": 0.0
+    }
+  },
+  "effect_definition": "Each cell is its three-seed mean IoU. Platform=((B-A)+(D-C))/2; geography=((C-A)+(D-B))/2; interaction=(D-C)-(B-A). Values in percentage points, positive directions named in keys. Other geography is a heterogeneous mixture. The taskbook original was unavailable; these are explicitly adopted definitions, not a verbatim taskbook quotation.",
+  "original_blocks": "experiments/deeplab_n237_target_test_xYpsv4Wh/all_spatial_block_counts.npz",
+  "original_blocks_sha256": "e6de3e16e9cfa65af4df919f6e852175e15c8403c97324e6f32f5fdb68a8f462",
+  "source_sha256": {
+    "src/metrics/mosaic_v1.py": "3ef658e14c1790b4a645b2c9e3ac7be862915d1e7c2f136260e9e8dab601ce8c",
+    "src/metrics/boundary_v1.py": "f018cf9511c17421a3fdc590a14360429b045760428c822f14c41a2b19383301",
+    "src/metrics/spatial_bootstrap_v1.py": "efea3e1060953fc0c9633cf38c530e37baa48624435055fc2c5b4d6cc40aa7fb",
+    "src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+    "src/data/preprocessing.py": "33528ec45e7370c5ae12cbfdfa04ab398f8e4a2c9823d25d0c07a5587ae7742e",
+    "src/models/dinov3_segmentation.py": "4c40d789be38f2d909d121acce93e2c9e5b0b1261d511d132559110c8929a9e1",
+    "scripts/training/evaluate_dinov3_n237_final_v1.py": "015de7ad7594fdd3a28cb61401c36d2c87447be3efbd387472020fdac917d484"
+  },
+  "selfcheck_sha256": "73cd3311587207279eb0b1adba973b1316ff6384415389c0b3448ed7140c160d",
+  "resource_preflight": {
+    "mosaic_dimensions": [
+      3584,
+      5888
+    ],
+    "mosaic_pixels": 21102592,
+    "mosaic_core_arrays_bytes": 274333696,
+    "additional_probability_float64_bytes": 168820736,
+    "ram_budget_with_model_and_boundary_bytes": 10737418240,
+    "cgroup_memory_available_bytes": 83928543232,
+    "gpu_free_bytes": 33138868224,
+    "gpu_total_bytes": 33670758400,
+    "gpu_budget_bytes": 8589934592,
+    "disk_available_bytes": 6735925248,
+    "disk_required_with_reserve_bytes": 2281701376,
+    "disk_plan": "one in-memory mosaic, per-model compressed block counts and JSON; no full probability cache; 2 GiB free reserve plus 128 MiB output allowance"
+  },
+  "failure_policy": "per-model atomic access marker, attempt records, completed checkpoints never repeated; interrupted/failed model may resume as a documented new attempt; no tuning or changes based on scores"
+}

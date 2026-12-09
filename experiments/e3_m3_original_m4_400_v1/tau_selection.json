@@ -1,0 +1,25 @@
+{
+  "status": "frozen",
+  "selected_tau": 0.5,
+  "rule": "highest 400-step 71-tile validation IoU; exact ties prefer 0.5, then 0.4, then 0.6",
+  "candidates": [
+    {
+      "tau": 0.4,
+      "iou": 0.20444524804837916,
+      "summary_sha256": "ebb94878f61851fea69821908ca9c92b22430d8deae842f968091aed48b31d7a"
+    },
+    {
+      "tau": 0.5,
+      "iou": 0.22671648459906374,
+      "summary_sha256": "887d9f495e7eb9e1fa38be794ecea8d44af04584e7be1367e822ac59d6d630a3"
+    },
+    {
+      "tau": 0.6,
+      "iou": 0.2229979011170963,
+      "summary_sha256": "b2e28f970606d526a20fc5e729183d2354bab0ee9d54d0a3e601fb6497645c5c"
+    }
+  ],
+  "protocol_sha256": "2160fc85d82c0574588a41028b92a06f36013f99a15ad5624fe325fde9c216e4",
+  "selected_utc": "2026-12-08T23:29:30.298819+00:00",
+  "limitation": "selected on seed17 and same-region development validation; seed42/123 are development repeats"
+}
