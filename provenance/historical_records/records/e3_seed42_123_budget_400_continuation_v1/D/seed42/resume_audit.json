@@ -1,0 +1,29 @@
+{
+  "seed": 42,
+  "method": "D",
+  "prior_checkpoint": "experiments/e3_deeplab_four_methods_three_seeds_v1/D/seed42/last.pt",
+  "prior_sha256": "6c0b4ef38d05f55661be567e388fceb55325566f05132de9bbdf9490c86a3a77",
+  "source_D_initial": {
+    "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed42/training/last.pt",
+    "sha256": "d7392f42441ea824ced8553abe6839b116476be3890b96f7470195684ec5a3d0"
+  },
+  "original_protocol_sha256": "42ab8d0ae663b3015a2dee4ac7b9b2814b851851b42ee659ee07de0531b13af8",
+  "student_teacher_optimizer": true,
+  "global_rng": [
+    "python",
+    "numpy",
+    "torch",
+    "cuda"
+  ],
+  "sampler_rng": true,
+  "mix_rng": true,
+  "successful_updates": 200,
+  "scheduler": "none",
+  "scaler": "none",
+  "cursor": {
+    "source_epoch": 7,
+    "source_pos": 178,
+    "target_epoch": 4,
+    "target_pos": 148
+  }
+}

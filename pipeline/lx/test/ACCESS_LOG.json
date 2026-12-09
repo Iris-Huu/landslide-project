@@ -1,0 +1,1653 @@
+{
+ "status": "completed",
+ "site": "Longxi",
+ "split": "test",
+ "started_utc": "2026-12-07T12:28:35.151918+00:00",
+ "prereg_sha256": "1766742cc38f77759f67fba1e1aea5b52c6daf55665eb943e05528feb9d92e0a",
+ "script_sha256": "227d5f28879f37a9ce64d1cb92b4709a7e95a812db2b7f083a9ae9a715bdfd0a",
+ "previous_attempts": [],
+ "tiles": [
+  {
+   "filename": "longxihe_UAV2230.tif",
+   "img_sha256": "9f6be30433e63df9f57e4f085746543af04f0b373eb5f80d95547cb8b4edccf6",
+   "mask_sha256": "43be5cac973dcd5228e6e7e36d80b320fb2240a42108f5894d49b5d6fca8e489"
+  },
+  {
+   "filename": "longxihe_UAV2231.tif",
+   "img_sha256": "ff9a319e1f10df8c9f2d84bdd76806426faac753d27abccecd1e0ba855b68c05",
+   "mask_sha256": "c99e6e313598ee678c22d3ec894855b60dc77e8e585c6a982031ea5f99671e07"
+  },
+  {
+   "filename": "longxihe_UAV2232.tif",
+   "img_sha256": "48afc773f1bbf888e29eea899ff3c15e7460eecf9c6a4fdda0865e23070777c6",
+   "mask_sha256": "be5d15b33dd2a719c98898883d9905a7ee7a15eecd5629943055622ad4b32c6b"
+  },
+  {
+   "filename": "longxihe_UAV2233.tif",
+   "img_sha256": "3119a4980313b9e3b76a7e5d57af520cf7c5c79ba180349a8c2b0fd0d3dc8272",
+   "mask_sha256": "ac8c6b45dd1a8c5a973d844dd33002ab814a986af7af253a759f61b8135b903c"
+  },
+  {
+   "filename": "longxihe_UAV2234.tif",
+   "img_sha256": "3458d2f791d1f605e687e4c9589dea459b73b2334f18231aa954378dfc7dc2c3",
+   "mask_sha256": "c00249e824af5aac9d61d1439d6e6c599aced08090abda004c96bfdbb06f65d2"
+  },
+  {
+   "filename": "longxihe_UAV2235.tif",
+   "img_sha256": "dfaf1651ca97bbdd949b1582ba9723487d5f80cc846365d7dcd1cdb86f33c86a",
+   "mask_sha256": "36c218b57667e219f19ad56d47201f84e0f4fb1de9bacbbd375fee6de3037166"
+  },
+  {
+   "filename": "longxihe_UAV2236.tif",
+   "img_sha256": "abac683564987a9e39843a1c3a9f5e149c5d7d2c23a19e0cf59dd02af362247e",
+   "mask_sha256": "0e527ccc588ef0fd6fdf170893c073bf2d17156a4ac9daeab6766fb27dce51bd"
+  },
+  {
+   "filename": "longxihe_UAV2237.tif",
+   "img_sha256": "ee1af26909728a3b96c0d632c78c0c3f1b7dab47b1ce09cca9a6983d537b3515",
+   "mask_sha256": "301b95ed2c436677f1639a06d20b1e0629e4172cbb9555bb08a3d3ebd7112f47"
+  },
+  {
+   "filename": "longxihe_UAV2238.tif",
+   "img_sha256": "ac00595a0c2addd26b2eef57cccc176e4ff5c2f10fbe4d358a15ac916d2d004f",
+   "mask_sha256": "84387f4afab3883bd095ea764b4dc4c7eaca85a5b0fb7ce07f2ec68d8cb7e913"
+  },
+  {
+   "filename": "longxihe_UAV2239.tif",
+   "img_sha256": "bd771c2f92a774d4d35d19494bec8130dc63898f6fbf285494d1967af6b08325",
+   "mask_sha256": "a9375f68aeae071e7b927dba1146f8c371b4bc7484ec2f776ad46e3245c018b1"
+  },
+  {
+   "filename": "longxihe_UAV2240.tif",
+   "img_sha256": "1321d4e0a9569eca50a2040720600381f9d168a5fe5af5fd0db93360531c1769",
+   "mask_sha256": "c94c66e48409cdcd8a6eaa6724e6af0f598d48b622d8f4152a8a0351eadc7f2f"
+  },
+  {
+   "filename": "longxihe_UAV2241.tif",
+   "img_sha256": "f477b77027f18060a93c6a046113f92f46a9a3a981a97d620dbd86b515395fd9",
+   "mask_sha256": "f10126c8b88d4c03dbf25037006d5aa396f4b598468e91c86b84cd70571a38fc"
+  },
+  {
+   "filename": "longxihe_UAV2242.tif",
+   "img_sha256": "efccefde0fe5a8a40b6b480c3ac85d3ece52c0cecb9fd46b423c0327c5d455f4",
+   "mask_sha256": "000326ad3f50b919a0533cdfa180d5a0f087ca22f724afce428a8e4d20ce0e98"
+  },
+  {
+   "filename": "longxihe_UAV2243.tif",
+   "img_sha256": "09cc4566ebf4861aae41b7ccf3dc865ec546d713ec0b330d2c45a1e64e7d2d1a",
+   "mask_sha256": "64bc5496bf734fe83f432d6af30ec3bf977cddb0de0d42352442683371bc1b27"
+  },
+  {
+   "filename": "longxihe_UAV2244.tif",
+   "img_sha256": "e2824bcf69c78ed8723abc0be57fbfd61ff23d21f2ada8886fd47a69077bb26a",
+   "mask_sha256": "726712dcf6a474a6edf6814d350b7d85b418743fcdfd353a9fee2dd9cb17985b"
+  },
+  {
+   "filename": "longxihe_UAV2245.tif",
+   "img_sha256": "c0e95aebada14ddb6adda9f79c719ae2940cc5d35dc1425e10e06210f34f3afe",
+   "mask_sha256": "88c7a3707677048110734236d4b6f93142fb88e2a53d7881341ae7cb7f1fa2da"
+  },
+  {
+   "filename": "longxihe_UAV2246.tif",
+   "img_sha256": "f26357cf921269fa39b9a9743c2c4db9e264e2fa8743e37e2b641b607b71c339",
+   "mask_sha256": "a318d91006e8d6f88c34039b3dc1f104f96f94421ff5c9e942c2b3dca33326b0"
+  },
+  {
+   "filename": "longxihe_UAV2247.tif",
+   "img_sha256": "10bb94e9b4ec89b9119d65eca50e7f78799daa8621d111264dbc7a2fc9a5c4fa",
+   "mask_sha256": "6361cfc23f0472cf4219413532deba67e5b4d35ba17ba8ffae1af3dae4731f2e"
+  },
+  {
+   "filename": "longxihe_UAV2248.tif",
+   "img_sha256": "cfc31fddc8d5fb2c3d643739bc2c1baf1bad3105902ba10853728d38c0bdf21e",
+   "mask_sha256": "1d4a3dd576262b3324aa9167ce5d77e03a068d1b26a456c7e7ae695b35363d3d"
+  },
+  {
+   "filename": "longxihe_UAV2249.tif",
+   "img_sha256": "ecfd8b106cff030f3fc3c913d427376c4ce3174463941ddd3cdd6b2f3b9eef96",
+   "mask_sha256": "090fa9883254ee62f2053d358fab5eaad6e0b413349281ff44774ad62778fd56"
+  },
+  {
+   "filename": "longxihe_UAV2250.tif",
+   "img_sha256": "614f68f80316be9a6558341d8cf6a01c5e5ff3d1d129682f8b884310a6ad67b8",
+   "mask_sha256": "1536a4bdf59f96fc84cd2a9521b85606ca08e0a15bddbd31f230e08723facd7a"
+  },
+  {
+   "filename": "longxihe_UAV2251.tif",
+   "img_sha256": "6543f727bf522d8a809c33fcdf8c93edd09abab86c46009880f07b560ac723ac",
+   "mask_sha256": "6ba65f4e1eae26c9c326c0a631fce9ea4a6294a9c64418d131578fa90a7d5751"
+  },
+  {
+   "filename": "longxihe_UAV2252.tif",
+   "img_sha256": "47f01e8ad7b04ac85e07f907237627b5e9076a6a64b58461cd103622020e64b4",
+   "mask_sha256": "d9b32b0a972e9efa130b721590513fab6452d2efadcb7247ebc4c18b87e941b9"
+  },
+  {
+   "filename": "longxihe_UAV2253.tif",
+   "img_sha256": "f1607530e4067642a257745e1b9daf460e236ca5def4d8ed2e941dbf6e5a22c5",
+   "mask_sha256": "92445465de30b331f332f93108129651dc8cdd2cdb18d4973311e0959b4ef40f"
+  },
+  {
+   "filename": "longxihe_UAV2254.tif",
+   "img_sha256": "be542dc441df54a89a1f927fabcb10230db6b592c2c3ffb173221b66e625e7af",
+   "mask_sha256": "1842c6c42007bb3103094c9b0e76bf776b6cb7fd639f453b18cf8ef82a028b05"
+  },
+  {
+   "filename": "longxihe_UAV2255.tif",
+   "img_sha256": "ae417e91854bc09d7966572febf317d0ca231f1512c0878da2264e3df1b60659",
+   "mask_sha256": "80deb2a9a4ac9389b8ecf5113173daaf94c4a015dce6b470b43781d52687667a"
+  },
+  {
+   "filename": "longxihe_UAV2256.tif",
+   "img_sha256": "ef4d7766c49a74f217a3d982fa4c03b0d3a463ccc9b63f3bf1f03cf0ed2874ba",
+   "mask_sha256": "f26d5915e884457b5c8d31934d5b2a28fdcc88c068f5ca20081ca016f1b9a169"
+  },
+  {
+   "filename": "longxihe_UAV2257.tif",
+   "img_sha256": "984ec601792189490562df3a292c30ac5d995823efce46aabf4360351ec86c86",
+   "mask_sha256": "130586131a166756cd36ba82ff03991ac4452cbb12c63cf0199d79e1dab5eef8"
+  },
+  {
+   "filename": "longxihe_UAV2258.tif",
+   "img_sha256": "e640358c44dfed0e7fabaf02bf4b44775379bb9956f4377c9d152c0f91364552",
+   "mask_sha256": "a14c10f1dc70ff3c02c5e05501c7771a3dba6a899491117011836083f5259b5d"
+  },
+  {
+   "filename": "longxihe_UAV2259.tif",
+   "img_sha256": "fad688d086fe6a5668aa4fe64495783f37fe286488274255f583539b74956280",
+   "mask_sha256": "bb4a6ae5905b3997639eacff0b89e4d10ea820274d090ef937c07b88cda9df9b"
+  },
+  {
+   "filename": "longxihe_UAV2260.tif",
+   "img_sha256": "ed6d2f8ea252bc837e43d50e2c560def4a5226655cf7bbc3ee6f8f5af517e7f5",
+   "mask_sha256": "c4ced243775982abbeab18071a4a84e7d2a96754a3784160bc943f961a12bebe"
+  },
+  {
+   "filename": "longxihe_UAV2261.tif",
+   "img_sha256": "0e036425dab49b059708c0ee641669596d8f50e97414736e58e9c34d9d49fb87",
+   "mask_sha256": "51ef84bfa8cb716bbdc9d9c3e77b84f4009f4247487651d4acc8d74972be15ae"
+  },
+  {
+   "filename": "longxihe_UAV2262.tif",
+   "img_sha256": "918b4b357d1973bdead96e28c950d96158af247ec95680faef7bc79db3c0c51c",
+   "mask_sha256": "bbe229b898045db95b96fb830e95edcd08341ab1c9c858fb3916e6696998bb65"
+  },
+  {
+   "filename": "longxihe_UAV2263.tif",
+   "img_sha256": "ece254c078742b5fdd374c03e982e03d3e02dd49a624c40dd2c383723234e45d",
+   "mask_sha256": "fdd5c97d5aeed1edc77405bc2340b63ca76e098f8616465c99eae33b665b7c1f"
+  },
+  {
+   "filename": "longxihe_UAV2264.tif",
+   "img_sha256": "60bbbb5c585afd820ef1b6d7762127ffc03f127ebfd9961550a6d6ea691f411c",
+   "mask_sha256": "84673ed08c5f20752904ea2dbca3afd35f07dac73271d5c2aab00573b6ce806a"
+  },
+  {
+   "filename": "longxihe_UAV2265.tif",
+   "img_sha256": "c2bf771335157ca09ab92006a30e92b4a0c4d18ace6bba23620ff45f24584020",
+   "mask_sha256": "51301d602d141ba162a716dbf564467ee5256bc4bfa769dcc33cd405da6e2ef0"
+  },
+  {
+   "filename": "longxihe_UAV2266.tif",
+   "img_sha256": "774e600100e11ff33eb18dc128473b2067e05d64f5b8067261fd8008d860e86c",
+   "mask_sha256": "7c154b9a80f252ec758f2c2641de8fd80e6120f6b5739d74a8a19885659a2cce"
+  },
+  {
+   "filename": "longxihe_UAV2267.tif",
+   "img_sha256": "90cb2775a43d9e65c3d91508efa9f7e97185f845ed055ba79002cadc1cdb7c2a",
+   "mask_sha256": "37bdf515c69e03855bce4277f7c584ed822e56b5ab2193cdff32a8d4858d0223"
+  },
+  {
+   "filename": "longxihe_UAV2268.tif",
+   "img_sha256": "c9f34d3fa76dcfff6712d6fff80a431edab8340e974ff21deef1d90d55ac2e2a",
+   "mask_sha256": "ed6a1f7ba52857f1ac7fde81548348855929dc29cb9d3575a0a3f3b90a0c53ad"
+  },
+  {
+   "filename": "longxihe_UAV2269.tif",
+   "img_sha256": "e6fd652bdd9a0dab32132effea4bc5ff2445bb770ba75efb86157c3b1cdd8a21",
+   "mask_sha256": "1c6d03518bbc85632c9b2af90aff6eaae6b040bb16daca086ef904901b89f7c1"
+  },
+  {
+   "filename": "longxihe_UAV2270.tif",
+   "img_sha256": "8a4262eb35976b55694eb0c62d843f986dd26c4ea80507d3914c7fdaab5fd465",
+   "mask_sha256": "0967d821ff5dfc7316ef4fcf5508461f47303b781a382b61a63ba9a99869a04e"
+  },
+  {
+   "filename": "longxihe_UAV2271.tif",
+   "img_sha256": "8bbcc992271d7bfba6a5b36b424c0f4c09136a066ea97a3a3d5f1f612dc44e1f",
+   "mask_sha256": "0168386b7fd4fa1029c74ecb71796c8d638726c3fdaa2369e40830fb52d317db"
+  },
+  {
+   "filename": "longxihe_UAV2272.tif",
+   "img_sha256": "a006a7ea598bbcd0760f026d8a7117f6717b47a33b064f6ed21a3e24817448a0",
+   "mask_sha256": "8f2fe850990125a92d5b47a72035073af7da59853f2a22c351826c266f8d1730"
+  },
+  {
+   "filename": "longxihe_UAV2273.tif",
+   "img_sha256": "e8bff26f618d6760264dc59ae79dc7215d0aba59a6830acb51000a31f090bec6",
+   "mask_sha256": "9cfd3e8fe876d86f5db73da1957aba5b487b847d85df0b257a17bc35cbda1ebd"
+  },
+  {
+   "filename": "longxihe_UAV2274.tif",
+   "img_sha256": "7516a831f0e813d7f54feed07c0bcc6c9a39ce5d33001a7974755e66916a4630",
+   "mask_sha256": "0eb81934067936b845c8f4942c21049031c35645d0165a1c31d3d31e88f3457c"
+  },
+  {
+   "filename": "longxihe_UAV2275.tif",
+   "img_sha256": "69bad96de364195017086b9cc60430201bc82ef4da2c6736a43e8a5bbb6fccbe",
+   "mask_sha256": "281a3b12c2341ace2dcd72784c3f29de943edaca130635199770bf7d09a7b763"
+  },
+  {
+   "filename": "longxihe_UAV2276.tif",
+   "img_sha256": "53bccee0a5f64be9e78b1f51fa028b8214bb55b636599cb51044bbaa2c251e07",
+   "mask_sha256": "f5a0b624873e87ebd63660863bc428e99a93193b375772b6ab2fe9efa7354dc3"
+  },
+  {
+   "filename": "longxihe_UAV2277.tif",
+   "img_sha256": "038a5d2e805a99b2b7c667aa474006597cc564b03b66161227063cba621b8f64",
+   "mask_sha256": "a04ca4cbc177011017a4951d3c83a6a9a54dfdcadcae889afb13b5bfd36ad6b5"
+  },
+  {
+   "filename": "longxihe_UAV2278.tif",
+   "img_sha256": "0b32ad05430327207b722de79e39e772dd079da146f83e4635d763fd998850b2",
+   "mask_sha256": "3532d96c65e9a84e790de88ade1c0670aa46c39e4829ed49467d38cb5dc99729"
+  },
+  {
+   "filename": "longxihe_UAV2279.tif",
+   "img_sha256": "ea0efa03f0a127025da9d9217f5b91d3f752de5339cda865340572a37770545b",
+   "mask_sha256": "073dc2fafb66465b540f86d56bc73efebf01bcd9fb52a66e498c09ba276fdc93"
+  },
+  {
+   "filename": "longxihe_UAV2280.tif",
+   "img_sha256": "e5b6bcba38cb4cd44dc0fab74dcf5ff292f0198061395fd211fc2a449ab39465",
+   "mask_sha256": "dbfa6fd1f466a94015a376fe55c4d08d5d39022ed81d4f6b9526c4c13f064815"
+  },
+  {
+   "filename": "longxihe_UAV2281.tif",
+   "img_sha256": "5352666a8384418d73a1a2ec152c74880131a0e65ce52afabe8c853061a1cdfd",
+   "mask_sha256": "b265e3d9e767ab2b8efeb5abec3f4e4cd39e3c5f73a73267b6fe7bcb895d089f"
+  },
+  {
+   "filename": "longxihe_UAV2282.tif",
+   "img_sha256": "28d1dfbe3d9b0ad615ee0ba988bdd7bc9aa9d74e5ce74b1be79bdac53a1d9959",
+   "mask_sha256": "53267af3f77e4c293d820832501baf612cda78d0b3ec3a6eba29e452f6000084"
+  },
+  {
+   "filename": "longxihe_UAV2283.tif",
+   "img_sha256": "5aa3585d77aba7ba450ec3a7981b6e31e3d895fb2ab670e6df8d5d264f888651",
+   "mask_sha256": "981191d989a35f297aea96b792e5c0fa2d29bdc6e06557a5a05357ce0eae465a"
+  },
+  {
+   "filename": "longxihe_UAV2284.tif",
+   "img_sha256": "c93fa054e1b2c5a35672fa46fbfde175adeab335d7e312c37466ab7eb23954f9",
+   "mask_sha256": "8b12d882a6a0ddef156fa7b02e2404656683bbd6c34d1d4b03869b02c51e901d"
+  },
+  {
+   "filename": "longxihe_UAV2285.tif",
+   "img_sha256": "2b31a5104f577ad411e7b1e7507f157768ac3df4d25c062838ded0339cb00abe",
+   "mask_sha256": "1556cd02f3e531d0c6e533849ffaff427f187bac7eddeb8436d72151c53c810c"
+  },
+  {
+   "filename": "longxihe_UAV2286.tif",
+   "img_sha256": "5a87b910f77b6d14af75ab4e76f2e6711340414dc0a1b50d07f7b21ef4c788d4",
+   "mask_sha256": "2b066ef5d54431969c0406deb1d5e20dea71b78d64c67c1fe5799eafb28cfc13"
+  },
+  {
+   "filename": "longxihe_UAV2287.tif",
+   "img_sha256": "8a6611787c53c0ff9b431a928975ec376cbdfd772fe78f64eb0aa6a0217bc9a0",
+   "mask_sha256": "e38986ab258a0be643a3bf591e11c0b93abc8bebfb7dac6f105a4d8ce3d2ba07"
+  },
+  {
+   "filename": "longxihe_UAV2288.tif",
+   "img_sha256": "cbc81b792c323fb95a84fb0cf65742a6392b6c263cb4adc63393a8b908ab08c3",
+   "mask_sha256": "7526970b2b3d5ebd510c1a457ab4ca525d28ebeceb675ad030715c78d47ff901"
+  },
+  {
+   "filename": "longxihe_UAV2289.tif",
+   "img_sha256": "12ac8e2e9119827d90ecec52e773d8aca4322949f444197ee7a0305247fa0b92",
+   "mask_sha256": "ab0343c3da03056f2a2b93cb1be20ee5c55eda389dac597324a11d6973126318"
+  },
+  {
+   "filename": "longxihe_UAV2290.tif",
+   "img_sha256": "4c609351c132d7a0cc219e4856fba23ef116d0ceb4ac847b7aa3009031989935",
+   "mask_sha256": "0f9f916a5cbf4e10b5c690d0af2dd92ff42c54401579f534bccfcb46fd45e36e"
+  },
+  {
+   "filename": "longxihe_UAV2291.tif",
+   "img_sha256": "a7dacadb1c642c9025ff048d76f48abd8ea9123b3caa73e9912b7ee77cd4fe51",
+   "mask_sha256": "ebd9ee36105d925f6b95abbd9576c7c41fe1b45c4c5464083e9a813f97c2fad7"
+  },
+  {
+   "filename": "longxihe_UAV2292.tif",
+   "img_sha256": "21e2c0d30972a72ed193ed82db2a21b2bb6d22fcc02e9fd3e00a18864fdb9040",
+   "mask_sha256": "21fc43401dd34ffbd6970927b553a5d94600b678f520adc68992917e7d9914de"
+  },
+  {
+   "filename": "longxihe_UAV2293.tif",
+   "img_sha256": "34096cf0620c878014117a642b6b81d2ce7900146056d27ca4382d5366d7ede3",
+   "mask_sha256": "5468c9f49e447fe1ebc274aa8e3466c1a1a3b4505ae62dffa649a9fe0517c03b"
+  },
+  {
+   "filename": "longxihe_UAV2294.tif",
+   "img_sha256": "5e4aff1731235a7316f3a83101e282bc100a5d241ba0629bdc6a5c8b4d946c5e",
+   "mask_sha256": "b714f8b46d4e1039875be5210852e376eae78bfa89ab2f5ddd44cde72c6725f5"
+  },
+  {
+   "filename": "longxihe_UAV2295.tif",
+   "img_sha256": "83e42b11883486401ad161700b029cb771f5a271f1765a5dbd51bc27049cc97a",
+   "mask_sha256": "fef97ffd32cea46b4c913e4a5066459afd2f8620f0a23e1a2dd62a8f73028875"
+  },
+  {
+   "filename": "longxihe_UAV2296.tif",
+   "img_sha256": "fee8b4571eb79269dd93d0a705657ebc80f2210c19fed8e4371109462958d194",
+   "mask_sha256": "cd34d7b5ef6baf23e7846351e6e74c16f444227b7b91cdb1e31775fb9e4ab998"
+  },
+  {
+   "filename": "longxihe_UAV2297.tif",
+   "img_sha256": "05b9e3c96b07be8151a7319676e77a59be6dd9dcdc3a606bba3046d5ac3a6c9c",
+   "mask_sha256": "d32612c4b458ec40be8b6e0199769b9393f46fb031c212a50f6c4a4911a18d0a"
+  },
+  {
+   "filename": "longxihe_UAV2298.tif",
+   "img_sha256": "3d9f615f6149f73657091c8283c82be9048b8440599be17fcc6f2472265009b8",
+   "mask_sha256": "a46860c55160f41757fdc1c04cc76fab7c483da452fa34520263b941769a8961"
+  },
+  {
+   "filename": "longxihe_UAV2299.tif",
+   "img_sha256": "59243331bc93787eb5a0f1c25906122442e1d857f4c7540cd955de85da605a83",
+   "mask_sha256": "1a4ce460196b68efc7d0cf408dbe0bbaf89502952577446ad7683874ff939ee7"
+  },
+  {
+   "filename": "longxihe_UAV2300.tif",
+   "img_sha256": "e1e6dac3b23e1ec77f9242105c7a2ce9929526709b4b73af5099e9b385ffbb27",
+   "mask_sha256": "e2573af2e18ec60c54fcb11cbc08933b192011d17dd369efca65b6595ee9044e"
+  },
+  {
+   "filename": "longxihe_UAV2301.tif",
+   "img_sha256": "bf3d0e7d2e07336a7703f17b4835456410f454daa075c9f91ad41829b700114f",
+   "mask_sha256": "748a52aa55e902eb170a819249e7c2af94b80461fe777cde5780b01d19102f29"
+  },
+  {
+   "filename": "longxihe_UAV2302.tif",
+   "img_sha256": "9fa0a85c706002a39001e9afa4318394e50bee4e09af14c7b1b87c9675f25b87",
+   "mask_sha256": "8863732743cb36048f2b8f5806682d0fd713d8fa4f235526aa5f64e4d3e96bf0"
+  },
+  {
+   "filename": "longxihe_UAV2303.tif",
+   "img_sha256": "ac713517c992462d8fb0a6d1e5ef23dadf234271dbdb6aedc45b285ede1041df",
+   "mask_sha256": "e46495d1d3b57f764aafbfecf2c33aaf123f351fdd6251f3a822c0275e39b870"
+  },
+  {
+   "filename": "longxihe_UAV2304.tif",
+   "img_sha256": "f523544fb60831b97cdec250a42fe905b2d3b5b296303e5894ad6718e4044885",
+   "mask_sha256": "441320d394aeb44fea945d666f826e6f6f802ef545b1aaf327494df8ecb831c6"
+  },
+  {
+   "filename": "longxihe_UAV2305.tif",
+   "img_sha256": "2ee1a7b025859ea9b68ed8f91b8b39302e412a410c33bbfa2ad7e204263d4e9a",
+   "mask_sha256": "713cbc68a7fa3b37f55dc660fd2e0fe0ac4d3e27b0c5630989079ee9f4fa9703"
+  },
+  {
+   "filename": "longxihe_UAV2306.tif",
+   "img_sha256": "ae68b790e85426b5ae1ec88db5abff7a0989887db32a668bb797c0579cd573ae",
+   "mask_sha256": "a0a241a36a0795c42e192d7409299ec68d0c76c1ab6d4408ad21552355a5b459"
+  },
+  {
+   "filename": "longxihe_UAV2307.tif",
+   "img_sha256": "e8992918fc38652b5d288fd03c8728b6bc6066438cce510cfa26bc5864af4812",
+   "mask_sha256": "488420e8b3496daa9a8cf0a7c016f8f85a4dcdbdec3760f971566dbd17d83ea5"
+  },
+  {
+   "filename": "longxihe_UAV2308.tif",
+   "img_sha256": "a2d48fe768809f42836a168a3376fe56dcb97adc4bbc40534500d3c4a30e266a",
+   "mask_sha256": "88da127caf63f79aac03fa0a6ed7b5f37a486d1046537d6955e8554e6deaac61"
+  },
+  {
+   "filename": "longxihe_UAV2309.tif",
+   "img_sha256": "8308d185b37fe092fae5c92a3f95f88d90b827ed9dd72d315ef463684b650233",
+   "mask_sha256": "c24e92b8d2c2f6c40d3d7bb07f2b2c40de2aff26a8f5e6dd02930ae049b0dbb0"
+  },
+  {
+   "filename": "longxihe_UAV2310.tif",
+   "img_sha256": "3b987932a8df3e603d9b54a779011610ee5a9f17144391c24bfb2b09aad3ef4b",
+   "mask_sha256": "406dfb131fb2cbfd2bfea9dafbf5ad62d7d553bd4a0af587f25e5245714daa90"
+  },
+  {
+   "filename": "longxihe_UAV2312.tif",
+   "img_sha256": "e51ddcde05573d87d4a8163737466a5bf8d972450dce56b36dcdef5d44161b14",
+   "mask_sha256": "c950126e9e089638050591821bc17563e2a092acae55684008b9a2bee260f674"
+  },
+  {
+   "filename": "longxihe_UAV2313.tif",
+   "img_sha256": "c4fa109b2fc22afed74dc653af1455ad56246c63864057f695323823d6e8e822",
+   "mask_sha256": "64e7edcd7a606f7c4e5512792c1a371b7174403889ba2f300d1a1623c5ff4fa6"
+  },
+  {
+   "filename": "longxihe_UAV2314.tif",
+   "img_sha256": "651f9482256a9482cf68f44cc578b6c6563b7e5ce1d7ac8619ac53b279767b2a",
+   "mask_sha256": "ddff2fc49e336d37490f160c46cdb6d0c8f6701b2140ef23e2f14e84382c99e7"
+  },
+  {
+   "filename": "longxihe_UAV2315.tif",
+   "img_sha256": "2bc2135ddaee5f2bbdf898e71fdecc9e986f69ce0134ff6baf4a9668283d8e65",
+   "mask_sha256": "812f9ab3a1ca6752f130a8fd7beba408e5045c6dff27ecf35634439e60b6b15a"
+  },
+  {
+   "filename": "longxihe_UAV2316.tif",
+   "img_sha256": "a06216f5a1203940f354584a519950f5602daaa14b840df3fcd017077207f975",
+   "mask_sha256": "a3246955eed3c4c705f7a72b22554434ed87a853592aae81f6154af8fd8551cb"
+  },
+  {
+   "filename": "longxihe_UAV2317.tif",
+   "img_sha256": "a9ff716a2858efb8b29e90abfbfa7cb606e1b48799e815500f5956c28dd9efca",
+   "mask_sha256": "626b49080a43a494c4bcdde039fd590c37c992ebb5cdcdda0612f9e6c89c0619"
+  },
+  {
+   "filename": "longxihe_UAV2318.tif",
+   "img_sha256": "fe208849413b57f8c2f87aeb8135b6e6c27d08d43a4b1f74a4f78df6c767e050",
+   "mask_sha256": "bc7e0ad147937bf8464f564e98ea3db6e0cec4572103e5e63cbd4bb76e27fa3a"
+  },
+  {
+   "filename": "longxihe_UAV2319.tif",
+   "img_sha256": "ddcfa152add0e407976e25bc94164c0d81e372c899cf239b70a33060492a4853",
+   "mask_sha256": "8647a0736375740a84550e29b732f3c21a69fb883c3dc3c5b063a79a668452dc"
+  },
+  {
+   "filename": "longxihe_UAV2320.tif",
+   "img_sha256": "40d729925fc7e0a59787801e92a3a17efbaced371f7e5c276aa222c1bd014fc0",
+   "mask_sha256": "d6fd9a4dc81bd340f4ef0b321974a1e9201da5564af63cc96a1e7058140a7efb"
+  },
+  {
+   "filename": "longxihe_UAV2321.tif",
+   "img_sha256": "f2c1e05e1feeb21f28a42ec6b9a9dfbf13b2f1a013c7efd4eeb3d3f02f6988dc",
+   "mask_sha256": "62870418e021a33439687b9b0fb3ebf12cb5b0c1215342809437a5612ff5a634"
+  },
+  {
+   "filename": "longxihe_UAV2322.tif",
+   "img_sha256": "1aed8dac48b551760140fa27e03d720b61de6996ba4bb7c93a1933d3647c006f",
+   "mask_sha256": "e62f5aa73ad5c480537112dd628c60bd7ede1473953c19cd191b6e58feac4f86"
+  },
+  {
+   "filename": "longxihe_UAV2323.tif",
+   "img_sha256": "2d4e12447c3ddbfc221ad1c93764f1fd70e21324d9185ac1471bb6fe50ac04a3",
+   "mask_sha256": "30d091168385f10edbbc2e4bc241902664bab9d74796c30c306961acb5c1a369"
+  },
+  {
+   "filename": "longxihe_UAV2324.tif",
+   "img_sha256": "03fad5d793b96850ca530bd63a28b45b411eed6e55c0b28b5ec51109c0a6f32c",
+   "mask_sha256": "ec9ac8afdc0942cf7462b10ad5cc9e7022f709bd921afb4354cce77f1897da38"
+  },
+  {
+   "filename": "longxihe_UAV2325.tif",
+   "img_sha256": "8e3a520a9621a306c68f54beda6dab46788380eb570b00cb8cf6079ee860c257",
+   "mask_sha256": "c71d6d69ebb022d4f76bf2fc21ef8618140a83d0eef9ccdaf1aa21894778808f"
+  },
+  {
+   "filename": "longxihe_UAV2326.tif",
+   "img_sha256": "364bf0292276f0c72725f915b4b763ed8915e086db3ec6e494921ec8c7d63157",
+   "mask_sha256": "7e546235368eb07174d6d514006da8a4c897a0ecfb15c86092195ece83f73c08"
+  },
+  {
+   "filename": "longxihe_UAV2327.tif",
+   "img_sha256": "bf4ed27017910e7e8f3f9bd0ce55bc0ee8a2eba2e31a9a53351e699d79dba9a5",
+   "mask_sha256": "1462ea98ea2b5b3bf8e5570186e8d163816ec616e64af1c28d2ac8f441ab130d"
+  },
+  {
+   "filename": "longxihe_UAV2328.tif",
+   "img_sha256": "fdffa112ddb41cddc77465373675be3541d8700de801001c0d0f303e36ec605e",
+   "mask_sha256": "531f719e5d67362c94fc6b919b71de6f9f89a268e8f23c4c7d2bd861716a594f"
+  },
+  {
+   "filename": "longxihe_UAV2329.tif",
+   "img_sha256": "0dc0fd3cab44a28203a76269ce6aca5b8514acd0426e17dae78406a6f4dba402",
+   "mask_sha256": "1ed6a2e16f1000a0fc6dfa6be62de5622d24d355400e43ffff2bba6727c95f98"
+  },
+  {
+   "filename": "longxihe_UAV2330.tif",
+   "img_sha256": "ac18a656e5ebd721289bc5234646abcee02bc1afd064b3d04f763f45fe5ef5d8",
+   "mask_sha256": "d2cc7472235495fa389a52dc882ad28a11d73cc6129480d8a6efb4704fa1d6f4"
+  },
+  {
+   "filename": "longxihe_UAV2331.tif",
+   "img_sha256": "3a598daf8d369bf9a79eb4567cd10e8901a69203c19ae9fdbc63b68f7d04bffd",
+   "mask_sha256": "88713a6f885c338f2de5148145c937a50181856c86c0aefac4280087c1daf81f"
+  },
+  {
+   "filename": "longxihe_UAV2332.tif",
+   "img_sha256": "a299d2be4680c55d973dd5af6a69a84a7e311ccecef8f958364a4583dd8d551c",
+   "mask_sha256": "52db1fe1b812a48bc446222ec74f71a8ffe2ad4e9358931d5cdb32f4dc83c16a"
+  },
+  {
+   "filename": "longxihe_UAV2333.tif",
+   "img_sha256": "bc1d9b0d88a7d96dfd420b6f13de5b38950f783369e87db19ef1b8813f9ecbff",
+   "mask_sha256": "88a9d9b821a40184b2951e640d53d523e43ff3ed4e1148643e533f3f032ea5bd"
+  },
+  {
+   "filename": "longxihe_UAV2334.tif",
+   "img_sha256": "22b85b9b85d35e31fcde4dd26ccffc9417354cc23519c0dd6969955ae172c6bf",
+   "mask_sha256": "0c4ede362f2c766723edc1d4d59d145aa986c67dfdcc2a75020cf211beacaa97"
+  },
+  {
+   "filename": "longxihe_UAV2335.tif",
+   "img_sha256": "d34411e24413a8d4d4fff9e3babb5a7e97dbc8bd8a9283204547d6933ff17542",
+   "mask_sha256": "8944847a9baceef2ae24e70ce7195e52dd90acf1b8667206b5937d38dd0d1bd4"
+  },
+  {
+   "filename": "longxihe_UAV2336.tif",
+   "img_sha256": "b2e6deee63b9601bc09008048335930bf8ec3b9977fde58a0400b94126094eba",
+   "mask_sha256": "027bbe08bb8bbcbce6e9166e8a763da8331f33c74c41f673298e38c5ea071a2a"
+  },
+  {
+   "filename": "longxihe_UAV2337.tif",
+   "img_sha256": "d0f0d2c9b6deeab0a2b8edf520d8b9507240d73095fa627381eac1d6de3711e5",
+   "mask_sha256": "89beb7c4b5352023a7d43e8f71d27e12bdb534376a58a27082e72c861eceae55"
+  },
+  {
+   "filename": "longxihe_UAV2338.tif",
+   "img_sha256": "b5f190f57357e171f2f9a292d235036a5ee496a93914900cddcb655be15eb73b",
+   "mask_sha256": "c89348fe21eb61bb899b18d8e59b0ac8a5b5a4e95b587613fb432c2c36fc9327"
+  },
+  {
+   "filename": "longxihe_UAV2339.tif",
+   "img_sha256": "58ff39b315810d1f3be581e93ce02e304bcef1c182f76bcb27b2a1cd04161689",
+   "mask_sha256": "1c9f129703efbc2d027beb040bc9458699def283a2fb522bd36faa9751a0dfa8"
+  },
+  {
+   "filename": "longxihe_UAV2340.tif",
+   "img_sha256": "72c7dd4c962a1b4ac2e9b0ee013f30f491a587089fd3e509f34827ab26f77341",
+   "mask_sha256": "ecd85c66b3d4a252e6da555a156c074fd5685f49b64e409d42fe2270b1301c04"
+  },
+  {
+   "filename": "longxihe_UAV2341.tif",
+   "img_sha256": "c8d918fe84840ae46c04acb9e87bc1b624602cd68ce58bd090f654c309a4e2a5",
+   "mask_sha256": "916b95a23e088fd8f5bdb7c65d3fb6052974e261beab29119b209d9d9373458f"
+  },
+  {
+   "filename": "longxihe_UAV2342.tif",
+   "img_sha256": "d6390c8e2a19df102100f9bd28f0eabe83b8ff01f882691fb2fb78027d491d18",
+   "mask_sha256": "cefb5d385c3a6336d833ca8a4d03bdd5e9ea28bdebf92a6b1dd5584a2566f1eb"
+  },
+  {
+   "filename": "longxihe_UAV2343.tif",
+   "img_sha256": "2dca50e32e4000e3bcf6ff540ec0a2a35288b35f6bf6d3029e66b8e2e3a46fb0",
+   "mask_sha256": "ddc4b943d3c95a8bb099abd1d05f650db9a9107df443368eabd9ff82b499df79"
+  },
+  {
+   "filename": "longxihe_UAV2344.tif",
+   "img_sha256": "15986384a12d101a380dcb7d577ae5afaae828fc18d014b4c4d76253bcb98da1",
+   "mask_sha256": "9979d6bc24e0dd2f81e901d307e48f5c862f85239fe302118a72e09667faed16"
+  },
+  {
+   "filename": "longxihe_UAV2345.tif",
+   "img_sha256": "c4ce42e92f47e62172350ebcdc44a0a05c87f1c757a4b03cb85d43015042b219",
+   "mask_sha256": "fd0494b82b9c0c23ef6c216fa0b9db7429f2616ee18ab6c698de44a8f7b91e14"
+  },
+  {
+   "filename": "longxihe_UAV2346.tif",
+   "img_sha256": "e83892fa49d891f137647915dc2f5fac1f381a6c138505844b44e1ec8e22b358",
+   "mask_sha256": "846f2729de5320adbec0b881991ba44043236216d040ca5dd91eb74ee72a3eac"
+  },
+  {
+   "filename": "longxihe_UAV2347.tif",
+   "img_sha256": "6d3201c1ea3fb9de31e8f24c4b9adbfb08f30caf64aa281148f417fbe4beb16b",
+   "mask_sha256": "345bcf7c29e9f37bd2cbe1a2e47ee95cdf0a752b859f3fb217c220f42239df24"
+  },
+  {
+   "filename": "longxihe_UAV2348.tif",
+   "img_sha256": "c9b63f22c716f95eedc3ee84186b437898929db3f319084ddad4c0072daeb85d",
+   "mask_sha256": "501e8bae791fea2304894ebca965d02d9c0102c85dc0a9cac284100dc9d2968c"
+  },
+  {
+   "filename": "longxihe_UAV2349.tif",
+   "img_sha256": "596f6a12d99fbe421a42413144e0e7ee85ceeead3c055e2fceb9afc84feef68d",
+   "mask_sha256": "6762ce87210ceef2bf1f74ad8fcffb6c6c796078b00602260598f4f0eafcb729"
+  },
+  {
+   "filename": "longxihe_UAV2350.tif",
+   "img_sha256": "02a60abad3993fc15e92e01314009eef371d9c3b0fdd91ed5f938e4901d95497",
+   "mask_sha256": "664afcf594497e1755250dde23a3013750afe1cdd613cb494456f40053b1d463"
+  },
+  {
+   "filename": "longxihe_UAV2351.tif",
+   "img_sha256": "b60ab9f3c620db40f9b333dcb381e574d2793c582ac575d591fe00a5bd38092d",
+   "mask_sha256": "3a3c5f4dc63d9043c1fcd9337ff5705836741a69946aa245e2eb867648829d2b"
+  },
+  {
+   "filename": "longxihe_UAV2352.tif",
+   "img_sha256": "39f8a68b952878bf73754c433f045fee07a125121f88c095c6fd2c13f71bc677",
+   "mask_sha256": "b284bed907256c36b1391b1a906c5b2fcb5ba11b2acc7e19d9b6db25d4496019"
+  },
+  {
+   "filename": "longxihe_UAV2353.tif",
+   "img_sha256": "2b3f1514f60b8d796c5e076c20ce56194ca7309f0295da8fa500a7fd07585803",
+   "mask_sha256": "bdf7f27b7930e93333e5be76d148d02bfa8ab2515c2bd130e3a5693c47c787a4"
+  },
+  {
+   "filename": "longxihe_UAV2354.tif",
+   "img_sha256": "985a6f3663f67feda8209a9ba2b1d482c06f7395600c87050e33122b77754a5c",
+   "mask_sha256": "42ae85d50bce0f1ba853e227a19ca526cc64ae9ca19c167c3c02ab971d759aee"
+  },
+  {
+   "filename": "longxihe_UAV2355.tif",
+   "img_sha256": "b93fb2e887aa628815f756693d5e90060377d218db508b350d385e0e14174ec7",
+   "mask_sha256": "62445419f82afcbcea351d39583d784def8e41cdfb919ae72699a58a7f2fd0c2"
+  },
+  {
+   "filename": "longxihe_UAV2356.tif",
+   "img_sha256": "49195ce961f9f07c60693bd8ca50be46863c8c5772017db5047e518bdc11e6a4",
+   "mask_sha256": "c16bc1ddf2ed22afe7324004b646bec812db16f31fc231564f28ff06da825f7c"
+  },
+  {
+   "filename": "longxihe_UAV2357.tif",
+   "img_sha256": "749dfa72ab4d658818c716bc17b340ffc522f2f6e99f5cab46436eb6d8431ed3",
+   "mask_sha256": "de9b489fffa9369ecf6075e7a7fd4c7650701fc8fc152165560c24d727e485a7"
+  },
+  {
+   "filename": "longxihe_UAV2358.tif",
+   "img_sha256": "bd02d1abd5fb02d5ea45664190288f5724b2e11874c3899c47eda172a04e1c27",
+   "mask_sha256": "08fabb391335f79c9c5df895a8a66a2258fb3f96dadbc3f70cef3f07316db4b7"
+  },
+  {
+   "filename": "longxihe_UAV2359.tif",
+   "img_sha256": "ddf02cf8da487a5dac2fcb80d9584124ec2eb62b128840a21c35dcd3b6855f14",
+   "mask_sha256": "8e1a32efff25c258f1d36d53262e6123e82cf0bf138209bca72fcfdebd382760"
+  },
+  {
+   "filename": "longxihe_UAV2360.tif",
+   "img_sha256": "6c6ee4fde3b24d7221aa8439ee981680a5cc287dbc975dec66b3d37b01415ab3",
+   "mask_sha256": "418895a038e70ec8a27de6221fea5de419510cd2286bbfddf055b19e0e8f7520"
+  },
+  {
+   "filename": "longxihe_UAV2361.tif",
+   "img_sha256": "4df7f5517e88964fc66d9d2085d9a5b7a3d382846f19f4ede1032d8ca20c865e",
+   "mask_sha256": "352525ec1245816311614da9d8b416f3076fafdf46bb7664df2545e69c32e9db"
+  },
+  {
+   "filename": "longxihe_UAV2362.tif",
+   "img_sha256": "e70db382944104174c61325b8b13af77e71f9f967354281d377011a6fb303320",
+   "mask_sha256": "0bcfb8e311f6cc4ba055b56594564dd20fa45e308cc530d56ce066a368ea559c"
+  },
+  {
+   "filename": "longxihe_UAV2363.tif",
+   "img_sha256": "ce76d9e949c734567a991f4037530509f272355c66ec2a06fba859afcdac6985",
+   "mask_sha256": "4c4054d7c46861af489585361724b333e86621c5407ebb9a80a50c4d40134381"
+  },
+  {
+   "filename": "longxihe_UAV2364.tif",
+   "img_sha256": "2e344e3ead11de04646a2491bc97253854f90dce79c2adad9c5e2792343efe1d",
+   "mask_sha256": "66c66ec39b176640b3f1667291fd2b27678ae37f679564b02e2d212ecb358f19"
+  },
+  {
+   "filename": "longxihe_UAV2365.tif",
+   "img_sha256": "127d008f0333d88501663d727bbd31a4fc1ca6669960d327216c0573633aa229",
+   "mask_sha256": "a38097ef06c469c3fdab05969954d0a8164c13ef1056358b5422bf65584f5c0c"
+  },
+  {
+   "filename": "longxihe_UAV2366.tif",
+   "img_sha256": "6a4885ce94073413b136f69e422c9d4e60a01bca0a08542e637d82d19f79d325",
+   "mask_sha256": "8ef9821f1515ee3e23d5daec6af877eb52adcf32927d420d99493ca3e5420062"
+  },
+  {
+   "filename": "longxihe_UAV2367.tif",
+   "img_sha256": "782ef574e0ca394e65b21f1036a2aa7c6ee7d7890091d541e9fc713255a31f4b",
+   "mask_sha256": "b3fa680000eb930eb3534f216c53b1e425f194c16c6aae9b168af18670d4fba7"
+  },
+  {
+   "filename": "longxihe_UAV2368.tif",
+   "img_sha256": "00dd59aea32f4ccf574aedbac354b6fe2bc3233955b69f5d23909d97106d6cd6",
+   "mask_sha256": "5afcb38309af0ad653054de059836e191581e924da11b23128b32437cac45c08"
+  },
+  {
+   "filename": "longxihe_UAV2369.tif",
+   "img_sha256": "d4060af64bb55ab5a29f29f49f4e6c21249de9d19b21099a339de2471fc5776c",
+   "mask_sha256": "553d743d1c7e52935a958dcb83b42dc3444a574a0ec44b6d46821765c520952d"
+  },
+  {
+   "filename": "longxihe_UAV2370.tif",
+   "img_sha256": "faea3a5c3af47f6bba69bf743274b6ab7022a113faa59f183a5c3dd40e303ff5",
+   "mask_sha256": "7e160d6dec9889bf96c6eabb34a6a585bd33ca1627eacbeda30d3b461ee6a2fb"
+  },
+  {
+   "filename": "longxihe_UAV2371.tif",
+   "img_sha256": "0733a4976fd48f2f294e50be3964a4d7a956e45679b61b12f3020d900f95564c",
+   "mask_sha256": "ca4914fb32348512a1a42163ca676d1a195efc7dc3cf8974a276eddbc7c38783"
+  },
+  {
+   "filename": "longxihe_UAV2372.tif",
+   "img_sha256": "f6f8f4cf24f6d53ffe8b2bbb4b7cc6b892a213f18fb7c02d98ac2458b5a486cc",
+   "mask_sha256": "3b6b7d3a81a0b7f59886cb11c0222b9b168a61392b12f7808ceb5a1f99a4e89f"
+  },
+  {
+   "filename": "longxihe_UAV2373.tif",
+   "img_sha256": "735050d4d64f26fce09505d10d15c0465ec6b120362c85ee261f5373bacd668b",
+   "mask_sha256": "769e6543c4234e57a8cac4cd2008e89a4adf3a1d7c526de1f133f755ccc5be28"
+  },
+  {
+   "filename": "longxihe_UAV2374.tif",
+   "img_sha256": "5218296ca4259c150f09a1ac1612c1e949bf31dcc626fef04fd83df8db02bee4",
+   "mask_sha256": "17fce374b478259057fbece3060a0c041fc9aed0cab77b03373d1f40ea2c31a0"
+  },
+  {
+   "filename": "longxihe_UAV2375.tif",
+   "img_sha256": "403df167d67fd00a6bb1ba55499648ccbe1610661846d371026a0e98a0085a2e",
+   "mask_sha256": "a1c0c15c4ca9f407e83b0b260abbea99b9cad399760ded86973990458b84f7de"
+  },
+  {
+   "filename": "longxihe_UAV2376.tif",
+   "img_sha256": "9960ff4a2ef23046469c682622294c18f023161e0eb5e67c8b2fce9372634925",
+   "mask_sha256": "fed2ac99eee648d6999769a18fee9b592829b9d25157131704c5c559c0823aa4"
+  },
+  {
+   "filename": "longxihe_UAV2377.tif",
+   "img_sha256": "99b8714b079aaafc9f9915d6297046940dff60923061df8c9df6fd8a90522837",
+   "mask_sha256": "719152493cd8db71886ac1aaa91eb79968570d9d2e3e766ee06daca47051c1f7"
+  },
+  {
+   "filename": "longxihe_UAV2378.tif",
+   "img_sha256": "df37e50812bf4c73f68a914dd5477cd86879023857ebdf4a491705daa30d3fc1",
+   "mask_sha256": "00c5dc8c246692abd941f193e4e111e60d04ee59a26a5f93338150bbe787a41a"
+  },
+  {
+   "filename": "longxihe_UAV2379.tif",
+   "img_sha256": "174f8e73e81b8f05b46e6300e336f4df33268d6ffd01aebc5e4ac2ab8fd46e05",
+   "mask_sha256": "0b5f664ceef122cc05277a017d41277d259702de64efe60167a012e633625ab5"
+  },
+  {
+   "filename": "longxihe_UAV2380.tif",
+   "img_sha256": "97df51ac906ea154bc870ec205916f885962f68e40f51d63babbe91eec2893a1",
+   "mask_sha256": "9b531ee89a1d6924ed54793b32881c0a466f9ef38d47c5b61b2ad917bdf50ac8"
+  },
+  {
+   "filename": "longxihe_UAV2382.tif",
+   "img_sha256": "883ea54217bbcc0e54b63ebb86364eede1052be0d7de60a7f9ba41b3768cef2b",
+   "mask_sha256": "0cdf17d4c98fc371d90355e58b7aebcfad7b2cae144b68abd278ab624e99d8b0"
+  },
+  {
+   "filename": "longxihe_UAV2383.tif",
+   "img_sha256": "eab6d1a8b9934f1015c67e1cfac3834b31aa79dab1237499a76642b4dea3ed24",
+   "mask_sha256": "e08a3db401097af3862e75dfbce65566193b6fcaef9e18244ae62f229176261a"
+  },
+  {
+   "filename": "longxihe_UAV2384.tif",
+   "img_sha256": "c0943e5314a6e6c190129937ef27afe0715368d71155b01c0e519748b12d0167",
+   "mask_sha256": "8f41aab12e67070390ca2dfec1affa71515c51755bebd466bae36e3572eb8e67"
+  },
+  {
+   "filename": "longxihe_UAV2385.tif",
+   "img_sha256": "28fc0c058b36a6c05632bfe9cded083483099f272d8fde5b7ee90a470282d468",
+   "mask_sha256": "0f1a2c8a4ae5476f115ebc5ebabb2d77c1078a156764f2dc67114f16e9a46e65"
+  },
+  {
+   "filename": "longxihe_UAV2386.tif",
+   "img_sha256": "570332e2b4ba2694aa5928b34d6d8f8539f5eb35bc59bb893d8374a9d602bc7d",
+   "mask_sha256": "6ddb5fd8c93db3f6cb96936f843017ac0308c7d926be0d43f2c6a1a447a21dfb"
+  },
+  {
+   "filename": "longxihe_UAV2387.tif",
+   "img_sha256": "0568f7e116b352457597ceb56265730f56723f23c5b00b653beed69dad36ba6c",
+   "mask_sha256": "283d4c01029b617c357da579620a346524aff6e2648f0589d062cc0afbe6ced0"
+  },
+  {
+   "filename": "longxihe_UAV2388.tif",
+   "img_sha256": "18257c91e687704d85d88e02304691a59cbed98576dea87ff379d1c4d0efb225",
+   "mask_sha256": "d12afa126ac0ee656d479c0970b9d9c71c773d39ae7b5480b06f5b07e155c13e"
+  },
+  {
+   "filename": "longxihe_UAV2389.tif",
+   "img_sha256": "50e5435f371ed263ec278ed23330defdb26de1a27a27e4148c7261656aaa19f9",
+   "mask_sha256": "1a518956800c33db037f1399b210310571a30f4f9f71b02bdebc0cb2676e3572"
+  },
+  {
+   "filename": "longxihe_UAV2390.tif",
+   "img_sha256": "de3407ccfadc7266416a9b055d00af1b771100528240ee78e481dc3a8e3033bc",
+   "mask_sha256": "df5703f1eb9a5d705772e1c07344f60420dbde98ba833291bb2725a1fa2259c1"
+  },
+  {
+   "filename": "longxihe_UAV2391.tif",
+   "img_sha256": "2c33a86973011aca3bd51077106e292320f504a46b454dc830154ee0441617d4",
+   "mask_sha256": "7d8ca0739ef533701ac7a6b3203fdfc7a865a261735010f052e9e1f139ec615b"
+  },
+  {
+   "filename": "longxihe_UAV2392.tif",
+   "img_sha256": "1100a09a08167970a86b6522afc9b0a6bd96e1ee0e70bc39219b99476e30eae2",
+   "mask_sha256": "ce9375ba0a0cc08010dac5471e4bc46c38fa94b36bf67f05acb77f0e6bbbb42d"
+  },
+  {
+   "filename": "longxihe_UAV2393.tif",
+   "img_sha256": "fe20fd8db5ea23a8267bc93cde69adbd82b4f61e4f95617227f9985a86e56abe",
+   "mask_sha256": "a7707ab74bfc49b13ec3cbec748c226f17659e6df445240a42ac2cb63841d7e2"
+  },
+  {
+   "filename": "longxihe_UAV2394.tif",
+   "img_sha256": "ef25e2976a1d92e28893e8d001ddfa30755e728274d256c4e57dc8c0a6e5caa4",
+   "mask_sha256": "98840271637a92fbe36ebe174fedeb479b31a042c590ca2b76464d5d206a0dd9"
+  },
+  {
+   "filename": "longxihe_UAV2395.tif",
+   "img_sha256": "ccebc358ec5a924a77298a313607c787a9d008c61a585ad29a6b2c3440485709",
+   "mask_sha256": "1c3e883671b3f39c369f3faf2c4d5c38260ffcc98ae181146bdb08debb945120"
+  },
+  {
+   "filename": "longxihe_UAV2396.tif",
+   "img_sha256": "386614a778b91854387d8b48cc4de7697a341c0588c10acf48a9c599dbd0ce11",
+   "mask_sha256": "52fcdb31cb2040775ad744ffbf36847da00e7c163c4ad3b789101f8dac3194ef"
+  },
+  {
+   "filename": "longxihe_UAV2397.tif",
+   "img_sha256": "9998318dce9c86715c55bc022854957127cbff4fe6f9e6eaa59b5f2b949def05",
+   "mask_sha256": "805c1d28ac7fa9f1988d8a9f0e11ed723942454d2bb920d6514d089ed4acb34d"
+  },
+  {
+   "filename": "longxihe_UAV2398.tif",
+   "img_sha256": "9ace15a9f2460a9901e7a542ff1db5cad8a954fdcafbf14f5d0ac829c9a87704",
+   "mask_sha256": "7a1fa9c45666e5402f1f740056e7bcf7bf59defc8c58e382f6068b6c71b0b549"
+  },
+  {
+   "filename": "longxihe_UAV2399.tif",
+   "img_sha256": "220299258024c60c5d6674910822f1520e37e473d30fdf881589fbd094dd1f77",
+   "mask_sha256": "54d15d7e13cddea4539d28803b74cb995929b96874bcd44b2282f576b20141c5"
+  },
+  {
+   "filename": "longxihe_UAV2400.tif",
+   "img_sha256": "f75450ad9e90c95855ce52cf886d69977b8b04e6ef53abe89e8fed433b8a0930",
+   "mask_sha256": "05d2ddf917f3b7d10eb53612630cd05ec9d953962b2e398ab4aada34eeeffe24"
+  },
+  {
+   "filename": "longxihe_UAV2401.tif",
+   "img_sha256": "e52224d0bea8a9b09283810c397863f644ba8604159007786471aec6a575c4e2",
+   "mask_sha256": "11098d88ced80354913617607ac45b0b4294000744c002d04075993c1ad6ff69"
+  },
+  {
+   "filename": "longxihe_UAV2402.tif",
+   "img_sha256": "0efe6291d23fc0f047ade3db3b78cc9a366ee8ba333b464b48fda9d790e5b996",
+   "mask_sha256": "4b854637bfd84b36726d60b66a81c07c141edf582192032f3d40922543074e83"
+  },
+  {
+   "filename": "longxihe_UAV2403.tif",
+   "img_sha256": "983c2b9570cd4047e59d5d6f9aef00d7262a46c12008304590603d552b788459",
+   "mask_sha256": "a86febf35fa785703fcaefbcbafe58fcc6823c4535a8af32de7515756d77aaab"
+  },
+  {
+   "filename": "longxihe_UAV2404.tif",
+   "img_sha256": "58d13384b19f47ba70974d40f5253197a57e3386c99126a2909cddec980f1a8b",
+   "mask_sha256": "4154bbf0c1925e24d603c3ec6d3edea277142ebf71fe93d7237a3ec5c75c15bd"
+  },
+  {
+   "filename": "longxihe_UAV2405.tif",
+   "img_sha256": "57bdb2120f60fea199fca966fa323b02f9f2493384d345dabc7ad93f0fb16816",
+   "mask_sha256": "4814e840733f2b971f5a6b7ad2028d4f14de657684593b9fb1dc06cffb96aca7"
+  },
+  {
+   "filename": "longxihe_UAV2406.tif",
+   "img_sha256": "97dc50d5c27d69883c0cc013dc4d1fb249dda23fa892cab4fc6104351b93a724",
+   "mask_sha256": "6921a5dc9bd794e446bf73ab66b5d34e24a43b56507783fd80aad994bbb72f27"
+  },
+  {
+   "filename": "longxihe_UAV2407.tif",
+   "img_sha256": "dd7e59402bab906b3308ac139b953927cb7e3e37e5018de514ffa4c0a21dd60a",
+   "mask_sha256": "6cefcefd9eed276fa2ed0b108a64aa42a55d36171f4df8bbed96a2b13f50b61f"
+  },
+  {
+   "filename": "longxihe_UAV2408.tif",
+   "img_sha256": "a7cfc1025ce5ebb4fd3a14649e9d148ee23afedf7878ca3b149b9c413cff8027",
+   "mask_sha256": "02ff081a0e68956d10a3caa36096bfbe8fa20f22c2c6ce509e8b737b273b6001"
+  },
+  {
+   "filename": "longxihe_UAV2409.tif",
+   "img_sha256": "30afdb1a83a5be7ffcd0d9f3bfb6cf19fe9ed2c1c223d3658c3872ddb4e0d5a1",
+   "mask_sha256": "afb7fdcc4645592c7c32a3c624dce39b20da53f230420ac00bfc0c8c8879af64"
+  },
+  {
+   "filename": "longxihe_UAV2410.tif",
+   "img_sha256": "658458d094921e21bdf82f8a2cb9538a5956d36bc4f4791704d6a8f5474def0c",
+   "mask_sha256": "f7ee3ccc370f1fae60f1b4c037aeb203b84f8ae78f10d3927f112dc589886911"
+  },
+  {
+   "filename": "longxihe_UAV2412.tif",
+   "img_sha256": "587b26d992985fc88768bfb6814d8f96ec03337b14644b0c9716a34bdc09068a",
+   "mask_sha256": "60f18f3135674bc7e496d904acf9a22e3afbe98c04a86668bdb1972152c9e539"
+  },
+  {
+   "filename": "longxihe_UAV2413.tif",
+   "img_sha256": "8be44a9ad37b69084e4d677578e46540de63110a49b8243e9d40a8ce64f2d50e",
+   "mask_sha256": "e4757a135646e3f610d723f00b28ce10efa51d626f263dce667cdda1ec6eef2c"
+  },
+  {
+   "filename": "longxihe_UAV2414.tif",
+   "img_sha256": "12c436e38b017405024c2e2dc495f607ee17431434f62135410775fabc8556d1",
+   "mask_sha256": "460cec773b404b386b6477060e944b8d908ea1dc560e0a22f5f6acd66612448d"
+  },
+  {
+   "filename": "longxihe_UAV2415.tif",
+   "img_sha256": "9779b9d6208b45644112642cd45122ae76452c58b9c966d9d4e2e8c60e22f641",
+   "mask_sha256": "3835f59a39e18cfece2d0adcf977c5e1432df1f36c14ead41aa69a45621ade14"
+  },
+  {
+   "filename": "longxihe_UAV2416.tif",
+   "img_sha256": "ef68be1ba4af412e9dabbdda4e80b11e57d91d612d7093da20c00dd02bb95c80",
+   "mask_sha256": "4bbe0efcb3006cc51cbe9779cd19600aba149fb72d2a056e24000abfda294322"
+  },
+  {
+   "filename": "longxihe_UAV2417.tif",
+   "img_sha256": "395be201e600d829dc68571fe9c77583344ffbce3d33cf3b06b73d293539a2dd",
+   "mask_sha256": "03832a9470be559aaf17fb324b1734c91d157cf2409181b6203d90ef7959ee72"
+  },
+  {
+   "filename": "longxihe_UAV2418.tif",
+   "img_sha256": "0c1db9cd3c468cc198a5ad34807bbed062e41f2fb7afdb212bc75b79fab85eab",
+   "mask_sha256": "ae19337a78ef97e7eb133fb146b6d410c81867ceb73919787432a2595c296a77"
+  },
+  {
+   "filename": "longxihe_UAV2419.tif",
+   "img_sha256": "f0a0dd404eea70c4158713d77a58dcbafbb95a77acfaa966b10998aced3477cf",
+   "mask_sha256": "2d62d7c2871a7f2b6a95728aea816b9b1043825ffc8b86959fd50a595ba57e14"
+  },
+  {
+   "filename": "longxihe_UAV2420.tif",
+   "img_sha256": "f6b3e56be3534536503388783386d12b87d3918cbc2a17f14e3e07ba42cbbf47",
+   "mask_sha256": "87742738877233c08d1dabe585b6374876b96fe06e397c17afffd6e244c8c21b"
+  },
+  {
+   "filename": "longxihe_UAV2421.tif",
+   "img_sha256": "09b7f982839f202aed935e7b32a98df573fff134b5a602eb15ab25fa73e74eee",
+   "mask_sha256": "00a553a3cb7f7b38df8753bf991011c9b367372d67480a673cbef60d058b8b0c"
+  },
+  {
+   "filename": "longxihe_UAV2422.tif",
+   "img_sha256": "2fe665d088c3d57fce9e962add1ac5d9fccef2bfd56886feea05eb6cab1875d6",
+   "mask_sha256": "ad9ea2d1b733eaae6a00e983aa082de5e75ba20605d8cebcdaf35c220b8b4228"
+  },
+  {
+   "filename": "longxihe_UAV2423.tif",
+   "img_sha256": "34f83de425d27abe75aaa18afcc66b364d933a871f3fd006f7f2910a0066c78a",
+   "mask_sha256": "c040a73d116892aa5110e7644659d8245d6c8912b4781707e70e7750adc124df"
+  },
+  {
+   "filename": "longxihe_UAV2424.tif",
+   "img_sha256": "be388c0d908ee306ad77fb798058c4cfc302b501cb06eeb2b13fed56249c91cd",
+   "mask_sha256": "56a03c62ab3b0222786050260f2dae2303233301f227914911540a7a667a990c"
+  },
+  {
+   "filename": "longxihe_UAV2425.tif",
+   "img_sha256": "3f7df905f9b0ea9b0947afc29154fde15a15f3e733d1451953c3fa1465585486",
+   "mask_sha256": "261606c921b62ea87acb61fda551d70bc2fa306086772e71c343680bb1aa075a"
+  },
+  {
+   "filename": "longxihe_UAV2426.tif",
+   "img_sha256": "a4e9db4f48b270f7370b8aa0d6a90603dd282ff82d7160c892cb47d349f12f61",
+   "mask_sha256": "1e8e56d04ca6720dde5b31c97e51086f4841f3a118dc24a1f5b7fb7488f0398c"
+  },
+  {
+   "filename": "longxihe_UAV2427.tif",
+   "img_sha256": "713be9f1da082f43bac250c11455e9a441dd9add8e069c4de59a8ae17d9c3d0e",
+   "mask_sha256": "bfa6904514edcaadb1b07f28cc36b29f906270f9ec326ed1044d680e9007920c"
+  },
+  {
+   "filename": "longxihe_UAV2428.tif",
+   "img_sha256": "7482f5b1e6d9e39e08fec08f0605cf285b2a5c3a7007b18e70877eca16024ded",
+   "mask_sha256": "a4e4f1fd03c7058b34bb93c34175fd8f8852697405510b4d364ac22fee8e8b59"
+  },
+  {
+   "filename": "longxihe_UAV2429.tif",
+   "img_sha256": "5f03a5069c17ea8ca44693b2f5cc662b1ff28342a0fc3d990825aa61e48b4174",
+   "mask_sha256": "cbcc4fe5855764a743ac8f6d502e0cdf19fc63c5e2827d8496db96c0fd821b70"
+  },
+  {
+   "filename": "longxihe_UAV2430.tif",
+   "img_sha256": "8dc9f3e971ad56ede6647f4b837a9dc51708fda018e76f469c9b352e2242fd36",
+   "mask_sha256": "162ca1a5fa8c49a30399fb3e999949d1d060a7bb18fd92a461100f85d5528b0a"
+  },
+  {
+   "filename": "longxihe_UAV2431.tif",
+   "img_sha256": "a48e6039a0fc5ebff0496a6dfc3048f9279f106813fc1e1c50886d849970c8ba",
+   "mask_sha256": "93cea945e7f1b191542a0e3b2936ce45c47a2549918a00a877c36678a05e8073"
+  },
+  {
+   "filename": "longxihe_UAV2432.tif",
+   "img_sha256": "311b514782e8da9ec5272b682a3d261225b8f8e41a650d85f17368c1aa3f1f23",
+   "mask_sha256": "25532ac69f47a61985233b5f4b4faccfe8695ec197ebbdf0467ebb28a6e65759"
+  },
+  {
+   "filename": "longxihe_UAV2433.tif",
+   "img_sha256": "50b5da3dbad38f73551b052879930edc75d3476775fdaf264c74bd6eef00f596",
+   "mask_sha256": "2ae549a3f049dd95e132d76e7bd7a2b8d192f49b9ee3ff98c23db68dca6ee6ee"
+  },
+  {
+   "filename": "longxihe_UAV2434.tif",
+   "img_sha256": "47a10fcf0224cfd5efe3ef55d508ae09120c82de519a121792b1cd765af80130",
+   "mask_sha256": "4b9ec92c14fced2975bb217d2d0862f47eac10ecb2004d2e3a368a99ce82ab23"
+  },
+  {
+   "filename": "longxihe_UAV2435.tif",
+   "img_sha256": "d74df2fc6f4dee1df5e5dd89535dd2b84f16da227dfb788b0dc31f89c45f6558",
+   "mask_sha256": "264411b60f2d24fe43859757edac32d2238a19499f435f8a4d65679f1583845b"
+  },
+  {
+   "filename": "longxihe_UAV2436.tif",
+   "img_sha256": "8297843555cd5289eba239ed798621a122b29aaddfdbc12089fb34e97b819fd2",
+   "mask_sha256": "80f12c93c68e90d6ad9f4e09987dfc36d0174005e3b665db2f439ee68cf050df"
+  },
+  {
+   "filename": "longxihe_UAV2437.tif",
+   "img_sha256": "e6273b6d273a7cc47897cf85ae2a5b58993efbb6d67552c029e3eef6f09f3cf7",
+   "mask_sha256": "0c39bf4056ec5c6b85d64d01bfa0a5fa5ac81e07c088348b0cec042de4bcee84"
+  },
+  {
+   "filename": "longxihe_UAV2438.tif",
+   "img_sha256": "23d6ba333b477b0157f84001e89441355bbbca652987ac18eb8404dd3a3739ea",
+   "mask_sha256": "5ec86395149c7bd3c5af7af3bf87132d1a8ae4a058b0f3dfdcde1f74e5635b29"
+  },
+  {
+   "filename": "longxihe_UAV2439.tif",
+   "img_sha256": "6feae58825dade5dcd6df6f0f3a7ea26dcc37f3483a43a7b2cdfbb123832643a",
+   "mask_sha256": "d252f3ee89c652471559417dc6aa8b54ac912c4bca62f8d0915cc92ccdb6c21b"
+  },
+  {
+   "filename": "longxihe_UAV2440.tif",
+   "img_sha256": "e29c001e5a3f210bdcba923e7169f9422ea15683ef3d07441492b24887222d94",
+   "mask_sha256": "a65d8f51b708b8105e8e91e588c62d021ce11c746279be7585c1f149c0821a61"
+  },
+  {
+   "filename": "longxihe_UAV2441.tif",
+   "img_sha256": "a63e507b2e0dabbf00cc40a0228c47bfe8737444997e456392621b23c52d6791",
+   "mask_sha256": "537cb33b012fef0d737d92c7c6cc3e988e1a9d128ae1cce80c55216bb233b5bc"
+  },
+  {
+   "filename": "longxihe_UAV2442.tif",
+   "img_sha256": "54d7e59cbe7f67d11ac6d9f0327a69e944a41b2789a1c1d8c6e102a7f6913c40",
+   "mask_sha256": "8966debeb9adc149c0817affef3d56076b49d1369aab21d4422b5a6e674dbe7d"
+  },
+  {
+   "filename": "longxihe_UAV2443.tif",
+   "img_sha256": "74bc495de8213d7c47a58952cd2d169dfbf0a15e14c284600a712433283cc203",
+   "mask_sha256": "b25e926b50e54af14352f1fd9cfc55476979056421e7f31ecf47d378d71ab0f3"
+  },
+  {
+   "filename": "longxihe_UAV2444.tif",
+   "img_sha256": "03276180dced5432b5c11f9ea06f74b61cf5fefa91787a51cb068092763a49de",
+   "mask_sha256": "adce3791981acb5fa2472f510eb23186c5940c5085a6df1992f0670c6ecf48ac"
+  },
+  {
+   "filename": "longxihe_UAV2445.tif",
+   "img_sha256": "3e1aa93727874bd4c4c86f06bbe784b06ffa37c98629237c39c77e01716a1295",
+   "mask_sha256": "a3bb6ea25c2fb35675c376699d5068684fb60ecfe6dad9b439d2c11af90d577f"
+  },
+  {
+   "filename": "longxihe_UAV2446.tif",
+   "img_sha256": "80b7a303b28455afdfe09235eec0eb73fb802a51f2758d53f576e856fd9eeae5",
+   "mask_sha256": "da35a31530cb39b7b70f2ff2ffe95bb60e04ef3135640448a0a2d4a9c735ed0c"
+  },
+  {
+   "filename": "longxihe_UAV2447.tif",
+   "img_sha256": "f3c8025474549f1f71fa202a29e24c66077d73eada69a421983f2a4fa576b058",
+   "mask_sha256": "e0bf28b8d0db0f865d29e0400ff48610c46ecc9ab5e7a74245172079bbae28b3"
+  },
+  {
+   "filename": "longxihe_UAV2448.tif",
+   "img_sha256": "3ed2e7fefe8b23e0bfe85d5ac31297a90ccbef9bb4a8b4ffb031e61886c612d9",
+   "mask_sha256": "41770e5c8a92b174e45fbd15b58bfb4c9ba4765cba6d910c0ce1daadc4152873"
+  },
+  {
+   "filename": "longxihe_UAV2449.tif",
+   "img_sha256": "bfbd6e8655f0a3d86e0e3ae4a9f627569753c7a18f99cc31da3fddbfebc6b023",
+   "mask_sha256": "f6a5e7976ff541443c9e058551ca2ca16265df9cf32008ba2b40d1e754f1694b"
+  },
+  {
+   "filename": "longxihe_UAV2450.tif",
+   "img_sha256": "2297e3f146d5d0a41e9b71a80f227a36e1965e913836fc8de12e9cde59aab629",
+   "mask_sha256": "00a5a8ed0d3eb33ee268a3157ea5cc3bb430467b25b843c09e64f1b01052435a"
+  },
+  {
+   "filename": "longxihe_UAV2451.tif",
+   "img_sha256": "1aff0cdaab33603f327651449754e03d319dce2a02b98bc5a0d9e70a1125fcf8",
+   "mask_sha256": "6dad0a4c462a39cd664d71d8c03d4ee4b8bd69858f1102910f6cbd251eafb648"
+  },
+  {
+   "filename": "longxihe_UAV2452.tif",
+   "img_sha256": "df9f754eeab2d6ca8cf1db845cd25fa25a722f74af420cce39904260206b4efe",
+   "mask_sha256": "c3901094609f8bffa0f9880540de51748134e3e0ee0ea4861972f9ff415309b7"
+  },
+  {
+   "filename": "longxihe_UAV2453.tif",
+   "img_sha256": "bd2a2d4e4edd7cced6578515140e5a9b23aa70c62e2b248ac6f39b7dff21f769",
+   "mask_sha256": "b2021763587eb315352db1dc21bcd0efb221faca3339e1b24b80f669652d45df"
+  },
+  {
+   "filename": "longxihe_UAV2454.tif",
+   "img_sha256": "049c6875dcf6d9a67305b4466ca9e9a67953fd98795ddcb8b79959afb188af64",
+   "mask_sha256": "2ace308e952c7e033201375c997ea4c848d023f9c3b0325a75be6b72d3e9ec2e"
+  },
+  {
+   "filename": "longxihe_UAV2455.tif",
+   "img_sha256": "99a53baa0e40401ab916f8fab304939c89cc6f8a3e60d9ca09c7e1d64e6c52b5",
+   "mask_sha256": "0be7cb867e0c0dc599564c6542ae584ad0a8bcea6fe594c36f018cdcd2055059"
+  },
+  {
+   "filename": "longxihe_UAV2456.tif",
+   "img_sha256": "a1b372f7dbe93a95b054c9a508da354b3a83980ce125773cbd610fb34d521109",
+   "mask_sha256": "70b491ef1f33756d30b83619bce70cb37ff153d00e721d3b945ee40ea72ea7e5"
+  },
+  {
+   "filename": "longxihe_UAV2457.tif",
+   "img_sha256": "c61119e89c2da63ecfcad89b8cf05ec55a96303cb3ee19af6b02b1dd36a74fa9",
+   "mask_sha256": "81b2634be84aaa28bd6fee06843bc4ba42dc2e980e49d1c4d51f5da02007bf0c"
+  },
+  {
+   "filename": "longxihe_UAV2458.tif",
+   "img_sha256": "1efcaa032b317643e88d26e5855c0c04756e6766f3eeac9bf56aa6ce8570203d",
+   "mask_sha256": "377c91b4f2d9180623d964636f54f44b4e003d25a7ea01e4dcda83058fe3fcb2"
+  },
+  {
+   "filename": "longxihe_UAV2459.tif",
+   "img_sha256": "f46d6632ab6251b789457ae143a2d058d0919f0b77d56a8ca389baace330ac69",
+   "mask_sha256": "6eccd9ee36021165d5645e71f5719789db3533139b62483170da9628b397568c"
+  },
+  {
+   "filename": "longxihe_UAV2460.tif",
+   "img_sha256": "7d8d9308bb437be497cd1ee221be75a62da6534fd81993af38c07116d8523d74",
+   "mask_sha256": "8284601841931ae7e41e6e2b98a340a9fd0824bae26fe90bea0782ae5d369c14"
+  },
+  {
+   "filename": "longxihe_UAV2461.tif",
+   "img_sha256": "5ebb60161f9b1a4d5cfdbb5c29ee8e93836ebb0b8a9dee902d8828c525205ad9",
+   "mask_sha256": "1a37d5c412efc883d9b5f7670416557a025ad42c261b058a4e9c088fa9d91fca"
+  },
+  {
+   "filename": "longxihe_UAV2463.tif",
+   "img_sha256": "1830bab1f4d52436ea0b0b078d533d74fead3b869f3ac01caa7b7ddbca94dbbe",
+   "mask_sha256": "4170e5c2621876fe5594f30d3459789d49dbf81b5e9b9e1f23e2eb8b907000c2"
+  },
+  {
+   "filename": "longxihe_UAV2464.tif",
+   "img_sha256": "5cf1c3b1d7297947ed24c1eb61470710dc7eaa9b9ddbf9200602849c4f43f737",
+   "mask_sha256": "f90928c545b7a0842f900e655bf93772e5e8194a6e229509f893f5fcb8650073"
+  },
+  {
+   "filename": "longxihe_UAV2465.tif",
+   "img_sha256": "ed2bb72e3ee786e664e7c660ad91afd962ea36953ce38a732cedfc6049201f11",
+   "mask_sha256": "5ecf603042d0b8e1a75745ea2f119b6922626b4e37b73fe378b3b1a34aa7632a"
+  },
+  {
+   "filename": "longxihe_UAV2466.tif",
+   "img_sha256": "2d6b25aa9616bdd7641e495487a5424048813eab024e08c5d37eb16ec814b28a",
+   "mask_sha256": "03c734d96f40bd9ca17f940838cc16eb2f6eff29256e144b813cd0d14935cca7"
+  },
+  {
+   "filename": "longxihe_UAV2467.tif",
+   "img_sha256": "d1da715df760700361f2f9957265700499e772c6d9bddef0d02842bd7cd8b089",
+   "mask_sha256": "6f29ba5e6ea1a67ac2e5ece7667fe91e0ff9cbd311d6c99542a1bcd7e1e06b01"
+  },
+  {
+   "filename": "longxihe_UAV2468.tif",
+   "img_sha256": "9de50f756a6220526d9ecc34684dc75f687aafcec588dfebcf3146b952dff0fb",
+   "mask_sha256": "e7d36e959a2881cdeeb4cc2fc98561c294d9df002de8dd7d44067101f6062f94"
+  },
+  {
+   "filename": "longxihe_UAV2469.tif",
+   "img_sha256": "bf17efec4eb97c62cebb0ebf04890ea2e16c20c602077ae926a72ac75d5deba6",
+   "mask_sha256": "09e0806ca10628f743499223b6d01c3a23a25e615a04497c1fee49e44fe78636"
+  },
+  {
+   "filename": "longxihe_UAV2470.tif",
+   "img_sha256": "9d27f85d2e85551f540e3be9d037011b0ee1e24335a778381ca904d617b8b1ed",
+   "mask_sha256": "41ea8c134fa5fe3c4abf93313b9c55ef7fab4cbfc3dea6a8caef4edcbfbe87bb"
+  },
+  {
+   "filename": "longxihe_UAV2471.tif",
+   "img_sha256": "3dc89dad2f61a0aa6dfc00db95038de8f6f3135fa3be0933769566356ab5b3bd",
+   "mask_sha256": "fc0e58fd847214b0c75ceb322cb267a1ec936a4a238cef8b4e9f436fa1174446"
+  },
+  {
+   "filename": "longxihe_UAV2472.tif",
+   "img_sha256": "d4b528f592e2b43f8127c5a3963028cd0337191a5898838562681007f3e60614",
+   "mask_sha256": "7d250b88b906a301fb8a0edd63813fedfdf6ad2e8fe4b9adaa8bfab1f0497c6e"
+  },
+  {
+   "filename": "longxihe_UAV2473.tif",
+   "img_sha256": "bc2eccf81e325f22d336100c530306febf748682573731480b24af3a3ac31a80",
+   "mask_sha256": "140219c73538c16e110af967b3795cf5bdbca4a0a134002a9530f53cb3262a39"
+  },
+  {
+   "filename": "longxihe_UAV2474.tif",
+   "img_sha256": "1fd145cafa70c2fdf3ccae1bc1aa8d78d1752b771516a20b513e774f38228e07",
+   "mask_sha256": "6a4e4f768b4e5b2523baeca54ac061b90fc732901af2a8b90231d3624b3340c8"
+  },
+  {
+   "filename": "longxihe_UAV2475.tif",
+   "img_sha256": "f39a1766b4d95866af66a07e3982df9dc872e1403c4f011b204010a4486259a0",
+   "mask_sha256": "ff4ee6e78974bff0bc3cb4d8469291bb99d0a3e7a1c3d33654be5163e2374dc1"
+  },
+  {
+   "filename": "longxihe_UAV2476.tif",
+   "img_sha256": "d64a60ef6c807f562f163ade4c29313540dd28e01c7c423306b82a0c91b7d6a5",
+   "mask_sha256": "749cb9216b43d31108abea31e2b9c98d007a492cded613f289e951d6efc9d5b0"
+  },
+  {
+   "filename": "longxihe_UAV2477.tif",
+   "img_sha256": "b508a064676d3063f9ca4081f827700dc14d88ed91d97b0a936df2d12dc18b46",
+   "mask_sha256": "c266aa903de8dfd89a3315fc19c28b5c18423549aa75f5c4b415ec9afe6e95dc"
+  },
+  {
+   "filename": "longxihe_UAV2478.tif",
+   "img_sha256": "ca03a3774d6e019f5274beddecebd7c4c226750d9e656c754c13d0e54d7f5186",
+   "mask_sha256": "bcd0f0ed94370f60801d0c26badb7291793e2029130ca2360da0830b2d52bc3b"
+  },
+  {
+   "filename": "longxihe_UAV2479.tif",
+   "img_sha256": "eb4d2ad661341e78191da273e06c8bc022ded24db8a597fdce1d6406a39448a5",
+   "mask_sha256": "dd0b063d5dc3fbe3f0de3dce241de2d5a62653322af629a2c41ec28c3dccec5d"
+  },
+  {
+   "filename": "longxihe_UAV2480.tif",
+   "img_sha256": "e41c51c3ada550c8ccc42fc0adf5bc583d2b249b3013027436f43fd69cf8d584",
+   "mask_sha256": "3a446202690301e24ddd303a3037fc376c0709f2013501a961e98a477a43f7ea"
+  },
+  {
+   "filename": "longxihe_UAV2481.tif",
+   "img_sha256": "2803e856c145a52474864a9741e26443143381f8a06738e62b2b715635501bb8",
+   "mask_sha256": "d71571efb4da3183d28e6d6c12412770464687c0f49678d936b634c5a3067f61"
+  },
+  {
+   "filename": "longxihe_UAV2482.tif",
+   "img_sha256": "2763c88920feb8e865d74f89afaf44e5905064177164ba99b572b645793e4121",
+   "mask_sha256": "978b8989903697ccebda1837a2de8bbe863120ab38d7ac845b0c2ffbf987fe9a"
+  },
+  {
+   "filename": "longxihe_UAV2483.tif",
+   "img_sha256": "823efe699954627f89e9cbaa6a59c1393cfdee6f52cb4d59662f8d8bdb9b26b2",
+   "mask_sha256": "41dd88b5e2865a3c45813b4c6a3c6432ea6dacbf8a1c73b002bb243e0583856a"
+  },
+  {
+   "filename": "longxihe_UAV2484.tif",
+   "img_sha256": "5b8e917bd19dad59ad74c50506dac70bfe7b6e0f5c76f1871db5b814dc8bc045",
+   "mask_sha256": "0c6037cb9848d96537dfe1c431b910bd192196a9e307cbc3b9ebca0fd547f70d"
+  },
+  {
+   "filename": "longxihe_UAV2485.tif",
+   "img_sha256": "c99a8ac70bc800c574c96b711daf5eba0d6ff0a20a3aeaa7e749213ca7a0be1c",
+   "mask_sha256": "0031f2b3e7f246cf10f3da1b94813e40e79e41f4313cb2aa79a420ba163152a0"
+  },
+  {
+   "filename": "longxihe_UAV2486.tif",
+   "img_sha256": "68a185a6c7b0e7046e65b5cf5e041945d5d38b713a9033da400e9acf0aa3e5a4",
+   "mask_sha256": "9ae3b0a11c7b46b491c8a30c1d92cfb7c5ab2047f2be879be323817328140c37"
+  },
+  {
+   "filename": "longxihe_UAV2487.tif",
+   "img_sha256": "e14392bc6d8ef7779b6e13717cd48c52447c613bd1438126bf77e0c4c849f3c5",
+   "mask_sha256": "dd7a89a6c826b0d3e9e5e6d765cb2d582e02ebb24916d24e17cd595983cbbfe2"
+  },
+  {
+   "filename": "longxihe_UAV2488.tif",
+   "img_sha256": "23503faae032cb133d68973d55fc81de8cfb4a533efbe984690aedf48c3b75ec",
+   "mask_sha256": "b6dab4315cf226e9fa89df232c3928f2d47fabb5c1e2cf403ab0c99926372f7a"
+  },
+  {
+   "filename": "longxihe_UAV2489.tif",
+   "img_sha256": "6bd29f06fac4687de195a4e1e21708756d041140ac4bf189fd92b0cea307199f",
+   "mask_sha256": "0e82afd6a8dfe418ba33b4e7394f275bd3236e00b27dbe315d7c2d1b55b9f79b"
+  },
+  {
+   "filename": "longxihe_UAV2490.tif",
+   "img_sha256": "f873bfa418ceca390b80ddd57870e988d555126913bd542f8e82bfbb707ff92d",
+   "mask_sha256": "d472c234d5f64a3d08b7d6681015b45efb65f069b88e2877f0966211b84d6cc9"
+  },
+  {
+   "filename": "longxihe_UAV2491.tif",
+   "img_sha256": "4e15c25a85016859296b9e362302460c6910283122f5e33c54ea80096fe421e8",
+   "mask_sha256": "bc16cb88ce53fe6f34f7e009d07a41cdc5afd6a2e43bfad110d23b3b03f6651d"
+  },
+  {
+   "filename": "longxihe_UAV2492.tif",
+   "img_sha256": "b1b4b76408e44d26866a4925b5e7639b3ed4512f33c8a78490f493f42a1a2d04",
+   "mask_sha256": "e54e9dd19e8caf1742f7b5e41d2b9fdf6d08f64609329482b1cabecd0d549cbd"
+  },
+  {
+   "filename": "longxihe_UAV2493.tif",
+   "img_sha256": "08d4e2789907fe480c9f5a010a1504fce8635e2b4905bcb4f4bcfd3719edb329",
+   "mask_sha256": "f09828516a599c6084bbc46bb70c786c14722908ba37343f99852de0b3521b7d"
+  },
+  {
+   "filename": "longxihe_UAV2494.tif",
+   "img_sha256": "0acf99604a2593a48f9731cfd571c67d4c3bb9023c69176cc6734a9c4be6c37d",
+   "mask_sha256": "37efce1afa9b59c2637b5c11ba45ad05049dd6475e0a0d051e9dfb5f29bbbea5"
+  },
+  {
+   "filename": "longxihe_UAV2495.tif",
+   "img_sha256": "ca88a24173554cea49d8b9f6ab830cb7ef998b88c7e7ffae5f2f393024338f42",
+   "mask_sha256": "6222dc491af2f1f0b27a2e81c8bc2842fc23f32b139877f8e08333574a0fea4a"
+  },
+  {
+   "filename": "longxihe_UAV2496.tif",
+   "img_sha256": "ff293a18bb1a02d5a3bcfcebe91672eba91b75af2ea115519271af9e7037b981",
+   "mask_sha256": "cb6775df127d031fb11cc6099ae2322c7f76cc55b9e69dae5113624d89154a37"
+  },
+  {
+   "filename": "longxihe_UAV2497.tif",
+   "img_sha256": "37767318feff3857636a56ebacebfb634bd505632218b7f1bb6dadd592debe17",
+   "mask_sha256": "d98fb9478800dadd0c855a3e81aa3a684b6bc9583272e52287352a51094049e5"
+  },
+  {
+   "filename": "longxihe_UAV2498.tif",
+   "img_sha256": "369e43f11e43977a8c072efa7e1d44e3c1f0abf17319cdd4206defcacfa41d85",
+   "mask_sha256": "42d5e18ca0816860f59e10b6f8c12fce6f79c1e3e8e20602f65653bc39044afd"
+  },
+  {
+   "filename": "longxihe_UAV2499.tif",
+   "img_sha256": "39ee4f9abc3488e84017990e0356f58ba587400f3e123f83751fad68801b7795",
+   "mask_sha256": "b73921388270c2fc1786ea24541ee60fde74da7d1d80e2790d5278fd2b738d28"
+  },
+  {
+   "filename": "longxihe_UAV2500.tif",
+   "img_sha256": "a65e0d0543775e5064b3720b68dd531ee183b7e8cce8002b763b1eb73365a278",
+   "mask_sha256": "3f7c9b8603743ee111a0edaaed1ffe52ff3785be655e8c7181a39295b4d6cb58"
+  },
+  {
+   "filename": "longxihe_UAV2503.tif",
+   "img_sha256": "47e5a6d42b3a7d990c82bad924db144d4fe4d10bac6e2588f39e8d2caf4ccb7b",
+   "mask_sha256": "fa454b4b91fb92da88db8d65af264ec627cb4e447dfa0e4024092ef331b3164a"
+  },
+  {
+   "filename": "longxihe_UAV2504.tif",
+   "img_sha256": "65037d5edec741ba61916abe354a771e6445fbda6e6bc2dc1f4c3bbfb680e69e",
+   "mask_sha256": "5c58bf74e61c1f8fb585ecf41dcbef618483cba207687896f55804eff3381bdb"
+  },
+  {
+   "filename": "longxihe_UAV2505.tif",
+   "img_sha256": "925fccf0689dfcb76b12a9100d168a9b838455166a8920f219173d4f4e2ccea0",
+   "mask_sha256": "e93262366c52908f063b1be51df9bd42faea8694d96a9dec0ac1fbdd339e9cb3"
+  },
+  {
+   "filename": "longxihe_UAV2506.tif",
+   "img_sha256": "916d363948ee6e86d908068a7c9155b2f83e1790f56a9ba24709089fa459eb51",
+   "mask_sha256": "bd653f90af084bf6856f3f6feaa5d1563f0366b11506a4f2db37fa40fbdfb767"
+  },
+  {
+   "filename": "longxihe_UAV2507.tif",
+   "img_sha256": "435288aeae1fcd45f9737f9990ea70d8496e33bb219aaa0a98e34261fc11d6d8",
+   "mask_sha256": "670f16250afae700a330e1249add16d62221aabae7344dcd835273bb50154db5"
+  },
+  {
+   "filename": "longxihe_UAV2508.tif",
+   "img_sha256": "20bafcdc84abf39f0f483c93197c005a4e2ce2a3df1a8a7f2c241982b3a4a7f6",
+   "mask_sha256": "bb00d9b587505a8f8c7e931113d58fa9387ebe38faf009e954195c77ddf5a34f"
+  },
+  {
+   "filename": "longxihe_UAV2509.tif",
+   "img_sha256": "c2d7994d6bc8b8f3916cf82d01e15b42198fd3551fc5a8d1c84d3ea5c81bcc2b",
+   "mask_sha256": "2d670f21851de23d78e648b07a7a817dd5b322d287c0f879970d6a317dd99a52"
+  },
+  {
+   "filename": "longxihe_UAV2510.tif",
+   "img_sha256": "c51d7b7b0a5148faa71af7671076fc56acf35a9969320fa9dd2562d628a2ea24",
+   "mask_sha256": "51b0c1631cbaed880760d5f202baf8dc154c1aeb45f4b52cf9c0ad00e2438e46"
+  },
+  {
+   "filename": "longxihe_UAV2511.tif",
+   "img_sha256": "a3317996d9ce711865a6e208ac31f5c4c4b8fd5ee9c60c01938b97aa20931a0a",
+   "mask_sha256": "75208fb94e637ac958f8accd887aa9347c85f14c6ac5e482518f1e786352b86b"
+  },
+  {
+   "filename": "longxihe_UAV2512.tif",
+   "img_sha256": "4f062cd8661ef217cccdbe60b0b0cc029884e98539c69b681a400e2eda3f2704",
+   "mask_sha256": "a39f96b518faeff58a4774e5907d127841fa13a99936ef7ff83fa04f85288272"
+  },
+  {
+   "filename": "longxihe_UAV2513.tif",
+   "img_sha256": "952a85545b4b3a7e1d7d472c5d7e2487ec5772db82450208ba60edde963a7b2c",
+   "mask_sha256": "e486bf1c5bcca8d0611623ec970e2459dd00cf4f2f0011c97f3f1511fd2e755f"
+  },
+  {
+   "filename": "longxihe_UAV2514.tif",
+   "img_sha256": "84a76c92078a5652577c1a6ccabaef755a9dd9b6a1eedd7316558a0b06694ba6",
+   "mask_sha256": "58c6a67c7aeb49f76412be19f528ffa65dc72c02bb16ce50e633f8bf02a25691"
+  },
+  {
+   "filename": "longxihe_UAV2515.tif",
+   "img_sha256": "c8f67e5160219446ada92ead4ef72c7dbb4b5b9265052f4ec6a450fd812d7039",
+   "mask_sha256": "0d3cc17c8f68c8046c6e16fb8a7c9c9c1d39bf9c60e4cd1b00a86cfbda0df9f2"
+  },
+  {
+   "filename": "longxihe_UAV2516.tif",
+   "img_sha256": "ccec91cbf636b31fd0b9411561ecf90d4d9ea49e0bcde282f8af9e4b008394c3",
+   "mask_sha256": "6f593fe643929100b6fb989d4add4e270238d3d14cc135c70252a859d7cd157f"
+  },
+  {
+   "filename": "longxihe_UAV2517.tif",
+   "img_sha256": "74e015c525f5bd3805e7e9d199fe0d738c2ba35a4f39a576ce6cc0c05bcc300b",
+   "mask_sha256": "f0464dbe65b01f7c54eb6278bfb9897493c2fc3145b1d01409fddac88929a8b2"
+  },
+  {
+   "filename": "longxihe_UAV2523.tif",
+   "img_sha256": "22242a8d4ab983b34264773d7a1dc16992f5cc15651dadb13645ca1bcb9008ea",
+   "mask_sha256": "46fa9dc2cc6bb6eeb5f2e8531eda5f5b50329c3966a903a3a6e3517f0f31a1c7"
+  },
+  {
+   "filename": "longxihe_UAV2524.tif",
+   "img_sha256": "6c3e6186843dcef9e1b8e8e85be61de46c89a4c1852385480defa716be0f0157",
+   "mask_sha256": "e456520cbc16878949ae16584839e0855f3005ac44147a6c75dc815b8d707787"
+  },
+  {
+   "filename": "longxihe_UAV2525.tif",
+   "img_sha256": "f20e2008282d929ce8b2e62c57d9534ff41c72737bcf1ac9127ad217740bc612",
+   "mask_sha256": "959c84af6e21efc7a9769d951df64998604b4fb1abdae5ac48f73bacc9f7cd0c"
+  },
+  {
+   "filename": "longxihe_UAV2526.tif",
+   "img_sha256": "83109bdb882a33ec74f9a64a8fb150c2088bd146d093a5209b7708f9faa34b51",
+   "mask_sha256": "a960a1ab1a76a8f4617139fc748c5c0dd67218e881e07015e35cce3e676ec47c"
+  },
+  {
+   "filename": "longxihe_UAV2528.tif",
+   "img_sha256": "26124e18330fe475067664d5dff6616202b371a09d4cd148065b6da73057d0ad",
+   "mask_sha256": "9fd28024f0f49088bec499af71db2dd717f7d5c7a1267aab9791acb5d2278c0a"
+  },
+  {
+   "filename": "longxihe_UAV2529.tif",
+   "img_sha256": "42c17dfbc419f9b816db5febf74b955b7e1f03525c33e1e4a82b19740d0ea195",
+   "mask_sha256": "fe713e7b104e07bf6e57a3ae566ec7c63800b643ba63b14f3eecf7e75afc2e6d"
+  },
+  {
+   "filename": "longxihe_UAV2530.tif",
+   "img_sha256": "cb9f3f62a6a4b761af4760c297baaea4275487e22ed5c29cbe85f4a48a754a97",
+   "mask_sha256": "43d3c641b56c3c6c6de75ef66d05a9712dbb3f647606026eb938f9d4db39560d"
+  },
+  {
+   "filename": "longxihe_UAV2531.tif",
+   "img_sha256": "5799e138f53d1ce7bd35b3bd6941f72a1167adcf17388b1ac75d380a29168b39",
+   "mask_sha256": "06dd4aea9f38179b48836a4ee20fde3ae4456657b5fe7567c9720afcb3a02350"
+  },
+  {
+   "filename": "longxihe_UAV2532.tif",
+   "img_sha256": "7208e22da4025f96ed4353d8ae587711db0b21c4a17fac7bd9e95d61587188fb",
+   "mask_sha256": "6d793a518c8a5810c6d3a701eb8e9ca5193b5c2539f8ce5cff005061df99ea25"
+  },
+  {
+   "filename": "longxihe_UAV2533.tif",
+   "img_sha256": "683e3408b7a54a59e400a1cc19a2680415fa229592e85b52669d8f0dcf16c3ac",
+   "mask_sha256": "26140429d4a2e3a57b6fcf37d46df80fa96a9ca537a6131b8577b1491bb98849"
+  },
+  {
+   "filename": "longxihe_UAV2534.tif",
+   "img_sha256": "213a38412441bd17c8db489d03259f5b5271ade06f84ebf3d582a672129fdf74",
+   "mask_sha256": "a4f9418a90da055f97c8bc3b8082714b585f0f29ef9b1152aad62009d4922d5b"
+  },
+  {
+   "filename": "longxihe_UAV2535.tif",
+   "img_sha256": "a2c7e71f0515ef316ed0263a5a84702abde806c7702e077da07ca2e74dfbeb6f",
+   "mask_sha256": "35116776923257d9a65a4eca9db16e70a385b14216412088c6ad5ab52c4fd838"
+  },
+  {
+   "filename": "longxihe_UAV2539.tif",
+   "img_sha256": "c24f641e668fb326c66ffcc277ef1d48f6026afea47cdeb33a26063372b40a5d",
+   "mask_sha256": "7f0e818ccb88d72ba637287a49c01bc9cd895a9b1284c2d2a38d5389aece419e"
+  },
+  {
+   "filename": "longxihe_UAV2540.tif",
+   "img_sha256": "598702c031517bec59300d67ccb80eebba1bbfdbb533a5f0fbaa578e792a28f6",
+   "mask_sha256": "5843b8446fcff255d8aec0f8beaee867468924719a9e71a1f63b7e55a335baf7"
+  },
+  {
+   "filename": "longxihe_UAV2541.tif",
+   "img_sha256": "8868c2201932929f8b0f809e2a700ac57ab2f5132119e192a39ad3fe4fb9cf68",
+   "mask_sha256": "533dba7ed9c4a3d30da33e22a7ba79304a4f3ce9091e5476178f63007e2571dd"
+  },
+  {
+   "filename": "longxihe_UAV2542.tif",
+   "img_sha256": "f7b5a185fb107fd78e397862e7253c89af9d2578336943b77e7fba3cbee189c0",
+   "mask_sha256": "77f69a1b9a0890e987f6e70621f47dcaff136d9ff8dd60c9fc5e90df0b6d3572"
+  },
+  {
+   "filename": "longxihe_UAV2544.tif",
+   "img_sha256": "c5b2e9bfaec3a9248bb9a3773fe7783ccd12e1cc72de4b9c25de29027d453da0",
+   "mask_sha256": "32b3c105ce9b23845b2a76334ee26e94081139507a466c6a43c83e3a5bf8cd4c"
+  },
+  {
+   "filename": "longxihe_UAV2545.tif",
+   "img_sha256": "ef167503b573eb730a121918e6d78b6013bb26156d502cf3be7d01f1b85744c1",
+   "mask_sha256": "0174b7dd149c858f6d25d224b3fa12b0590e1e9770fed32004e2680acd1b1f2a"
+  },
+  {
+   "filename": "longxihe_UAV2546.tif",
+   "img_sha256": "c74bb9eb7c30551733a30430cc9f8bede109ee0a51b764f1618effb365715fe9",
+   "mask_sha256": "5116a15d4ce3d13b6c459e60f481fabfa69dd4c24a9cd377231e5c49eec9f9a1"
+  },
+  {
+   "filename": "longxihe_UAV2547.tif",
+   "img_sha256": "0a82ad9213ea713e63c77928ba4c777cce60c89660a2020c83480763500f50c3",
+   "mask_sha256": "30b7e9b7db6c5c2d8a1c90997b3bd9d84159e8b2f281f65d4a9a3b3cb096d7c5"
+  },
+  {
+   "filename": "longxihe_UAV2548.tif",
+   "img_sha256": "11311526e8098620b5a96734ab9c71112af4daf72cd001c5b79e6503d128a6a8",
+   "mask_sha256": "2c520684f00fc9e3b48ddb020ad4dc0852479d5d6d2930c4646c070ba44ed7f3"
+  },
+  {
+   "filename": "longxihe_UAV2549.tif",
+   "img_sha256": "9c575d6520f545136009d2606416015c7216d331ec5c1a03fb4cd3ecdd365ffa",
+   "mask_sha256": "4cea2e87c028aef78752051f1d9f1463972f1bf4fb2667a241fa3c4cfcccd69c"
+  },
+  {
+   "filename": "longxihe_UAV2550.tif",
+   "img_sha256": "6046b614da7658ae10988a0c6858ea962ec7be52b7d2255123951cb324f2aaf3",
+   "mask_sha256": "95001d8a1c3633db3efa4615ac3f334a9946520880564a2cffacb786c4c318cb"
+  },
+  {
+   "filename": "longxihe_UAV2551.tif",
+   "img_sha256": "bd8e054c9ec9186a5de67097ba3c26524fcab09ce826a1d7b313bdd02e9889ba",
+   "mask_sha256": "f747b89816657e87035ea1e41aca0c3c2d4e5e4a005f28a12acb5139eb0f54e4"
+  },
+  {
+   "filename": "longxihe_UAV2552.tif",
+   "img_sha256": "5ac505b01ef7d276070c1338c07238ba23b369a28d45f37fa8a9aa681491cf72",
+   "mask_sha256": "05fd9dafe496ffe17558fc02c7771165c6c0e839d273dc272691f0602c5c6955"
+  },
+  {
+   "filename": "longxihe_UAV2553.tif",
+   "img_sha256": "6e86979a40e7b4797fa1e61736008e5e3c8159327a9679b2807905298e389f0f",
+   "mask_sha256": "a9194b6305cf77ba65ca24cf764ec39d1f4b412aa5b96fded2c26c6d0e35901c"
+  }
+ ],
+ "finished_utc": "2026-12-07T12:37:30.488709+00:00",
+ "n_passes": 92,
+ "mosaic": {
+  "top": 23040,
+  "left": 0,
+  "height": 3840,
+  "width": 9472
+ },
+ "hist_sha256": {
+  "LX_DL_A_s17": "deaf939a499837addff79135b29b47ae953a5901fb645f8c7b190218a3380c19",
+  "LX_DL_A_s42": "0a2c3a50b95bb5b876cf3101c16c75b5236a8c445b26b13e7a66a121c7726122",
+  "LX_DL_A_s123": "d2eff6ae10b68a0baa875bb960735dea831c29f3fcb3b6025a7ae615159ef586",
+  "LX_DL_A_s1": "30c41c1091b6fb79c9b55e3e513e584338a2ad50f958b74c7bff87fc755b1b93",
+  "LX_DL_A_s2": "ab0885504784d6cb1b46a5a684d4981aa2e966f934dd43d7194b906c95108c56",
+  "LX_DL_A_s3": "d30a085a5b7e5f853f6ad453824a0d5e543f786d036bb77a4f1c770bc2206d8f",
+  "LX_DL_A_s4": "0f55eac70d88629790d6dd0cdaddc74f434a55e080f1a315bd2f80c6f221142d",
+  "LX_DL_A_s5": "fc29c85cc4f2046a6fa58dca046f6ee20033dda7ec55c828ac812aa2b3d9d5cb",
+  "LX_DL_A_s6": "44b3bc3c1852c2f3f810bb47afc50bfacef79e13ade50e2210b489cb30c24897",
+  "LX_DL_A_s7": "9685e209062d91c974109eb10e3be976c5b586f0bd7e146286caee4db4a0c28c",
+  "LX_DL_B_s17": "e3c09cee19d0170c62e697ba7170adf7fe8ac12115f79b4cdffbd96147ae8611",
+  "LX_DL_B_s42": "9945b964021de6478335621697ad61419890abba5ac236e50bebbde3fb88c388",
+  "LX_DL_B_s123": "1d2c4c2dc5f402b24a1444557aaaf94d6a9b612c7fd67082af02316201cc185c",
+  "LX_DL_B_s1": "ab4eb3295582a32adf5b7102319f7f91488f37efaf1c718188427a0cfecac1d4",
+  "LX_DL_B_s2": "fc75e57e8911b14de9db56c6d2668ee192d6245784f7ba4508a286d4b2165483",
+  "LX_DL_B_s3": "ecf7eefde6ca93e5a4ef01329a8237a2a8b0c4ccb29a1c54d65b6c2c11b4d62e",
+  "LX_DL_B_s4": "4d2b3c446fd8a40becc2c6583491d223d8d3952a883d3da4f8cdc3a8dd848e68",
+  "LX_DL_B_s5": "2bf53d4b56d175747c7f1c6150f1b4852a4cd1c23b4b97a70098267c79ed9e40",
+  "LX_DL_B_s6": "0e029d005131cb92c32e6d8e6d4f29a62e9fb6a42add1f4b370f0952d85d114d",
+  "LX_DL_B_s7": "b45f50899370ffcbd5f2b275e35f01da5bfd3e95ff94a3a70b126549af5e02ed",
+  "LX_DL_C_s17": "30ad78ca3c5b70e31a84b20dd4bb8ca528c5be38ed2ad703ee660f419b2c0f24",
+  "LX_DL_C_s42": "d448b9ec07cdd6d875b6cffe1d9e30319d41b948f3d39666ad084532346d9b37",
+  "LX_DL_C_s123": "81278c06868f4611922b6aef7155f9f55cea16e30f2163816881e2b5ab5452f5",
+  "LX_DL_C_s1": "bb9e1a7e1ad9b8436bace408d86399d57baed627d94dbd459295ca9a46f788bb",
+  "LX_DL_C_s2": "c779e08a484e9bead1e6c4b2da3c423133273e9435563914048b65f699bfc814",
+  "LX_DL_C_s3": "4cd4ba2033faee543afd49852ca805044540c1f0560d821dceba97d99696aa2a",
+  "LX_DL_C_s4": "4861ce05a47354ef0b24ae527195af7b543baa4996b6493910bbdbd8da4495be",
+  "LX_DL_C_s5": "f5ccc21b87bd1a9f3f3c9ac3b5c9e5a504ac76a0a9c58d42b45b7622dcf8657c",
+  "LX_DL_C_s6": "2eb4ab2bce87a85f790a97a04df54954af07063f1599d99f3046f02b78521305",
+  "LX_DL_C_s7": "d5c4bd9d7d27ccfdf5c3c29a83ce51e10bbe1bd51ca305083ee18738f2d64d41",
+  "LX_DL_D_s17": "06da41148b400579b6207d551d49a9c49272c7263f51e3402062cea6c803d969",
+  "LX_DL_D_s42": "6699431945761038ba0032d1a95d0feb347ec77d8fb0e2c49c25f489cec3f3bc",
+  "LX_DL_D_s123": "2cbf1f87c442a546dd9c1551c2351f029573f403b62c879b3d6aa82d819e1e88",
+  "LX_DL_D_s1": "084083c7885f5b03f2b331503820e5c82f1d01d4a71f22ed3b87bb6014908356",
+  "LX_DL_D_s2": "f367fc529beb7c9b116ddcd9300b9ba5237b2226223f7a8e7eae0eccd46625f1",
+  "LX_DL_D_s3": "8f359f6ad0f7f22152b3481ede13c62445746cf051e2d62e52d3c4363fb77539",
+  "LX_DL_D_s4": "0d08c9eccecb76f3b4cd6aec7c84106fec43789601af7b3f0746e7a18193a04a",
+  "LX_DL_D_s5": "cda7c59d964a54879fb2ef38598e72b9f461a43a5c38a092493d4052aea30cbc",
+  "LX_DL_D_s6": "356d1076c609778499d363808870eaf40260b90faad8edb1807f0bc0b14138a1",
+  "LX_DL_D_s7": "dc6bf20a0728f0e401b654d6319e1b2b725aca7b9124e71bc74d1068a19ae8cc",
+  "LX_SF_A_s17": "166783a710b3c4cabcdf98992403d704d9877892802039b38cdcb94bc11a64fb",
+  "LX_SF_A_s42": "d01c7d3cd7ac182d7f40737c2fd1dc98792a3653a71cc8e02eb2c1ced20f7f04",
+  "LX_SF_A_s123": "9cb79a0388507867a17aa85a8a8388e9236320dcc4f1411cf4a4820d610f6f47",
+  "LX_SF_A_s1": "4bfee5d8e985f202422234da8dee01477878672a80e06905d5f490eb93d287d3",
+  "LX_SF_A_s2": "fb97fe0f9354b118eb12c67b869db48e861a2f04c468bbc427fccf968f949333",
+  "LX_SF_A_s3": "6bbff232dbd9fde3743fb433bacaed66383907ce18324cedb7af58e3fa346611",
+  "LX_SF_A_s4": "a6d60231fae35f87606a2eb5c3ea6233438c501bfda9515fe2ac8626ed5aa5b7",
+  "LX_SF_A_s5": "8ff815b0d20cbe3ed0d1cc9bb2c883f8d8584150d24f814dd72cbafcc3bb422c",
+  "LX_SF_A_s6": "99045322f0d140cf78722ddee71592ef9c44c0e6cf9c57fd5d9cc8d6c2a74de2",
+  "LX_SF_A_s7": "cd82cec1faf79649dfbbdfb11a5599bb209475615c8f3c0c4fdb68ad535f7f42",
+  "LX_SF_B_s17": "da90e99bf66d86e519f4a746440aa73f69620b7eb1e65010a3c38903cb0387b4",
+  "LX_SF_B_s42": "60afaf1c66f82f87e707a3ebdfecb69e23808b4350b5da69d2e5702b8b42a477",
+  "LX_SF_B_s123": "7902f7fe4bea5d972530222bd29012fdbb42e3436f0f53830ecaedf7112ed463",
+  "LX_SF_B_s1": "2a4f63db991d8c9d9cba6132927886195593633f3f327f1461338d461917a676",
+  "LX_SF_B_s2": "fa4b78af315790c49e24999a4f0e212dc1336c34d502d763201f4945a3149191",
+  "LX_SF_B_s3": "cabcb37166862397ac8d14b9f49843ddc52c4645f60bca7a59a1fff0133b69b8",
+  "LX_SF_B_s4": "89c49dc4d9a35776c6d2fe4f8d11eb40c00a8fe51c43ac3261cb41dbec97d346",
+  "LX_SF_B_s5": "d4f09d9ee9d63224b5d28da61d840a77f70d7d3752db701d108c03e9d8093b0d",
+  "LX_SF_B_s6": "46ec2f00da2afca6947a4f2e2ee3d9ca36ae13789566754355610d3007dbb1f6",
+  "LX_SF_B_s7": "d82479e4f3420653d5164ca860c25881e0bb2c3fb1433711c953985084ec6a8d",
+  "LX_SF_C_s17": "5bfceb640300db4c5f164c9eddad49f66f0f5ba2fa4f63ff2965d0b1e5da32fb",
+  "LX_SF_C_s42": "14a1e330875dea38cd4bfd47d6d084112030122439a1af4834bbdb36276893f5",
+  "LX_SF_C_s123": "a68b3966157dc23ce9f573a94ce2d37065e2c606ec70733741ea5ebc46fe7101",
+  "LX_SF_C_s1": "f2888979656c6b385e085351eee4f84a0c9adb7999b33ef09da8895570239b10",
+  "LX_SF_C_s2": "2f6235f13e5b522776d6dd188bbc98a60d2c7dfcaf2bcdab3bc4d88366640f6b",
+  "LX_SF_C_s3": "a9959a74579d9ac65f668ec1ca70732399eb11685bb88027f0c419f3363e6667",
+  "LX_SF_C_s4": "d839e6a8b464ce37a3d9c51b3f95f255fe5da0c4de056697d562254c3d62208d",
+  "LX_SF_C_s5": "b845fc821b071f32b6330f63173adb9485a818718bb6c5301f9a078278701720",
+  "LX_SF_C_s6": "34c5a187b971031290cebffb5be691cf23838acc43a36353aa82475d65e5b179",
+  "LX_SF_C_s7": "a4e02a550b81d4aec1cd28a60736353a4923e48da96c99df9a96e689f97a6513",
+  "LX_SF_D_s17": "003c31ee5f7dd5b92906dabc578dae90239285f570bb235caf93f292fd86fddb",
+  "LX_SF_D_s42": "b90606e77957d697964d9d3b19baaa1525141340fb5f59a69123c5400b5207cf",
+  "LX_SF_D_s123": "eabba5fc98d3863de803546cef617916a1579a40cac27415f97d7dee3a1db871",
+  "LX_SF_D_s1": "758313722485363fa244fa5ebbae1ed8f9fb6a1785b834acbf2db9b1e2a7649c",
+  "LX_SF_D_s2": "e192d436e04795dab4dd90d622cad257e2f61b1730cc38335d1f2024693605f7",
+  "LX_SF_D_s3": "68372673a296860811a44ed48d5e89af0b58b4806687b85d19a29f0073d1877f",
+  "LX_SF_D_s4": "8a21dbb97eda47e0d025174d7157b425c7dc0329a21eb2db17a7a8a6e33d7345",
+  "LX_SF_D_s5": "2c5b11b809c4a88645e3afc96e6ce512b8cc3295a257119d976eb3323e68ab2d",
+  "LX_SF_D_s6": "299b1bfc962c0d6c13db973cef5b7db55de0ebb059cbc80f7e007e40a2740cf7",
+  "LX_SF_D_s7": "8a05d32dd14a906a0aa1178aeaf05466d83ca9101283d60df791441707053d62",
+  "LX_DINO_sat_A_s17": "f25a5258ff8988d223ac24e373d43a43091c8fafc486adbce092e47d78e93986",
+  "LX_DINO_sat_A_s42": "0b8aeaa0457e64290aeb3e0f154f9536aadcfd7923330756a0fa124389a12a11",
+  "LX_DINO_sat_A_s123": "415edb3f52945ce247e74750f8ab11f65bca3293a6352a25ed22e8c2110c17a4",
+  "LX_DINO_sat_B_s17": "41d0e24814e53b0ca7cda612e371666e8e271b37aec81b3d40b3bc3e59f20a20",
+  "LX_DINO_sat_B_s42": "5c1ad4c135a1a5946e778f369c95ca60cf102e60f7dcf3ef1fa33d932e5ae6e3",
+  "LX_DINO_sat_B_s123": "19849212c2f2d69ad1d312753daae8b08aaeb2b4672de162d99680ae2674c719",
+  "LX_DINO_sat_C_s17": "4f781f4f835e2f77c087907bf15f3eebccae9fde9019c9a048ca976587c103e0",
+  "LX_DINO_sat_C_s42": "9592210beb51e98e73b49e2fcee6faed5f87da8cbbfc52b45eea1ecfe753929a",
+  "LX_DINO_sat_C_s123": "b18df21a7c6866378e68fc526e96d932741ddb66714da2af9ae2d900e482956b",
+  "LX_DINO_sat_D_s17": "3d5e446decf226fae0fbe88b29a388b44b4aa0525fd18130a263d3b053297b71",
+  "LX_DINO_sat_D_s42": "666aaa144c5de8cca2a484185d77f3a0de85fcf2523a72d4f0b993d308a382ef",
+  "LX_DINO_sat_D_s123": "4db8d06a8e169ec93556f402a16f6d496b15bff1701317677a62a94914f95d62"
+ }
+}

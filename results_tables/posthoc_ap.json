@@ -1,0 +1,155 @@
+{
+ "note": "post hoc (2026-12-07 evening, after the step-2 results): AP and oracle IoU recomputed from the stored step-2 test histograms with formal_stats.ap_oracle; the test band was not read again. Base-model AP from the Longxi STATS.json (same 5 seeds).",
+ "cells": {
+  "DL:B|k=1": {
+   "base_ap_median": 0.38998431813837753,
+   "ft_ap_median": 0.6362892108182212,
+   "scratch_ap_median": 0.5847595099866639,
+   "ft_minus_base_median": 0.23936208166016387,
+   "share_pos": 1.0,
+   "n": 15,
+   "ft_oracle_iou_median": 0.4694226927691179,
+   "ft_iou05_median": 0.45779096850431444
+  },
+  "DL:B|k=4": {
+   "base_ap_median": 0.38998431813837753,
+   "ft_ap_median": 0.7139947551409642,
+   "scratch_ap_median": 0.6706935815931906,
+   "ft_minus_base_median": 0.3165915920510117,
+   "share_pos": 1.0,
+   "n": 15,
+   "ft_oracle_iou_median": 0.5476309437978787,
+   "ft_iou05_median": 0.541094001558221
+  },
+  "DL:B|k=16": {
+   "base_ap_median": 0.38998431813837753,
+   "ft_ap_median": 0.7430662440216168,
+   "scratch_ap_median": 0.7462076307569587,
+   "ft_minus_base_median": 0.3751951520786778,
+   "share_pos": 1.0,
+   "n": 5,
+   "ft_oracle_iou_median": 0.5597019564426605,
+   "ft_iou05_median": 0.5534324461740032
+  },
+  "DL:C|k=1": {
+   "base_ap_median": 0.42937149230054816,
+   "ft_ap_median": 0.6268785226669322,
+   "scratch_ap_median": 0.5847595099866639,
+   "ft_minus_base_median": 0.18638038336707147,
+   "share_pos": 1.0,
+   "n": 15,
+   "ft_oracle_iou_median": 0.48288715739467425,
+   "ft_iou05_median": 0.48282407517182274
+  },
+  "DL:C|k=4": {
+   "base_ap_median": 0.42937149230054816,
+   "ft_ap_median": 0.7335906740921336,
+   "scratch_ap_median": 0.6706935815931906,
+   "ft_minus_base_median": 0.28498942561545576,
+   "share_pos": 1.0,
+   "n": 15,
+   "ft_oracle_iou_median": 0.5585538130182918,
+   "ft_iou05_median": 0.5454002565321661
+  },
+  "DL:C|k=16": {
+   "base_ap_median": 0.42937149230054816,
+   "ft_ap_median": 0.7621384730316146,
+   "scratch_ap_median": 0.7462076307569587,
+   "ft_minus_base_median": 0.2939802142772943,
+   "share_pos": 1.0,
+   "n": 5,
+   "ft_oracle_iou_median": 0.5743888279839161,
+   "ft_iou05_median": 0.5723545465669457
+  },
+  "DL:D|k=1": {
+   "base_ap_median": 0.38806446236447645,
+   "ft_ap_median": 0.6099949447526702,
+   "scratch_ap_median": 0.5847595099866639,
+   "ft_minus_base_median": 0.230715906917617,
+   "share_pos": 1.0,
+   "n": 15,
+   "ft_oracle_iou_median": 0.46219828835885834,
+   "ft_iou05_median": 0.4443454288308072
+  },
+  "DL:D|k=4": {
+   "base_ap_median": 0.38806446236447645,
+   "ft_ap_median": 0.7111936854195339,
+   "scratch_ap_median": 0.6706935815931906,
+   "ft_minus_base_median": 0.3231292230550574,
+   "share_pos": 1.0,
+   "n": 15,
+   "ft_oracle_iou_median": 0.5420022482857706,
+   "ft_iou05_median": 0.5185743849185417
+  },
+  "DL:D|k=16": {
+   "base_ap_median": 0.38806446236447645,
+   "ft_ap_median": 0.7473249136740726,
+   "scratch_ap_median": 0.7462076307569587,
+   "ft_minus_base_median": 0.351139915650384,
+   "share_pos": 1.0,
+   "n": 5,
+   "ft_oracle_iou_median": 0.5673424550699585,
+   "ft_iou05_median": 0.5538445965551348
+  },
+  "SF:B|k=1": {
+   "base_ap_median": 0.5026792713435834,
+   "ft_ap_median": 0.657425510520988,
+   "scratch_ap_median": 0.5749472267368245,
+   "ft_minus_base_median": 0.13386374749513663,
+   "share_pos": 0.9333333333333333,
+   "n": 15,
+   "ft_oracle_iou_median": 0.51872242831147,
+   "ft_iou05_median": 0.50425866123829
+  },
+  "SF:B|k=4": {
+   "base_ap_median": 0.5026792713435834,
+   "ft_ap_median": 0.7497285186325134,
+   "scratch_ap_median": 0.7294148190063511,
+   "ft_minus_base_median": 0.23188862260543375,
+   "share_pos": 1.0,
+   "n": 15,
+   "ft_oracle_iou_median": 0.5611572102200576,
+   "ft_iou05_median": 0.5556058504517416
+  },
+  "SF:B|k=16": {
+   "base_ap_median": 0.5026792713435834,
+   "ft_ap_median": 0.7772987471329297,
+   "scratch_ap_median": 0.7714367328804808,
+   "ft_minus_base_median": 0.2707337118710007,
+   "share_pos": 1.0,
+   "n": 5,
+   "ft_oracle_iou_median": 0.5831327589747973,
+   "ft_iou05_median": 0.5830395060211795
+  },
+  "SF:D|k=1": {
+   "base_ap_median": 0.41508166654257184,
+   "ft_ap_median": 0.6484489903680316,
+   "scratch_ap_median": 0.5749472267368245,
+   "ft_minus_base_median": 0.21180675317926168,
+   "share_pos": 1.0,
+   "n": 15,
+   "ft_oracle_iou_median": 0.5187065442214216,
+   "ft_iou05_median": 0.5042226466691653
+  },
+  "SF:D|k=4": {
+   "base_ap_median": 0.41508166654257184,
+   "ft_ap_median": 0.7548126163992529,
+   "scratch_ap_median": 0.7294148190063511,
+   "ft_minus_base_median": 0.3206565709494884,
+   "share_pos": 1.0,
+   "n": 15,
+   "ft_oracle_iou_median": 0.5622657111227205,
+   "ft_iou05_median": 0.5610993516240421
+  },
+  "SF:D|k=16": {
+   "base_ap_median": 0.41508166654257184,
+   "ft_ap_median": 0.7915169325520587,
+   "scratch_ap_median": 0.7714367328804808,
+   "ft_minus_base_median": 0.37923416671482013,
+   "share_pos": 1.0,
+   "n": 5,
+   "ft_oracle_iou_median": 0.5907953780047943,
+   "ft_iou05_median": 0.5823450742409895
+  }
+ }
+}

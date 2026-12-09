@@ -1,0 +1,47 @@
+{
+ "kind": "far",
+ "arch": "deeplab",
+ "family": "E2_DL",
+ "unit": "D",
+ "seed": 42,
+ "base": "E2_DL_D_s42",
+ "draw": "far_d0",
+ "region": "train",
+ "blocks": [
+  [
+   7,
+   6
+  ],
+  [
+   7,
+   2
+  ],
+  [
+   6,
+   6
+  ],
+  [
+   1,
+   0
+  ]
+ ],
+ "updates": 100,
+ "job": "far_DL_D_s42_d0",
+ "prereg_sha256": "9a0eb770129cb1b4d8d9cfdf0ce02697d5bf4c44f87fe789aa60934f44ff7b46",
+ "started_utc": "2026-12-08T17:44:38.244296+00:00",
+ "split": "test",
+ "n_train_tiles": 53,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.24512593620053938,
+  "pred_true@0.5": 3.0581089510535966,
+  "ap": 0.3894590780291333,
+  "oracle_iou": 0.2874120090469585,
+  "true_pos": 0.11043276122867651
+ },
+ "band_opened": true,
+ "hist_sha256": "8786c19feabe3396f28192131dbb1acf0aaba0e3b25239a84df0b5819df2ba58",
+ "minutes": 1.32,
+ "finished_utc": "2026-12-08T17:45:57.531973+00:00"
+}

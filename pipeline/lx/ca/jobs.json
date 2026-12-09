@@ -1,0 +1,3187 @@
+{
+ "far_DL_B_s17_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 17,
+  "base": "LX_DL_B_s17",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s17_k4d0"
+ },
+ "far_DL_B_s17_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 17,
+  "base": "LX_DL_B_s17",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s17_k4d1"
+ },
+ "far_DL_B_s17_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 17,
+  "base": "LX_DL_B_s17",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s17_k4d2"
+ },
+ "tentq_DL_B_s17": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 17,
+  "base": "LX_DL_B_s17",
+  "updates": 100
+ },
+ "far_DL_B_s42_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 42,
+  "base": "LX_DL_B_s42",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s42_k4d0"
+ },
+ "far_DL_B_s42_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 42,
+  "base": "LX_DL_B_s42",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s42_k4d1"
+ },
+ "far_DL_B_s42_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 42,
+  "base": "LX_DL_B_s42",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s42_k4d2"
+ },
+ "tentq_DL_B_s42": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 42,
+  "base": "LX_DL_B_s42",
+  "updates": 100
+ },
+ "far_DL_B_s123_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 123,
+  "base": "LX_DL_B_s123",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s123_k4d0"
+ },
+ "far_DL_B_s123_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 123,
+  "base": "LX_DL_B_s123",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s123_k4d1"
+ },
+ "far_DL_B_s123_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 123,
+  "base": "LX_DL_B_s123",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s123_k4d2"
+ },
+ "tentq_DL_B_s123": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 123,
+  "base": "LX_DL_B_s123",
+  "updates": 100
+ },
+ "far_DL_B_s1_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 1,
+  "base": "LX_DL_B_s1",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s1_k4d0"
+ },
+ "far_DL_B_s1_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 1,
+  "base": "LX_DL_B_s1",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s1_k4d1"
+ },
+ "far_DL_B_s1_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 1,
+  "base": "LX_DL_B_s1",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s1_k4d2"
+ },
+ "tentq_DL_B_s1": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 1,
+  "base": "LX_DL_B_s1",
+  "updates": 100
+ },
+ "far_DL_B_s2_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 2,
+  "base": "LX_DL_B_s2",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s2_k4d0"
+ },
+ "far_DL_B_s2_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 2,
+  "base": "LX_DL_B_s2",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s2_k4d1"
+ },
+ "far_DL_B_s2_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 2,
+  "base": "LX_DL_B_s2",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_B_s2_k4d2"
+ },
+ "tentq_DL_B_s2": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "B",
+  "seed": 2,
+  "base": "LX_DL_B_s2",
+  "updates": 100
+ },
+ "far_DL_C_s17_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 17,
+  "base": "LX_DL_C_s17",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s17_k4d0"
+ },
+ "far_DL_C_s17_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 17,
+  "base": "LX_DL_C_s17",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s17_k4d1"
+ },
+ "far_DL_C_s17_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 17,
+  "base": "LX_DL_C_s17",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s17_k4d2"
+ },
+ "tentq_DL_C_s17": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 17,
+  "base": "LX_DL_C_s17",
+  "updates": 100
+ },
+ "far_DL_C_s42_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 42,
+  "base": "LX_DL_C_s42",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s42_k4d0"
+ },
+ "far_DL_C_s42_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 42,
+  "base": "LX_DL_C_s42",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s42_k4d1"
+ },
+ "far_DL_C_s42_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 42,
+  "base": "LX_DL_C_s42",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s42_k4d2"
+ },
+ "tentq_DL_C_s42": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 42,
+  "base": "LX_DL_C_s42",
+  "updates": 100
+ },
+ "far_DL_C_s123_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 123,
+  "base": "LX_DL_C_s123",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s123_k4d0"
+ },
+ "far_DL_C_s123_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 123,
+  "base": "LX_DL_C_s123",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s123_k4d1"
+ },
+ "far_DL_C_s123_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 123,
+  "base": "LX_DL_C_s123",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s123_k4d2"
+ },
+ "tentq_DL_C_s123": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 123,
+  "base": "LX_DL_C_s123",
+  "updates": 100
+ },
+ "far_DL_C_s1_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 1,
+  "base": "LX_DL_C_s1",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s1_k4d0"
+ },
+ "far_DL_C_s1_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 1,
+  "base": "LX_DL_C_s1",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s1_k4d1"
+ },
+ "far_DL_C_s1_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 1,
+  "base": "LX_DL_C_s1",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s1_k4d2"
+ },
+ "tentq_DL_C_s1": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 1,
+  "base": "LX_DL_C_s1",
+  "updates": 100
+ },
+ "far_DL_C_s2_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 2,
+  "base": "LX_DL_C_s2",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s2_k4d0"
+ },
+ "far_DL_C_s2_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 2,
+  "base": "LX_DL_C_s2",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s2_k4d1"
+ },
+ "far_DL_C_s2_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 2,
+  "base": "LX_DL_C_s2",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_C_s2_k4d2"
+ },
+ "tentq_DL_C_s2": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "C",
+  "seed": 2,
+  "base": "LX_DL_C_s2",
+  "updates": 100
+ },
+ "far_DL_D_s17_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 17,
+  "base": "LX_DL_D_s17",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s17_k4d0"
+ },
+ "far_DL_D_s17_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 17,
+  "base": "LX_DL_D_s17",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s17_k4d1"
+ },
+ "far_DL_D_s17_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 17,
+  "base": "LX_DL_D_s17",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s17_k4d2"
+ },
+ "tentq_DL_D_s17": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 17,
+  "base": "LX_DL_D_s17",
+  "updates": 100
+ },
+ "far_DL_D_s42_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 42,
+  "base": "LX_DL_D_s42",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s42_k4d0"
+ },
+ "far_DL_D_s42_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 42,
+  "base": "LX_DL_D_s42",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s42_k4d1"
+ },
+ "far_DL_D_s42_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 42,
+  "base": "LX_DL_D_s42",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s42_k4d2"
+ },
+ "tentq_DL_D_s42": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 42,
+  "base": "LX_DL_D_s42",
+  "updates": 100
+ },
+ "far_DL_D_s123_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 123,
+  "base": "LX_DL_D_s123",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s123_k4d0"
+ },
+ "far_DL_D_s123_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 123,
+  "base": "LX_DL_D_s123",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s123_k4d1"
+ },
+ "far_DL_D_s123_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 123,
+  "base": "LX_DL_D_s123",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s123_k4d2"
+ },
+ "tentq_DL_D_s123": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 123,
+  "base": "LX_DL_D_s123",
+  "updates": 100
+ },
+ "far_DL_D_s1_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 1,
+  "base": "LX_DL_D_s1",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s1_k4d0"
+ },
+ "far_DL_D_s1_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 1,
+  "base": "LX_DL_D_s1",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s1_k4d1"
+ },
+ "far_DL_D_s1_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 1,
+  "base": "LX_DL_D_s1",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s1_k4d2"
+ },
+ "tentq_DL_D_s1": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 1,
+  "base": "LX_DL_D_s1",
+  "updates": 100
+ },
+ "far_DL_D_s2_far_d0": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 2,
+  "base": "LX_DL_D_s2",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s2_k4d0"
+ },
+ "far_DL_D_s2_far_d1": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 2,
+  "base": "LX_DL_D_s2",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s2_k4d1"
+ },
+ "far_DL_D_s2_far_d2": {
+  "kind": "farft",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 2,
+  "base": "LX_DL_D_s2",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": true,
+  "near_job": "ft_DL_D_s2_k4d2"
+ },
+ "tentq_DL_D_s2": {
+  "kind": "tentq",
+  "arch": "deeplab",
+  "unit": "D",
+  "seed": 2,
+  "base": "LX_DL_D_s2",
+  "updates": 100
+ },
+ "far_SF_B_s17_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 17,
+  "base": "LX_SF_B_s17",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s17_k4d0"
+ },
+ "far_SF_B_s17_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 17,
+  "base": "LX_SF_B_s17",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s17_k4d1"
+ },
+ "far_SF_B_s17_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 17,
+  "base": "LX_SF_B_s17",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s17_k4d2"
+ },
+ "tentq_SF_B_s17": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 17,
+  "base": "LX_SF_B_s17",
+  "updates": 100
+ },
+ "far_SF_B_s42_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 42,
+  "base": "LX_SF_B_s42",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s42_k4d0"
+ },
+ "far_SF_B_s42_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 42,
+  "base": "LX_SF_B_s42",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s42_k4d1"
+ },
+ "far_SF_B_s42_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 42,
+  "base": "LX_SF_B_s42",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s42_k4d2"
+ },
+ "tentq_SF_B_s42": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 42,
+  "base": "LX_SF_B_s42",
+  "updates": 100
+ },
+ "far_SF_B_s123_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 123,
+  "base": "LX_SF_B_s123",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s123_k4d0"
+ },
+ "far_SF_B_s123_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 123,
+  "base": "LX_SF_B_s123",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s123_k4d1"
+ },
+ "far_SF_B_s123_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 123,
+  "base": "LX_SF_B_s123",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s123_k4d2"
+ },
+ "tentq_SF_B_s123": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 123,
+  "base": "LX_SF_B_s123",
+  "updates": 100
+ },
+ "far_SF_B_s1_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 1,
+  "base": "LX_SF_B_s1",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s1_k4d0"
+ },
+ "far_SF_B_s1_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 1,
+  "base": "LX_SF_B_s1",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s1_k4d1"
+ },
+ "far_SF_B_s1_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 1,
+  "base": "LX_SF_B_s1",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s1_k4d2"
+ },
+ "tentq_SF_B_s1": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 1,
+  "base": "LX_SF_B_s1",
+  "updates": 100
+ },
+ "far_SF_B_s2_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 2,
+  "base": "LX_SF_B_s2",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s2_k4d0"
+ },
+ "far_SF_B_s2_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 2,
+  "base": "LX_SF_B_s2",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s2_k4d1"
+ },
+ "far_SF_B_s2_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 2,
+  "base": "LX_SF_B_s2",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_B_s2_k4d2"
+ },
+ "tentq_SF_B_s2": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "B",
+  "seed": 2,
+  "base": "LX_SF_B_s2",
+  "updates": 100
+ },
+ "far_SF_D_s17_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 17,
+  "base": "LX_SF_D_s17",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s17_k4d0"
+ },
+ "far_SF_D_s17_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 17,
+  "base": "LX_SF_D_s17",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s17_k4d1"
+ },
+ "far_SF_D_s17_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 17,
+  "base": "LX_SF_D_s17",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s17_k4d2"
+ },
+ "tentq_SF_D_s17": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 17,
+  "base": "LX_SF_D_s17",
+  "updates": 100
+ },
+ "far_SF_D_s42_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 42,
+  "base": "LX_SF_D_s42",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s42_k4d0"
+ },
+ "far_SF_D_s42_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 42,
+  "base": "LX_SF_D_s42",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s42_k4d1"
+ },
+ "far_SF_D_s42_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 42,
+  "base": "LX_SF_D_s42",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s42_k4d2"
+ },
+ "tentq_SF_D_s42": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 42,
+  "base": "LX_SF_D_s42",
+  "updates": 100
+ },
+ "far_SF_D_s123_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 123,
+  "base": "LX_SF_D_s123",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s123_k4d0"
+ },
+ "far_SF_D_s123_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 123,
+  "base": "LX_SF_D_s123",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s123_k4d1"
+ },
+ "far_SF_D_s123_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 123,
+  "base": "LX_SF_D_s123",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s123_k4d2"
+ },
+ "tentq_SF_D_s123": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 123,
+  "base": "LX_SF_D_s123",
+  "updates": 100
+ },
+ "far_SF_D_s1_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 1,
+  "base": "LX_SF_D_s1",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s1_k4d0"
+ },
+ "far_SF_D_s1_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 1,
+  "base": "LX_SF_D_s1",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s1_k4d1"
+ },
+ "far_SF_D_s1_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 1,
+  "base": "LX_SF_D_s1",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s1_k4d2"
+ },
+ "tentq_SF_D_s1": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 1,
+  "base": "LX_SF_D_s1",
+  "updates": 100
+ },
+ "far_SF_D_s2_far_d0": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 2,
+  "base": "LX_SF_D_s2",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s2_k4d0"
+ },
+ "far_SF_D_s2_far_d1": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 2,
+  "base": "LX_SF_D_s2",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s2_k4d1"
+ },
+ "far_SF_D_s2_far_d2": {
+  "kind": "farft",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 2,
+  "base": "LX_SF_D_s2",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100,
+  "adabn": false,
+  "near_job": "ft_SF_D_s2_k4d2"
+ },
+ "tentq_SF_D_s2": {
+  "kind": "tentq",
+  "arch": "segformer",
+  "unit": "D",
+  "seed": 2,
+  "base": "LX_SF_D_s2",
+  "updates": 100
+ },
+ "Afar_DL_s17_far_d0": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 17,
+  "base": "LX_DL_A_s17",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s17_far_d1": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 17,
+  "base": "LX_DL_A_s17",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s17_far_d2": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 17,
+  "base": "LX_DL_A_s17",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s42_far_d0": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 42,
+  "base": "LX_DL_A_s42",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s42_far_d1": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 42,
+  "base": "LX_DL_A_s42",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s42_far_d2": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 42,
+  "base": "LX_DL_A_s42",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s123_far_d0": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 123,
+  "base": "LX_DL_A_s123",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s123_far_d1": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 123,
+  "base": "LX_DL_A_s123",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s123_far_d2": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 123,
+  "base": "LX_DL_A_s123",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s1_far_d0": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 1,
+  "base": "LX_DL_A_s1",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s1_far_d1": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 1,
+  "base": "LX_DL_A_s1",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s1_far_d2": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 1,
+  "base": "LX_DL_A_s1",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s2_far_d0": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 2,
+  "base": "LX_DL_A_s2",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s2_far_d1": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 2,
+  "base": "LX_DL_A_s2",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_DL_s2_far_d2": {
+  "kind": "Afar",
+  "arch": "deeplab",
+  "unit": "A",
+  "seed": 2,
+  "base": "LX_DL_A_s2",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s17_far_d0": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 17,
+  "base": "LX_SF_A_s17",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s17_far_d1": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 17,
+  "base": "LX_SF_A_s17",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s17_far_d2": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 17,
+  "base": "LX_SF_A_s17",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s42_far_d0": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 42,
+  "base": "LX_SF_A_s42",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s42_far_d1": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 42,
+  "base": "LX_SF_A_s42",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s42_far_d2": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 42,
+  "base": "LX_SF_A_s42",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s123_far_d0": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 123,
+  "base": "LX_SF_A_s123",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s123_far_d1": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 123,
+  "base": "LX_SF_A_s123",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s123_far_d2": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 123,
+  "base": "LX_SF_A_s123",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s1_far_d0": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 1,
+  "base": "LX_SF_A_s1",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s1_far_d1": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 1,
+  "base": "LX_SF_A_s1",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s1_far_d2": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 1,
+  "base": "LX_SF_A_s1",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s2_far_d0": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 2,
+  "base": "LX_SF_A_s2",
+  "draw": "far_d0",
+  "blocks": [
+   [
+    6,
+    11
+   ],
+   [
+    13,
+    11
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    4,
+    10
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s2_far_d1": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 2,
+  "base": "LX_SF_A_s2",
+  "draw": "far_d1",
+  "blocks": [
+   [
+    11,
+    8
+   ],
+   [
+    14,
+    8
+   ],
+   [
+    6,
+    15
+   ],
+   [
+    0,
+    9
+   ]
+  ],
+  "updates": 100
+ },
+ "Afar_SF_s2_far_d2": {
+  "kind": "Afar",
+  "arch": "segformer",
+  "unit": "A",
+  "seed": 2,
+  "base": "LX_SF_A_s2",
+  "draw": "far_d2",
+  "blocks": [
+   [
+    14,
+    11
+   ],
+   [
+    3,
+    11
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    3,
+    9
+   ]
+  ],
+  "updates": 100
+ }
+}

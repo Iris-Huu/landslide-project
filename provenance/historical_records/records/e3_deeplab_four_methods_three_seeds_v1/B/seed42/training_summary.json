@@ -1,0 +1,51 @@
+{
+  "successful_updates": 200,
+  "checkpoint_sha256": "f8bff50b01dfb87cad37ce24f82570d290a7c4aca6b937dc039785b28416d829",
+  "source_trace_sha256": "cd63352daf83d7355eef5f99a8668c00a57c25c677efc259fef1458484d06553",
+  "student_bn_unchanged": true,
+  "history": [
+    {
+      "updates": 50,
+      "source_loss_mean": 0.9797257101535797,
+      "target_or_mixed_loss_mean": 0.0,
+      "teacher_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "bn_unchanged": true
+    },
+    {
+      "updates": 100,
+      "source_loss_mean": 0.8389898979663849,
+      "target_or_mixed_loss_mean": 0.0,
+      "teacher_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "bn_unchanged": true
+    },
+    {
+      "updates": 150,
+      "source_loss_mean": 0.7801561856269836,
+      "target_or_mixed_loss_mean": 0.0,
+      "teacher_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "bn_unchanged": true
+    },
+    {
+      "updates": 200,
+      "source_loss_mean": 0.7429274356365204,
+      "target_or_mixed_loss_mean": 0.0,
+      "teacher_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "bn_unchanged": true
+    }
+  ],
+  "access": {
+    "target_train": 1600,
+    "source": 6874,
+    "validation": 142,
+    "denied": 1,
+    "probe": true
+  }
+}

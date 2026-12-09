@@ -1,0 +1,47 @@
+{
+ "kind": "near",
+ "arch": "segformer",
+ "family": "E2_SF",
+ "unit": "D",
+ "seed": 123,
+ "base": "E2_SF_D_s123",
+ "draw": "near_d2",
+ "region": "val",
+ "blocks": [
+  [
+   19,
+   11
+  ],
+  [
+   19,
+   12
+  ],
+  [
+   18,
+   13
+  ],
+  [
+   18,
+   12
+  ]
+ ],
+ "updates": 100,
+ "job": "near_SF_D_s123_d2",
+ "prereg_sha256": "9a0eb770129cb1b4d8d9cfdf0ce02697d5bf4c44f87fe789aa60934f44ff7b46",
+ "started_utc": "2026-12-08T17:56:49.630787+00:00",
+ "split": "test",
+ "n_train_tiles": 33,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.28682067711473996,
+  "pred_true@0.5": 1.033744634203057,
+  "ap": 0.4410077002484781,
+  "oracle_iou": 0.28767138087880983,
+  "true_pos": 0.11043276122867651
+ },
+ "band_opened": true,
+ "hist_sha256": "45e142d266c987c5c56918cacea076c3fccdfe15f300fe866fc279efd24b8fa4",
+ "minutes": 0.76,
+ "finished_utc": "2026-12-08T17:57:35.420883+00:00"
+}

@@ -1,0 +1,2 @@
+c4b59a509b6405b267c302e3ae92d7747c911e10
+2026-12-07 03:23:33 +0800 Consolidate research results and standardize README

@@ -1,0 +1,9 @@
+{
+  "status": "moved_verified",
+  "source": "/root/autodl-tmp/historical_records",
+  "destination": "provenance/historical_records",
+  "records": 212,
+  "source_index_previous_sha256": "2ca15ce0417589902395b4a0b18424aee6f963a3a7af4b97ebe56e040d988c4c",
+  "previous_paths_preserved_in_index": true,
+  "timestamp_utc": "2026-12-09T22:32:25.534403+00:00"
+}

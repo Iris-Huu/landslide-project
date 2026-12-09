@@ -1,0 +1,47 @@
+{
+ "kind": "Anear",
+ "arch": "segformer",
+ "family": "E2_SF",
+ "unit": "A",
+ "seed": 123,
+ "base": "E2_SF_A_s123",
+ "draw": "near_d2",
+ "region": "val",
+ "blocks": [
+  [
+   19,
+   11
+  ],
+  [
+   19,
+   12
+  ],
+  [
+   18,
+   13
+  ],
+  [
+   18,
+   12
+  ]
+ ],
+ "updates": 100,
+ "job": "Anear_SF_s123_d2",
+ "prereg_sha256": "9a0eb770129cb1b4d8d9cfdf0ce02697d5bf4c44f87fe789aa60934f44ff7b46",
+ "started_utc": "2026-12-08T17:56:49.924005+00:00",
+ "split": "test",
+ "n_train_tiles": 33,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.33784874974286017,
+  "pred_true@0.5": 0.9923714331060906,
+  "ap": 0.50163722820878,
+  "oracle_iou": 0.3417181080923286,
+  "true_pos": 0.11043276122867651
+ },
+ "band_opened": true,
+ "hist_sha256": "9dde1c210c4bc39910a4df98f9dbae88e9b0a9911988cfc1534c8c4bc388577b",
+ "minutes": 0.77,
+ "finished_utc": "2026-12-08T17:57:35.839144+00:00"
+}

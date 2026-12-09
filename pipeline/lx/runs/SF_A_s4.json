@@ -1,0 +1,79 @@
+{
+ "arch": "segformer",
+ "unit": "A",
+ "seed": 4,
+ "steps": 200,
+ "batch": 8,
+ "lr": 0.0001,
+ "source_prior": 0.14325155379386564,
+ "augmentation": {
+  "enabled": true,
+  "horizontal_flip_probability": 0.5,
+  "vertical_flip_probability": 0.5,
+  "rotation_degrees": [
+   0,
+   90,
+   180,
+   270
+  ],
+  "rotation_sampling": "uniform"
+ },
+ "preprocessing": {
+  "input_space": "RGB",
+  "input_range_before_normalization": [
+   0,
+   1
+  ],
+  "mean": [
+   0.485,
+   0.456,
+   0.406
+  ],
+  "std": [
+   0.229,
+   0.224,
+   0.225
+  ]
+ },
+ "evaluation": "90 Longxi validation tiles; test never opened",
+ "loss_every_50": [
+  [
+   50,
+   1.0973083329200746
+  ],
+  [
+   100,
+   0.8463577318191529
+  ],
+  [
+   150,
+   0.7432307839393616
+  ],
+  [
+   200,
+   0.6499452644586563
+  ]
+ ],
+ "minutes": 0.67,
+ "val": {
+  "iou@0.5": 0.284151348391079,
+  "precision@0.5": 0.7751119451644242,
+  "recall@0.5": 0.3096823679677796,
+  "pred_pos_frac@0.5": 0.0549293941921658,
+  "true_pos_frac": 0.13748419019911023,
+  "oracle_threshold": 0.095,
+  "oracle_iou": 0.4985215858667478,
+  "cv_thresholds": [
+   0.1,
+   0.085
+  ],
+  "cv_iou": 0.495925694756681,
+  "ap": 0.6598517292446139,
+  "prior": 0.14325155379386564,
+  "prior_threshold": 0.121,
+  "prior_iou": 0.49291218163637435,
+  "otsu_threshold": 0.346,
+  "otsu_iou": 0.36469734492265693
+ },
+ "checkpoint": "lx/ckpt/SF/A/seed4.pt"
+}

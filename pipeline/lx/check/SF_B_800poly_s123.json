@@ -1,0 +1,51 @@
+{
+ "arch": "segformer",
+ "unit": "B",
+ "manifest": null,
+ "n_tiles": 237,
+ "steps": 800,
+ "sched": "poly",
+ "seed": 123,
+ "source_prior": 0.10584605549940004,
+ "evaluation": "90 Longxi validation tiles; test never opened",
+ "loss_every_200": [
+  [
+   200,
+   0.7135111612081527
+  ],
+  [
+   400,
+   0.4418831095844507
+  ],
+  [
+   600,
+   0.36610561549663545
+  ],
+  [
+   800,
+   0.3127792525291443
+  ]
+ ],
+ "minutes": 2.33,
+ "val": {
+  "iou@0.5": 0.24545660722706672,
+  "precision@0.5": 0.5639125227882945,
+  "recall@0.5": 0.3029646457904484,
+  "pred_pos_frac@0.5": 0.07386402553982205,
+  "true_pos_frac": 0.13748419019911023,
+  "oracle_threshold": 0.17,
+  "oracle_iou": 0.31575434270071073,
+  "cv_thresholds": [
+   0.22,
+   0.125
+  ],
+  "cv_iou": 0.3093358347339754,
+  "ap": 0.45457195332421374,
+  "prior": 0.10584605549940004,
+  "prior_threshold": 0.354,
+  "prior_iou": 0.2869884275190938,
+  "otsu_threshold": 0.335,
+  "otsu_iou": 0.2917993941149013,
+  "pred_over_true": 0.5372546867596132
+ }
+}

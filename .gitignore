@@ -68,3 +68,16 @@ venv/
 *.partial
 *.incomplete
 *.crdownload
+
+# Formal model assets and generated arrays remain local, including under pipeline.
+*.npz
+*.npy
+*.bin
+/pipeline/**/hist/
+/pipeline/**/ckpt/
+
+# Two small, published inputs used by the frozen formal pipeline.
+!experiments/deeplab_n237_target_test_xYpsv4Wh/
+experiments/deeplab_n237_target_test_xYpsv4Wh/*
+!experiments/deeplab_n237_target_test_xYpsv4Wh/target_manifest_verified.csv
+!experiments/deeplab_n237_target_test_xYpsv4Wh/all_spatial_block_counts.npz

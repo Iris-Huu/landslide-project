@@ -1,0 +1,228 @@
+{
+  "status": "completed",
+  "seed": 17,
+  "method": "M4",
+  "tau_iou": 0.5,
+  "protocol_sha256": "2160fc85d82c0574588a41028b92a06f36013f99a15ad5624fe325fde9c216e4",
+  "initial": {
+    "path": "/root/autodl-tmp/landslide_project/experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+    "sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b",
+    "model": "DeepLabV3Plus",
+    "seed": 17
+  },
+  "updates": 400,
+  "evaluation": {
+    "loss": 1.4614517741075383,
+    "threshold": 0.5,
+    "confusion": {
+      "aggregation": "pooled_pixels",
+      "tp": 609396,
+      "fp": 557984,
+      "fn": 1520541,
+      "tn": 15861022,
+      "valid_pixels": 18548943,
+      "samples": 71,
+      "empty_samples": 0,
+      "denominators": {
+        "iou": 2687921,
+        "f1": 3297317,
+        "precision": 1167380,
+        "recall": 2129937
+      },
+      "metrics": {
+        "iou": 0.22671648459906374,
+        "f1": 0.3696314306449759,
+        "precision": 0.5220202504754236,
+        "recall": 0.2861098708553352
+      }
+    }
+  },
+  "history": [
+    {
+      "updates": 50,
+      "source_loss_mean": 0.5801618409156799,
+      "target_loss_mean": 0.39539688780903814,
+      "valid_pixels": 103948182,
+      "positive_pixels": 2655727,
+      "negative_pixels": 95220838,
+      "total_pixels": 104857600,
+      "sam": {
+        "images": 400,
+        "teacher_components": 896,
+        "boxes": 785,
+        "candidate_masks": 307,
+        "small_pixels": 2017,
+        "conflict_pixels": 384,
+        "ignored_pixels": 6071617,
+        "accepted": 289,
+        "rejected_no_candidates": 482,
+        "rejected_iou": 14
+      }
+    },
+    {
+      "updates": 100,
+      "source_loss_mean": 0.47411551654338835,
+      "target_loss_mean": 0.21002362221479415,
+      "valid_pixels": 103977104,
+      "positive_pixels": 4285535,
+      "negative_pixels": 94365025,
+      "total_pixels": 104857600,
+      "sam": {
+        "images": 400,
+        "teacher_components": 1106,
+        "boxes": 906,
+        "candidate_masks": 402,
+        "small_pixels": 3683,
+        "conflict_pixels": 2310,
+        "ignored_pixels": 5326544,
+        "accepted": 366,
+        "rejected_no_candidates": 514,
+        "rejected_iou": 26
+      }
+    },
+    {
+      "updates": 150,
+      "source_loss_mean": 0.46295934796333316,
+      "target_loss_mean": 0.14428533643484115,
+      "valid_pixels": 104210988,
+      "positive_pixels": 4200124,
+      "negative_pixels": 95362394,
+      "total_pixels": 104857600,
+      "sam": {
+        "images": 400,
+        "teacher_components": 1002,
+        "boxes": 871,
+        "candidate_masks": 421,
+        "small_pixels": 2701,
+        "conflict_pixels": 1992,
+        "ignored_pixels": 4648470,
+        "rejected_no_candidates": 462,
+        "accepted": 388,
+        "rejected_iou": 21
+      }
+    },
+    {
+      "updates": 200,
+      "source_loss_mean": 0.4335349375009537,
+      "target_loss_mean": 0.14938392341136933,
+      "valid_pixels": 103989771,
+      "positive_pixels": 4824439,
+      "negative_pixels": 94117079,
+      "total_pixels": 104857600,
+      "sam": {
+        "images": 400,
+        "teacher_components": 1044,
+        "boxes": 881,
+        "candidate_masks": 423,
+        "small_pixels": 3181,
+        "conflict_pixels": 4979,
+        "ignored_pixels": 5048253,
+        "rejected_no_candidates": 466,
+        "accepted": 384,
+        "rejected_iou": 31
+      }
+    },
+    {
+      "updates": 250,
+      "source_loss_mean": 0.4571532899141312,
+      "target_loss_mean": 0.11670647270977497,
+      "valid_pixels": 104030424,
+      "positive_pixels": 5266585,
+      "negative_pixels": 93480063,
+      "total_pixels": 104857600,
+      "sam": {
+        "images": 400,
+        "teacher_components": 1000,
+        "boxes": 845,
+        "candidate_masks": 444,
+        "small_pixels": 3068,
+        "conflict_pixels": 5817,
+        "ignored_pixels": 5283776,
+        "rejected_no_candidates": 418,
+        "accepted": 397,
+        "rejected_iou": 30
+      }
+    },
+    {
+      "updates": 300,
+      "source_loss_mean": 0.4198855364322662,
+      "target_loss_mean": 0.11303538359701633,
+      "valid_pixels": 103935208,
+      "positive_pixels": 5168542,
+      "negative_pixels": 93867344,
+      "total_pixels": 104857600,
+      "sam": {
+        "images": 400,
+        "teacher_components": 940,
+        "boxes": 813,
+        "candidate_masks": 408,
+        "small_pixels": 2576,
+        "conflict_pixels": 2486,
+        "ignored_pixels": 4899322,
+        "rejected_no_candidates": 414,
+        "accepted": 371,
+        "rejected_iou": 28
+      }
+    },
+    {
+      "updates": 350,
+      "source_loss_mean": 0.3942463558912277,
+      "target_loss_mean": 0.11448354445397854,
+      "valid_pixels": 104069247,
+      "positive_pixels": 4836500,
+      "negative_pixels": 94084918,
+      "total_pixels": 104857600,
+      "sam": {
+        "images": 400,
+        "teacher_components": 897,
+        "boxes": 781,
+        "candidate_masks": 394,
+        "small_pixels": 2224,
+        "conflict_pixels": 2738,
+        "ignored_pixels": 5147829,
+        "accepted": 360,
+        "rejected_no_candidates": 392,
+        "rejected_iou": 29
+      }
+    },
+    {
+      "updates": 400,
+      "source_loss_mean": 0.40843928515911104,
+      "target_loss_mean": 0.11062341928482056,
+      "valid_pixels": 103877984,
+      "positive_pixels": 5629787,
+      "negative_pixels": 93261420,
+      "total_pixels": 104857600,
+      "sam": {
+        "images": 400,
+        "teacher_components": 906,
+        "boxes": 791,
+        "candidate_masks": 391,
+        "small_pixels": 2167,
+        "conflict_pixels": 2357,
+        "ignored_pixels": 4986777,
+        "rejected_no_candidates": 411,
+        "accepted": 353,
+        "rejected_iou": 27
+      }
+    }
+  ],
+  "source_trace_sha256": "d93f41308b652e50db80a0cb9b5dd9196b3738384271eb4cb6e501c9bee053ec",
+  "target_trace_sha256": "f3225a0228e10b4a392e35b1f09c5b489c50bc9b6fa0e8a884f27f4cb0c0e9bf",
+  "checkpoint_sha256": "fdbf385fe625e561364c2fa6cdff5978c3ad4baf16f1b9d6b3b340d43c9912e7",
+  "training_elapsed_seconds": 1710.068327113986,
+  "peak_allocated_bytes": 14941257728,
+  "peak_reserved_bytes": 15527313408,
+  "access": {
+    "target_train": 3200,
+    "source": 6400,
+    "validation": 142,
+    "denied": 0
+  },
+  "sam_strict_load": {
+    "original": 1623,
+    "derived": 64,
+    "verified": 1687
+  },
+  "precision": "FP32, TF32 off; SAM local BF16"
+}

@@ -1,0 +1,126 @@
+{
+  "status": "completed",
+  "method": "source",
+  "seed": 17,
+  "updates": 400,
+  "initial": {
+    "path": "/root/autodl-tmp/landslide_project/experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+    "sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b",
+    "model": "DeepLabV3Plus",
+    "seed": 17
+  },
+  "evaluation": {
+    "loss": 1.6244032790140517,
+    "threshold": 0.5,
+    "confusion": {
+      "aggregation": "pooled_pixels",
+      "tp": 131034,
+      "fp": 11910,
+      "fn": 1998903,
+      "tn": 16407096,
+      "valid_pixels": 18548943,
+      "samples": 71,
+      "empty_samples": 0,
+      "denominators": {
+        "iou": 2141847,
+        "f1": 2272881,
+        "precision": 142944,
+        "recall": 2129937
+      },
+      "metrics": {
+        "iou": 0.061178039327739096,
+        "f1": 0.11530212096453796,
+        "precision": 0.9166806581598388,
+        "recall": 0.06152012946861809
+      }
+    }
+  },
+  "checkpoint_sha256": "6ce0da9cd125e0537d4336d80a249eece7949bbd555a743fa12876cec3adbf5d",
+  "source_trace_sha256": "d93f41308b652e50db80a0cb9b5dd9196b3738384271eb4cb6e501c9bee053ec",
+  "target_trace_sha256": null,
+  "teacher_updates": 400,
+  "history": [
+    {
+      "updates": 50,
+      "source_loss_mean": 0.5989964133501053,
+      "target_loss_mean": 0.0,
+      "target_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "teacher_predicted_positive": 0
+    },
+    {
+      "updates": 100,
+      "source_loss_mean": 0.4860481184720993,
+      "target_loss_mean": 0.0,
+      "target_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "teacher_predicted_positive": 0
+    },
+    {
+      "updates": 150,
+      "source_loss_mean": 0.45666498601436617,
+      "target_loss_mean": 0.0,
+      "target_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "teacher_predicted_positive": 0
+    },
+    {
+      "updates": 200,
+      "source_loss_mean": 0.4185242468118668,
+      "target_loss_mean": 0.0,
+      "target_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "teacher_predicted_positive": 0
+    },
+    {
+      "updates": 250,
+      "source_loss_mean": 0.44873438239097596,
+      "target_loss_mean": 0.0,
+      "target_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "teacher_predicted_positive": 0
+    },
+    {
+      "updates": 300,
+      "source_loss_mean": 0.42585863709449767,
+      "target_loss_mean": 0.0,
+      "target_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "teacher_predicted_positive": 0
+    },
+    {
+      "updates": 350,
+      "source_loss_mean": 0.39939474761486055,
+      "target_loss_mean": 0.0,
+      "target_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "teacher_predicted_positive": 0
+    },
+    {
+      "updates": 400,
+      "source_loss_mean": 0.39271637320518493,
+      "target_loss_mean": 0.0,
+      "target_valid": 0,
+      "retained_positive": 0,
+      "retained_negative": 0,
+      "teacher_predicted_positive": 0
+    }
+  ],
+  "training_elapsed_seconds": 133.21056851372123,
+  "peak_allocated_bytes": 5825032192,
+  "peak_reserved_bytes": 6255804416,
+  "access": {
+    "target_train": 0,
+    "source": 6400,
+    "validation": 142,
+    "denied": 0
+  },
+  "frozen_sha256": "b33f7037eb5938df4bc5273f8e387a89367ce797349794744439394de05decee"
+}

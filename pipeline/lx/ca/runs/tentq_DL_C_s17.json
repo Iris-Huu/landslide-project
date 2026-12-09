@@ -1,0 +1,41 @@
+{
+ "kind": "tentq",
+ "arch": "deeplab",
+ "unit": "C",
+ "seed": 17,
+ "base": "LX_DL_C_s17",
+ "updates": 100,
+ "job": "tentq_DL_C_s17",
+ "prereg_sha256": "52b5864be1af31a0cb2e4bbc121d54ed3aeadcf59e7e6f15964598e177f4842d",
+ "started_utc": "2026-12-08T17:20:46.403886+00:00",
+ "split": "test",
+ "base_eval": {
+  "iou@0.5": 0.02667672075806228,
+  "pred_true@0.5": 0.03691999789329541,
+  "ap": 0.3355468915818498,
+  "oracle_iou": 0.22544370198158908,
+  "true_pos": 0.1283264574797257,
+  "iou@kthr": 0.2017949489202402,
+  "pred_true@kthr": 0.7144413630120189,
+  "quantile_logit": -3.008932590484619
+ },
+ "tent_updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.41507958476707135,
+  "pred_true@0.5": 0.9739153137067307,
+  "ap": 0.5961105400587621,
+  "oracle_iou": 0.4195154830873124,
+  "true_pos": 0.1283264574797257,
+  "iou@kthr": 0.3779031592436788,
+  "pred_true@kthr": 0.7120978157156931,
+  "quantile_logit": 1.6617040634155273
+ },
+ "band_opened": true,
+ "hist_sha256": {
+  "base": "b450ebd8f77a92d33de61e0fda64c21819365b6807620e54809a4405f31882f2",
+  "after": "37df1d1b86413aeb2ad55dbbfe8577c01701a12caa2a0a7746ab1dc0d0f8fdc5"
+ },
+ "minutes": 1.56,
+ "finished_utc": "2026-12-08T17:22:19.843164+00:00"
+}

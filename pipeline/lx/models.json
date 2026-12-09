@@ -1,0 +1,934 @@
+[
+ {
+  "id": "LX_DL_A_s17",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 17,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed17.pt",
+  "checkpoint_sha256": "50f30ec8caabc49866e22f442c2edea17030a69c1780407433c50b1529883381",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_A_s42",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 42,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed42.pt",
+  "checkpoint_sha256": "be04b484e2caf9709ce9fe704721b43de31780a1d7fb721a8785ec7d01511def",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_A_s123",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 123,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed123.pt",
+  "checkpoint_sha256": "eb58121892b2eade78413f55940290f806bfe2d6fd00530b181c1a019cfba2d9",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_A_s1",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 1,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed1.pt",
+  "checkpoint_sha256": "03c2497b152935df74e900d4536c37d1a4a0d1989c49ff8de6cfda614b6075d4",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_A_s2",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 2,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed2.pt",
+  "checkpoint_sha256": "c3261c9752c05f4d054f708d829231fb28660ae8eed217752e81f6867761bd1b",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_A_s3",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 3,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed3.pt",
+  "checkpoint_sha256": "3bc2ddbb90e08b7c9e08385a1f495944a99fab8d1bf8a10230dfa4834993742f",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_A_s4",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 4,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed4.pt",
+  "checkpoint_sha256": "d03c68447fc6c8755339e387c20d59e13f974728dcd6bf9ee0b6fc01cd2682d1",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_A_s5",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 5,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed5.pt",
+  "checkpoint_sha256": "9284b1d18f791b2a9faa2e204440cef816a1c3bfc7fabbcc4bab1f7b4c769bef",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_A_s6",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 6,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed6.pt",
+  "checkpoint_sha256": "74431ac6c39dadfa04f420c66f4967e938f8262b63f1358cfd84d1dcbfc06b8e",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_A_s7",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 7,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/A/seed7.pt",
+  "checkpoint_sha256": "ab672fc4bafac21e16eead5b0b3af8b0cf998ebe3c396eeae62e2bd76bd9a0e6",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_DL_B_s17",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 17,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed17.pt",
+  "checkpoint_sha256": "ef752a24aa67536b0332c3162a827be47eee991895bb602214e3265c4efbc2a7",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_B_s42",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 42,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed42.pt",
+  "checkpoint_sha256": "ba7056798ab42bcf1e5f001f4a55c52e1eedde2bdbf735321c74dbad4e55fef0",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_B_s123",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 123,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed123.pt",
+  "checkpoint_sha256": "2d8552bdc9d5ba0a1f7beaa2fbed46e16fb22294963b5a62957211f854c22c56",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_B_s1",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 1,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed1.pt",
+  "checkpoint_sha256": "09df65e715cb86ed6776fda005581bf488822b63b0f63bc3ea27572af38e0627",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_B_s2",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 2,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed2.pt",
+  "checkpoint_sha256": "5103a9747c97d2bda1fd31927e728659211a44fee17e1efe5f1c7216432f7fe6",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_B_s3",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 3,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed3.pt",
+  "checkpoint_sha256": "ba3be34d3af95a830c428218b4f2d111a7b9d4b4508e2becad7923c231bf8b90",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_B_s4",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 4,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed4.pt",
+  "checkpoint_sha256": "18f25e5b36be5a83c32fa5fdcbf82d9d0aacd7e085cbdcd6dd61cc952b929232",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_B_s5",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 5,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed5.pt",
+  "checkpoint_sha256": "e5581dd751ee7ee89476e006fc590f7e3b30d2d19d0f20c257cefc25336bac4f",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_B_s6",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 6,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed6.pt",
+  "checkpoint_sha256": "9bc16938dd066a79405116f2c413c26726d0b6d755c9bab0fcc911df44853600",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_B_s7",
+  "family": "E2_DL",
+  "unit": "B",
+  "seed": 7,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/B/seed7.pt",
+  "checkpoint_sha256": "4a0749fd118717f0037bc228b96044ed694292d9e1d15aebee9518edd0104394",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_DL_C_s17",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 17,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed17.pt",
+  "checkpoint_sha256": "7155d3526b95f61e438a3927a77ac2a2f04beab95fefa9375d6fc24876c565ca",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_C_s42",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 42,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed42.pt",
+  "checkpoint_sha256": "2614417d7cbec724b681552456d94f3116897dc5db928a902f76eb18d52fb623",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_C_s123",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 123,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed123.pt",
+  "checkpoint_sha256": "fe770cacacfe3af98de84f9397686b3233991016235f3566715e5787f38b569e",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_C_s1",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 1,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed1.pt",
+  "checkpoint_sha256": "3a0b9dec76a1dc966414d8b7c89ad790f45db336e0a0cd69b0b4df9568d8ab1f",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_C_s2",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 2,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed2.pt",
+  "checkpoint_sha256": "1afda24b95694ac41a9475ac4c392c940e6af4209bbd58cd01bdc1bf7e6b1a20",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_C_s3",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 3,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed3.pt",
+  "checkpoint_sha256": "5a1fdbce67c226c2e8dc33f36f5e8ee10e905b4c4d6b0bb1a7af538163dff5d1",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_C_s4",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 4,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed4.pt",
+  "checkpoint_sha256": "8edc217c10f7bd72fb2f3bbd20a756a6c93bfb4db601d0399b249c4a35f12241",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_C_s5",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 5,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed5.pt",
+  "checkpoint_sha256": "7984bf4303ef3c3ed3d6779927b8db39b5d88849ebe0902108fa57f73dce5144",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_C_s6",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 6,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed6.pt",
+  "checkpoint_sha256": "a0a8b7fac59f95b5246a4f91b469b6827fd654be391e1a81588b1d9f6b2f9430",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_C_s7",
+  "family": "E2_DL",
+  "unit": "C",
+  "seed": 7,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/C/seed7.pt",
+  "checkpoint_sha256": "834d726bdea4e83311114c2d27875b0344602f0e0113a3a94938f0dc4ebf791f",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_DL_D_s17",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 17,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed17.pt",
+  "checkpoint_sha256": "387c5c0272d9fd26eb1ca4ce3c810576874646573fd0da0a4749dac51e745023",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DL_D_s42",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 42,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed42.pt",
+  "checkpoint_sha256": "59f8548dfce8dd318999521c22dbd8ba869ac04e7e1f0a2c9258ff44690276b5",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DL_D_s123",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 123,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed123.pt",
+  "checkpoint_sha256": "1115b508b1c9963c24e71262de55cb657170caa9f2a92aaa7381378e603fb9ce",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DL_D_s1",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 1,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed1.pt",
+  "checkpoint_sha256": "a5140d38df0f35b294e6bcd726e656760d9738dbf51066be45435ed0e5e3c737",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DL_D_s2",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 2,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed2.pt",
+  "checkpoint_sha256": "589815609e148e8eef68ab8cb441a553435617fac7183dd24d286bccebd5315b",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DL_D_s3",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 3,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed3.pt",
+  "checkpoint_sha256": "137127c7b5fe5a57d02c9007526fac34e213725e62cceb9c8e8770cfead882cd",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DL_D_s4",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 4,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed4.pt",
+  "checkpoint_sha256": "74b5875158744181e7e293e7acf7d91e1531f6addecfabe5f8fd6b573bd4913e",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DL_D_s5",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 5,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed5.pt",
+  "checkpoint_sha256": "a7df3d53d56ab76e6375183093f3d2da6c10a5a2f105f47d540f82071f0f361d",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DL_D_s6",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 6,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed6.pt",
+  "checkpoint_sha256": "d92c7da0e56fefc32b82e5dbf0f41750d0062f856152174eb3048bd8df6b757f",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DL_D_s7",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 7,
+  "arch": "deeplab",
+  "checkpoint": "lx/ckpt/DL/D/seed7.pt",
+  "checkpoint_sha256": "b0ea5b40af2e019b13b7f1e8d4a007a3d94ada49512b2fd617a5397a6af6916b",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_A_s17",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 17,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed17.pt",
+  "checkpoint_sha256": "1a44f068e39b5868a1b08a5f778e209b9ccea8aebe9b292f5f0b9be1faeb7abc",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_A_s42",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 42,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed42.pt",
+  "checkpoint_sha256": "3c5ca54b85874fc611db7da105e3c0617afaa9e59f9222d3f943bf7f5e531308",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_A_s123",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 123,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed123.pt",
+  "checkpoint_sha256": "54cbe35379d344536561dd28a0db87c0e87bb95504d4ee06ab672f50ac309a28",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_A_s1",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 1,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed1.pt",
+  "checkpoint_sha256": "868bd9b24931710634f9b012c164ded36872a05d710dd85b6ef5232186eccc94",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_A_s2",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 2,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed2.pt",
+  "checkpoint_sha256": "cfd9ee57426409379df8d41a629e494db3b99b2fce5d9dbccd5e580b5c41debe",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_A_s3",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 3,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed3.pt",
+  "checkpoint_sha256": "d95080074a97ba60d9779414aac0ebc58f92f45031e1776a547ea8093f21f960",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_A_s4",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 4,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed4.pt",
+  "checkpoint_sha256": "6887b1e4d29bc5fad3f952299f9ff63be7903fa00947335bb955dd87424c5489",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_A_s5",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 5,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed5.pt",
+  "checkpoint_sha256": "86530a8068a7ccc92c84a346025391c37a9278cf2ad578d9072949709afac5c4",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_A_s6",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 6,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed6.pt",
+  "checkpoint_sha256": "8fd766c61f4ddcadd1eab00db11e0c98d3e9429be239323e617dab7c000a4d5e",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_A_s7",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 7,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/A/seed7.pt",
+  "checkpoint_sha256": "e5ae12bd8505b064463d7577b33c1e929ad1c47dcc8915cb4a354a8bad7a2b49",
+  "source_prior": 0.14325155379386564
+ },
+ {
+  "id": "LX_SF_B_s17",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 17,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed17.pt",
+  "checkpoint_sha256": "7e03e35c4c6c73d60627fcd218118982f7fc121c944dbb0b11cbecbf92c46398",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_B_s42",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 42,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed42.pt",
+  "checkpoint_sha256": "1ed16f193eeea32a7d35061964d5bb164438f89eee0ead91a80d0b4f0f89c061",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_B_s123",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 123,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed123.pt",
+  "checkpoint_sha256": "e68bbe2a9a0a05874308bf9e093e812ea4a71f6cc417902c1b566dc753d21277",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_B_s1",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 1,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed1.pt",
+  "checkpoint_sha256": "2c96b14b97fe3cf2b46f870059bcd43b8a4e0bc17bc28a28980607c867a1ed3c",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_B_s2",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 2,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed2.pt",
+  "checkpoint_sha256": "90005a08cce5a6e7bdba7d769d7feaed944d5eb6bdb7ad478129de25ded368fd",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_B_s3",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 3,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed3.pt",
+  "checkpoint_sha256": "038868062cd9e15f9b16d0403c960836b6288dd922e39161c35c630489075b2d",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_B_s4",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 4,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed4.pt",
+  "checkpoint_sha256": "40a3538e398840984da5929e7507b8cf2bc88a5284cee82bbd24305ae7f8f4ee",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_B_s5",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 5,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed5.pt",
+  "checkpoint_sha256": "95e8486681e58462c5fa51f6f22457ac0de7038a4e91e5aaa80f4eafd7633fb2",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_B_s6",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 6,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed6.pt",
+  "checkpoint_sha256": "2689bd6cad8312ad91e0560f6efd4ea1457546387e3617b3d113bb4980601033",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_B_s7",
+  "family": "E2_SF",
+  "unit": "B",
+  "seed": 7,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/B/seed7.pt",
+  "checkpoint_sha256": "9e8f03220cd8d433e0905f1bea20e05091e6fbf3d6df6e9c14b35a8ea3146bf0",
+  "source_prior": 0.10584605549940004
+ },
+ {
+  "id": "LX_SF_C_s17",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 17,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed17.pt",
+  "checkpoint_sha256": "b4a324de2d178ce0f776e7fc04ed730e6f1d8d0141e4f92b31d0118721c09cbe",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_C_s42",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 42,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed42.pt",
+  "checkpoint_sha256": "c3661085ed294ffce3f496dddf7f4af5ced846c0ab2f8fe43987a27956aa5a21",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_C_s123",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 123,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed123.pt",
+  "checkpoint_sha256": "93b7dac394ef70abd2c4f2577304c630e3627ca63c0987b610d39113eedda26a",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_C_s1",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 1,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed1.pt",
+  "checkpoint_sha256": "abbd39ea7d40a8d1ff0a1648c7d2bcbf3cbc254126b7f32441495add43b3e48a",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_C_s2",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 2,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed2.pt",
+  "checkpoint_sha256": "8a22eb59d0498731c883dcb5a9e4711d75fd49d8bc0499d6c086cbd204d53e3e",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_C_s3",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 3,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed3.pt",
+  "checkpoint_sha256": "af1f99dbdd2b7f63782e1e330d07e7a457c09d5d882fc92b0fc566c60568c689",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_C_s4",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 4,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed4.pt",
+  "checkpoint_sha256": "e00f0ac4eb8835fddb6a658a40667030755a533cef000f56e71875dab907902d",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_C_s5",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 5,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed5.pt",
+  "checkpoint_sha256": "4bed7426038eb5b586cc77853863bf7069f18bc48c896880d7048afdc0098ad3",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_C_s6",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 6,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed6.pt",
+  "checkpoint_sha256": "6dc1284e8858f98f16ae2f87fddfb9b2ace6f52ddcbf325df4aaefd6bbb50e97",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_C_s7",
+  "family": "E2_SF",
+  "unit": "C",
+  "seed": 7,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/C/seed7.pt",
+  "checkpoint_sha256": "0006194bf273714669f2491bb557095d514ec527938539cabf2baf62a240aca7",
+  "source_prior": 0.1087258918342392
+ },
+ {
+  "id": "LX_SF_D_s17",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 17,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed17.pt",
+  "checkpoint_sha256": "08b06b2c57d7ab993d91f865d229c36cb8985f79579d94c1e8332b448562d15d",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_D_s42",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 42,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed42.pt",
+  "checkpoint_sha256": "97a6565a3a9d867ca3ccb8536ea48e1b8ba516e5971b10d323e5e238a690b98b",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_D_s123",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 123,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed123.pt",
+  "checkpoint_sha256": "98a1fc84aa1595409b13706f8cea290348a4aa80a67fc288993bd0464b30e30f",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_D_s1",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 1,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed1.pt",
+  "checkpoint_sha256": "58050ea9e6bc5e6d2cdb1073944e6f49d1bac38831f2764079782686561dc2bf",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_D_s2",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 2,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed2.pt",
+  "checkpoint_sha256": "1dcd48818d7a6121f79cb708d574174a1e93b60938175f997a6fe7f7ee31b004",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_D_s3",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 3,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed3.pt",
+  "checkpoint_sha256": "491842093bf9da7af196acadaa9ceddef1806538a2037358695ff644bdfc480e",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_D_s4",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 4,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed4.pt",
+  "checkpoint_sha256": "bd0dbb1c7e1503c8477025f4013b9d1b27359cfb1b475f9b5a873943ac33d8c8",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_D_s5",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 5,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed5.pt",
+  "checkpoint_sha256": "d3cc0de14bbd461ca376cfed305bb2ca13dea8f6f603e3462815c455c3c6a72d",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_D_s6",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 6,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed6.pt",
+  "checkpoint_sha256": "b71db13a47e342a4a5216cd6d1cc8f3f7ff0e502ad992d4059556f49e0b7cb1b",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_SF_D_s7",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 7,
+  "arch": "segformer",
+  "checkpoint": "lx/ckpt/SF/D/seed7.pt",
+  "checkpoint_sha256": "db987bb466a58ba4213aab18082cfb91dd4005d453cd22f950527ecf832acc1c",
+  "source_prior": 0.05824401948679875
+ },
+ {
+  "id": "LX_DINO_sat_A_s17",
+  "family": "DINO_sat",
+  "unit": "A",
+  "seed": 17,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/A/seed17.pt",
+  "checkpoint_sha256": "0d4c5622c0799b6edb8a4b74e80f7b03efcc3aa9c25686d12ee533060b8b6a5b",
+  "source_prior": 0.14325155379386564,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_A_s42",
+  "family": "DINO_sat",
+  "unit": "A",
+  "seed": 42,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/A/seed42.pt",
+  "checkpoint_sha256": "209ea9b68d4fc7ccf5cb304e1595ae81980bdac82945b5e10cbd86943185cd6c",
+  "source_prior": 0.14325155379386564,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_A_s123",
+  "family": "DINO_sat",
+  "unit": "A",
+  "seed": 123,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/A/seed123.pt",
+  "checkpoint_sha256": "73cdc4236d54f0d1455acb99815ea78784f7e29d47642f5bebbb80c50732d978",
+  "source_prior": 0.14325155379386564,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_B_s17",
+  "family": "DINO_sat",
+  "unit": "B",
+  "seed": 17,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/B/seed17.pt",
+  "checkpoint_sha256": "a10714f4a59cd88ecdfce28d760e384660f82fc9583e992336cb0c846fc0d985",
+  "source_prior": 0.10584605549940004,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_B_s42",
+  "family": "DINO_sat",
+  "unit": "B",
+  "seed": 42,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/B/seed42.pt",
+  "checkpoint_sha256": "39e9c576bc69314971c70e26be6e1e1a87554be4a66c7968a4004108e7f576f4",
+  "source_prior": 0.10584605549940004,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_B_s123",
+  "family": "DINO_sat",
+  "unit": "B",
+  "seed": 123,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/B/seed123.pt",
+  "checkpoint_sha256": "b1a5add1172c9c0b31b8e7c93892b7c0ddccd86a64b6a549fbaae36e535f94d8",
+  "source_prior": 0.10584605549940004,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_C_s17",
+  "family": "DINO_sat",
+  "unit": "C",
+  "seed": 17,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/C/seed17.pt",
+  "checkpoint_sha256": "614722a83ad298fb66865056d076c5e0fe70388d9dff7bf70c92e88be8ad31ab",
+  "source_prior": 0.1087258918342392,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_C_s42",
+  "family": "DINO_sat",
+  "unit": "C",
+  "seed": 42,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/C/seed42.pt",
+  "checkpoint_sha256": "bbbd943cffcfae90aaaeceb76c2abf54eb03cfb760fd476f154d38332122a44b",
+  "source_prior": 0.1087258918342392,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_C_s123",
+  "family": "DINO_sat",
+  "unit": "C",
+  "seed": 123,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/C/seed123.pt",
+  "checkpoint_sha256": "82efe87f18470deb79947a0cf529a6dc42a405caac254c573751446216c2a904",
+  "source_prior": 0.1087258918342392,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_D_s17",
+  "family": "DINO_sat",
+  "unit": "D",
+  "seed": 17,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/D/seed17.pt",
+  "checkpoint_sha256": "a4e0da3e915b7a2e404d3de3b78c646cbd75cecb418b482192e0d9a4e93792e4",
+  "source_prior": 0.05824401948679875,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_D_s42",
+  "family": "DINO_sat",
+  "unit": "D",
+  "seed": 42,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/D/seed42.pt",
+  "checkpoint_sha256": "985ab11449f8bce29ad95f3975cef2f1f42592f4808f9a6a02a64a7199d8265b",
+  "source_prior": 0.05824401948679875,
+  "variant": "sat493m"
+ },
+ {
+  "id": "LX_DINO_sat_D_s123",
+  "family": "DINO_sat",
+  "unit": "D",
+  "seed": 123,
+  "arch": "dino",
+  "checkpoint": "lx/dino/sat493m/D/seed123.pt",
+  "checkpoint_sha256": "7128f9b60b7924194bd71d4502e6056d728eca1fa251368e010bd4eaf0a3fbba",
+  "source_prior": 0.05824401948679875,
+  "variant": "sat493m"
+ }
+]

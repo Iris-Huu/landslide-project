@@ -1,0 +1,77 @@
+{
+  "status": "completed",
+  "source": "Jiuzhai_UAV_0.2m",
+  "seed": 123,
+  "training_scale_m": 4.0,
+  "successful_updates": 400,
+  "checkpoint": "experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_4.0m/last.pt",
+  "checkpoint_sha256": "12d5426f48f2b2b146d84573d93562e6f6a1f01c3dc2a41b03aa4160e7bc71e3",
+  "initial_model_sha256": "9a8b2f9a9958b06e7e023c45e25612ccce739e3d0473470508a7329ef9469739",
+  "trace": {
+    "sample_order_sha256": "41d954ab0a760eff9a2ca2d5c6759dfc1d9feec1e24934927b434e1a535d2b8d",
+    "geometry_trace_sha256": "4aab34fc69d6fbdc43e5ec47b199e88717ab13e6b95df103012dd425684758d4",
+    "matches_seed_expected": true,
+    "initial_model_sha256": "9a8b2f9a9958b06e7e023c45e25612ccce739e3d0473470508a7329ef9469739"
+  },
+  "evaluations": {
+    "0.2": {
+      "loss": 0.8372035109629727,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 6344272,
+        "fp": 2108834,
+        "fn": 1936994,
+        "tn": 7874486,
+        "valid_pixels": 18264586,
+        "samples": 71,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 10390100,
+          "f1": 16734372,
+          "precision": 8453106,
+          "recall": 8281266
+        },
+        "metrics": {
+          "iou": 0.6106074051260334,
+          "f1": 0.7582324571247729,
+          "precision": 0.7505255464677717,
+          "recall": 0.7660992896496743
+        }
+      }
+    },
+    "4.0": {
+      "loss": 0.6080854574354494,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 6487719,
+        "fp": 848628,
+        "fn": 1793547,
+        "tn": 9134692,
+        "valid_pixels": 18264586,
+        "samples": 71,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 9129894,
+          "f1": 15617613,
+          "precision": 7336347,
+          "recall": 8281266
+        },
+        "metrics": {
+          "iou": 0.7106017879287536,
+          "f1": 0.830820817496246,
+          "precision": 0.8843255369463849,
+          "recall": 0.7834211580693097
+        }
+      }
+    }
+  },
+  "preload_seconds": 5.89713454246521e-06,
+  "train_seconds": 47.789818570017815,
+  "evaluation_seconds": {
+    "0.2": 1.1245368085801601,
+    "4.0": 0.5704206936061382
+  },
+  "peak_gpu_bytes": 6997826560
+}

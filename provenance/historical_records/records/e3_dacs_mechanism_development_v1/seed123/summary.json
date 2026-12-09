@@ -1,0 +1,147 @@
+{
+  "seed": 123,
+  "updates": 400,
+  "initial": {
+    "path": "/root/autodl-tmp/landslide_project/experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed123/training/last.pt",
+    "sha256": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50",
+    "model": "DeepLabV3Plus",
+    "seed": 123
+  },
+  "evaluation": {
+    "loss": 1.1856967962085987,
+    "threshold": 0.5,
+    "confusion": {
+      "aggregation": "pooled_pixels",
+      "tp": 566689,
+      "fp": 248608,
+      "fn": 1563248,
+      "tn": 16170398,
+      "valid_pixels": 18548943,
+      "samples": 71,
+      "empty_samples": 0,
+      "denominators": {
+        "iou": 2378545,
+        "f1": 2945234,
+        "precision": 815297,
+        "recall": 2129937
+      },
+      "metrics": {
+        "iou": 0.23825027485290376,
+        "f1": 0.38481764097521626,
+        "precision": 0.6950706307026765,
+        "recall": 0.26605904306089806
+      }
+    }
+  },
+  "checkpoint_sha256": "5a85adcfabf18212dfb97ee0ef49c78569ca8d449ad6b6224e34c16e496a2691",
+  "source_trace_sha256": "89dd3ed93cb21df6c6dfe6c9b45a63e968e4551bd6c0882a6abfea3f061a04d2",
+  "history": [
+    {
+      "updates": 50,
+      "source_loss_mean": 0.6120970177650452,
+      "mixed_loss_mean": 0.7386320614814759,
+      "target_valid_pixels": 104041281,
+      "confident_pixels": 96671950,
+      "pseudo_positive": 2910030,
+      "mean_image_confidence": 0.9291876816749572,
+      "mixed_source_pixels": 54655554,
+      "mixed_valid_pixels": 104372847,
+      "ignored_pixels": 484753
+    },
+    {
+      "updates": 100,
+      "source_loss_mean": 0.5413175815343857,
+      "mixed_loss_mean": 0.6115177363157273,
+      "target_valid_pixels": 103918024,
+      "confident_pixels": 97197638,
+      "pseudo_positive": 3558771,
+      "mean_image_confidence": 0.9351602387428284,
+      "mixed_source_pixels": 52692785,
+      "mixed_valid_pixels": 104189456,
+      "ignored_pixels": 668144
+    },
+    {
+      "updates": 150,
+      "source_loss_mean": 0.5977166384458542,
+      "mixed_loss_mean": 0.6658169424533844,
+      "target_valid_pixels": 104157229,
+      "confident_pixels": 97556043,
+      "pseudo_positive": 3957444,
+      "mean_image_confidence": 0.9365903353691101,
+      "mixed_source_pixels": 53199293,
+      "mixed_valid_pixels": 104541843,
+      "ignored_pixels": 315757
+    },
+    {
+      "updates": 200,
+      "source_loss_mean": 0.4830445367097855,
+      "mixed_loss_mean": 0.47655324965715407,
+      "target_valid_pixels": 104018681,
+      "confident_pixels": 97530163,
+      "pseudo_positive": 4186781,
+      "mean_image_confidence": 0.9376519060134888,
+      "mixed_source_pixels": 48098000,
+      "mixed_valid_pixels": 104422457,
+      "ignored_pixels": 435143
+    },
+    {
+      "updates": 250,
+      "source_loss_mean": 0.4897853058576584,
+      "mixed_loss_mean": 0.47594069004058837,
+      "target_valid_pixels": 104021969,
+      "confident_pixels": 97393936,
+      "pseudo_positive": 4945931,
+      "mean_image_confidence": 0.9361768794059754,
+      "mixed_source_pixels": 51068744,
+      "mixed_valid_pixels": 104355038,
+      "ignored_pixels": 502562
+    },
+    {
+      "updates": 300,
+      "source_loss_mean": 0.46393795251846315,
+      "mixed_loss_mean": 0.4656144601106644,
+      "target_valid_pixels": 104040583,
+      "confident_pixels": 97321281,
+      "pseudo_positive": 5772039,
+      "mean_image_confidence": 0.9353700113296509,
+      "mixed_source_pixels": 52433767,
+      "mixed_valid_pixels": 104497577,
+      "ignored_pixels": 360023
+    },
+    {
+      "updates": 350,
+      "source_loss_mean": 0.48000793159008026,
+      "mixed_loss_mean": 0.4457593408226967,
+      "target_valid_pixels": 103913541,
+      "confident_pixels": 97111372,
+      "pseudo_positive": 6364085,
+      "mean_image_confidence": 0.9346255981922149,
+      "mixed_source_pixels": 50262740,
+      "mixed_valid_pixels": 104228112,
+      "ignored_pixels": 629488
+    },
+    {
+      "updates": 400,
+      "source_loss_mean": 0.5062120413780212,
+      "mixed_loss_mean": 0.46357490569353105,
+      "target_valid_pixels": 103952323,
+      "confident_pixels": 96929501,
+      "pseudo_positive": 6988624,
+      "mean_image_confidence": 0.9323666059970855,
+      "mixed_source_pixels": 51014072,
+      "mixed_valid_pixels": 104477090,
+      "ignored_pixels": 380510
+    }
+  ],
+  "training_elapsed_seconds": 516.7098407745361,
+  "peak_allocated_bytes": 11924385280,
+  "peak_reserved_bytes": 12991856640,
+  "access": {
+    "target_train": 9600,
+    "source": 19200,
+    "validation": 426,
+    "denied": 0
+  },
+  "status": "completed",
+  "frozen_sha256": "a0124c9deb3fa51b6382e473a700ff7dcc48ed1ef70b3eb13c0cd9e4c10a38dc"
+}

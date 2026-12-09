@@ -1,0 +1,47 @@
+{
+ "kind": "Afar",
+ "arch": "segformer",
+ "unit": "A",
+ "seed": 42,
+ "base": "LX_SF_A_s42",
+ "draw": "far_d0",
+ "blocks": [
+  [
+   6,
+   11
+  ],
+  [
+   13,
+   11
+  ],
+  [
+   8,
+   10
+  ],
+  [
+   4,
+   10
+  ]
+ ],
+ "updates": 100,
+ "job": "Afar_SF_s42_far_d0",
+ "prereg_sha256": "52b5864be1af31a0cb2e4bbc121d54ed3aeadcf59e7e6f15964598e177f4842d",
+ "started_utc": "2026-12-08T17:40:10.681948+00:00",
+ "split": "test",
+ "n_train_tiles": 67,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.2976790458150313,
+  "pred_true@0.5": 0.6555302126317619,
+  "ap": 0.560636233753571,
+  "oracle_iou": 0.4191700872089891,
+  "true_pos": 0.1283264574797257
+ },
+ "band_opened": true,
+ "hist_sha256": {
+  "after": "16462be2d368832d2fefd228b6efd0d461c2c607df7f7d3a29fef9afd65822f9"
+ },
+ "minutes": 0.83,
+ "finished_utc": "2026-12-08T17:41:00.658259+00:00"
+}

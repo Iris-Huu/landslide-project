@@ -1,0 +1,32 @@
+{
+ "kind": "ft",
+ "arch": "deeplab",
+ "family": "E2_DL",
+ "unit": "B",
+ "seed": 17,
+ "draw": "k1d2",
+ "k": 1,
+ "cols": [
+  4
+ ],
+ "base": "LX_DL_B_s17",
+ "updates": 100,
+ "job": "ft_DL_B_s17_k1d2",
+ "prereg_sha256": "dbed9664730f8010bee4a9b0dc8b31bb46c1c64adc8ed17b6c99af8d2e415551",
+ "started_utc": "2026-12-07T15:31:53.250035+00:00",
+ "n_train_tiles": 10,
+ "updates_done": 100,
+ "diverged": false,
+ "test_opened": true,
+ "threshold_k_blocks": 0.43,
+ "threshold_bin": 1621,
+ "test_iou@0.5": 0.42513268393715314,
+ "test_pred_pos@0.5": 0.22225931416387143,
+ "test_iou@k_threshold": 0.3998045071232544,
+ "test_pred_pos@k_threshold": 0.24831958439039148,
+ "test_true_pos": 0.1283264574797257,
+ "minutes": 8.01,
+ "finished_utc": "2026-12-07T15:39:54.734694+00:00",
+ "hist_sha256": "259853d0be007954b407d7399a42ffe2d8bfd2ee253475d2c8af6dce634e3ac3",
+ "split": "test"
+}

@@ -1,0 +1,10 @@
+{
+ "out": "lx/test",
+ "prereg_sha256": "1766742cc38f77759f67fba1e1aea5b52c6daf55665eb943e05528feb9d92e0a",
+ "attempts": [
+  {
+   "started_utc": "2026-12-07T12:28:35.151593+00:00",
+   "prereg_sha256": "1766742cc38f77759f67fba1e1aea5b52c6daf55665eb943e05528feb9d92e0a"
+  }
+ ]
+}

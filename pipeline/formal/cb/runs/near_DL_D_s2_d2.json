@@ -1,0 +1,47 @@
+{
+ "kind": "near",
+ "arch": "deeplab",
+ "family": "E2_DL",
+ "unit": "D",
+ "seed": 2,
+ "base": "E2_DL_D_s2",
+ "draw": "near_d2",
+ "region": "val",
+ "blocks": [
+  [
+   19,
+   11
+  ],
+  [
+   19,
+   12
+  ],
+  [
+   18,
+   13
+  ],
+  [
+   18,
+   12
+  ]
+ ],
+ "updates": 100,
+ "job": "near_DL_D_s2_d2",
+ "prereg_sha256": "9a0eb770129cb1b4d8d9cfdf0ce02697d5bf4c44f87fe789aa60934f44ff7b46",
+ "started_utc": "2026-12-08T17:52:54.604968+00:00",
+ "split": "test",
+ "n_train_tiles": 33,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.22455337481332133,
+  "pred_true@0.5": 1.8981556053430972,
+  "ap": 0.30813507700405507,
+  "oracle_iou": 0.2248298738646394,
+  "true_pos": 0.11043276122867651
+ },
+ "band_opened": true,
+ "hist_sha256": "d4dad5131172f6e89cb6b27532d246fad267e0d5e4b6b82369290cb39150104d",
+ "minutes": 1.19,
+ "finished_utc": "2026-12-08T17:54:05.732860+00:00"
+}

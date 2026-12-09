@@ -1,0 +1,210 @@
+{
+ "addendum_sha256": "52b5864be1af31a0cb2e4bbc121d54ed3aeadcf59e7e6f15964598e177f4842d",
+ "missing_jobs": [],
+ "diverged_jobs": [],
+ "access": {
+  "n_opened": 130,
+  "first_opened_utc": "2026-12-08T17:16:05.393087+00:00",
+  "last_opened_utc": "2026-12-08T17:42:33.128211+00:00",
+  "opened_without_result": []
+ },
+ "cells": {
+  "DL:B": {
+   "rule1": {
+    "median_near_minus_far": 0.44991098999965307,
+    "share_pos_planned": 1.0,
+    "n": 15,
+    "near_better": true,
+    "median_near": 0.541094001558221,
+    "median_far": 0.10734620460001264,
+    "median_near_ap": 0.7139947551409642,
+    "median_far_ap": 0.4378979297371032,
+    "median_far_pred_true": 0.1577281969807563
+   },
+   "rule2": {
+    "decision": "A better",
+    "median_diff": 0.265823750797069,
+    "share_pos_planned": 1.0,
+    "share_neg_planned": 0.0,
+    "share_within_planned": 0.0,
+    "n": 15,
+    "median_A_far": 0.37298538431419975,
+    "median_A_0.5": 0.5292827399729608
+   },
+   "rule3": {
+    "base_0.5": 0.0045498303989662415,
+    "target": 0.2669162851859635,
+    "tent_quantile": 0.33709941054481185,
+    "base_quantile": 0.2503908489295857,
+    "reached": true,
+    "ap_base": 0.38998431813837753,
+    "ap_after": 0.5470325273655768,
+    "ap_up": true,
+    "pred_true_after": 0.7425093242680414
+   },
+   "rule4": {
+    "median_improvement": 0.25352404783379173,
+    "useful": true,
+    "median_far_adabn": 0.33291607157102093
+   }
+  },
+  "DL:C": {
+   "rule1": {
+    "median_near_minus_far": 0.42169984904079677,
+    "share_pos_planned": 1.0,
+    "n": 15,
+    "near_better": true,
+    "median_near": 0.5454002565321661,
+    "median_far": 0.1400177466050006,
+    "median_near_ap": 0.7335906740921336,
+    "median_far_ap": 0.43909501318713445,
+    "median_far_pred_true": 0.2476799592617616
+   },
+   "rule2": {
+    "decision": "A better",
+    "median_diff": 0.21790582122599916,
+    "share_pos_planned": 1.0,
+    "share_neg_planned": 0.0,
+    "share_within_planned": 0.06666666666666667,
+    "n": 15,
+    "median_A_far": 0.37298538431419975,
+    "median_A_0.5": 0.5292827399729608
+   },
+   "rule3": {
+    "base_0.5": 0.13326585198723678,
+    "target": 0.33127429598009883,
+    "tent_quantile": 0.4022487341714202,
+    "base_quantile": 0.28437941129879196,
+    "reached": true,
+    "ap_base": 0.42937149230054816,
+    "ap_after": 0.6155913228440846,
+    "ap_up": true,
+    "pred_true_after": 0.7272887067386437
+   },
+   "rule4": {
+    "median_improvement": 0.21792534698742577,
+    "useful": true,
+    "median_far_adabn": 0.3767239438555582
+   }
+  },
+  "DL:D": {
+   "rule1": {
+    "median_near_minus_far": 0.3150539705182449,
+    "share_pos_planned": 1.0,
+    "n": 15,
+    "near_better": true,
+    "median_near": 0.5185743849185417,
+    "median_far": 0.22870018291062544,
+    "median_near_ap": 0.7111936854195339,
+    "median_far_ap": 0.449746946686856,
+    "median_far_pred_true": 0.35714781925379363
+   },
+   "rule2": {
+    "decision": "A better",
+    "median_diff": 0.14208089421241107,
+    "share_pos_planned": 1.0,
+    "share_neg_planned": 0.0,
+    "share_within_planned": 0.06666666666666667,
+    "n": 15,
+    "median_A_far": 0.37298538431419975,
+    "median_A_0.5": 0.5292827399729608
+   },
+   "rule3": {
+    "base_0.5": 0.105028006853297,
+    "target": 0.31715537341312894,
+    "tent_quantile": 0.2774291300979359,
+    "base_quantile": 0.2043606399875361,
+    "reached": false,
+    "ap_base": 0.38806446236447645,
+    "ap_after": 0.5512201364270575,
+    "ap_up": true,
+    "pred_true_after": 0.37717282183062933
+   },
+   "rule4": {
+    "median_improvement": 0.09360352066916333,
+    "useful": true,
+    "median_far_adabn": 0.36514339749290176
+   }
+  },
+  "SF:B": {
+   "rule1": {
+    "median_near_minus_far": 0.23494008104563913,
+    "share_pos_planned": 1.0,
+    "n": 15,
+    "near_better": true,
+    "median_near": 0.5556058504517416,
+    "median_far": 0.3120988260265056,
+    "median_near_ap": 0.7497285186325134,
+    "median_far_ap": 0.565928509322821,
+    "median_far_pred_true": 0.5651761731711171
+   },
+   "rule2": {
+    "decision": "A better",
+    "median_diff": 0.1244848934190218,
+    "share_pos_planned": 0.8,
+    "share_neg_planned": 0.2,
+    "share_within_planned": 0.26666666666666666,
+    "n": 15,
+    "median_A_far": 0.44241317800638186,
+    "median_A_0.5": 0.5187746941473026
+   },
+   "rule3": {
+    "base_0.5": 0.08029903581380128,
+    "target": 0.29953686498055193,
+    "tent_quantile": 0.38513349759394105,
+    "base_quantile": 0.2999523018383837,
+    "reached": true,
+    "ap_base": 0.5026792713435834,
+    "ap_after": 0.6601364123748367,
+    "ap_up": true,
+    "pred_true_after": 0.695686845471603
+   }
+  },
+  "SF:D": {
+   "rule1": {
+    "median_near_minus_far": 0.30186962438430015,
+    "share_pos_planned": 1.0,
+    "n": 15,
+    "near_better": true,
+    "median_near": 0.5610993516240421,
+    "median_far": 0.25637925035037096,
+    "median_near_ap": 0.7548126163992529,
+    "median_far_ap": 0.5642493149211474,
+    "median_far_pred_true": 0.4781356698367401
+   },
+   "rule2": {
+    "decision": "A better",
+    "median_diff": 0.15349313067511536,
+    "share_pos_planned": 0.8666666666666667,
+    "share_neg_planned": 0.13333333333333333,
+    "share_within_planned": 0.06666666666666667,
+    "n": 15,
+    "median_A_far": 0.44241317800638186,
+    "median_A_0.5": 0.5187746941473026
+   },
+   "rule3": {
+    "base_0.5": 0.057574242166908846,
+    "target": 0.2881744681571057,
+    "tent_quantile": 0.25306586498979605,
+    "base_quantile": 0.18890690566851426,
+    "reached": false,
+    "ap_base": 0.41508166654257184,
+    "ap_after": 0.5655792480088006,
+    "ap_up": true,
+    "pred_true_after": 0.38638383834467305
+   }
+  }
+ },
+ "reading": {
+  "rule1_cells_near_better": 5,
+  "rule1_holds": true,
+  "rule2_cells_A_better": 5,
+  "rule2_cells_small_difference": 0,
+  "rule2_statement": "with far labels the training source matters again",
+  "rule3_cells_reached": 3,
+  "rule3_holds": true,
+  "rule3_cells_ap_up": 5,
+  "rule4_DL_cells_useful": 3,
+  "rule4_holds": true
+ }
+}

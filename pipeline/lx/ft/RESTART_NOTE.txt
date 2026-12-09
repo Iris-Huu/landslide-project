@@ -1,0 +1,6 @@
+restart 2026-12-07T15:47:59Z
+  queue stopped at about 15:41Z: bash ft_queue.sh and its xargs were killed; the 3 running jobs
+  (ft_DL_B_s17_k4d0, k4d1, k4d2) were left to finish.
+  reason: CPU oversubscription (25-core quota, 208 threads per process, GPU mostly idle).
+  relaunched with OMP_NUM_THREADS=MKL_NUM_THREADS=OPENBLAS_NUM_THREADS=6; addendum, scripts and jobs unchanged.
+  results so far: 6; opened markers: 6

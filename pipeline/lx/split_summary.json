@@ -1,0 +1,68 @@
+{
+ "split_counts": {
+  "train": 1777,
+  "buffer": 242,
+  "val": 90,
+  "test": 308
+ },
+ "pool": 484,
+ "train_region": 1777,
+ "eligible_B_sat_tiles": 1023,
+ "quotas": {
+  "A": {
+   "3": 116,
+   "2": 51,
+   "0": 16,
+   "1": 54
+  },
+  "B": {
+   "3": 76,
+   "1": 79,
+   "2": 47,
+   "0": 35
+  },
+  "C_Moxitaidi_UAV": {
+   "0": 17,
+   "1": 37,
+   "2": 20,
+   "3": 44
+  },
+  "D_Moxitaidi_SAT": {
+   "1": 20,
+   "2": 11,
+   "3": 10,
+   "0": 6
+  }
+ },
+ "units": {
+  "A": {
+   "sources": {
+    "Longxi_UAV": 237
+   },
+   "prevalence": 0.14325155379386564
+  },
+  "B": {
+   "sources": {
+    "Longxi_SAT": 237
+   },
+   "prevalence": 0.10584605549940004
+  },
+  "C": {
+   "sources": {
+    "Jiuzhai_UAV_0.5m": 119,
+    "Moxitaidi_UAV_0.6m": 118
+   },
+   "prevalence": 0.1087258918342392
+  },
+  "D": {
+   "sources": {
+    "Hokkaido": 48,
+    "Lombok": 47,
+    "Mengdong": 48,
+    "Palu": 47,
+    "Moxitaidi_SAT": 47
+   },
+   "prevalence": 0.05824401948679875
+  }
+ }
+}

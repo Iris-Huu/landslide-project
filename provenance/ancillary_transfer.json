@@ -1,0 +1,3871 @@
+{
+  "status": "moved_verified",
+  "items": [
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_A_s123.json",
+      "sha256": "26f520afa7eed7a7e574c708d3f2db7ee70faf7b6cdbe7a559c29eff5d17facb",
+      "size_bytes": 20886,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_A_s17.json",
+      "sha256": "b972f0deb90ff8dfd469362428c001aca5b7c90c6b3aa005829c38d6e7297699",
+      "size_bytes": 21329,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_B_s123.json",
+      "sha256": "269b13dca690ef4828303aa3405037e1d3de4e8cbae524ccc14af3bc673418e1",
+      "size_bytes": 21327,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_B_s17.json",
+      "sha256": "978cfe98206c6b3978f63792eb76118b3e814c4b18da7dc6592a75126432921b",
+      "size_bytes": 21378,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_B_s42.json",
+      "sha256": "bb16620d2f2e9226df586ab3f39540f0af9f56388a29f257a7da2a0902c5b179",
+      "size_bytes": 21315,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_C_s123.json",
+      "sha256": "6b87565e77c9f56bf7fe75b8d2719aa7af2a0ad7bce54185c373084e0e90fc5f",
+      "size_bytes": 22337,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_C_s17.json",
+      "sha256": "87e213cedc54ab632b90b0e3efd3f000499c6688004d1c2211f4dd837a07126d",
+      "size_bytes": 22187,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_C_s42.json",
+      "sha256": "e03bfa80a95617509eaabb21077e29f5cb001f96586d2b67a8addbf745a9adc3",
+      "size_bytes": 21862,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_D_s123.json",
+      "sha256": "1a899addac36de73575c75cb31ea5b43901acc63db91128ac884c4569249cfb2",
+      "size_bytes": 17176,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_D_s17.json",
+      "sha256": "e61bf2770978861802f7ae22137727785a84aea7156f0ac16ea5d0f963a013d8",
+      "size_bytes": 17972,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_D_s42.json",
+      "sha256": "2f16d10a8d0c96cb1ff5378e5938464050e59c5d3ac1df83f65f32a025194899",
+      "size_bytes": 18707,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DLst_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DLst_A_s42.json",
+      "sha256": "acffd626d9aa7b18e87bae4a86cfe11eb16d692ad6454950b368213bb1abb72f",
+      "size_bytes": 21155,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_A_s123.json",
+      "sha256": "120ad20519c8c73bdaf7a7ca442d4fef5a25e4496558180ee533f25a89b4ca53",
+      "size_bytes": 42501,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_A_s17.json",
+      "sha256": "8580553e400e3541a6800906aed39beda822def09e297e8f8c621875290dec2c",
+      "size_bytes": 42732,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_A_s42.json",
+      "sha256": "84217d435bbab6fac6f45fa2bd1150b5d21af616e9510bb96faef06154ef9691",
+      "size_bytes": 42720,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_B_s123.json",
+      "sha256": "09d7c8baf01d536608bd6f454e9da83488b86435d95d36d9abb00d891fbca01f",
+      "size_bytes": 43280,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_B_s17.json",
+      "sha256": "db1710ef8adce118fb898575a33fed85641c4d43cbefd064ce661f2755af89cd",
+      "size_bytes": 43071,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_B_s42.json",
+      "sha256": "ea1c4a27ed93bb56095d635311254cccd2f65df1ac2c04bede47562caa5dd011",
+      "size_bytes": 42462,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_C_s123.json",
+      "sha256": "2dfa289a2de6e0d1b188e656bc7c915435bfa18ccaeb945ad3060b09c12c5c44",
+      "size_bytes": 45170,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_C_s17.json",
+      "sha256": "06c4445d2afb72e69fe64c93fc6f7661f161de54717f7a69f0f0003c023e4ce1",
+      "size_bytes": 45992,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_C_s42.json",
+      "sha256": "82da1b55643925c20fa85e021673f22398ce3eb48037b89558288d814793f709",
+      "size_bytes": 45092,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_D_s123.json",
+      "sha256": "d3b99ec706751b167f8e7224c7852dd50b38bf1a9d385fca9ea51535095a4215",
+      "size_bytes": 40087,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_D_s17.json",
+      "sha256": "08297c000a18b3d29c82d945cc8f95beeeed6257bf982d2c17163ede39fa525a",
+      "size_bytes": 44434,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_SF_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_SF_D_s42.json",
+      "sha256": "661e5584477ef9c182396ef0270c3811a2f2eb8830102d4811a8e86424f46796",
+      "size_bytes": 40920,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s17.json",
+      "sha256": "1146caa640a378845c4d2f1fefd1001a3954da0710c633b0871918d2ed7e30c7",
+      "size_bytes": 42415,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s42.json",
+      "sha256": "d186d92ed1e06d249a326441507faae19eaf56cafea4bac93a0971dc6dc8761e",
+      "size_bytes": 41502,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s123.json",
+      "sha256": "eea83a0ecabbeff6ebf6fcef15e92ef7883e1a10bfe8ec469c5aa185caf5086a",
+      "size_bytes": 42938,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s1.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s1.json",
+      "sha256": "bfca28930839e3891786c26037784bba393629b6484720f8c64feaa59b597cd3",
+      "size_bytes": 42416,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s2.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s2.json",
+      "sha256": "51483aac45dfea19ec1fb58563ce2f27e110eb47d49f25a8572bde7be98e0342",
+      "size_bytes": 42046,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s3.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s3.json",
+      "sha256": "e5ff5225e31476659c5cdf27ea17631661175191dafa5d4485cbd86791b4a2d0",
+      "size_bytes": 42450,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s4.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s4.json",
+      "sha256": "abc77ca9ef773c632a3c4051e7d68d3a2fb0094fce82b09a5f1b9316100ff8c7",
+      "size_bytes": 41556,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s5.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s5.json",
+      "sha256": "bcb267f44e22d1fbf6d64f7d69344e4c5fc52064762a57c66b04baeadcb6e77f",
+      "size_bytes": 42174,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s6.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s6.json",
+      "sha256": "ff5e96d63beb5aa2af443d16b0c7b111767154da024a6602de13b3f4dfe784e6",
+      "size_bytes": 42298,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_A_s7.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_A_s7.json",
+      "sha256": "a10a9e26b00532f2b4698a69051ba73ebd05a35680966591c75092649cbb256f",
+      "size_bytes": 42334,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s17.json",
+      "sha256": "ca4639d6d6cc9366eaaffa09a8e31c5fe7961f060199e9aaacbe035b107ed965",
+      "size_bytes": 41436,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s42.json",
+      "sha256": "2f5e5d94ed11b82ac064c985e84e6bdba14255a221b4bbd7cd577d59992960fa",
+      "size_bytes": 42924,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s123.json",
+      "sha256": "fae0b3fcc3bce01ea24dbe8f1be47ce55fd83620d9979bc598fe3fcb436ff894",
+      "size_bytes": 41302,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s1.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s1.json",
+      "sha256": "68247518fd2d19ab59190af7d192915491c3fb84c7eabf5d210598764d98226e",
+      "size_bytes": 41227,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s2.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s2.json",
+      "sha256": "33279c63178bd662ebad644d8d9e54965e7f6dc223f295246868117990bc6aa3",
+      "size_bytes": 42305,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s3.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s3.json",
+      "sha256": "c7e77f98e72fcbf21b1b29e6d7e83cb82841b0f00405654a72885d74b4527fde",
+      "size_bytes": 41950,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s4.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s4.json",
+      "sha256": "c170826e6f4d10988d76d6c916798b3eb9d67dc12157b5df130608f016a25b9a",
+      "size_bytes": 42123,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s5.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s5.json",
+      "sha256": "0ede5bd0b582d4f80f4a5417b57cb2241b3a2577104951dea52d33b0006d82b1",
+      "size_bytes": 42973,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s6.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s6.json",
+      "sha256": "dc02d40255b66ba05a882d4e2a265432a60504fbf41efb3b487586bb4da73524",
+      "size_bytes": 41678,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_B_s7.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_B_s7.json",
+      "sha256": "d88fb8f2fec1b3725d899f1fe6be25242ffeb5ad814330e0f81859c287fd9195",
+      "size_bytes": 41005,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s17.json",
+      "sha256": "cfef2cf2ddb99d0c0130764202bb672cab19a52101a752c2b55af836102c5653",
+      "size_bytes": 44459,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s42.json",
+      "sha256": "9469e20d380047ee3c6ad648a73ff8fc77db9b93eb7885f1c53185947f0f9e1f",
+      "size_bytes": 44369,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s123.json",
+      "sha256": "969e722bcbbeaab32f56988b75ace230b48e7b3c94027a1c8dd77e8978d406c5",
+      "size_bytes": 44929,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s1.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s1.json",
+      "sha256": "60cbc1acc33d7da8570e9997bad5e0ef87fb6cb6fe36d4d4cfad25c6e6683696",
+      "size_bytes": 43766,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s2.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s2.json",
+      "sha256": "9e1d3fd5256a2b98fdd36042000474cd881a56fd7e1f7a8c3c03a2d0d7861796",
+      "size_bytes": 44167,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s3.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s3.json",
+      "sha256": "bf658d0d0963ec2155dfd3bd94818957943a7542af2fd2844e069fa15d9186c7",
+      "size_bytes": 44054,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s4.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s4.json",
+      "sha256": "22d7aed5a4f851114e219ee0d2a729aecf80700e01bb788bea963a5fb05f4ed5",
+      "size_bytes": 44430,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s5.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s5.json",
+      "sha256": "6e02b3cb0dcf3ff312c3b1d983e4dabea334bdb7a68e12fd0606c576bee1d55f",
+      "size_bytes": 43337,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s6.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s6.json",
+      "sha256": "1166431eb4acb887b075df82f505e59af932fcdb9d33fc2be1d60cd6feb288d0",
+      "size_bytes": 44623,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_C_s7.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_C_s7.json",
+      "sha256": "26e5caf3682d17ddd737e6851a9f292b8aa9ca97b84f9399c692978f0751110c",
+      "size_bytes": 44675,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s17.json",
+      "sha256": "8236ad576dee12d28dd68aa1fabf2671ec1922750c9572f67417729d64ca2ef9",
+      "size_bytes": 42011,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s42.json",
+      "sha256": "0ef7b669784f848c151e909f231d1575e25deaa2c36aa6b9cce18da0209f8d3e",
+      "size_bytes": 40559,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s123.json",
+      "sha256": "4319bfe6f2016d317f8253b2f2be4cffe0c3e91dc81f69c39474034a2b23c180",
+      "size_bytes": 42031,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s1.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s1.json",
+      "sha256": "8d5693f332c2a9db74ed728e5658de1efd9c1509edab564cdf992d1ee4d2a9d7",
+      "size_bytes": 39809,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s2.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s2.json",
+      "sha256": "5b56af292996e529bbd6e2e2dc6becae44d290939347279b0b8a9c244d2f9550",
+      "size_bytes": 39969,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s3.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s3.json",
+      "sha256": "09ca4c86e655f2ff18c70c87f8bd9de62b919bab9cff3637e32f5b6816af6ed9",
+      "size_bytes": 39657,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s4.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s4.json",
+      "sha256": "5d6cf2e62bec4e8050f3524c4ab4289eeb6ef8c8ec80ed50f97ac6cb43a404e6",
+      "size_bytes": 37248,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s5.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s5.json",
+      "sha256": "46c0668dea19432264474743d0be7f1acccc5a89188dc0384c82eff7b0cbccf7",
+      "size_bytes": 39089,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s6.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s6.json",
+      "sha256": "3ff38c65900ee794b3182b02eb5b7548d2b73c51c2800465d776816c4ccd5e1c",
+      "size_bytes": 40110,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/E2_DL_D_s7.json",
+      "destination": "assets/formal_runtime/formal/pretest/E2_DL_D_s7.json",
+      "sha256": "09c8a4dec18b66093992510093ec1806a35f84c6963bed90ab467b898d86c8c1",
+      "size_bytes": 37204,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X5_C_deg3m_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X5_C_deg3m_s17.json",
+      "sha256": "7b2c29007db14764fb54616c87e392eed010b99638698b4b220c4dad11e7bf8d",
+      "size_bytes": 23311,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X5_C_deg3m_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X5_C_deg3m_s42.json",
+      "sha256": "94b12e46a1ce57bf656ea3d5d5ff2ac79dc945ff694aa9318099f2f0ca05b3fc",
+      "size_bytes": 13808,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X5_C_deg3m_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X5_C_deg3m_s123.json",
+      "sha256": "280debc557ca2866d6241711f232d3d7ff1a7f4587707197576820e012f9e66f",
+      "size_bytes": 17688,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X5_C_deg5m_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X5_C_deg5m_s17.json",
+      "sha256": "20bfad28b25478f81674923f83061f8ce66b0861a2cd67f51841d5d180a62188",
+      "size_bytes": 17132,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X5_C_deg5m_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X5_C_deg5m_s42.json",
+      "sha256": "fe4cca56ae8164289769429f6979278bd4f1a9f3feac2112bc3dc67a9983a2ff",
+      "size_bytes": 22206,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X5_C_deg5m_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X5_C_deg5m_s123.json",
+      "sha256": "0bc28e6801fab99de857ed52eb4c8e7e85cb61b6b41303c7812eeedaaab255ad",
+      "size_bytes": 18253,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X5b_D_blur_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X5b_D_blur_s17.json",
+      "sha256": "d3a6137ee0e5ceb0a7260f09885622f0e15b8cebd6de39dc16bb5496b3c7eca1",
+      "size_bytes": 22158,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X1_random_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X1_random_s17.json",
+      "sha256": "1a5319c75a84b53c7b3059f50ca507e9a60fd887c15d00c23db16705fec89cd4",
+      "size_bytes": 21264,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X5b_D_blur_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X5b_D_blur_s42.json",
+      "sha256": "28398303e0d24659213d53790b48ae1529d1f559e43d30e2c83449d86ee44248",
+      "size_bytes": 18901,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X1_random_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X1_random_s42.json",
+      "sha256": "bf0b8cc09dcf11e0323f8d1ab77846a1ba5fba33b70098e2cb7b123a147bc6e9",
+      "size_bytes": 20775,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X5b_D_blur_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X5b_D_blur_s123.json",
+      "sha256": "990b102360ea5e416d3bd4763f39de60bc6c884a354bb1d4d349c3140521b9b6",
+      "size_bytes": 19634,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X1_random_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X1_random_s123.json",
+      "sha256": "822c8d92b5885f34b7a01ad99733f0b4033fcce653f3c9b630ab4f5afd8c1727",
+      "size_bytes": 21368,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Mengdong_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Mengdong_s17.json",
+      "sha256": "4caf6f0bb5a2a220de38900569093fc03b78f3833242488554cf106a2ab66919",
+      "size_bytes": 16357,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Mengdong_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Mengdong_s42.json",
+      "sha256": "23a729b30959be03a6552b7d2d9a06574414661ec00b0bc83c913046a1b96a59",
+      "size_bytes": 17466,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Mengdong_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Mengdong_s123.json",
+      "sha256": "4ac2b3471e63bfae499ea8dfbafb6b14493286e1379948a96cee215a0ae455ae",
+      "size_bytes": 16691,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Hokkaido_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Hokkaido_s17.json",
+      "sha256": "e7289be63801f4f99f087b6b8e3fc8208a07a606269eea4bb925b5296ee02993",
+      "size_bytes": 21830,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Hokkaido_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Hokkaido_s42.json",
+      "sha256": "67953d9c12c8d3696cd49b8b69dae501fbb5eb71cf797bc4300d5b967f357eeb",
+      "size_bytes": 21761,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Hokkaido_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Hokkaido_s123.json",
+      "sha256": "0ad5d7ec71adfac14a8d2a3b1ad70dad84df7e2ee231fcec0e4dfb8ec9767324",
+      "size_bytes": 21737,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Palu_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Palu_s17.json",
+      "sha256": "fc63c39be3ef71855a78a9dae38d4f00e5c1009552903d144dac0c5130f6e922",
+      "size_bytes": 20164,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Palu_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Palu_s42.json",
+      "sha256": "e52dd861d06a00969c755ef9118683e22af502b8b009f85a1b3f1d4e153919ed",
+      "size_bytes": 13752,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Palu_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Palu_s123.json",
+      "sha256": "1236c6fa9e749b0275dd30ae2910c4974f149d3d948fa5531c34a500fe64ed6e",
+      "size_bytes": 18296,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Lombok_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Lombok_s17.json",
+      "sha256": "fe144ff2f54cfd762ae273e848b9004ab8f5006052db3c1bf3350ac7fb3eadd1",
+      "size_bytes": 17628,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Lombok_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Lombok_s42.json",
+      "sha256": "9a46e727ed17f62b6b1141a732cc9f07d5c876f53e47d763116c407ffa5b2f97",
+      "size_bytes": 17026,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Lombok_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Lombok_s123.json",
+      "sha256": "6bbcb2c8eec993707126990544942854f69f7fa129868c7d6ad64f1db0d65541",
+      "size_bytes": 15103,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Longxi_SAT_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Longxi_SAT_s17.json",
+      "sha256": "41606a9b7a539404486450f4e99de641ae66917f9757272884edad633c0fcc8d",
+      "size_bytes": 22824,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Longxi_SAT_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Longxi_SAT_s42.json",
+      "sha256": "c4ec979abdbf692fa15bdfb145629a593917b052d6529fa6a50dbd4d18802895",
+      "size_bytes": 22175,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Longxi_SAT_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Longxi_SAT_s123.json",
+      "sha256": "c0504b23a12b57a23f74f704e4a6e77999c07a64d532d9ada67c94c93869afb9",
+      "size_bytes": 19284,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Jiuzhai_UAV_0.5m_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Jiuzhai_UAV_0.5m_s17.json",
+      "sha256": "282b8fab86c9b3082ff902ebdeb8937b338053a328ccfd36e7d694a10d3dfb04",
+      "size_bytes": 21660,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Jiuzhai_UAV_0.5m_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Jiuzhai_UAV_0.5m_s42.json",
+      "sha256": "bd3ce04d0c2c0c5f28ae3940d974921dbd59f96a40ef7ae59a9ace779bb02e1f",
+      "size_bytes": 21835,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Jiuzhai_UAV_0.5m_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Jiuzhai_UAV_0.5m_s123.json",
+      "sha256": "b637c8a06a66a027191b8de42485d3aa6a8f566cc452e56e5abf82a1d08e2c64",
+      "size_bytes": 21775,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Longxi_UAV_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Longxi_UAV_s17.json",
+      "sha256": "fef83eaea4ec8256a048062882c2fcf8cc2602d8eda7f1c448dacd314cbaaa6d",
+      "size_bytes": 21457,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Longxi_UAV_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Longxi_UAV_s42.json",
+      "sha256": "de735d5d8db3875bdeb65e11a0e5d768c104975daada0cd025bf1bbb1b90b98a",
+      "size_bytes": 20492,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/X9_Longxi_UAV_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/X9_Longxi_UAV_s123.json",
+      "sha256": "2cf8ec49b8dce95f8f9d0031eb6be31c5cdaaa2e64c5213e7bf080cc9619a018",
+      "size_bytes": 21796,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_A_s17.json",
+      "sha256": "952ef9870b5625a5a154039bf958a59054a2e1173d7e065d27ec6c9dee15e7fa",
+      "size_bytes": 21366,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_A_s42.json",
+      "sha256": "118dddf5e2ffc275dac1a34df5aa9fb181848212f6645fcb5141af0e04ddadee",
+      "size_bytes": 21362,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_A_s123.json",
+      "sha256": "8697848d5ca5d8163ff09732a01f46282dc5d61a55250dec5b802ed525a1c524",
+      "size_bytes": 21366,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_B_s17.json",
+      "sha256": "c2bafbfacf1f66110ddef5033a5803867665c1ae246223bec58a4322dbae2d89",
+      "size_bytes": 22475,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_B_s42.json",
+      "sha256": "7e40001573bc4e0f912f612f2dc87f7fa1d7ca58f3a1d54d657f7360ddd17e6e",
+      "size_bytes": 22593,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_B_s123.json",
+      "sha256": "e29c3b4181279a25bf1b83c3bacefad6cd0809ef27a679eef1431845e3e725a1",
+      "size_bytes": 22419,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_C_s17.json",
+      "sha256": "1807694d17059074a4044c7e283e2faa05edf20a90eb21b2d30e4ee14624a1f1",
+      "size_bytes": 22975,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_C_s42.json",
+      "sha256": "c215c5b341cbe199093709205748742ce0141b450cc1a0ac609bb0b9a5cce8fd",
+      "size_bytes": 22945,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_C_s123.json",
+      "sha256": "77ea4a57b52dcf53201798f0743c51fa6ddaa74bfbe6fc33c17ddb6bdd82bed5",
+      "size_bytes": 22866,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_D_s17.json",
+      "sha256": "38ac056d3bb3fdb2d2047c2d7ec48eaabc5de021f73ec4d8009da55d5844b357",
+      "size_bytes": 21711,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_D_s42.json",
+      "sha256": "55a2ca1c7831fe9b62a7bc15ebbb1dade730dbe18958b18076871444df1c2fb3",
+      "size_bytes": 21765,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_sat_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_sat_D_s123.json",
+      "sha256": "22cbf459d6619dca36de8c820f7be5c068b72992501b2113eb8ee8a7bafd26b3",
+      "size_bytes": 21742,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_A_s17.json",
+      "sha256": "5e1940062a44f7bd695973998a26eb90fa528231f66d89748132025756d2dd12",
+      "size_bytes": 21387,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_A_s42.json",
+      "sha256": "b9f168ba1ade6f41c30d499c4eed895b2f80efe7348cdbca9bcadc5064ef677b",
+      "size_bytes": 21439,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_A_s123.json",
+      "sha256": "821e23d6dc524b4ba5c963befb6f630ae585b68768ef29f6cdc88de9dac5bef8",
+      "size_bytes": 21411,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_B_s17.json",
+      "sha256": "e5d521b67774a152708dd73abb04bd3d554c2ec54d3a64744e467392c12e0e75",
+      "size_bytes": 20062,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_B_s42.json",
+      "sha256": "9d84c7dceb9c1f68bc8e9e3d52d10e894db5459a12b4f602db73776f8f146ace",
+      "size_bytes": 20369,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_B_s123.json",
+      "sha256": "f5a3548fa595f58b695f3a2fa920799f3b313c9cc0235e39b29c9f8c1bb9a11f",
+      "size_bytes": 20225,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_C_s17.json",
+      "sha256": "30d4bc6d22ba674e84dc3080b858afdadaa73cd9e79deef5ea62e7df8c1bfe82",
+      "size_bytes": 21779,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_C_s42.json",
+      "sha256": "640ce4ba50d9a1724c3ade7f70682db73f0224cc4341931f3659ff88a3e5836b",
+      "size_bytes": 21724,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_C_s123.json",
+      "sha256": "872b7fe7843759c952fccead42dffd84d4de2fb61c5115b10e4d055a49d62a58",
+      "size_bytes": 21740,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_D_s17.json",
+      "sha256": "82d98edd297ad18a4cc5778745caf0cdd9ab0a36d1122c9d1426e2761be584d6",
+      "size_bytes": 21598,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_D_s42.json",
+      "sha256": "ff499b8c87be87d556eafda9e755e42c1e174abc57c56643d8c3150d5aaa3147",
+      "size_bytes": 21549,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest/DINO_lvd_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest/DINO_lvd_D_s123.json",
+      "sha256": "667e921894c16347cd6ea57dfbb7ca912361475e47917b9dde72fa7eac0261d8",
+      "size_bytes": 21570,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s17.pool_hist.npy",
+      "sha256": "a91083564e946e84f53c02e9a39dfd836035f05d5f91dd010e78d1cf1fe8cace",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s17.json",
+      "sha256": "d10a9b4588c802fca81dfd5705736e0ea04489a08c97571ca11b9bfdab331bd8",
+      "size_bytes": 253,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s42.pool_hist.npy",
+      "sha256": "0eeb0d1a0f794f15e614ae6be45e334fdcb33583d2ab1a1046ec81e767e93174",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s42.json",
+      "sha256": "048ff44452b06fa6253e7bbe8768fc6c433efe42bbb2879c7a459842c1b144ca",
+      "size_bytes": 254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s123.pool_hist.npy",
+      "sha256": "00f818096f79e6802155cb54e470166dc7febcbddad0cd3dfdea9c794541380b",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s123.json",
+      "sha256": "541e9f1675b9acf4ee133180bbbb187b20320e854cfb6bcc4124698206409406",
+      "size_bytes": 254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s1.pool_hist.npy",
+      "sha256": "2bfafcae21391009cdef806a2f4fba5c7dba67da631138ba52ce19d403d8a745",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s1.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s1.json",
+      "sha256": "6728710879450300c88ecc8617e16cacb57d14ec2b6b8e997956916c52fdb2bb",
+      "size_bytes": 252,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s2.pool_hist.npy",
+      "sha256": "2211c0507fe68fc8f33be437376e190acc262d5317f099fa04add7d8f1b5b01d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s2.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s2.json",
+      "sha256": "b7515958add70418a0a9537deea5912a0650df5668c923e6c031b0a90980dc5e",
+      "size_bytes": 253,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s3.pool_hist.npy",
+      "sha256": "be0991eda8924a3ac5fe25dc52f1097c9d742004d8cefe9245153dc79b027ad1",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s3.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s3.json",
+      "sha256": "bd573155fa48dc9f0f9459fc05e0ca50ea446a8fe7a5a78fa8c1d1b568f1b5dd",
+      "size_bytes": 251,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s4.pool_hist.npy",
+      "sha256": "c564c8858b7ef5d51a0c1582d08c0d58ba94cdbbc3ed0c8258253a14326fb947",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s4.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s4.json",
+      "sha256": "e9d8575bf1a7ed3b1da75bb832c892756f660e3487b545960e791b1bafd900c1",
+      "size_bytes": 240,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s5.pool_hist.npy",
+      "sha256": "8176ea094c44ff9e64666b6a0fc2bb53f9130b1eda79f73f4b094df11abd5025",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s5.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s5.json",
+      "sha256": "e3f3cd9e4034cd18b4a03f03942640f7c7234e2d09ed7823bd8378e741a84072",
+      "size_bytes": 254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s6.pool_hist.npy",
+      "sha256": "5eeca3d01e14ec45d24ee4894ea4981aaace5aaa0a989f5f550dee9ac57e123f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s6.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s6.json",
+      "sha256": "98eade8cb14349a0c46f520d70d6ac60d1bf9d18fc2110ae3b985520a60c9bf5",
+      "size_bytes": 250,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s7.pool_hist.npy",
+      "sha256": "36c9b7901c2d52bf4c2e073fab291426f65422a43ae5ee45547bd43bf3095ebc",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_A_s7.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_A_s7.json",
+      "sha256": "3152e466170c1f4ec74da8c89c40a62fb42228f483ff8f03e47643ef2c5e9bbb",
+      "size_bytes": 249,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s17.pool_hist.npy",
+      "sha256": "527cbd8217dd2d09a62213350356d33fd68dae6de6b913bb4dfb30489ba20351",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s17.json",
+      "sha256": "f827f14114c198ce510c0334199a5a4f3dc514ccb016863f2bbbdfda222008fc",
+      "size_bytes": 251,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s42.pool_hist.npy",
+      "sha256": "6229483c064d52700265680c915e42ef5bd60f91057c0b13a998488b6fc1826f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s42.json",
+      "sha256": "7ec3da313d51fa17a12ad14d9e8a062ca9c32b52544628ad6b49d8db0b985fcb",
+      "size_bytes": 211,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s123.pool_hist.npy",
+      "sha256": "e4065a15a60396d8cf4665c739e74499c45d894c1ce92ad242482c6ae8898ebf",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s123.json",
+      "sha256": "01b53df0901a2b8b224fbf2173e4de7f399055f981c071ed78ca33e72df47d74",
+      "size_bytes": 251,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s1.pool_hist.npy",
+      "sha256": "36433c060480cea96a12275784d6bdac3b04273cdcd93fb3ea06bb0964cb3700",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s1.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s1.json",
+      "sha256": "9e0b87ec44be7e3d263066135430b3bcab9f6ba78bb5f85290ad2b8e575a62f1",
+      "size_bytes": 251,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s2.pool_hist.npy",
+      "sha256": "f3a63a2dd2591f81e27ad44d00ca4502eedc616a5dace5ee9972144828f93c11",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s2.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s2.json",
+      "sha256": "91b4f6a3df5428c3623a51cb47ad7f4f25a348bd622d1db465cce8075a095d13",
+      "size_bytes": 249,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s3.pool_hist.npy",
+      "sha256": "ca3b56b2b434c24964ff8b6a644bd4dba1fd25fbf0245602c73e61c75753dac7",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s3.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s3.json",
+      "sha256": "62c810fea491f5d7b7ce55c89f4c0b4dc028af635dba7cb8419db247cca4c07a",
+      "size_bytes": 249,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s4.pool_hist.npy",
+      "sha256": "95e984f09d0ea6228a503be0fdd8c31861b1e354215dbd220a3fe9764cefd81c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s4.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s4.json",
+      "sha256": "acad220500dacbacfc1a533c50d110a305320ab39b19194f49c77b74a88e038c",
+      "size_bytes": 249,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s5.pool_hist.npy",
+      "sha256": "06be2ae470f651292d5c5e4a495cfafedfc5968c3fc78188d6664f19d8f6e1d8",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s5.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s5.json",
+      "sha256": "fc15a2ddf9bd133c4eef0a55588a1447aebff182bf597c330875ba4f9ba56b1f",
+      "size_bytes": 237,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s6.pool_hist.npy",
+      "sha256": "90bd3feb2a5c0f602c131c21a18b8ebf7bcdd0c4bfab6acd205b9ae8a039db02",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s6.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s6.json",
+      "sha256": "58fef263facadf34b1b45498261144d6ed59cf279a0f83ef6bdd16941a98946c",
+      "size_bytes": 222,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s7.pool_hist.npy",
+      "sha256": "772dff437e4a766f35d33a4c16cb0ea581a372525aafd0d87459b3777e457932",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_B_s7.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_B_s7.json",
+      "sha256": "5f70fafd6a6a5a106019fc72e8d02f95ba717ce276affd7953aa231069d19294",
+      "size_bytes": 252,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s17.pool_hist.npy",
+      "sha256": "5cbe29533004347e732402a3fe25be137025f825cb66a2b82899b2941df943af",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s17.json",
+      "sha256": "5c0b4156065c6c020c57db7f266b17a68394cc36142ef5f9a9de15a9e0ed7657",
+      "size_bytes": 252,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s42.pool_hist.npy",
+      "sha256": "ec120e4c2cde2254933337009afaeeaeb19e645dd09909e7c9b726b888acab47",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s42.json",
+      "sha256": "861bf6b7b0aa615ceb371a370468e72ca7df7281ccc7fedc0d0f2a3f438df736",
+      "size_bytes": 257,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s123.pool_hist.npy",
+      "sha256": "66b250532e8d0f3572094f7cff619c506e5f74afb2a6c8289af980e1b1c82cef",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s123.json",
+      "sha256": "4a55a5156b4c2550ba74ca49a2a7d04719743654cc6677e3b948ee22f7aed61a",
+      "size_bytes": 226,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s1.pool_hist.npy",
+      "sha256": "efac3142570789a5e82c1f1c314fa71606af0b44d6c6940b354b88a02faa4b3b",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s1.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s1.json",
+      "sha256": "fd181a07ceb690dfb2d2e9e97aa4f15968a3dc8e825c25a58b1a730e80b8fd1c",
+      "size_bytes": 239,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s2.pool_hist.npy",
+      "sha256": "2d92dc532f08a9aa55e4ded6cf0fa1aa01327b73970745b7f9e1bab7f6687665",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s2.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s2.json",
+      "sha256": "903e70c7fd512bd676766feef842a3929d8a681e47637d2c777dfec5599751ab",
+      "size_bytes": 254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s3.pool_hist.npy",
+      "sha256": "ab6e753910c32cf0a3786bf7e48e418eaeab8576467155d4440f98874f25d546",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s3.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s3.json",
+      "sha256": "6886cbece05b044dc6c5a7a7c75dcf96c84150ed8f895ab2fe08af7ac3176d75",
+      "size_bytes": 251,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s4.pool_hist.npy",
+      "sha256": "d6f8966d6865e0d57915c482f343beada7a2e83fbb290a8f18d92453dc32ed85",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s4.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s4.json",
+      "sha256": "56df628aa506ee31e937248afc733b71fc28d01c6ca5002504da5e1e96be58b2",
+      "size_bytes": 252,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s5.pool_hist.npy",
+      "sha256": "777cc0b2865fb0cc27609fdd16a77dbc5441ffa3f3b85a4706f5b68e3989e0db",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s5.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s5.json",
+      "sha256": "b89a9fdf451341e5b7870fc4ad04bc1df85a01ee2378a10800fd4f0a141808ec",
+      "size_bytes": 254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s6.pool_hist.npy",
+      "sha256": "797bb3540c12ebc614892d6edcbd6852abe21b9e966aa004f9441321a477a098",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s6.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s6.json",
+      "sha256": "5e6aa96b7b5dd4e112bad9899a7dba7311a075c07e6b79767f7c89da88f6f3ae",
+      "size_bytes": 251,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s7.pool_hist.npy",
+      "sha256": "9b18c5b9a7ede0578ba504c567ca13555f7f1e4f6e93d9c8b68249e5a84e1983",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_C_s7.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_C_s7.json",
+      "sha256": "86e830a37797739e833f64cce9caaa1cdc7ac4551b92486ef1808bf8c542aef5",
+      "size_bytes": 210,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s17.pool_hist.npy",
+      "sha256": "ed6a5313a3eebc90d8a58ea3e26121ac317d5b147545a437b8524b7bd330041d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s17.json",
+      "sha256": "768e241e9742db22aad1324e309bac31033d42862b6c797251f64622654116b2",
+      "size_bytes": 255,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s42.pool_hist.npy",
+      "sha256": "869effb583305b6f4d1e7f65d1b8ce9e1711fc42ee5697344611957595fe6370",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s42.json",
+      "sha256": "a701bc21bc3152326fb3539e8cbd6fc8074b5c3f71d1cbae7f788885f3193a8e",
+      "size_bytes": 228,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s123.pool_hist.npy",
+      "sha256": "528c49e55b805125288364ca528146e3f4f55455d997f018ab49460c588744f5",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s123.json",
+      "sha256": "1d20255360c10b8733cc9af8a5a32e05152b4d94644796fb3378ddb3f52c0b34",
+      "size_bytes": 257,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s1.pool_hist.npy",
+      "sha256": "cf096b65f392774151391acb9a4676fe872d2296dad1800cdba0064f2c7125f3",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s1.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s1.json",
+      "sha256": "63ca09b289387be4341dfda8e684cffb32d2c9ca96122dd999b9039220549d66",
+      "size_bytes": 255,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s2.pool_hist.npy",
+      "sha256": "f244e78976f1cd07860b4c4ed1049bd283d5dda7c2d43b29a9dbae444e3f6ecd",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s2.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s2.json",
+      "sha256": "6089ef21e9dcc98199250669133391629190e3d03b5dc64e21c829e9b6a3e001",
+      "size_bytes": 253,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s3.pool_hist.npy",
+      "sha256": "6e3e065d5aaf2289e1b316aed0352b49ffffe43589e569b82dc75071ae7e61fe",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s3.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s3.json",
+      "sha256": "98f9549a11eeed88fe4acc88af01fa057bcbb3f62c88802b7d6f95fe4f3ea43b",
+      "size_bytes": 253,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s4.pool_hist.npy",
+      "sha256": "940d8e453472816f0ba49f2078efc900bb74a2c8a5ffb84a99c6c58f50b4c1df",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s4.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s4.json",
+      "sha256": "48fee0b13760d59a21304541d37afdb2eb0d662cf4aa8ea4f34fde8320b3443e",
+      "size_bytes": 240,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s5.pool_hist.npy",
+      "sha256": "957025c4d3bcaccbc908c141aef55dc92ffa572593fbbbe7f064b7f39f8c058b",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s5.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s5.json",
+      "sha256": "ee2a82e37ee47d1bd39fe10a3f1c27f5d6b32d9e1ac2872749fe022817c2c56d",
+      "size_bytes": 254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s6.pool_hist.npy",
+      "sha256": "56f4c3dfb5b85ffcdd031e293209ed2330a15a7895319553d50751e795bf3316",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s6.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s6.json",
+      "sha256": "fb4cd7568d52fb04632a2c7a6c82db0c6ab33c3e36878eb6048e9ed846c9d224",
+      "size_bytes": 253,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s7.pool_hist.npy",
+      "sha256": "0325a65fd7a11ff5aea7fb0ee6620da9754f33614f21daee958f325f914c8104",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DL_D_s7.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DL_D_s7.json",
+      "sha256": "3c820f33143762fc7fdc2855d126561f2c1c65ce180c09a8e4099a095ab79e8e",
+      "size_bytes": 252,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_A_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_A_s123.pool_hist.npy",
+      "sha256": "a3a71ebbfa865a2fa34495b219ca39b44002930b60f2ccb7c6d4f058986f3dc9",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_A_s123.json",
+      "sha256": "8b5d76835ec5e775f205572257dd95ea528531067aaa0ca2f4a59120046edb27",
+      "size_bytes": 256,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_A_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_A_s17.pool_hist.npy",
+      "sha256": "a1760ff43b359a752b181782a70491c274c50b1e2670fe4a1196b7ca6b120311",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_A_s17.json",
+      "sha256": "17ff47472580a2f98d74de0c0111bf724d1140e60275225031e144b02dd17815",
+      "size_bytes": 254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_B_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_B_s123.pool_hist.npy",
+      "sha256": "fb8b5d357c983247bbfd578f4d3aa31334d3671e5f6e24ff0a46dbb4b7f3e01c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_B_s123.json",
+      "sha256": "2698882ac67b4b76bf1f1e8e9b849d75ea4198aa9c74ad953d68cc49eb29b5ac",
+      "size_bytes": 241,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_B_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_B_s17.pool_hist.npy",
+      "sha256": "bb75d79bd1661851326f097526154dd2aeee3d69b88b9c6060749f3651a23626",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_B_s17.json",
+      "sha256": "0c270718c4cbe351472804c5a941f57fc44e0286ec3287660881452dbee766c4",
+      "size_bytes": 254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_B_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_B_s42.pool_hist.npy",
+      "sha256": "3a06c99f0a7aa08c92f1da5628103be1754a4380853eabce9e8c6399934e370b",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_B_s42.json",
+      "sha256": "9f6bb51a1c2a9a4dab876a1ac756893216ec4f8b81ae3b75841b83dee452ec91",
+      "size_bytes": 253,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_C_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_C_s123.pool_hist.npy",
+      "sha256": "09e860b36b35dd626688413b79a62175083ce30682622ce125b96a245a5bd14d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_C_s123.json",
+      "sha256": "4a87b386cff5a1e4369f3bd1b7bdff836024421a6b064ee0460937f482206486",
+      "size_bytes": 256,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_C_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_C_s17.pool_hist.npy",
+      "sha256": "e0cca0b9243d297038ecf1e0acb779ccf575f5d1497a9eb2d96b403c7abff8c2",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_C_s17.json",
+      "sha256": "5c22ce7604dda44c476c6b6f4620e9b1c62c73c446aa1b4be12104ad6251b2ff",
+      "size_bytes": 254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_C_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_C_s42.pool_hist.npy",
+      "sha256": "832f97d01c51db2d3616aa1da7446fa00282f0704b2472dbbe4eab75a86ae8d2",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_C_s42.json",
+      "sha256": "de7bfa77c8f9e882f522da6099e1782bb2715490b154415cefddd74da414ac4f",
+      "size_bytes": 258,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_D_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_D_s123.pool_hist.npy",
+      "sha256": "f771e6fee523acddefbd659e69f87a5fca901f9521e9cf3b56843b75f15ce99d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_D_s123.json",
+      "sha256": "c2b0497bcde5e6259cde6ccb0bc1f6cce606cdebdc68766e8100a5919c6512e5",
+      "size_bytes": 258,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_D_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_D_s17.pool_hist.npy",
+      "sha256": "aee27108a90c646da5b86c65316823a904e01ec33870cf0649d1aeaf0d774d01",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_D_s17.json",
+      "sha256": "22dd0efb24e72562e20ad85b767420a494bb90aab48fb5340cc367048d602334",
+      "size_bytes": 258,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_D_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_D_s42.pool_hist.npy",
+      "sha256": "517a3362596b9cfce7ad9f0cd3c9f51c14a0462a0a39c2aa420dc4b908af74fc",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_D_s42.json",
+      "sha256": "b79182096171cd6e50fce76d6fe48874520ca33af97157e05bdb32277d95bf73",
+      "size_bytes": 243,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_A_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_A_s42.pool_hist.npy",
+      "sha256": "ba629b164e2a5df8e21158bd58acdab3613e9bba3125ff96172449e8a0e6b7b4",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_DLst_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_DLst_A_s42.json",
+      "sha256": "ebf18a4b5a0d17e0cd6c5eec867d7369dcbe36afb378856c8c44130c35672c5c",
+      "size_bytes": 255,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_A_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_A_s123.pool_hist.npy",
+      "sha256": "f3cdbca6eec33d143a69ca8cb881b428d43a1a242b4b4f509985a960b2fafc2e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_A_s123.json",
+      "sha256": "d7cfb785fa0984516f97f3332603b7097cf910db463e78a6623f44d47a54005b",
+      "size_bytes": 256,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_A_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_A_s17.pool_hist.npy",
+      "sha256": "bc2ef9bf1bb3e2f2eca988618577ca9601565bdf5699009676190371b9d64b7e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_A_s17.json",
+      "sha256": "23ee5942e61f18a7bd0643478e788a5c7429c2a7a405dfdd9aeb812d068a2ef0",
+      "size_bytes": 257,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_A_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_A_s42.pool_hist.npy",
+      "sha256": "07c14e199fec75e03bd91e5dc37b05494ae41deab100864613c3b52eb1f28bb8",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_A_s42.json",
+      "sha256": "6e82d4cedac3eb73ffeb0c7c733f424c76b496afc5477cba7d5ec18aa55c6455",
+      "size_bytes": 252,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_B_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_B_s123.pool_hist.npy",
+      "sha256": "3bcb633e39cf0fc6e0a94989317d2ef58bc07e489e2095bf8b2fa6fa2d637b06",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_B_s123.json",
+      "sha256": "24d3bcf5a338931ea2b42feff6f0f292cf4085724070772a7ab8cde327dc7669",
+      "size_bytes": 255,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_B_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_B_s17.pool_hist.npy",
+      "sha256": "1ed255e494e5b12d934ddae2a72d7d7cc69538dae10488a62f69ecd3c0b64592",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_B_s17.json",
+      "sha256": "e65ce63db992f2987b4eb60f5dee74f2c9263c69594631e13aae3d72f02d67f0",
+      "size_bytes": 253,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_B_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_B_s42.pool_hist.npy",
+      "sha256": "917fc731e8ef8915bca79a95e063b9fe1d7eb1625663680a40136693f190870b",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_B_s42.json",
+      "sha256": "8b57e67d7253a1c42ea3514ec6b4793a1277c030ca6a5d91082dad006223a26c",
+      "size_bytes": 255,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_C_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_C_s123.pool_hist.npy",
+      "sha256": "3ff8170f655777e0f2e0049edb745bc93da9fed81056b10438c5ea3b8c9f409c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_C_s123.json",
+      "sha256": "3ded8089893de9188ef09ed058c20d3cbb99df09624ad1098157aebdf1524b64",
+      "size_bytes": 256,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_C_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_C_s17.pool_hist.npy",
+      "sha256": "24672fcbac63d1d79a10236a0cab64c25a21e578b6d0e640a85309d159ac9419",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_C_s17.json",
+      "sha256": "adf8bfedb8970983fbe360209e373fc8050005831c24733ac37401c8417447a4",
+      "size_bytes": 255,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_C_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_C_s42.pool_hist.npy",
+      "sha256": "82cfcae483a2ba3d5964f76707ccac902108189028807fcfd02bd93935e557ff",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_C_s42.json",
+      "sha256": "41892476baba6ca95f951176d107a6213ea13ea4247ddaa3542d5eca4b7e2f77",
+      "size_bytes": 256,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_D_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_D_s123.pool_hist.npy",
+      "sha256": "448e9d8fe595944c51f4f1932459811baaffdc21b5b6a8df9e280eea8558782d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_D_s123.json",
+      "sha256": "f845a92e83bc7643b8f2031dc45b3381274be133965931aa059f2e4f05c58171",
+      "size_bytes": 257,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_D_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_D_s17.pool_hist.npy",
+      "sha256": "63b5c9d0232fe8d90df02378c81e5207c79c3936789cb6b8ccafd2ee5ffd4c6e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_D_s17.json",
+      "sha256": "ff22cbc83b09952dc07fff77e6df3ff59163c7edbf3cd04c5227a93e1d20bcc1",
+      "size_bytes": 255,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_D_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_D_s42.pool_hist.npy",
+      "sha256": "af319619826ab4cebcb2b0b2e802f9774b7fa00999a9aa65c87c70f3713fb80d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/E2_SF_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/E2_SF_D_s42.json",
+      "sha256": "08cb2977f76c81b906b2202d0a3b3e0412f008e9f1608bcc7506ed8d4f9ef176",
+      "size_bytes": 256,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_A_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_A_s17.pool_hist.npy",
+      "sha256": "f401df3a8800128e05f69091ffba14f466919a5df80444dd99df0404ab40dd4a",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_A_s17.json",
+      "sha256": "938393eb68367f76fde0295392c727977d459adb8627b3a4e9eca21a03f26d6e",
+      "size_bytes": 259,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_A_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_A_s42.pool_hist.npy",
+      "sha256": "35af57e4e830cf14eb3f4ee3a94ad1abd338f82610c70c73cc273ee55e07b125",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_A_s42.json",
+      "sha256": "a04441faf4b4a4828be1cd237c3d3617c26fecc9d04510cd9326add7f6eecb09",
+      "size_bytes": 259,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_A_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_A_s123.pool_hist.npy",
+      "sha256": "7c8f489fe06efcab11bbea6ff165e336aa53d7d7bf95a64dc9210748b7440e67",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_A_s123.json",
+      "sha256": "1a874fde7ee698820fc097ddda25212756ed482f4a27d56198e673007c5c10a1",
+      "size_bytes": 260,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_B_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_B_s17.pool_hist.npy",
+      "sha256": "76816cd9a7a840f2ea69ae2c95284eedb7ef239e151dd99707cc42871724e9d4",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_B_s17.json",
+      "sha256": "510c240631572849aa7b6594d141a7da02f82257742474980d55f34796b8e88e",
+      "size_bytes": 256,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_B_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_B_s42.pool_hist.npy",
+      "sha256": "b2708d8c0953d130ce9a46a224d75694d28555ea7456f9d928edda1edf8840f0",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_B_s42.json",
+      "sha256": "f472fc69682335596c9a3e2b8d591df8207a899b4ae360666744c68d61b40e21",
+      "size_bytes": 256,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_B_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_B_s123.pool_hist.npy",
+      "sha256": "e22572bf4a16c1027d3279247d6eca62f0e0f8a9e6c8ab3b665ff1723d820df7",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_B_s123.json",
+      "sha256": "d8273cfa83fefbe7417c8e3d1a2d467bb28743b5b6c1526a06aff69aee7bc758",
+      "size_bytes": 257,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_C_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_C_s17.pool_hist.npy",
+      "sha256": "bfa0254fb983c34c5d3d4bc794baaa8e072e949166e8e5dbe0e4f94fafb8a804",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_C_s17.json",
+      "sha256": "da20032e810e8cf2f3ec967d9200a1feba12f40c5b1b4f5adf93b3856092d402",
+      "size_bytes": 259,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_C_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_C_s42.pool_hist.npy",
+      "sha256": "21573c0eb4a78d282beec4d161ccc3f002a0071a1fd58437a0b8fc406367e411",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_C_s42.json",
+      "sha256": "b9444ecde9d636c8e530f06be747d99d312a00e7930773bb81e36c802ece5baf",
+      "size_bytes": 258,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_C_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_C_s123.pool_hist.npy",
+      "sha256": "58d9d4a4ef600b315bea898398d178a9b2132ded8f134c4f90c3894564059eb4",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_C_s123.json",
+      "sha256": "d9c08c95b3e7291c944392296ab141d5445d324436a2bb914753016fd0ba4d3b",
+      "size_bytes": 261,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_D_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_D_s17.pool_hist.npy",
+      "sha256": "2334ce35b4df7323a26f40b5bdcbd2db74e1a63bc9a82b05ef31b11d922d0aa1",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_D_s17.json",
+      "sha256": "db61e8df6eb034b2275b9edb013e2f278f290ec048d86331961e856010c464bd",
+      "size_bytes": 258,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_D_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_D_s42.pool_hist.npy",
+      "sha256": "7e912357f090050f7302fcbd14f3fe1a2d62ff90b2efb4df98fe4a9ed1a50a4a",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_D_s42.json",
+      "sha256": "eb9100a446868adb9d8f9112004e4e4bc61f6b007a63df370ca1f1c2aecca036",
+      "size_bytes": 256,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_D_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_D_s123.pool_hist.npy",
+      "sha256": "c9751f028104989481a68380d3700ced47ad85166a8c1dfa9c48e5705f0f8361",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_sat_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_sat_D_s123.json",
+      "sha256": "7e07ab1d36c557f7e9db1af3e9692c2ccf82a37813bdac8aaac3471816d8cfaf",
+      "size_bytes": 259,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_A_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_A_s17.pool_hist.npy",
+      "sha256": "aa1a37b5dd5a818d528f1381de20ac4dc5b4dfe548246fbe05eb240ac9a87b8b",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_A_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_A_s17.json",
+      "sha256": "7e2fdd0c8f9a6d8a4524fcd0dae45c313b85bd00b92e00115581ac2b07eb69ab",
+      "size_bytes": 260,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_A_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_A_s42.pool_hist.npy",
+      "sha256": "4f94bb3a3ced65415e8aa92a978c32feb7c23e96e4845243190340c40717c1b1",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_A_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_A_s42.json",
+      "sha256": "5842c9eea6a5c837de21ee36e6e22e5f8cea24e17181b37c4cde5b345fa8541a",
+      "size_bytes": 257,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_A_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_A_s123.pool_hist.npy",
+      "sha256": "0916651357064c82f852196dda18f1b94d9d369ea52d3208a2faddbe32a66394",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_A_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_A_s123.json",
+      "sha256": "4e11b76d704493f160c17e4caa57e29fc82b47f350e2c204fc7133befeb276be",
+      "size_bytes": 259,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_B_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_B_s17.pool_hist.npy",
+      "sha256": "4c0167525220cb44e692f9774ab06a95e58f997a326c896d5d481a552df55feb",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_B_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_B_s17.json",
+      "sha256": "94f345722e90d5fddfd48aed2d728ae0392d1f47c2bcc807e50005daba816c8b",
+      "size_bytes": 255,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_B_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_B_s42.pool_hist.npy",
+      "sha256": "187f0f3312a5a8b3a8ad379dda5693a0bbee71fc790262ba8d18ecc82b6e6f28",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_B_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_B_s42.json",
+      "sha256": "1e31181d369feb3780fd97096a486fe90609f8bba879bd945f41d7b3eb2065f7",
+      "size_bytes": 255,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_B_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_B_s123.pool_hist.npy",
+      "sha256": "6d63cb054b9fe5015644eeca99d91f9577bbbdb76aa5916ec1263bceea971bfd",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_B_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_B_s123.json",
+      "sha256": "b080ae65c87eaaad4352abbf835e9fb66591e16b44a71352e6c0fa4e1d654b31",
+      "size_bytes": 244,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_C_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_C_s17.pool_hist.npy",
+      "sha256": "64cd680585a4edbe98c4a3560c487ecdf41de8290fea26a93fb2d88a51facd3e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_C_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_C_s17.json",
+      "sha256": "ba0f0760f7b0ac630f82744fdfa5f571f3148e107d8b29686875402a9e86c488",
+      "size_bytes": 258,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_C_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_C_s42.pool_hist.npy",
+      "sha256": "21f691bee838cbbcce61d2da51e5b1bfd1c6c2c818fe98fe9d4ec46b7216fa6e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_C_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_C_s42.json",
+      "sha256": "b60a0f78387b2d4dc987518fce3e9ed60c5ada1abef70f26b2e2f9ce2d260edf",
+      "size_bytes": 257,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_C_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_C_s123.pool_hist.npy",
+      "sha256": "19537827b084de184eb96392c2e8beb3051436ef6a9b955b544f4745694b2ca1",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_C_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_C_s123.json",
+      "sha256": "7600647f164b200d23b9a0984c7fa6b9a31fa6452788187f55101da1edac5537",
+      "size_bytes": 258,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_D_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_D_s17.pool_hist.npy",
+      "sha256": "19c5d2291f42e49368125ee42ec38242ff1a4464cf4fddd87034d2f7f4d75923",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_D_s17.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_D_s17.json",
+      "sha256": "0a7cd775fecfbbd51221c131b75224abe7178baf13c475eeb10d70a69996dbe3",
+      "size_bytes": 257,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_D_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_D_s42.pool_hist.npy",
+      "sha256": "9e59d83bb4c4f76fa6d0a08b34716cee0d6b52351212185a031091e87a9dcd43",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_D_s42.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_D_s42.json",
+      "sha256": "4442b44d7212b25bb4776229fbf95d4f12b7b2c156da03bfc8c78e0db0c4c301",
+      "size_bytes": 258,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_D_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_D_s123.pool_hist.npy",
+      "sha256": "fb2ea510cbf2d6de1504c168f5658b7f04a0949464a93048648c9b512c950f6a",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/formal/pretest_qsens/DINO_lvd_D_s123.json",
+      "destination": "assets/formal_runtime/formal/pretest_qsens/DINO_lvd_D_s123.json",
+      "sha256": "c3ee5e38ccc38e7875613d66ae6f815809999be8c62709355e6900f0f8536cfc",
+      "size_bytes": 259,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s17.pool_hist.npy",
+      "sha256": "4d33259cca6be8e86f6b1fcc152c1128f785d1abb390a0dfcfdc9130cf96da83",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s17.json",
+      "sha256": "5b55a55068ff755f22e3bdb44df2d8e1878d2e55c631fa6633ab6ece3ab87ef6",
+      "size_bytes": 22929,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s42.pool_hist.npy",
+      "sha256": "a4cae15225a28c2bdce37e6c8b0791da4e5f1011af87f83681fef707d3e3d1c3",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s42.json",
+      "sha256": "4c79a29e599fd5082472ecc39513d8f9264a80f2e3f0381914331b0af53e33d6",
+      "size_bytes": 22794,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s123.pool_hist.npy",
+      "sha256": "d2c3959f99ca3600e33e5ccb5cab154a4ef9170df30f9226ea35f4463cf99a66",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s123.json",
+      "sha256": "8a7272bea29fdc2f28803ca6bebc7c5a48c1e7c7322a9307a4ddae9109251fe0",
+      "size_bytes": 22851,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s1.pool_hist.npy",
+      "sha256": "b853e6ede31ed9af40ac0e83b5065099ec60806e876b98b0a019c48a63e3fc92",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s1.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s1.json",
+      "sha256": "35ea278aa737a32615b3b4178c73f51c609d88ebe3bda4c0020dae38ce03390f",
+      "size_bytes": 22915,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s2.pool_hist.npy",
+      "sha256": "14d309e28bf9356fdeeff1496c423ad7a39b28aa5226442323ccff09a566f7f3",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s2.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s2.json",
+      "sha256": "0e6f35d487c9823d4471531d28838390d0fb0dc07f6daae948a1abcfca4a051c",
+      "size_bytes": 22868,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s3.pool_hist.npy",
+      "sha256": "561ee02baafd64bec505bf30eba53c80da08195acad598cff878ba3898006d37",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s3.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s3.json",
+      "sha256": "f00b5ca01ea3dd254b9b5be34d938933347a3d28b8adb19fa2d9cc0d4c7155d1",
+      "size_bytes": 23254,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s4.pool_hist.npy",
+      "sha256": "ec21693e083d5711d7c52dcba6343acbe4bfe6d5b5115ccfc3f6004e39d512ed",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s4.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s4.json",
+      "sha256": "047a526c96b4db48bdb84a3c4040e916f3393183fae2a8eea64800bb1eda3acb",
+      "size_bytes": 22461,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s5.pool_hist.npy",
+      "sha256": "e050a33013ca4e8e0c8b91b0068043d88d04c385d5a14954a10cdaa90cc62c27",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s5.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s5.json",
+      "sha256": "bd8ab593e5bc47d27ee8cf7867c1b56230077d2e50081f68276145e7b4487930",
+      "size_bytes": 23289,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s6.pool_hist.npy",
+      "sha256": "3e4434ea85e4a4eab2ea076b9443a77cf85fbf8877f1af5cacc4b51db7b1a62c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s6.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s6.json",
+      "sha256": "891831edd6ea9815abc7b8b086d2eb0ba17a33c516e64a60388c99dde5be3c3a",
+      "size_bytes": 23009,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s7.pool_hist.npy",
+      "sha256": "2e4e927c600b62e622285f5f0253fa16e97f8f5c33bb7b16227cb65bd65c9802",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_A_s7.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_A_s7.json",
+      "sha256": "19cf7cbb7385365140c22b4cc7d5f576f4642df73267343d495c5623f0c7177f",
+      "size_bytes": 22421,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s17.pool_hist.npy",
+      "sha256": "f172cb6b2011884ff80c7a85a01594ca204c9162c0b674bcdf6f0373f4e878cb",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s17.json",
+      "sha256": "9853713a1c85cd2eb747a0d3783891fbb40cb6f99e2aac86a10c9ef40c705061",
+      "size_bytes": 13503,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s42.pool_hist.npy",
+      "sha256": "c23288a093c85eb0a08b9cc4778afe1ee0445c89ef35d159f6e27e30d480f7b0",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s42.json",
+      "sha256": "b2a250ff3317b4345547cc03e31f8fc505a2dce71d48cee6272ed07d6a6739fb",
+      "size_bytes": 15164,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s123.pool_hist.npy",
+      "sha256": "ce3f9f4bfeea41bcc4d5546bd86ae389d3e7f2a20640393da43db1a01c0f40c7",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s123.json",
+      "sha256": "3d1111fc842d865468d3d889b228edd35dfc19f7dfa0f96288dc55c52340d185",
+      "size_bytes": 16897,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s1.pool_hist.npy",
+      "sha256": "043b14483cf5aae783b2da9e3c15ff92db87ae11d0bb0820199a875919cf2785",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s1.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s1.json",
+      "sha256": "3fa58d9e23de2e8c40ac2ab4d629fd8e60d06b1338ee6213834c6a13afd088d0",
+      "size_bytes": 16325,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s2.pool_hist.npy",
+      "sha256": "f3c29f04b83a392d3b1f7a2f86bfdc25411a1cf04d53eaabe8817d5196a2cd08",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s2.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s2.json",
+      "sha256": "6b3e23ae46c916982820c8e9176b070720468993807ef9e4d5f698be13e44a26",
+      "size_bytes": 13332,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s3.pool_hist.npy",
+      "sha256": "62a6b1c6dcf85523818ec33792ececb2051f547bc9adcedd5f3248e94772a7e9",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s3.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s3.json",
+      "sha256": "7aa19535de8a7b1a8cde6eccd0ad7e9f9f825308578fee2005afa4ee79729e15",
+      "size_bytes": 18653,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s4.pool_hist.npy",
+      "sha256": "9261d4d6d06a11b40776e5caebd1120a258767676bb7449f50159276b30b0a77",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s4.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s4.json",
+      "sha256": "29495497c988fa8611f2c2cdb19bb116a27ba2dd5fad4f5078721d5b68fdadbe",
+      "size_bytes": 16446,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s5.pool_hist.npy",
+      "sha256": "aa134986c858d0310bc15a1236c864d7b433976cf36dcfbbd7bfb3bf9424d389",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s5.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s5.json",
+      "sha256": "3891c3a481eebf86ce0ad8e7a20070aab6d277023e523c97d20e2cf9d3afc716",
+      "size_bytes": 13199,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s6.pool_hist.npy",
+      "sha256": "c70fa72069880b431c04f3d65d5ff3092b56d8a97a5a1b50856218a3337812ff",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s6.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s6.json",
+      "sha256": "2e4285cac8ac794141644afe9e6db3250a38fdd7263210e058a2c7130af4b95b",
+      "size_bytes": 14761,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s7.pool_hist.npy",
+      "sha256": "4d0034d1ca942705609d0a93edbdfb70a06dde86d9a32ca4c0653b9813f7807b",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_B_s7.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_B_s7.json",
+      "sha256": "7ba44f2cb38355e7446de723bf2732ef9add14c0d31ff060ab165c5bf0fff195",
+      "size_bytes": 22949,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s17.pool_hist.npy",
+      "sha256": "59a4d60f19290d8b816c544a4252192d336eb25ec7e2242e39c704a813298f6f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s17.json",
+      "sha256": "f51462ea9a737b190e9c1c098a3600d71cea7ee712b7229c668ecc49bf43e63d",
+      "size_bytes": 19653,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s42.pool_hist.npy",
+      "sha256": "7429a4e521e035fc1f5020c08739b1cd7ae04ac51cb77cc3bc771283fc750b00",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s42.json",
+      "sha256": "a6b3db9b762f4dcc3f08aedbd8478e57432e4b6ebd3c9fca5f5d860d3a1629b6",
+      "size_bytes": 21536,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s123.pool_hist.npy",
+      "sha256": "64dbfb5bb21119af6956875a5f408a7b37f60c3eb42dea3ef24bd8afd1cf27c9",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s123.json",
+      "sha256": "e376b7a856f914f4c412aff29727096f62c1ee49c014b9f34931d3052ff16396",
+      "size_bytes": 20526,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s1.pool_hist.npy",
+      "sha256": "6413bf116cafbd5c676017cac5d22928ff698657a21fea795a3b64678136971f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s1.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s1.json",
+      "sha256": "807969cfb5a617d495c1db6de0c5fb94814b9b16f27c056c32d8eaab1c03945e",
+      "size_bytes": 21845,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s2.pool_hist.npy",
+      "sha256": "fd01bead9899172e5f988c7c24b30c2e0b46cdd38e1b7686b3583b184209f19b",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s2.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s2.json",
+      "sha256": "e199781d53fb572bc14cd06a85530bbead1799905b669ee85f15328a641eecb1",
+      "size_bytes": 21587,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s3.pool_hist.npy",
+      "sha256": "a087a9913c12fcd2bec1b6eba4acb76332991eccfc66ac99ce51a337b8a1515e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s3.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s3.json",
+      "sha256": "d0769f27baa8b74502b2c01f27c467a2860d00d0a788ad4a24fdbac2f3f54d9a",
+      "size_bytes": 18986,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s4.pool_hist.npy",
+      "sha256": "05269466f140ca4dd75aff268abe9a22aaa33d557fec04d9484d04ee9c6806a9",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s4.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s4.json",
+      "sha256": "3f3e0152cd4ff4b8e97991d59d40b4699a1ac9d573910e4cf83c9af0cf579863",
+      "size_bytes": 19881,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s5.pool_hist.npy",
+      "sha256": "732fa3fb2c511d7704454bcaf32de85213c58f28359c42eed1c664dce9e43b72",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s5.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s5.json",
+      "sha256": "2236cb1ea419634c8b60489fa6a406df20c6ad4b2bf9d5f800821236c236d189",
+      "size_bytes": 22593,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s6.pool_hist.npy",
+      "sha256": "6a0a2b161a024fee2e8c2c03e9878b743e7c624c212216da5de10aa7847defdd",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s6.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s6.json",
+      "sha256": "d33942eaaa004ed978cd8e860f272c2c237a0511825f04473a56e6f5872d5b4b",
+      "size_bytes": 20148,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s7.pool_hist.npy",
+      "sha256": "644b67e8664cc3e48d1cd77d278026f0d0da86933123bce7f7e9459b70f72c0f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_C_s7.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_C_s7.json",
+      "sha256": "fd2166064cbb1a1eabeab20f335631602351d10ae408ffec52dc4dd5dd434137",
+      "size_bytes": 19891,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s17.pool_hist.npy",
+      "sha256": "17a19736f3b56f3a7767697b27b7fab792ffbb78e84630b76b5a746ecca83a9f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s17.json",
+      "sha256": "1ffbbd458d89b73a34ad18541a57be20cd0953e43fcf3e7ecbefa98b5371bd65",
+      "size_bytes": 21350,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s42.pool_hist.npy",
+      "sha256": "318c83c7f61b0a941b14765a632f93ad9feda00fc077c62b45db9c36bdd5a684",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s42.json",
+      "sha256": "f341a54875a4e28780d1bac6b0dde5ca6a032b0f1c1853d70d17bc1c3fa5269c",
+      "size_bytes": 20794,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s123.pool_hist.npy",
+      "sha256": "087aa3eb785b092603fd2ef4993a79e18d5a5b4c9b3aea56cd33b623c7398729",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s123.json",
+      "sha256": "3350bb471473fc703ebf9ccc1c89e770128d391d61bde0143063fbc44d6813a2",
+      "size_bytes": 20845,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s1.pool_hist.npy",
+      "sha256": "ea5efcace56087bbc534db953d4128f3da2f77d0ca2b3a8fe2aabf79cf53e204",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s1.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s1.json",
+      "sha256": "56570b1c4a4eea2fe0719f822f3309a1a56a34d304e47b5be8fa68ae749d9eb9",
+      "size_bytes": 20583,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s2.pool_hist.npy",
+      "sha256": "c23918527b5acfe0b75506aa7e76901870935f1c56d061d7795332bee7fd3e7d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s2.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s2.json",
+      "sha256": "347a374157a8616e939e60b40c50e61ff9508f7be1d6bd39e6db85ee270a1c22",
+      "size_bytes": 20090,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s3.pool_hist.npy",
+      "sha256": "b5aff1fa27e745dfb76bd3a61a47b1b192f966b9affc8d90b409975ee64b9c9c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s3.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s3.json",
+      "sha256": "66215236fa38e920f793564f48ec996996c47cb3048b1e7d59e7b183da9448a4",
+      "size_bytes": 21131,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s4.pool_hist.npy",
+      "sha256": "7c6d717bafa06631195e3b5f7ca6ac625c402ab65da4cd4d20de0b00c92f5fbd",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s4.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s4.json",
+      "sha256": "5b896ab13129c061334f15019324336ef933c26f16a0aab8c2f714a60a347b18",
+      "size_bytes": 17279,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s5.pool_hist.npy",
+      "sha256": "8bac7ffef7f79939f21cd2625f6104931d419276aac50b0f216b51e588c5b97c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s5.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s5.json",
+      "sha256": "ad312b90f6d46ec321e00efd6fd2f97fdd1d9e8e72ea48a85df650e3b9e46307",
+      "size_bytes": 22375,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s6.pool_hist.npy",
+      "sha256": "d84da92c7f1968cdfd1e28956c30c02ae1df2591c4eacfee3aa9efd1e9e4ce2a",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s6.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s6.json",
+      "sha256": "4b23ab2803d49c47ffa060679efd9789207a7f650b1d96dd47c619236dfbbaf7",
+      "size_bytes": 22340,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s7.pool_hist.npy",
+      "sha256": "3ee373a502e4695247e6059f70dfcf3bf9e526f67c99e32e063dabda512c934a",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DL_D_s7.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DL_D_s7.json",
+      "sha256": "b346ebcfc994b8ee8baa57a2c73b4923eeab989313e25d20b1020f82b287efc4",
+      "size_bytes": 19214,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s17.pool_hist.npy",
+      "sha256": "0c5b5362229d2835df77f2d98272dcab4b33e7e8cc3672e0fc39b6082f262e3f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s17.json",
+      "sha256": "bba3bbc16b1e0ca387939676643976696fd5a6b0a6a22a58f4a346102d0773c1",
+      "size_bytes": 23017,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s42.pool_hist.npy",
+      "sha256": "c04a728b2fbb2201981ec2dde1dac34bf97a4be794863eed317c1d974704c05f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s42.json",
+      "sha256": "6dbaa4b03778b43a60e143ea7adb78a4094a257a0d5780103720d2c895b2703e",
+      "size_bytes": 23474,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s123.pool_hist.npy",
+      "sha256": "64db768d3f93957e5d9f93de8fe3db25eba0a55dee0c620ea1131edfbe1d8710",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s123.json",
+      "sha256": "84663b14b3dd480f2c819afa58d983667d98a26b9f6a2824fd7fa2208625d442",
+      "size_bytes": 22376,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s1.pool_hist.npy",
+      "sha256": "3d2a01da9e078dc0342a56c525388a0175d7c8b108bff1786d3bbc927fde2114",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s1.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s1.json",
+      "sha256": "6ef194085d5cf72bceefb67a45485512751ceb1d2f912f1ff077fc40b54a303e",
+      "size_bytes": 23433,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s2.pool_hist.npy",
+      "sha256": "0336b71936bcafd4ed8f34719772dd23a030e8d993941844d8c2717fe554229d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s2.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s2.json",
+      "sha256": "66951726c452371a936ea24356c14bf26e802d06e2f0b5f0c0649c39fa6147a2",
+      "size_bytes": 23520,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s3.pool_hist.npy",
+      "sha256": "fc79a6e724dcd9f9991054a5937cf29d396e9c44680a5e63a87f141a31247e2c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s3.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s3.json",
+      "sha256": "3e330530653accdde4d2093d5976ebc379df4e36fa41265ab43d72dae1f4f381",
+      "size_bytes": 23197,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s4.pool_hist.npy",
+      "sha256": "98911930a19c17bdebdff4e849a1fedc6f082d6c1092ad81d2d76f58023e264c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s4.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s4.json",
+      "sha256": "9be7b954c71f6bbeebe27df7504d02263c372618ed96e30e24067431b0f82987",
+      "size_bytes": 22562,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s5.pool_hist.npy",
+      "sha256": "91d22d1e2162b39200770e3bc899f5e0408d079ecc0b98cf3a5bee36ca82b9bf",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s5.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s5.json",
+      "sha256": "e84041db7caffdb7e0b2b1850122ab1309c84fc91189eb443f64b1feabb48bcc",
+      "size_bytes": 23335,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s6.pool_hist.npy",
+      "sha256": "29b06c198f4e7e3ac5e21c41212cd4899f28b0e60b363b6085b1c0983c242d9e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s6.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s6.json",
+      "sha256": "a842841272a17a89a988c430a2fb48573df6a9e4f73cfd1c3fb84877ff64a8df",
+      "size_bytes": 23519,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s7.pool_hist.npy",
+      "sha256": "9832fe3d0dfcb2a73aa57ff01e74c71b9c398243b0d5b22968824e7e027d2057",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_A_s7.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_A_s7.json",
+      "sha256": "d4bbfbadf39508714ff2c9bae3561d49f2fb4fb54bba180ab328103e57b6269e",
+      "size_bytes": 23380,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s17.pool_hist.npy",
+      "sha256": "5c243891e51270c78874bf810c05debed85532072e5d43827b5d9da2f8b2991f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s17.json",
+      "sha256": "1ba122f25f6558c78ad19c4a6a775f6c2fe97d254226710bb748cd29b93f9eb2",
+      "size_bytes": 15814,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s42.pool_hist.npy",
+      "sha256": "5cb54e7b3fdf5e443662c69db40e99e2178730ac99eed6e835488cbefd499355",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s42.json",
+      "sha256": "71d8346cb0335ec29cb4856df1e84492fae0195f249d31a79463b4b6eb153e7c",
+      "size_bytes": 20292,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s123.pool_hist.npy",
+      "sha256": "58e11cbd3642c782b1633d61026f308748b69de3877caa446faca4b6a9eba69c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s123.json",
+      "sha256": "78d8cde458b1f4def2e218ad693ee07e6febbd13a324f0d4863270a9d3dca1a9",
+      "size_bytes": 21624,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s1.pool_hist.npy",
+      "sha256": "4c4489931e1deaf73087bb9eb769ff053888accc560d33087341ddd48768c395",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s1.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s1.json",
+      "sha256": "478557afcadb2c37e07c836e2d72e5f816eca61e79dc68895673efb0d5ce9798",
+      "size_bytes": 23405,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s2.pool_hist.npy",
+      "sha256": "82cd20cd8cc5ced76b7cd057ad46686d5f6b068e8623b0c63e9d0afe40ead820",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s2.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s2.json",
+      "sha256": "6a5b8a240f011c0fddfe67c87324828054509ca8dda920e6d7cb3625dcc561ed",
+      "size_bytes": 18656,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s3.pool_hist.npy",
+      "sha256": "ef0d01524fb8c692cad49fb9c8f10bfe5855b5646fef801fae88667d2a433dd2",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s3.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s3.json",
+      "sha256": "5a8b8d5cb0e1cebb0f630d09e487f8e37eb92b6a4bc6d78aed2fc5fd0b2ef5ac",
+      "size_bytes": 21007,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s4.pool_hist.npy",
+      "sha256": "2ebd85c2c8bd56e87626f6b54d24834009666d82dc5c1e06fdf7cd6a6fab57c6",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s4.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s4.json",
+      "sha256": "085deff278c0a266c7c7be52341dddec05d3c1f73192bf40a3cc28cbecec207e",
+      "size_bytes": 14157,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s5.pool_hist.npy",
+      "sha256": "acae75b1b2e58e397b0df70501ebf8a2bd9a91e13dbc6b8ef74b512c2967a87d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s5.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s5.json",
+      "sha256": "82c8a2d5474b9203063ea9e1be6aa1f5ef91e66af1016841e61c4abe65dc4b7c",
+      "size_bytes": 20532,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s6.pool_hist.npy",
+      "sha256": "405b848b79359787f2e23f7baf7cc16a9c7a6516723e6235f518f85b7e2f9ca4",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s6.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s6.json",
+      "sha256": "feee417bb4bb0a3e8e98ef5da2234feafa4c8c2ba1478552d517b3715b953682",
+      "size_bytes": 21048,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s7.pool_hist.npy",
+      "sha256": "ae68ca48a0c47d577412824739acf139102d5f19a1bd3b9efb4d7dffb766222e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_B_s7.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_B_s7.json",
+      "sha256": "29aafe2ab05bd173dbcdc49f09a95ef5fd7586ce07e059e88dbd0b1bf0759b3f",
+      "size_bytes": 18687,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s17.pool_hist.npy",
+      "sha256": "5d25955fb96a8fd8e7f001c2eeab1666c02b9aa9a2d4577d98798cb307764173",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s17.json",
+      "sha256": "fded97497a119e6b84c44a2c5fbd6312ae1f858df77926adffd2e2d20e888374",
+      "size_bytes": 22933,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s42.pool_hist.npy",
+      "sha256": "5c4a23b57061a61521714023fa54d59547bbe7b4b68ac7cdd73348f3b1ae14e3",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s42.json",
+      "sha256": "089b0f9a66f73cffe2b27d101a607d69fe8fea967a27f392fdbbdb2703d227ea",
+      "size_bytes": 23253,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s123.pool_hist.npy",
+      "sha256": "7ad029383a2b0f3c9499799d4096fc1c3cd68b81b186632a5e3f2788d54a4026",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s123.json",
+      "sha256": "ac46dc6a48a8bf63dc202511f79e601558956e116458c9025d4af28d08a33a56",
+      "size_bytes": 22523,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s1.pool_hist.npy",
+      "sha256": "05bba93bc555c76552e0b06686b2335cf07ca41a5fb53ec00d4b4a820d7f47ee",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s1.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s1.json",
+      "sha256": "287469b38b2a00103637a356f8e18abec4c363fac6e8e293534f2c2ca61c469f",
+      "size_bytes": 22431,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s2.pool_hist.npy",
+      "sha256": "eaa21b9ac06e9ba646f17ea6e56661b2177c42d53760160590f14fda76619d29",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s2.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s2.json",
+      "sha256": "49008ec5167930d0b43f0ed0486780ec0672289b8e91ffa39b26401cc946cdb2",
+      "size_bytes": 20137,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s3.pool_hist.npy",
+      "sha256": "80c7715aed4a1e93f9847fd5726b140a09401cc947e4e5453513d8e11aafd910",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s3.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s3.json",
+      "sha256": "5dbc9a56e91a7a056f38f5805222809597cec0f694446fa6a2948897aa1fab62",
+      "size_bytes": 22880,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s4.pool_hist.npy",
+      "sha256": "19d591733c123a85b91cb129326e628ad181365ab06920f1353938564be14287",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s4.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s4.json",
+      "sha256": "3e0d8155174fd23edd358c48675b30a829d887c4b81c40344a0ea09e70e429e4",
+      "size_bytes": 22830,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s5.pool_hist.npy",
+      "sha256": "aeb406c2de4a2e3c31b4e37e14756cab0e05892b6eb90ef3c4e6b4f847be680e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s5.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s5.json",
+      "sha256": "d34b25168971314289421e9e76984df1d4680453dde2c434819b4278df1d298d",
+      "size_bytes": 21604,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s6.pool_hist.npy",
+      "sha256": "09a6ff84149c465d012c26a17ea3ad5fd72dfbde400508dcea054b4b8929000c",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s6.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s6.json",
+      "sha256": "aa4adadc57afeff82a6116a2558ecd7a85c3cf63bd40e50de78c6116fd00798e",
+      "size_bytes": 19865,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s7.pool_hist.npy",
+      "sha256": "39c763a89a9314c1627bd5493a1ff73b39f857d75a561f39652afdeb9b086d6a",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_C_s7.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_C_s7.json",
+      "sha256": "9c64d367144a313e944a3972d91a70c64bf6904efad096e52a46f3d4c71cc08a",
+      "size_bytes": 23334,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s17.pool_hist.npy",
+      "sha256": "4dac8626f70bb4954f1f5d3cc32db7cd43b8b952cb8280ce882bb275c8f474f6",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s17.json",
+      "sha256": "5f818b370486c34be98d471a5885c7e319fa9b93c90e9c6e5d338d23be83dc99",
+      "size_bytes": 21348,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s42.pool_hist.npy",
+      "sha256": "319806ad468078cd82494cdb600a168ff4c17e281e939c37384cf405a8f5119d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s42.json",
+      "sha256": "d0ad5a4201c2945831a6ba7f0ea06fc58efb595eeab8afcd92ff9a52fd913e4e",
+      "size_bytes": 21031,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s123.pool_hist.npy",
+      "sha256": "d1e5f1080f2d477b2eb0f2414f8f873e65572eef3513f13c1b49ace894325fa4",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s123.json",
+      "sha256": "9bad34979f34c1b53aa3aa8724b3b7516055830c8b8c6e6a8aa5933367cdb355",
+      "size_bytes": 16551,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s1.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s1.pool_hist.npy",
+      "sha256": "ff0ecbe92e59717b6c823c534fc9e3f0bff30e483c4668d53dd12899acea5794",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s1.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s1.json",
+      "sha256": "561e1ad365809f9a4b7789c0450a5c7c7db7e90205147e32dda96a175aab80e9",
+      "size_bytes": 20675,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s2.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s2.pool_hist.npy",
+      "sha256": "3a3734964adea762bdd5b7872540743a8892abc7b5f0f0392fe3d68c00289c35",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s2.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s2.json",
+      "sha256": "a0f26224e8428c66a5719084c5be96c16e00f04f3f123dfcee2148d320189111",
+      "size_bytes": 20247,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s3.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s3.pool_hist.npy",
+      "sha256": "27108f1e613dab0a0236cde52dc7cf01b1c97482067d9bd1eaac1169f5c034f5",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s3.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s3.json",
+      "sha256": "26cb39c0039a549161930ac201ead0325b19b82538759a17de097c04384bc703",
+      "size_bytes": 18876,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s4.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s4.pool_hist.npy",
+      "sha256": "3296e5e8ef1bd466cc9245ddcc81d756753c77ad7d03e09f228201e51e461c11",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s4.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s4.json",
+      "sha256": "041f919e2d1f8ff48fc53783964f6939b44a6a20b2eba8702dea5b10c44a5940",
+      "size_bytes": 20951,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s5.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s5.pool_hist.npy",
+      "sha256": "219c2b686616c68677750be64ef9f9820bf6b7338e981f82804111aa57b4f1ed",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s5.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s5.json",
+      "sha256": "a7c1e6ab31ce7016f39a3feba980dc99a5c00dce2032e22a1fe9141d6e9b4d91",
+      "size_bytes": 21515,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s6.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s6.pool_hist.npy",
+      "sha256": "03750ce3c7d47debfc0b94c407b2813fd19565526c07b8cb934b4872553eff6e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s6.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s6.json",
+      "sha256": "c7db745760da4f5733557988fa68f78909a1e1b7a1de9ed815ab6c52f3b83e0d",
+      "size_bytes": 19472,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s7.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s7.pool_hist.npy",
+      "sha256": "96b273f99a83769512888b2d336bb4b5390f08febbe0eca9fec33d4dbceb489a",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_SF_D_s7.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_SF_D_s7.json",
+      "sha256": "b4ed4a910172f1756d5dd9189ca5ddd2da43af90040c8c04fdc16794e859f6bd",
+      "size_bytes": 19168,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_A_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_A_s17.pool_hist.npy",
+      "sha256": "ccbdd1d841f77dbe3f6f896654db6fa407ce1b7a9c8bf4cad5297c4b6800a365",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_A_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_A_s17.json",
+      "sha256": "31e48fd2a0ebe5f19fb343fe2bb308c556d3e7ec340bef8f3481270156c8d4a0",
+      "size_bytes": 23156,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_A_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_A_s42.pool_hist.npy",
+      "sha256": "20edac58e0b99f8ffdbb831f5240d85a636fa119ac32b19dcb8d98b5a36f474a",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_A_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_A_s42.json",
+      "sha256": "1e912b5b757e521d27b8ed561df40d42e2e3a62685b720168d50d2ac084a48c6",
+      "size_bytes": 23016,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_A_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_A_s123.pool_hist.npy",
+      "sha256": "ebb0df05f04a0bb8036bece605726d76c0508d5344230cc0f42829280c562f0b",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_A_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_A_s123.json",
+      "sha256": "241967859e89618b615dbf612d568c44ca3c651121901cbc62cbd6592cd571d6",
+      "size_bytes": 23078,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_B_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_B_s17.pool_hist.npy",
+      "sha256": "beda4c3dc19a9467d858f5a3414136476211884422a6138354d149fefb1fc250",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_B_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_B_s17.json",
+      "sha256": "df2e9ac3dc2f10462e2b9c46ad0d800fae6861bbdd9d1bd28a7ff1c6f7e25e51",
+      "size_bytes": 23922,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_B_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_B_s42.pool_hist.npy",
+      "sha256": "e657c4d3440d4b7a3f29711b792570874da0dfaff85c1bb20f4097014fd5e577",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_B_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_B_s42.json",
+      "sha256": "b4448328da5511008b4014a43b1ff9e0b680b51b989dc940be8cd11c812960d7",
+      "size_bytes": 23947,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_B_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_B_s123.pool_hist.npy",
+      "sha256": "142a18fa78d6ae27bc4801bf69cea5dba2f98a3704b5593b638d9c76a5501793",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_B_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_B_s123.json",
+      "sha256": "b4a148ea8a2892dac4de33105bc92484188064af2c7e9ecdd9c56b4eb920997e",
+      "size_bytes": 23935,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_C_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_C_s17.pool_hist.npy",
+      "sha256": "1d3f3f9585b59baf0feac4246f40b56598751ed9cd55c2ba767fb42a53baf860",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_C_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_C_s17.json",
+      "sha256": "34820bd693b03e1c13d9f741a023fb855a3f3c8532934401ea46f3cd8fe09e34",
+      "size_bytes": 23387,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_C_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_C_s42.pool_hist.npy",
+      "sha256": "dae4af6bc4293f1a4d03967d6054481f4264601f2cb54fed3212bef8b4bcd2eb",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_C_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_C_s42.json",
+      "sha256": "e9424a53c5afa6a0cc511f9e13c148320197b7e3ca1265c2711e84f742bcd8dd",
+      "size_bytes": 23420,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_C_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_C_s123.pool_hist.npy",
+      "sha256": "9a58c07b14e4cae5d3fa9bba288ecb36a24f35cfa42208acbfdb49c4babd368f",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_C_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_C_s123.json",
+      "sha256": "c24932c75afeb5cc2dcdf4445a0e80b718558352977c17f3429159f7a631ad6f",
+      "size_bytes": 23411,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_D_s17.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_D_s17.pool_hist.npy",
+      "sha256": "6b61e072a20b87b029c51e6b2d5eb555c4e682b0a634c46f5850503fe541405e",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_D_s17.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_D_s17.json",
+      "sha256": "b1183dbce2fff6676a963d7285eee454cbf5c9c4c23c1307ff6055001ad785f3",
+      "size_bytes": 22692,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_D_s42.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_D_s42.pool_hist.npy",
+      "sha256": "cdcb3b3e88108fc860033f5052b5d3584090137e4d0a53f1c740cc8c910c1b8d",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_D_s42.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_D_s42.json",
+      "sha256": "5f7585da0e45d1850cf53da92142ce3a727fe0902c5236b34597993d153d9e96",
+      "size_bytes": 22638,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_D_s123.pool_hist.npy",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_D_s123.pool_hist.npy",
+      "sha256": "2f6d880f49025573840723d831f2d338cec90c07f74ba8c6eb938a707f01b008",
+      "size_bytes": 64128,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/lx/pretest/LX_DINO_sat_D_s123.json",
+      "destination": "assets/formal_runtime/lx/pretest/LX_DINO_sat_D_s123.json",
+      "sha256": "591cb2d4c59302db38b94ebb7caa52d16dd2245881001408691caa742d4cc109",
+      "size_bytes": 22677,
+      "baseline_status": "current_hash_only_no_frozen_baseline",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/longxi_probe/probe.json",
+      "destination": "pipeline/longxi_probe/probe.json",
+      "sha256": "0082f2e5e16d13ea59bc1314c3f07963b803c3cd7652db3ef5a2b03a6f9daebf",
+      "size_bytes": 10638,
+      "baseline_status": "matches_frozen_hash",
+      "status": "moved_verified"
+    },
+    {
+      "source": "/root/autodl-tmp/supervisor_pilot/longxi_probe/probe_masked.json",
+      "destination": "pipeline/longxi_probe/probe_masked.json",
+      "sha256": "4cbd2e2d77cf74a6cb85a8c592cc57018eaca7da518fcb1d69bcdc50bb871f3d",
+      "size_bytes": 469,
+      "baseline_status": "matches_frozen_hash",
+      "status": "moved_verified"
+    }
+  ],
+  "timestamp_utc": "2026-12-09T22:34:39.623334+00:00",
+  "completed_utc": "2026-12-09T22:34:39.676330+00:00"
+}

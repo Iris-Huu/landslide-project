@@ -1,0 +1,57 @@
+{
+ "kind": "farft",
+ "arch": "deeplab",
+ "unit": "B",
+ "seed": 2,
+ "base": "LX_DL_B_s2",
+ "draw": "far_d1",
+ "blocks": [
+  [
+   11,
+   8
+  ],
+  [
+   14,
+   8
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   0,
+   9
+  ]
+ ],
+ "updates": 100,
+ "adabn": true,
+ "near_job": "ft_DL_B_s2_k4d1",
+ "job": "far_DL_B_s2_far_d1",
+ "prereg_sha256": "52b5864be1af31a0cb2e4bbc121d54ed3aeadcf59e7e6f15964598e177f4842d",
+ "started_utc": "2026-12-08T17:19:13.780498+00:00",
+ "split": "test",
+ "n_train_tiles": 69,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.048701847002691194,
+  "pred_true@0.5": 0.06344218081406038,
+  "ap": 0.47741683727377565,
+  "oracle_iou": 0.3414955423254875,
+  "true_pos": 0.1283264574797257
+ },
+ "after_adabn": {
+  "iou@0.5": 0.23105982801732025,
+  "pred_true@0.5": 0.6305706099846812,
+  "ap": 0.33457557012552613,
+  "oracle_iou": 0.2814443661621424,
+  "true_pos": 0.1283264574797257
+ },
+ "band_opened": true,
+ "hist_sha256": {
+  "after": "96fd6473c804d6454aa1b72fb7b91b220d89dbb2e70ea70ab6a6d3af303e5f1a",
+  "adabn": "ef3acefd157c3d1f9bfd58f1580aea7c712b0d2d179387dac61592906def95a5"
+ },
+ "minutes": 1.46,
+ "finished_utc": "2026-12-08T17:20:41.191243+00:00"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "per_source_seed": {
+    "models": 5,
+    "evaluations": 13
+  },
+  "reused_models": 10,
+  "reused_evaluations": 26,
+  "new_training": 20,
+  "new_evaluations": 52,
+  "new_models_initial_order_geometry_equal_per_seed": true,
+  "seed17_trajectory": "reconstructed from deterministic code; no observed trajectory log in prior runs",
+  "valid_support_and_positive_counts_same_within_each_source": true,
+  "no_positive_prediction_precision_null_checked": true,
+  "undefined_precision_evaluations": 4,
+  "training_histories_saved": 20,
+  "scope": "stored result validation only; no new model evaluation"
+}

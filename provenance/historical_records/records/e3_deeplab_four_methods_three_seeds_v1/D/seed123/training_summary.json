@@ -1,0 +1,71 @@
+{
+  "successful_updates": 200,
+  "checkpoint_sha256": "b94d3fb8fd88862ce101bd880e26230067ab4314cf0b5d32fe0f0bb5c56ff32d",
+  "source_trace_sha256": "0429199cb53b9fd91585131e8ea9403a939857f8aa2d5c1c8cff3cfcebf23c5d",
+  "student_bn_unchanged": true,
+  "history": [
+    {
+      "updates": 50,
+      "source_loss_mean": 0.6425679534673691,
+      "target_or_mixed_loss_mean": 0.7306932181119918,
+      "teacher_valid": 104041281,
+      "retained_positive": 60538,
+      "retained_negative": 100029930,
+      "bn_unchanged": true,
+      "source_contribution": 50044758,
+      "target_contribution": 52222180,
+      "target_positive_contribution": 24621,
+      "target_negative_contribution": 52197559,
+      "ignored_pixels": 2590662
+    },
+    {
+      "updates": 100,
+      "source_loss_mean": 0.5810519397258759,
+      "target_or_mixed_loss_mean": 0.5982943519949913,
+      "teacher_valid": 103918024,
+      "retained_positive": 163272,
+      "retained_negative": 100911184,
+      "bn_unchanged": true,
+      "source_contribution": 55266722,
+      "target_contribution": 47806143,
+      "target_positive_contribution": 71096,
+      "target_negative_contribution": 47735047,
+      "ignored_pixels": 1784735
+    },
+    {
+      "updates": 150,
+      "source_loss_mean": 0.5373259788751602,
+      "target_or_mixed_loss_mean": 0.46396904200315475,
+      "teacher_valid": 104157229,
+      "retained_positive": 335575,
+      "retained_negative": 101478030,
+      "bn_unchanged": true,
+      "source_contribution": 53061686,
+      "target_contribution": 50270934,
+      "target_positive_contribution": 144058,
+      "target_negative_contribution": 50126876,
+      "ignored_pixels": 1524980
+    },
+    {
+      "updates": 200,
+      "source_loss_mean": 0.5005216985940933,
+      "target_or_mixed_loss_mean": 0.41196530401706694,
+      "teacher_valid": 104018681,
+      "retained_positive": 381622,
+      "retained_negative": 101923243,
+      "bn_unchanged": true,
+      "source_contribution": 57242366,
+      "target_contribution": 46400093,
+      "target_positive_contribution": 176787,
+      "target_negative_contribution": 46223306,
+      "ignored_pixels": 1215141
+    }
+  ],
+  "access": {
+    "target_train": 9600,
+    "source": 29392,
+    "validation": 1136,
+    "denied": 1,
+    "probe": true
+  }
+}

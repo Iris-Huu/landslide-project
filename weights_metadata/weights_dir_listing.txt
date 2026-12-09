@@ -1,0 +1,6 @@
+total 4
+drwxr-xr-x  5 root root   66 Dec  2 06:00 .
+drwxr-xr-x 15 root root 4096 Dec  2 06:54 ..
+drwxr-xr-x  4 root root  153 Nov 28 08:18 dinov3
+drwxr-xr-x  2 root root   62 Dec  2 06:08 mit_b2
+drwxr-xr-x  2 root root   43 Dec  1 05:00 resnet50

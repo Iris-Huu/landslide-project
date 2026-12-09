@@ -1,0 +1,83 @@
+{
+ "addendum_sha256": "9a0eb770129cb1b4d8d9cfdf0ce02697d5bf4c44f87fe789aa60934f44ff7b46",
+ "missing_jobs": [],
+ "diverged_jobs": [],
+ "access": {
+  "n_opened": 72,
+  "first_opened_utc": "2026-12-08T17:44:28.551267+00:00",
+  "last_opened_utc": "2026-12-08T17:57:31.222926+00:00",
+  "opened_without_result": []
+ },
+ "cells": {
+  "DL": {
+   "planned_pairs": 15,
+   "base_0.5": 0.060847973609869634,
+   "A_0.5": 0.30620077014487296,
+   "median_near_ft": 0.19272024880215816,
+   "median_far_ft": 0.2638086853447938,
+   "median_A_near_ft": 0.23299313693848894,
+   "median_thr_only": 0.1608871671405164,
+   "median_near_ap": 0.30813507700405507,
+   "median_far_ap": 0.3289269860035225,
+   "median_base_ap": 0.2383673618120921,
+   "median_near_pred_true": 1.7096582499474031,
+   "rule1": {
+    "median_diff": 0.04378515720325976,
+    "share_pos_planned": 0.7333333333333333,
+    "ft_better": false
+   },
+   "rule2": {
+    "decision": "unclear",
+    "median_diff": 0.0073365719752123415,
+    "share_pos_planned": 0.6,
+    "share_neg_planned": 0.4,
+    "share_within_planned": 0.6666666666666666,
+    "n": 15
+   },
+   "rule3": {
+    "median_diff": -0.04684628191197954,
+    "share_pos_planned": 0.4,
+    "near_better": false
+   }
+  },
+  "SF": {
+   "planned_pairs": 9,
+   "base_0.5": 0.05693320838927888,
+   "A_0.5": 0.2721912237131409,
+   "median_near_ft": 0.30072342694632065,
+   "median_far_ft": 0.21872778339068377,
+   "median_A_near_ft": 0.32581421715961945,
+   "median_thr_only": 0.2323410919024821,
+   "median_near_ap": 0.4410077002484781,
+   "median_far_ap": 0.3202143356135782,
+   "median_base_ap": 0.3659088844179819,
+   "median_near_pred_true": 0.720272100808699,
+   "rule1": {
+    "median_diff": 0.07030892019539828,
+    "share_pos_planned": 0.7777777777777778,
+    "ft_better": false
+   },
+   "rule2": {
+    "decision": "unclear",
+    "median_diff": 0.03196368967582358,
+    "share_pos_planned": 0.7777777777777778,
+    "share_neg_planned": 0.2222222222222222,
+    "share_within_planned": 0.5555555555555556,
+    "n": 9
+   },
+   "rule3": {
+    "median_diff": 0.053052629059786416,
+    "share_pos_planned": 1.0,
+    "near_better": true
+   }
+  }
+ },
+ "reading": {
+  "rule1_cells": 0,
+  "rule1": "\u672a\u590d\u73b0",
+  "rule2_cells_small_difference": 0,
+  "rule2": "\u672a\u590d\u73b0",
+  "rule3_cells": 1,
+  "rule3": "\u90e8\u5206\u590d\u73b0"
+ }
+}

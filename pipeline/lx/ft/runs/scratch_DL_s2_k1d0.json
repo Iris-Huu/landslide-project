@@ -1,0 +1,29 @@
+{
+ "kind": "scratch",
+ "arch": "deeplab",
+ "seed": 2,
+ "draw": "k1d0",
+ "k": 1,
+ "cols": [
+  5
+ ],
+ "updates": 400,
+ "job": "scratch_DL_s2_k1d0",
+ "prereg_sha256": "dbed9664730f8010bee4a9b0dc8b31bb46c1c64adc8ed17b6c99af8d2e415551",
+ "started_utc": "2026-12-07T16:54:09.770331+00:00",
+ "n_train_tiles": 10,
+ "updates_done": 400,
+ "diverged": false,
+ "test_opened": true,
+ "threshold_k_blocks": 0.49,
+ "threshold_bin": 1645,
+ "test_iou@0.5": 0.2814579446016582,
+ "test_pred_pos@0.5": 0.35619988648787787,
+ "test_iou@k_threshold": 0.2782926353005825,
+ "test_pred_pos@k_threshold": 0.36243534088134766,
+ "test_true_pos": 0.1283264574797257,
+ "minutes": 1.65,
+ "finished_utc": "2026-12-07T16:55:49.658474+00:00",
+ "hist_sha256": "2503d49b120195572eeca452da8a74238d640401b94372cfb1c50b32509042b9",
+ "split": "test"
+}

@@ -1,0 +1,586 @@
+{
+ "site": "Moxitaidi",
+ "addendum": "confirmatory test B (replication of the Longxi few-label results)",
+ "status": "frozen",
+ "frozen_utc": "2026-12-08T17:22:38.727741+00:00",
+ "main_prereg_sha256": "baba5a485f50fc141979df4c23f74d15892fffa61c0294ce6a9d14bd1d1ad729",
+ "test_top_px": 16896,
+ "val_bottom_px": 16384,
+ "train_bottom_px": 13056,
+ "draws": {
+  "near_d0": {
+   "region": "val",
+   "blocks": [
+    [
+     16,
+     10
+    ],
+    [
+     17,
+     10
+    ],
+    [
+     18,
+     12
+    ],
+    [
+     16,
+     11
+    ]
+   ],
+   "dist_to_test_px": [
+    2735,
+    1902,
+    1069,
+    2735
+   ],
+   "labelled_px": 2223890,
+   "labelled_pos_px": 217200
+  },
+  "near_d1": {
+   "region": "val",
+   "blocks": [
+    [
+     17,
+     11
+    ],
+    [
+     19,
+     13
+    ],
+    [
+     18,
+     13
+    ],
+    [
+     16,
+     11
+    ]
+   ],
+   "dist_to_test_px": [
+    1902,
+    236,
+    1069,
+    2735
+   ],
+   "labelled_px": 2147778,
+   "labelled_pos_px": 280100
+  },
+  "near_d2": {
+   "region": "val",
+   "blocks": [
+    [
+     19,
+     11
+    ],
+    [
+     19,
+     12
+    ],
+    [
+     18,
+     13
+    ],
+    [
+     18,
+     12
+    ]
+   ],
+   "dist_to_test_px": [
+    236,
+    236,
+    1069,
+    1069
+   ],
+   "labelled_px": 2119330,
+   "labelled_pos_px": 232194
+  },
+  "far_d0": {
+   "region": "train",
+   "blocks": [
+    [
+     7,
+     6
+    ],
+    [
+     7,
+     2
+    ],
+    [
+     6,
+     6
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "dist_to_test_px": [
+    10232,
+    10232,
+    11065,
+    15230
+   ],
+   "labelled_px": 2236574,
+   "labelled_pos_px": 97997
+  },
+  "far_d1": {
+   "region": "train",
+   "blocks": [
+    [
+     7,
+     4
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ],
+    [
+     6,
+     3
+    ]
+   ],
+   "dist_to_test_px": [
+    10232,
+    16063,
+    15230,
+    11065
+   ],
+   "labelled_px": 2468497,
+   "labelled_pos_px": 203896
+  },
+  "far_d2": {
+   "region": "train",
+   "blocks": [
+    [
+     5,
+     1
+    ],
+    [
+     6,
+     1
+    ],
+    [
+     6,
+     5
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   "dist_to_test_px": [
+    11898,
+    11065,
+    11065,
+    10232
+   ],
+   "labelled_px": 2442424,
+   "labelled_pos_px": 489032
+  }
+ },
+ "n_near_candidates": 11,
+ "n_far_candidates": 22,
+ "collapsed_val_pred_true": {
+  "E2_DL": 0.13630482380904788,
+  "E2_SF": 0.25939679067932914
+ },
+ "n_jobs": 72,
+ "n_jobs_by_kind": {
+  "near": 24,
+  "far": 24,
+  "Anear": 24
+ },
+ "base_models": [
+  {
+   "id": "E2_DL_D_s17",
+   "family": "E2_DL",
+   "unit": "D",
+   "seed": 17,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/D/seed17.pt",
+   "checkpoint_sha256": "48bf682403afc6bc17ae01d724a560754705a6fccca21cc76bbf167bb82dd086",
+   "source_prior": 0.067,
+   "val_threshold": 0.06
+  },
+  {
+   "id": "E2_DL_A_s17",
+   "family": "E2_DL",
+   "unit": "A",
+   "seed": 17,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/A/seed17.pt",
+   "checkpoint_sha256": "e2d7784a9180377d2ad86e20f8e6013f202952562808abb890a9d4f9e43e1892",
+   "source_prior": 0.0875,
+   "val_threshold": 0.27
+  },
+  {
+   "id": "E2_DL_D_s42",
+   "family": "E2_DL",
+   "unit": "D",
+   "seed": 42,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/D/seed42.pt",
+   "checkpoint_sha256": "63b82836a4ec0f9c3cfdf2b64256196c313c377bdc96275e4bc0fb79580d94eb",
+   "source_prior": 0.067,
+   "val_threshold": 0.04
+  },
+  {
+   "id": "E2_DL_A_s42",
+   "family": "E2_DL",
+   "unit": "A",
+   "seed": 42,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/A/seed42.pt",
+   "checkpoint_sha256": "e56f9cbd9c3b66ea0c9ef84dfcf14ff4bb8f2271cd5713c33d14cdfd3fef3015",
+   "source_prior": 0.0875,
+   "val_threshold": 0.05
+  },
+  {
+   "id": "E2_DL_D_s123",
+   "family": "E2_DL",
+   "unit": "D",
+   "seed": 123,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/D/seed123.pt",
+   "checkpoint_sha256": "253d92f18b4902547df347dfb70167901e21a105e0f26d575773048168affe0b",
+   "source_prior": 0.067,
+   "val_threshold": 0.045
+  },
+  {
+   "id": "E2_DL_A_s123",
+   "family": "E2_DL",
+   "unit": "A",
+   "seed": 123,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/A/seed123.pt",
+   "checkpoint_sha256": "67ccdcf04afc31e17bb86f9f6948d66fc54a8e0755f7be9cbebe355033b869e5",
+   "source_prior": 0.0875,
+   "val_threshold": 0.295
+  },
+  {
+   "id": "E2_DL_D_s1",
+   "family": "E2_DL",
+   "unit": "D",
+   "seed": 1,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/D/seed1.pt",
+   "checkpoint_sha256": "3d0b17ed94fca0b2a83e6cb9a9fad4965c77f8b0ea90d7c05e29a9c1a86d1906",
+   "source_prior": 0.067,
+   "val_threshold": 0.02
+  },
+  {
+   "id": "E2_DL_A_s1",
+   "family": "E2_DL",
+   "unit": "A",
+   "seed": 1,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/A/seed1.pt",
+   "checkpoint_sha256": "997aa92be3ae72b077f12f77fdc1e7c8b4db023de885a7d9cea009b1bb24484c",
+   "source_prior": 0.0875,
+   "val_threshold": 0.125
+  },
+  {
+   "id": "E2_DL_D_s2",
+   "family": "E2_DL",
+   "unit": "D",
+   "seed": 2,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/D/seed2.pt",
+   "checkpoint_sha256": "53b3d7fbb594b1c197eb09b10cd0f0d2562154d5fe81271f5e91601aba26b930",
+   "source_prior": 0.067,
+   "val_threshold": 0.025
+  },
+  {
+   "id": "E2_DL_A_s2",
+   "family": "E2_DL",
+   "unit": "A",
+   "seed": 2,
+   "arch": "deeplab",
+   "checkpoint": "formal/ckpt/E2_DL/A/seed2.pt",
+   "checkpoint_sha256": "4b42fdb4211ee348fa1458fcada4b908d2dee527bdac814d42b740276d556aff",
+   "source_prior": 0.0875,
+   "val_threshold": 0.095
+  },
+  {
+   "id": "E2_SF_D_s17",
+   "family": "E2_SF",
+   "unit": "D",
+   "seed": 17,
+   "arch": "segformer",
+   "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/D/seed17/training/last.pt",
+   "checkpoint_sha256": "025e29b80d2cde56fd02246a1a48760f976d83ae88829479209e31b23cd14052",
+   "source_prior": 0.067,
+   "val_threshold": 0.23
+  },
+  {
+   "id": "E2_SF_A_s17",
+   "family": "E2_SF",
+   "unit": "A",
+   "seed": 17,
+   "arch": "segformer",
+   "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_AN237_segformer_formal200_Qo2x6Vtf/seed17/training/last.pt",
+   "checkpoint_sha256": "35cbcb7c2ad5f7336649618449739597219aa97b8ffebe9e446e1451eeb2fccc",
+   "source_prior": 0.0875,
+   "val_threshold": 0.17
+  },
+  {
+   "id": "E2_SF_D_s42",
+   "family": "E2_SF",
+   "unit": "D",
+   "seed": 42,
+   "arch": "segformer",
+   "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/D/seed42/training/last.pt",
+   "checkpoint_sha256": "781b59419b4cf90bdbf6fe79926579d8878163febb0c136340678bbafdfa2e46",
+   "source_prior": 0.067,
+   "val_threshold": 0.03
+  },
+  {
+   "id": "E2_SF_A_s42",
+   "family": "E2_SF",
+   "unit": "A",
+   "seed": 42,
+   "arch": "segformer",
+   "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_AN237_segformer_formal200_Qo2x6Vtf/seed42/training/last.pt",
+   "checkpoint_sha256": "551d1b3cff62acdd81c6369bcc8da826e706c5f67b9b12a9430f092309a1b201",
+   "source_prior": 0.0875,
+   "val_threshold": 0.105
+  },
+  {
+   "id": "E2_SF_D_s123",
+   "family": "E2_SF",
+   "unit": "D",
+   "seed": 123,
+   "arch": "segformer",
+   "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/D/seed123/training/last.pt",
+   "checkpoint_sha256": "45d3499d3e9e554d95c3b33f675ffb6359d849d35d323a35bcd8b05a89aa2f78",
+   "source_prior": 0.067,
+   "val_threshold": 0.035
+  },
+  {
+   "id": "E2_SF_A_s123",
+   "family": "E2_SF",
+   "unit": "A",
+   "seed": 123,
+   "arch": "segformer",
+   "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_AN237_segformer_formal200_Qo2x6Vtf/seed123/training/last.pt",
+   "checkpoint_sha256": "b68a7921eab05465f64a73508b1e877a0b5adf9d200e8eb61c4161363a0e316f",
+   "source_prior": 0.0875,
+   "val_threshold": 0.095
+  }
+ ],
+ "rules": {
+  "question": "Do the Longxi few-label results replicate at Moxitaidi on its collapsed cells (DeepLab D, SegFormer D)? (1) fine-tuning on 4 near blocks beats re-choosing only the threshold on them; (2) the target-site model A fine-tuned on the same blocks is within 5 points; (3) near blocks beat far blocks.",
+  "setting": "Moxitaidi component 2; collapsed cells = unit D of E2_DL (seeds 17, 42, 123, 1, 2) and E2_SF (seeds 17, 42, 123; only three exist), validation predicted/true cell means {\"E2_DL\": 0.13630482380904788, \"E2_SF\": 0.25939679067932914}. Near blocks: global 833-px blocks with >= 50 % unique valid coverage by the 71 validation tiles (the validation region lies 512 px above the test tiles); 3 draws of 4, redrawn when none holds landslide pixels (Longxi step-2 rule). Far blocks: training-region (A484) blocks with >= 50 % coverage, >= 1 % landslide pixels and > 10,000 px vertical distance to the test tiles (Longxi test-A rule); 3 draws of 4. Generator seed 20261209.",
+  "recipe": "as Longxi step 2 (mp_common.train_loop): from the checkpoint, 100 updates, Adam 1e-4, batch 8, flips / quarter turns, BCE + Dice on valid pixels inside the drawn blocks, BatchNorm in train mode. Evaluation: the 149 test tiles, fused mosaic and global 833-px blocks (the protocol of the main preregistration, ft_run.fused_block_hist), tile hashes of the main test access log checked.",
+  "threshold_only": "the base model with the threshold chosen on its stored validation histogram (formal/valdry3/hist/<id>__orig.npz) restricted to the drawn blocks (0.005 probability grid, pooled IoU, first maximum), applied to its stored test histogram (formal/test/hist); no new evaluation.",
+  "rule_1": "diff = IoU@0.5(near ft) - IoU(threshold-only, same blocks), pairs = seed x draw; \"fine-tuning better\" if the median diff > 0 and >= 80 % of the planned pairs (DeepLab 15, SegFormer 9) are positive. Replicated if both cells.",
+  "rule_2": "d = IoU@0.5(A near ft) - IoU@0.5(near ft), same arch, seed, draw; margin 0.05; shares over planned pairs: \"A better\" if median d >= 0.05 and >= 80 % d > 0; \"off-target better\" if median d <= -0.05 and >= 80 % d < 0; \"small difference\" if |median d| < 0.05 and >= 80 % |d| < 0.05; otherwise \"unclear\". Replicated (training source matters little after fine-tuning on near blocks) if both cells \"small difference\".",
+  "rule_3": "diff = IoU@0.5(near ft) - IoU@0.5(far ft), same cell, seed, draw index; \"near better\" if the median diff >= 0.05. Replicated if both cells.",
+  "all": "All outcomes are reported; one cell meeting a rule is reported as partial replication. Missing or diverged jobs are not re-run and count as not meeting a rule.",
+  "test_access": "Second use of the Moxitaidi test tiles (main preregistration, 2026-12-07 05:15 UTC). Every job opens them at most once: an atomic marker is written before any test tile is read; a job with a marker never runs again; markers without a result are reported. Nothing is chosen on the test tiles."
+ },
+ "script_sha256": {
+  "cb_run.py": "a094c67a5be8622b2b7092f36036a7f7fd5f9c7bb3294fbb342d768aae466148",
+  "cb_prereg.py": "aef6bafea08d159da7e108f2b847b73941c4e08dc7e00681676ac5aa20b2ec3e",
+  "cb_stats.py": "a91b9304808c29277be08b8416c0cc26a70cfd1f620e1d41ba5ebdc61a79be1f",
+  "cb_queue.sh": "c370365bc28807cde6cc47e0c59eea1951d37a8f682e8ca8f414b67c2a38a6b0",
+  "cb_dry.sh": "f50bbf5e24e22a612c96a40f193e0dd979c310e548a1a109731c3284b4153a1b",
+  "cb_rules.md": "bd20c646af1c018379e424d04065d8ed71878ce89ac0846c7045ccfe2bda4b33",
+  "mp_common.py": "7ebced6ff900e205395592875a3cb097c8f37cb83e9d96bf3ca6dbdd65eb3a0e",
+  "ft_run.py": "073ee919a3d106a8c1a977b65ea65e061a155696660b6a37f226954e22c2b666",
+  "lx_common.py": "fbddcd022e550c302c5fb19acc96078d953fa22e0f9865ba1fc86f250c559762",
+  "lx_train.py": "c10f6c23c490c53593e58d12f12e7e12f40d35e354f703bbeb73c2ff54b8ec90",
+  "pilot.py": "c12ec8c9222c269176e199d0df80edf6632ecfab7c2322923635f03c42da1544",
+  "formal_common.py": "0618922f953e3913ba08008dd84bbc41a0dc68a71aa4f5c6edb08ce24b523667",
+  "formal_test_eval.py": "6767dce9f085943ee11f688bcb2497c445fe031391463900125374125d3c8e70",
+  "formal_stats.py": "5d3e7e708065303cc170a1e8c078e8f0ecaf815c2208944f76f5958b9bd448e9"
+ },
+ "dependency_sha256": {
+  "formal/PREREGISTRATION.json": "baba5a485f50fc141979df4c23f74d15892fffa61c0294ce6a9d14bd1d1ad729",
+  "formal/test/ACCESS_LOG.json": "e3759adbc7fa6a1d393752f55dc589e77e143a633d3296a7827575ec84e982b9",
+  "formal/valdry3/ACCESS_LOG.json": "924cb1597a6b828080db1d431dd1becf30b37bffaee662f7bfcdca7050ec7c3e",
+  "formal/cb/rows.json": "47ae3ba9e4fb8d7fad704599d17a56407509b4e7bb8d22187d8357793542ac47",
+  "formal/cb/jobs.json": "2e114e8116ddac6dba710fda5e537f60cb5d27bd342f43dad3452f28b769423f",
+  "formal/cb/blocks.json": "941d3c975071e74488d71562b5176d4b5d790bbb6278a89ecb835b27a05f4c0e",
+  "/root/autodl-tmp/landslide_project/data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "formal/valdry3/hist/E2_DL_A_s123__orig.npz": "bbc78ea74da455333321aae528c59a98444a705d29a492d282b3058244fa6530",
+  "formal/valdry3/hist/E2_DL_A_s17__orig.npz": "d8743c7a87012f91e5dfb3d99fe4680a4b09e2c09825805bb078a24f3db3fdc1",
+  "formal/valdry3/hist/E2_DL_A_s1__orig.npz": "be938f2516d51805d6cdce68b384103bff7d3cb0f5337066cd5024a0eb215825",
+  "formal/valdry3/hist/E2_DL_A_s2__orig.npz": "7652f809559ae8f0b06df7505130f1472b17288f02a2b0e4dccd4f5ba7449420",
+  "formal/valdry3/hist/E2_DL_A_s42__orig.npz": "cb18cc17ea0471dae2e0a4308fadd6440717292e681d12ca9fe597446c8aac4d",
+  "formal/valdry3/hist/E2_DL_D_s123__orig.npz": "acedb65de203f0b5af9d604eab8e04fb46b91bb5582acd1cb6c56e107b3bb21c",
+  "formal/valdry3/hist/E2_DL_D_s17__orig.npz": "e9512aaf54220b4f6533ee03aa332b0137d47ed1a2dc322e9d89926c4ddd74c4",
+  "formal/valdry3/hist/E2_DL_D_s1__orig.npz": "7bc300d14c1188b7d5de41611ccdec138b939434c03326e3a79e3435f45e24a4",
+  "formal/valdry3/hist/E2_DL_D_s2__orig.npz": "496896578f42e0b85217bd0387268b12153007da98fea43624a74da64ca7505a",
+  "formal/valdry3/hist/E2_DL_D_s42__orig.npz": "ad05dc3f3234cd7c5628600b7fde83cc4ef513ffb644aaf458ce93e167a71d6d",
+  "formal/valdry3/hist/E2_SF_A_s123__orig.npz": "604ade12ec5da3becfc44d0e6055ee7e0399047a312e3a85c379b895ef64d204",
+  "formal/valdry3/hist/E2_SF_A_s17__orig.npz": "a86f5244d873eb030d474f6d0ace851f58ebb32bfbc6dd1b0654b28b6b33d4d4",
+  "formal/valdry3/hist/E2_SF_A_s42__orig.npz": "dd4463171ac9e5b87e9651c3be48112aab57a064383ccefa6bf6e86eb1d13057",
+  "formal/valdry3/hist/E2_SF_D_s123__orig.npz": "65fab6c4e87a9748135e776c393cee91b6705aa351e91b8dcc45383d73b0e166",
+  "formal/valdry3/hist/E2_SF_D_s17__orig.npz": "209a13db2be731e6fe0777342c2709a313a91c649f7d8f5bb7a1f1987d7bccbd",
+  "formal/valdry3/hist/E2_SF_D_s42__orig.npz": "13181726124638ca6a5705b86720a970dc63429954487be7a10d5b13d6b83c2d",
+  "formal/test/hist/E2_DL_A_s123__orig.npz": "a3c9346daa6251bf405ca54f4f055dd2c41dece09c4261aad12fe71dd0198722",
+  "formal/test/hist/E2_DL_A_s17__orig.npz": "da144f9f6808b5e2698e2ec11c99552fca5e067ecd39b947c7cfd7eb7341a739",
+  "formal/test/hist/E2_DL_A_s1__orig.npz": "0603a3277c19434ae503d2ca7316dfb0143640cc8faa5dba061e0525ce509846",
+  "formal/test/hist/E2_DL_A_s2__orig.npz": "e8758c6c01909c88d3b5bab2e585d667458bda1d8b0b8cab63b4c13e060b8693",
+  "formal/test/hist/E2_DL_A_s42__orig.npz": "beaf48a251a06a5141ae396bd2cec854b298183ad773ed13f2bfc8b1429a1ea8",
+  "formal/test/hist/E2_DL_D_s123__orig.npz": "e70452cb1fabc26f116b17cf7cf148fcf2420b74636ce6210c600da05ccac630",
+  "formal/test/hist/E2_DL_D_s17__orig.npz": "3c6bc4f986be6598b10e695bbcc43a31525b341ddcdd2f74a1e7ffa491020ee7",
+  "formal/test/hist/E2_DL_D_s1__orig.npz": "4dc7456694c12fe98f6ce637f7b0e3660d303f2cbab74a152c4e2221cf7e1db7",
+  "formal/test/hist/E2_DL_D_s2__orig.npz": "685748e7f0eaa85711d3cec711d25bc9a2c00e6ca6b690b8f83b34db081fbabb",
+  "formal/test/hist/E2_DL_D_s42__orig.npz": "0bf06caedd54c37133415e22de6aa1c4ccbc45f0eed3dca2a7629e18d13631a5",
+  "formal/test/hist/E2_SF_A_s123__orig.npz": "7686a4b942cf01136c20cfbf5bb6d751b1eea57772c5727667feca932f40d21f",
+  "formal/test/hist/E2_SF_A_s17__orig.npz": "13bd3a9f05e2286fb9245dfcab53511e8f007e217288e0d544e1327750e91af1",
+  "formal/test/hist/E2_SF_A_s42__orig.npz": "20c7a9cb28d29c1f4813f985a6614fd030ae9f441838b5444b63c4e4c49d295d",
+  "formal/test/hist/E2_SF_D_s123__orig.npz": "1d6b66e17bd3eee345938d0f77e384e4b6a6bb94794c39766734356372ba1ad0",
+  "formal/test/hist/E2_SF_D_s17__orig.npz": "b64645b4eb9f6df3299ae21cc629c3a1a026ba252d3b02516791b4f4fce026af",
+  "formal/test/hist/E2_SF_D_s42__orig.npz": "8bd19bbe86860a8bbd214f509cfcf62fc3e0b026f122c665793b982f21553338",
+  "/root/autodl-tmp/landslide_project/src/data/degradation.py": "2b9771d32076c5ebb6aacb09e5146fa1446b8c26d5db04a147c99b53c78d0dd5",
+  "/root/autodl-tmp/landslide_project/src/data/e2_training_v1.py": "7b91f4f9c899510d853908ff583651bd7cd0888b257fb5f7aa7c68e55008ee20",
+  "/root/autodl-tmp/landslide_project/src/data/e3_m2_histogram.py": "77f38973cea1dd3af90c351ffa2f3278539b5e5808c63d1f48a4120b457b66ed",
+  "/root/autodl-tmp/landslide_project/src/data/e3_m4_target.py": "673dcae33bfa02b13313ae1b5576b05ccf707a71bc08790328425c9185f313e5",
+  "/root/autodl-tmp/landslide_project/src/data/e3_training_v1.py": "2a9ccb82db86cb8eb0d258ea45464382527aac97571e98788e6ac0833d4e68cf",
+  "/root/autodl-tmp/landslide_project/src/data/geometric_augmentation.py": "33f23efdfda832e25c1151112ccd91e6852508eb00fad7ffd48862f3ade45c99",
+  "/root/autodl-tmp/landslide_project/src/data/inference_validity.py": "00775f37be130e09f0bcd7da46ecbbb9cd1f637eb406d263cc9ab56c0260e723",
+  "/root/autodl-tmp/landslide_project/src/data/nodata_v1.py": "6ea0a06431975d8a45d58206366647d706704d560558bc466c7ca27494355558",
+  "/root/autodl-tmp/landslide_project/src/data/preprocessing.py": "33528ec45e7370c5ae12cbfdfa04ab398f8e4a2c9823d25d0c07a5587ae7742e",
+  "/root/autodl-tmp/landslide_project/src/data/uav_data.py": "c1f5fbc2bd9f434a117f31461e68f0e70e1633dc3eea7332589d202fde3fed23",
+  "/root/autodl-tmp/landslide_project/src/data/uav_formal_v1.py": "1c85c0547aab2ef3b3454fc7b6bfd3ac49734112233e6ccffc42452d2d3f6052",
+  "/root/autodl-tmp/landslide_project/src/data_audit/__pycache__/build_source_grid.py": "dc5f0fa4f7970c42b52d8f56cb2bcd5063c549bb4718f9d67f50a443dac69be9",
+  "/root/autodl-tmp/landslide_project/src/data_audit/audit_cas_zips.py": "f7cbd103918f1357262b9ae5ed013d2c1d9b56de9c79e101dacdf1ab0b2f7bdb",
+  "/root/autodl-tmp/landslide_project/src/data_audit/audit_gdcld_black_full.py": "b04c85974013a4de9205e1ab3397784d2fc4429ce98dc1b3a17c1f025ffe87e5",
+  "/root/autodl-tmp/landslide_project/src/data_audit/audit_gdcld_lushan.py": "7881e1e16e8365eb7d987bf36d895664c42e005c0282ec1c69a8ab39d7e11cf7",
+  "/root/autodl-tmp/landslide_project/src/data_audit/audit_gdcld_nodata_samples.py": "b5acffe5f01d38169ed94933fdc1e3ab631d7bbf03f5b9a2b1785fc36698e7f0",
+  "/root/autodl-tmp/landslide_project/src/data_audit/audit_gdcld_scene_edge_black.py": "2ef43f7c7eb1daaeef0e1d456e1b73f4555930d8c5ee85afdb6107b6bf69b4bf",
+  "/root/autodl-tmp/landslide_project/src/data_audit/audit_moxitaidi_basics.py": "70ff96416742ec0ac8aa7a7b7fd491c4ded7e3742a36a6622ac5753f7d77d71f",
+  "/root/autodl-tmp/landslide_project/src/data_audit/audit_nodata_candidate.py": "8c4472e01db49beba4d7303c5e0677454ee4321ff994e6f7c452e7fccfb27c02",
+  "/root/autodl-tmp/landslide_project/src/data_audit/check_lushan_crs_label_overlap.py": "86a2d674920818bfb58e86852b263c82ca51456aa7fb224d01715cb3169840a3",
+  "/root/autodl-tmp/landslide_project/src/data_audit/check_lushan_crs_shift_controls.py": "56942443ad74b26ae2f523dae0931fdf1ed11e4e3007c21ca8dee1040340bedc",
+  "/root/autodl-tmp/landslide_project/src/data_audit/check_uav_train_val_readability.py": "ba292183575e9745a8aef8414ffeb43ce2a93777f31801aad19ddf939ea904b3",
+  "/root/autodl-tmp/landslide_project/src/data_audit/compare_lushan_crs_hypothesis.py": "8c0914c7e02e43c35aace04369d6449f71c53d5fa482cbce623887f4a074ac3b",
+  "/root/autodl-tmp/landslide_project/src/data_audit/compare_sample_spectra.py": "ea7e97df8bd9a866db1a0e74a673ab9828a80bba412cb536c14ed7b13dfa2200",
+  "/root/autodl-tmp/landslide_project/src/data_audit/e2_common.py": "7a0371a2e551af3e65f711d85c7a34779b6777f1df38c9c9c39c21a498bc7f23",
+  "/root/autodl-tmp/landslide_project/src/data_audit/extract_key_subsets.py": "3ba73cda225ca06d8fffddf47491b9c9fff42e5885afb64521d4da58d2b165ed",
+  "/root/autodl-tmp/landslide_project/src/data_audit/fit_gaussian_spectra.py": "7c33bb3eb3ba5edb7507549cd62008f85e1730f0b170daed9b13b0d57dc98eea",
+  "/root/autodl-tmp/landslide_project/src/data_audit/inspect_gdcld_positive_windows.py": "14a2b214a0c9bdbc0c44273a69e71687a19a2e31521ff14f92946bccfda5fc36",
+  "/root/autodl-tmp/landslide_project/src/data_audit/visualize_nodata_overlap.py": "b1bf1e9983c0965dc3497e5e2e9b833f0140826f7cc302624eab6c723d7e0fcc",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/build_grid.py": "297b68a56d99e83fb88f679069b3876d0b9d0c0414cba8080527019cacb21b27",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/build_source_grid.py": "dc5f0fa4f7970c42b52d8f56cb2bcd5063c549bb4718f9d67f50a443dac69be9",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/check_diagonal_consistency_all.py": "6d1d236fdee6a4e3a31f152f0a463aa17e96c3d008a70ad4c7747c1d6d8df3c5",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/check_split.py": "f268c0bea75e3ec390af57056faa0f955325188512c5d89ff3b50a7c0ce765a9",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/create_satellite_risk_manifest.py": "4957784671de3219f7e69a29e483f8d6d22ec74b9bbd42a2b2dd7d67cfb4697f",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/find_diagonal_matches_all.py": "d8c9d1f88488ef98aaf25f11fa21215b32aa043e09a28538e0d5f973331bd296",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/find_horizontal_vertical_matches.py": "8f80e9677f91cacbbcf5164ecac068c62d28d3482bce9ca2f431f75c2264b4a9",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/find_source_diagonal_candidates.py": "5948af2eddc0f573274be039e8e59bb96abcd483a5e62bc6c44fba9cecc27b37",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/find_source_hv_candidates.py": "5ec68127a36d0513210c598654e57caa944ebc0e9555f9be047b504df3d67e6e",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/preview_source_diagonal_bridges.py": "8f0c3624fbf81a29197fcdd3f8c2e5c52e2798f6c04bdcb7382eb12a260100f5",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/validate_grid_overlaps.py": "478dd661546790bee7341211999d2688d675d5976e6e2d2849b8ff53a18df57d",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/validate_source_grids.py": "52ad493c6e086f92196fd5fa7c8d060eff065a2cd52190a2dbdc800e08690961",
+  "/root/autodl-tmp/landslide_project/src/grid_reconstruction/visualize_uav_grid.py": "8e7274e00771618a13baa378c19166eba2c413f6dd8fead890177a09640bb119",
+  "/root/autodl-tmp/landslide_project/src/metrics/binary_segmentation.py": "c0695d2301ad0ee13f24e6272b373343bdbcdab3e6a7d9df4099719179642c5b",
+  "/root/autodl-tmp/landslide_project/src/metrics/boundary_v1.py": "f018cf9511c17421a3fdc590a14360429b045760428c822f14c41a2b19383301",
+  "/root/autodl-tmp/landslide_project/src/metrics/checkpoint_evaluation.py": "dd5bdc7fc7df0c18d3d8939acc04fabbf94616584d0a037eb1d8d1e807288b72",
+  "/root/autodl-tmp/landslide_project/src/metrics/mosaic_v1.py": "3ef658e14c1790b4a645b2c9e3ac7be862915d1e7c2f136260e9e8dab601ce8c",
+  "/root/autodl-tmp/landslide_project/src/metrics/region_analysis.py": "4f6ea103c6908d64387b8b4ffbabce0d40edde56f2d19b8bcc31dd4477461229",
+  "/root/autodl-tmp/landslide_project/src/metrics/spatial_bootstrap_v1.py": "efea3e1060953fc0c9633cf38c530e37baa48624435055fc2c5b4d6cc40aa7fb",
+  "/root/autodl-tmp/landslide_project/src/metrics/training_evaluation.py": "6ccf2ab593a56e0031b14fa44aaf5a4949fe81a3f613fe6499b0a127a8cbd5d0",
+  "/root/autodl-tmp/landslide_project/src/models/deeplabv3plus.py": "4f107971dfaba4a1bd3b107553c14f3bbe88311cc8d24e177bc01c517911eb43",
+  "/root/autodl-tmp/landslide_project/src/models/dinov3_segmentation.py": "4c40d789be38f2d909d121acce93e2c9e5b0b1261d511d132559110c8929a9e1",
+  "/root/autodl-tmp/landslide_project/src/models/segformer.py": "230af15b38ce0f2e00d6a7fbbdfb2425554245c1128453ec6b347f5b274ee450",
+  "/root/autodl-tmp/landslide_project/src/models/unet.py": "c082246ee4bfb414f4e4be0d676bab3833a30ab8410b340272a127ffa71ddd77",
+  "/root/autodl-tmp/landslide_project/src/project_paths.py": "0c8902946ca5ff9af37e43d12bd3841cca9b4076749259cede2fa6c7f8837a4e",
+  "/root/autodl-tmp/landslide_project/src/registration/check_spatial_holdout.py": "4b75818ec3d14e8107eb2ad401d47a1b3a1c74695519377f00f772ff341c0e65",
+  "/root/autodl-tmp/landslide_project/src/registration/compare_registration_transforms.py": "057452a9b4dc549b4c841e255633c7058c45e93f446dca8dba433fc0f39ab0bd",
+  "/root/autodl-tmp/landslide_project/src/registration/estimate_cross_platform_overlap.py": "2c746477fe055c19ab1aa950a66afce4bcc37e8c503d81660a2ab3b88c7c8168",
+  "/root/autodl-tmp/landslide_project/src/registration/match_sift_pair.py": "f9e294d6d59deec95e6d4bf86e427b7057de2615c859c0167c9b7b01061e7aac",
+  "/root/autodl-tmp/landslide_project/src/registration/screen_satellite_anchors.py": "74a162584c91ad597d6514b9852e784908475131fe12444d827f8976d2126737",
+  "/root/autodl-tmp/landslide_project/src/registration/screen_selected_pairs.py": "be92843a7a54df66240174177731071b290fd9b2f96d441c912600bb3d53a283",
+  "/root/autodl-tmp/landslide_project/src/registration/spatial_candidates.py": "6962416f322a2a0a4cf738c806f2328b7fced11ff3720b470eb419c75f4f175a",
+  "/root/autodl-tmp/landslide_project/src/registration/visualize_sat001_uav0011.py": "3ffbcd3b514d134062bd5d7a01f1735f7e67522eae627ba188f3f9de1a79ebd2",
+  "/root/autodl-tmp/landslide_project/src/registration/visualize_sift_registration.py": "b94751a0d1743bc8796d36bff8d74670f134e3bf930fb31100909f4df018b0d3",
+  "/root/autodl-tmp/landslide_project/src/training/e3_asymmetric_pseudo.py": "3656fdf125e3b1c6baae420f788cc33e4e24f2a91335fa0ef2433f6d39dd99e1",
+  "/root/autodl-tmp/landslide_project/src/training/e3_classmix.py": "75f8047f627b2589048d73ea5461ea878d748be30b20ce66eeb34e665e727f53",
+  "/root/autodl-tmp/landslide_project/src/training/e3_ema_self_training.py": "b05e691b8f9fd608419354294d3ede4242869fa941b757fc3f19775d7ce1f708",
+  "/root/autodl-tmp/landslide_project/src/training/e3_m4_online.py": "5ff53208d3b72f9af1cab5f382bfa34ad47858bfaa8ae9918e5f9db2008cdc23",
+  "/root/autodl-tmp/landslide_project/src/training/e3_sam2_refinement.py": "33ec1a683aad01474e0b1458106274387a1675788928dbff3b2f09081e534754",
+  "/root/autodl-tmp/landslide_project/src/training/e3_sam31_box_adapter.py": "c65557e4fe9579a1d1fa0181981b80248d42538ff6951c5e8f31f3e5e2d85f30",
+  "/root/autodl-tmp/landslide_project/src/training/e3_sam31_checkpoint.py": "515f829577516ace6ab5c53a6944eb505da05851a6a6ae5325bc37f468ea320b",
+  "/root/autodl-tmp/landslide_project/src/training/e3_sam31_session.py": "444a3adf77374bd6bfb212eb222dee78538907320d1827f1b82f00b781a921b2",
+  "/root/autodl-tmp/landslide_project/src/training/exploratory.py": "787936e339234469e7396c998f789a9a317fcaabb344b6f7a82d50150365e661",
+  "/root/autodl-tmp/landslide_project/src/training/fixed_updates.py": "a1f541d5f752213d0b203c15862914f860c1e302caca2ea0a2b22ca582895ed0",
+  "/root/autodl-tmp/landslide_project/src/training/mixed_sources.py": "92f457c57128aa665c6338830c4ae2c7440c396badb4f1fca959c7e324a21891",
+  "/root/autodl-tmp/landslide_project/src/training/segmentation_steps.py": "04abaa97ded8d0ccd466785a4dbf0eb8f364a9bc8440c787bf67db4fe8771f37",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/degradation_curve_draft_v1.json": "5d3cded348066f808b7a8c8f2589b6a40f024f858210e43a8a78d9da4160b4ba",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/dinov3_n237_controlled_800_v1.json": "49c1c1ab4be7dda591696c3ca7f69fe1aa9b130a73b108af20acf19a8b820144",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_an237_deeplab_seed42_400_confirmation_v1.json": "b6d145fd76d9b94d1a8445a8c697edd2f0fbb098f26bfe60be8f673f90f09fdd",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_an237_segformer_pretrained_smoke_v1.json": "913724b0fa1b02e23368cb2e3e187ae8e17ac9d8120fbb671c0301bc7b8cc519",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_an237_segformer_seed17_dev400_v1.json": "6d9c6280fa4e158a90b7a2312df5e283f959eb036330adb96cfbbaa932210527",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_an237_segformer_seed42_dev300_v1.json": "7f81209887ad6c938efa8084db4caeb1440e164403d7ff8c9f0a6d527cde8c55",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_mixed_draft_v1.json": "14379253627afc4cbfa7f98b74032d022d95d4c44fcc8ff48551015f68ca943b",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_mixed_n238_candidate_v1.json": "bccd59014d0cf4461fb9660169c22b3b5f97fa672a7ff9aa9dee6a2d1e46081a",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_n237_data_manifest_v1.json": "c7941eacb9c8eaa533787a9d1dae6bbd6290ac6937b938c183bcf271d5ba974f",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_n237_deeplab_development_v1.json": "c5822f376ce89ede08a4e6143060094e5c1cefbd30f2a2ea0a15ecf25669f5f4",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_n237_deeplab_formal_v1.json": "0655369039533cdc14da04b2ce1cd51fcb32c9dfb31d835d8f582dfe44b47fb4",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_n237_deeplab_target_test_checks_v1.json": "a95f3318352a54280bcb9dc1b9b1e13ec8e2e211c75d33c77b0ab4e5f1b7ac8f",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_n237_deeplab_target_test_v1.json": "61da248793e01ba8eab55a34198824bc5a627a80ee98950572b5e8b5e16f8a85",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_n237_segformer_formal_v1.json": "d9aa539363d549e2987db037cba36e25fe822b6f472d6af930ac7138caeeee42",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_n237_segformer_target_test_v1.json": "7e989ea4584be49bb4e34c261cdee57dd2dee11540d3ef75b42d75451af3116e",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_d237_a484_unlabeled_data_v1.json": "bafa9cd6155d413c084722054bd49d9c06ea8f4d49c8f8585a6ed042bc92020b",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_deeplab_four_methods_development_v1.json": "42ab8d0ae663b3015a2dee4ac7b9b2814b851851b42ee659ee07de0531b13af8",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_ema_positive090_sensitivity_v1.json": "a46b0155f329843d2a7998926141bb793dd4c07bbdaa7e75ba81be1c434eee06",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_m2_histogram_match_v1.json": "66e020dfa97a8f6bdd0fe7e56c8dbf5fccef5732ba84455006d635d5de30d850",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_m3_ema_self_training_candidate_v1.json": "87367192a46ed933796a458db5e0612ba124e5a739d646f966d864ed24b64d65",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_m3_m4_matched_candidate_v1.json": "6d6eb9b05e97e44d5647e76a4007ac05716efc8fe205211a3c1223c6b0fd7eff",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_m3_matched_candidate_v1.json": "1b38ddd73b07f811f03aa360e71670080f08d2b2e1718e0eca954a059ff9e38d",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_m4_matched_candidate_v1.json": "7aa8536cd8c4997cbaac98ba607712822356a4c4ad764d79b6c9329f714f223a",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_m4_online_integration_candidate_v1.json": "e0d3c070033e52a1bf84c58c25e90139050b8e5b9712cc5c3d3120c4ce0f8f7f",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_m4_sam21_box_candidate_v1.json": "7018208bea791c5d95e848d922eceb13a74781b0c33f80443483a358f0f5b71e",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/e3_m4_sam31_box_candidate_v1.json": "84fbc89842ba391bb689b3bc2787f138c60d86c25cf36fa6d34adb680b0ccdc0",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/resolution_original_reference_v1.json": "a5f9312650afaa2c28350b3fb3b25f2b1e5d4b1421164d13ebe4833069ad907f",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/resolution_paired_development_v1.json": "3dc06bf72476226a450ad48224fff5f4992850b8aee7f2d63914fc98b1850e7a",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/resolution_three_seed_development_v1.json": "943e781d812257a4ba74415a9424c6c781526fc0841597ecc7ac2e00e93b556e",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/segformer_mit_b2_imagenet_v1.json": "aca8acbabc6d4598bb09086936fce5f613a25881ccc0c546ac846177657b7bea",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/uav_a_resnet50_fixed_updates_geometry_candidate_v1.json": "1e0f6bb6ccd70b63d229d26f02d426b4dfcf3e6aeb3a08cece01fb83daebfcf7",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/uav_a_resnet50_fixed_updates_noaug_candidate_v1.json": "bcbf57e58737776d09b7e37a09d583d6998f15b23f4dc9662b45e603d9d9b893",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/uav_a_resnet50_imagenet_geometry_v1.json": "d8537b18b10001f58c8932096b5b401694247983f5b7ae82244b3cfbc2561265",
+  "/root/autodl-tmp/landslide_project/configs/protocols/current/uav_a_resnet50_imagenet_v1.json": "d14d5096a87a119497c8c4931e1ff7457efe4ba3ef2ce8b7194a99cdaedaeb3a"
+ },
+ "dry_run_note": "validation dry run (cb_run.py --dry-run, draft addendum): evaluated on the 71 validation tiles, which contain the near blocks, so these values only check the pipeline; the test tiles were not read",
+ "dry_run_results": {
+  "far_SF_D_s17_d0": {
+   "split": "val",
+   "minutes": 0.76,
+   "diverged": false,
+   "n_train_tiles": 53,
+   "val_after": {
+    "iou@0.5": 0.29672519236744366,
+    "ap": 0.4879800412314577
+   }
+  },
+  "Anear_SF_s17_d0": {
+   "split": "val",
+   "minutes": 0.8,
+   "diverged": false,
+   "n_train_tiles": 46,
+   "val_after": {
+    "iou@0.5": 0.516475567015439,
+    "ap": 0.7395746478747093
+   }
+  },
+  "near_DL_D_s17_d0": {
+   "split": "val",
+   "minutes": 1.49,
+   "diverged": false,
+   "n_train_tiles": 46,
+   "val_after": {
+    "iou@0.5": 0.47325307475783096,
+    "ap": 0.6516731353151382
+   }
+  }
+ }
+}

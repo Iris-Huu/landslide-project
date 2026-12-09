@@ -1,0 +1,5 @@
+total 96556
+drwxr-xr-x 2 root root       62 Dec  2 06:08 .
+drwxr-xr-x 5 root root       66 Dec  2 06:00 ..
+-rw-r--r-- 1 root root      135 Dec  2 06:00 config.json
+-rw-r--r-- 1 root root 98867640 Dec  2 06:08 model.safetensors

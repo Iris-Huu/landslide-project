@@ -1,0 +1,47 @@
+{
+ "kind": "Anear",
+ "arch": "deeplab",
+ "family": "E2_DL",
+ "unit": "A",
+ "seed": 123,
+ "base": "E2_DL_A_s123",
+ "draw": "near_d0",
+ "region": "val",
+ "blocks": [
+  [
+   16,
+   10
+  ],
+  [
+   17,
+   10
+  ],
+  [
+   18,
+   12
+  ],
+  [
+   16,
+   11
+  ]
+ ],
+ "updates": 100,
+ "job": "Anear_DL_s123_d0",
+ "prereg_sha256": "9a0eb770129cb1b4d8d9cfdf0ce02697d5bf4c44f87fe789aa60934f44ff7b46",
+ "started_utc": "2026-12-08T17:47:25.715275+00:00",
+ "split": "test",
+ "n_train_tiles": 46,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.24673370386300547,
+  "pred_true@0.5": 0.5363434700604217,
+  "ap": 0.40772250862513265,
+  "oracle_iou": 0.25020610603141324,
+  "true_pos": 0.11043276122867651
+ },
+ "band_opened": true,
+ "hist_sha256": "0421e1580773335a982b9538fb7fd6de1dbf4fea115bd3dd859d0b8a0640a151",
+ "minutes": 1.32,
+ "finished_utc": "2026-12-08T17:48:45.077135+00:00"
+}

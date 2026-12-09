@@ -1,0 +1,9 @@
+{
+  "recovery_entry": "scripts/training/resume_e3_dacs_development_v1.py",
+  "sha256": "75ebcc65fa8de65ce1f3b6d1666e1ce5006e2174c7e050608224267034be13a1",
+  "frozen_runner": "scripts/training/run_e3_dacs_development_v1.py",
+  "frozen_runner_sha256": "df2ca39b4c2a475d982da9161aaf481d0b7ec35fd3dea45560834501079d6604",
+  "change": "verify completed seed identity and skip; retain frozen hash checks and original checkpoint recovery for incomplete seed",
+  "verification": "run exited 0 after verifying and skipping seeds 17,42,123; no training or validation",
+  "limitation": "validation-opened marker prevents automatic repeated evaluation after interrupted validation"
+}

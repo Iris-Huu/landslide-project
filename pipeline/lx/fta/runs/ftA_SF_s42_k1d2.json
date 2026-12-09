@@ -1,0 +1,32 @@
+{
+ "kind": "ft",
+ "arch": "segformer",
+ "family": "E2_SF",
+ "unit": "A",
+ "seed": 42,
+ "draw": "k1d2",
+ "k": 1,
+ "cols": [
+  4
+ ],
+ "base": "LX_SF_A_s42",
+ "updates": 100,
+ "job": "ftA_SF_s42_k1d2",
+ "prereg_sha256": "01d5829aa76415d1197d22d1d14872417d661cd90f1f9ad51ddf13b3c5d9075c",
+ "started_utc": "2026-12-07T19:23:35.257507+00:00",
+ "n_train_tiles": 10,
+ "updates_done": 100,
+ "diverged": false,
+ "test_opened": true,
+ "threshold_k_blocks": 0.515,
+ "threshold_bin": 1656,
+ "test_iou@0.5": 0.5393757914074002,
+ "test_pred_pos@0.5": 0.16600405651590097,
+ "test_iou@k_threshold": 0.5396728789581617,
+ "test_pred_pos@k_threshold": 0.16495704650878906,
+ "test_true_pos": 0.1283264574797257,
+ "minutes": 0.65,
+ "finished_utc": "2026-12-07T19:24:14.910943+00:00",
+ "hist_sha256": "83ecf6aae8fa747495eba8df25a8f29f578933fd0f881312641dccd328e9cf2c",
+ "split": "test"
+}

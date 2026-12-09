@@ -1,0 +1,631 @@
+{
+ "rules_sha256": "d09db3795c9ad755562f9c95b2ac17b0c109354f15e2469f948acb89634f60a1",
+ "groups": {
+  "Longxi A (main)": {
+   "per_seed": [
+    {
+     "pred_over_true": 1.0577801180703643,
+     "iou@0.5": 0.5403656314386359,
+     "ap": 0.7390511251273965,
+     "oracle_iou": 0.5427589483623543,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    },
+    {
+     "pred_over_true": 0.8393246639057929,
+     "iou@0.5": 0.5008157944650747,
+     "ap": 0.7334842999139195,
+     "oracle_iou": 0.5310195712280504,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    },
+    {
+     "pred_over_true": 1.2280276687530964,
+     "iou@0.5": 0.5280078094358943,
+     "ap": 0.7217529272010917,
+     "oracle_iou": 0.5283601803949804,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    }
+   ],
+   "pred_over_true_mean": 1.0417108169097513,
+   "iou@0.5_mean": 0.523063078446535,
+   "ap_mean": 0.7314294507474693,
+   "oracle_iou_mean": 0.5340462333284618,
+   "n_tiles": null,
+   "steps": 400,
+   "sched": null
+  },
+  "Longxi B (main)": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.0,
+     "iou@0.5": 0.0,
+     "ap": 0.22049131142353587,
+     "oracle_iou": 0.16147663676558574,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    },
+    {
+     "pred_over_true": 0.0057832836312325065,
+     "iou@0.5": 0.0014611724128192707,
+     "ap": 0.44250484696924336,
+     "oracle_iou": 0.2911254940242488,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    },
+    {
+     "pred_over_true": 0.027317606443833957,
+     "iou@0.5": 0.01800551731722741,
+     "ap": 0.40646760501577855,
+     "oracle_iou": 0.2751351757062558,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    }
+   ],
+   "pred_over_true_mean": 0.011033630025022154,
+   "iou@0.5_mean": 0.006488896576682227,
+   "ap_mean": 0.35648792113618594,
+   "oracle_iou_mean": 0.24257910216536346,
+   "n_tiles": null,
+   "steps": 400,
+   "sched": null
+  },
+  "Longxi B 1600 poly": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.009763048458546352,
+     "iou@0.5": 0.003937494195368494,
+     "ap": 0.23227126905426163,
+     "oracle_iou": 0.07610885570123171,
+     "n_tiles": 237,
+     "steps": 1600,
+     "sched": "poly",
+     "final_loss": 0.13984719224274159
+    },
+    {
+     "pred_over_true": 0.0044869081490995204,
+     "iou@0.5": 0.0033572392665808725,
+     "ap": 0.3224184799880094,
+     "oracle_iou": 0.027068681983001972,
+     "n_tiles": 237,
+     "steps": 1600,
+     "sched": "poly",
+     "final_loss": 0.13343206372112035
+    },
+    {
+     "pred_over_true": 0.46301907814600735,
+     "iou@0.5": 0.21287072409036645,
+     "ap": 0.4348398816542164,
+     "oracle_iou": 0.32141731844513366,
+     "n_tiles": 237,
+     "steps": 1600,
+     "sched": "poly",
+     "final_loss": 0.1504669975116849
+    }
+   ],
+   "pred_over_true_mean": 0.15908967825121775,
+   "iou@0.5_mean": 0.07338848585077194,
+   "ap_mean": 0.32984321023216245,
+   "oracle_iou_mean": 0.14153161870978911,
+   "n_tiles": 237,
+   "steps": 1600,
+   "sched": "poly"
+  },
+  "Longxi B 3200 poly": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.19678455719297253,
+     "iou@0.5": 0.10703025456818542,
+     "ap": 0.36228596357740644,
+     "oracle_iou": 0.1717613035480686,
+     "n_tiles": 237,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.06417381249368191
+    },
+    {
+     "pred_over_true": 0.19086038328936553,
+     "iou@0.5": 0.13285085501719185,
+     "ap": 0.4881131981738779,
+     "oracle_iou": 0.2061546687756258,
+     "n_tiles": 237,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.06103380967862904
+    },
+    {
+     "pred_over_true": 0.4694244986911386,
+     "iou@0.5": 0.21919988785936992,
+     "ap": 0.39375526360709584,
+     "oracle_iou": 0.2902144235311827,
+     "n_tiles": 237,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.06935326767154038
+    }
+   ],
+   "pred_over_true_mean": 0.28568981305782554,
+   "iou@0.5_mean": 0.15302699914824905,
+   "ap_mean": 0.4147181417861267,
+   "oracle_iou_mean": 0.2227101319516257,
+   "n_tiles": 237,
+   "steps": 3200,
+   "sched": "poly"
+  },
+  "Longxi C (main)": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.06325726594564966,
+     "iou@0.5": 0.028657259698940844,
+     "ap": 0.2605313657167239,
+     "oracle_iou": 0.19497521231872084,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    },
+    {
+     "pred_over_true": 0.3045384857039535,
+     "iou@0.5": 0.15649353382422956,
+     "ap": 0.38188080053957896,
+     "oracle_iou": 0.2685363638040519,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    },
+    {
+     "pred_over_true": 0.19828933929244721,
+     "iou@0.5": 0.12495658596673212,
+     "ap": 0.3684871906877894,
+     "oracle_iou": 0.239176934874904,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    }
+   ],
+   "pred_over_true_mean": 0.1886950303140168,
+   "iou@0.5_mean": 0.10336912649663417,
+   "ap_mean": 0.3369664523146974,
+   "oracle_iou_mean": 0.23422950366589224,
+   "n_tiles": null,
+   "steps": 400,
+   "sched": null
+  },
+  "Longxi C_all 3200 poly": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.04333932759269702,
+     "iou@0.5": 0.010419369314363222,
+     "ap": 0.24676665015162022,
+     "oracle_iou": 0.14481423910645239,
+     "n_tiles": 2736,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.21099065884947776
+    },
+    {
+     "pred_over_true": 0.03422647078499929,
+     "iou@0.5": 0.019811783346258268,
+     "ap": 0.2996588022630546,
+     "oracle_iou": 0.0713261722194306,
+     "n_tiles": 2736,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.21193431153893472
+    },
+    {
+     "pred_over_true": 0.017586312247989077,
+     "iou@0.5": 0.0035264923213130382,
+     "ap": 0.18424819875520895,
+     "oracle_iou": 0.07264578954650573,
+     "n_tiles": 2736,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.2180716063082218
+    }
+   ],
+   "pred_over_true_mean": 0.031717370208561795,
+   "iou@0.5_mean": 0.01125254832731151,
+   "ap_mean": 0.24355788372329457,
+   "oracle_iou_mean": 0.09626206695746291,
+   "n_tiles": 2736,
+   "steps": 3200,
+   "sched": "poly"
+  },
+  "Longxi D (main)": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.2756303914807321,
+     "iou@0.5": 0.1539205930976322,
+     "ap": 0.4047107488614425,
+     "oracle_iou": 0.29409332576788605,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    },
+    {
+     "pred_over_true": 0.08496484988095235,
+     "iou@0.5": 0.04641349207293141,
+     "ap": 0.2860167063452133,
+     "oracle_iou": 0.1902162637164079,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    },
+    {
+     "pred_over_true": 0.17176497282852482,
+     "iou@0.5": 0.10542082299160001,
+     "ap": 0.38974152969031456,
+     "oracle_iou": 0.26521644495364965,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": null,
+     "final_loss": null
+    }
+   ],
+   "pred_over_true_mean": 0.17745340473006976,
+   "iou@0.5_mean": 0.10191830272072121,
+   "ap_mean": 0.36015632829899014,
+   "oracle_iou_mean": 0.2498420114793145,
+   "n_tiles": null,
+   "steps": 400,
+   "sched": null
+  },
+  "Longxi D 1600 poly": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.20428904518014995,
+     "iou@0.5": 0.12884510129052879,
+     "ap": 0.4378775072437901,
+     "oracle_iou": 0.335344884331708,
+     "n_tiles": 237,
+     "steps": 1600,
+     "sched": "poly",
+     "final_loss": 0.28420534372329714
+    },
+    {
+     "pred_over_true": 0.19667480459567424,
+     "iou@0.5": 0.12806496827466674,
+     "ap": 0.409442443089773,
+     "oracle_iou": 0.2672935470867941,
+     "n_tiles": 237,
+     "steps": 1600,
+     "sched": "poly",
+     "final_loss": 0.26853579573333264
+    },
+    {
+     "pred_over_true": 0.1806466092767458,
+     "iou@0.5": 0.11465122025830492,
+     "ap": 0.4234354049520522,
+     "oracle_iou": 0.29663122952833343,
+     "n_tiles": 237,
+     "steps": 1600,
+     "sched": "poly",
+     "final_loss": 0.28346481539309026
+    }
+   ],
+   "pred_over_true_mean": 0.19387015301752333,
+   "iou@0.5_mean": 0.12385376327450015,
+   "ap_mean": 0.4235851184285384,
+   "oracle_iou_mean": 0.29975655364894516,
+   "n_tiles": 237,
+   "steps": 1600,
+   "sched": "poly"
+  },
+  "Longxi D 3200 poly": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.11582721858247123,
+     "iou@0.5": 0.07420692807334385,
+     "ap": 0.36589284520332266,
+     "oracle_iou": 0.19854329397689022,
+     "n_tiles": 237,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.17434645626693965
+    },
+    {
+     "pred_over_true": 0.17374946010046063,
+     "iou@0.5": 0.11099947678095097,
+     "ap": 0.3884794633838312,
+     "oracle_iou": 0.22844767128546223,
+     "n_tiles": 237,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.17925948090851307
+    },
+    {
+     "pred_over_true": 0.14258866298831044,
+     "iou@0.5": 0.09160977161471986,
+     "ap": 0.41531077783033427,
+     "oracle_iou": 0.24718389245331326,
+     "n_tiles": 237,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.18156493455171585
+    }
+   ],
+   "pred_over_true_mean": 0.14405511389041412,
+   "iou@0.5_mean": 0.09227205882300489,
+   "ap_mean": 0.3898943621391627,
+   "oracle_iou_mean": 0.2247249525718886,
+   "n_tiles": 237,
+   "steps": 3200,
+   "sched": "poly"
+  },
+  "Longxi D_all 3200 poly": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.12302742057657727,
+     "iou@0.5": 0.07038557726692922,
+     "ap": 0.33569580480785743,
+     "oracle_iou": 0.22795352251387468,
+     "n_tiles": 4544,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.3472608559578657
+    },
+    {
+     "pred_over_true": 0.40789737762200035,
+     "iou@0.5": 0.2296787142754821,
+     "ap": 0.5044342299069637,
+     "oracle_iou": 0.36300986051871015,
+     "n_tiles": 4544,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.32837015654891727
+    },
+    {
+     "pred_over_true": 0.23739856748197022,
+     "iou@0.5": 0.13466395427532393,
+     "ap": 0.4116980809324456,
+     "oracle_iou": 0.29421277275895147,
+     "n_tiles": 4544,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.3368087573349476
+    }
+   ],
+   "pred_over_true_mean": 0.2561077885601826,
+   "iou@0.5_mean": 0.14490941527257842,
+   "ap_mean": 0.41727603854908896,
+   "oracle_iou_mean": 0.29505871859717875,
+   "n_tiles": 4544,
+   "steps": 3200,
+   "sched": "poly"
+  },
+  "Moxitaidi A (formal)": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.7177972869620087,
+     "iou@0.5": 0.46612148596469577,
+     "ap": 0.6772476490446222,
+     "oracle_iou": 0.4706747405167578,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": "const",
+     "final_loss": 0.349107086956501
+    },
+    {
+     "pred_over_true": 0.594491292465458,
+     "iou@0.5": 0.43289316354351165,
+     "ap": 0.6867861901502563,
+     "oracle_iou": 0.4965100705430685,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": "const",
+     "final_loss": 0.31158656761050224
+    },
+    {
+     "pred_over_true": 0.7803479633435167,
+     "iou@0.5": 0.42248011562814286,
+     "ap": 0.6359320817298849,
+     "oracle_iou": 0.42735635821798484,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": "const",
+     "final_loss": 0.386163292825222
+    }
+   ],
+   "pred_over_true_mean": 0.6975455142569945,
+   "iou@0.5_mean": 0.4404982550454501,
+   "ap_mean": 0.6666553069749211,
+   "oracle_iou_mean": 0.46484705642593704,
+   "n_tiles": null,
+   "steps": 400,
+   "sched": "const"
+  },
+  "Moxitaidi C (formal)": {
+   "per_seed": [
+    {
+     "pred_over_true": 1.5760179761185424,
+     "iou@0.5": 0.28359641952613135,
+     "ap": 0.3250359813311807,
+     "oracle_iou": 0.30810510306535444,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": "const",
+     "final_loss": 0.49247103989124297
+    },
+    {
+     "pred_over_true": 1.0689339637745154,
+     "iou@0.5": 0.35001756950216273,
+     "ap": 0.5252187339134725,
+     "oracle_iou": 0.35191048409985887,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": "const",
+     "final_loss": 0.43471737176179887
+    },
+    {
+     "pred_over_true": 1.1284723444871845,
+     "iou@0.5": 0.2871488457994938,
+     "ap": 0.3828726015578705,
+     "oracle_iou": 0.3216210013083267,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": "const",
+     "final_loss": 0.4999354863166809
+    }
+   ],
+   "pred_over_true_mean": 1.257808094793414,
+   "iou@0.5_mean": 0.306920944942596,
+   "ap_mean": 0.41104243893417464,
+   "oracle_iou_mean": 0.3272121961578467,
+   "n_tiles": null,
+   "steps": 400,
+   "sched": "const"
+  },
+  "Moxitaidi C_all 3200 poly": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.4005893132050385,
+     "iou@0.5": 0.2283221309598905,
+     "ap": 0.5096717538245049,
+     "oracle_iou": 0.3679266752026611,
+     "n_tiles": null,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.30286492824554445
+    },
+    {
+     "pred_over_true": 0.631195664472705,
+     "iou@0.5": 0.362234627759389,
+     "ap": 0.6007226047498677,
+     "oracle_iou": 0.4176659308890126,
+     "n_tiles": null,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.32549916580319405
+    },
+    {
+     "pred_over_true": 0.6961957090749633,
+     "iou@0.5": 0.30088575557121494,
+     "ap": 0.5177083163035003,
+     "oracle_iou": 0.3535031831650797,
+     "n_tiles": null,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.3236767594516277
+    }
+   ],
+   "pred_over_true_mean": 0.5759935622509023,
+   "iou@0.5_mean": 0.29714750476349816,
+   "ap_mean": 0.5427008916259577,
+   "oracle_iou_mean": 0.37969859641891784,
+   "n_tiles": null,
+   "steps": 3200,
+   "sched": "poly"
+  },
+  "Moxitaidi D (formal)": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.23093734697317342,
+     "iou@0.5": 0.1642257830314145,
+     "ap": 0.3477796853824416,
+     "oracle_iou": 0.22996956703863286,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": "const",
+     "final_loss": 0.6184230923652649
+    },
+    {
+     "pred_over_true": 0.10742993806859076,
+     "iou@0.5": 0.09434671321021007,
+     "ap": 0.3373644572081123,
+     "oracle_iou": 0.18800733076538276,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": "const",
+     "final_loss": 0.5974284866452217
+    },
+    {
+     "pred_over_true": 0.2378755803575411,
+     "iou@0.5": 0.17501222208406922,
+     "ap": 0.43006990855106186,
+     "oracle_iou": 0.25197809571683294,
+     "n_tiles": null,
+     "steps": 400,
+     "sched": "const",
+     "final_loss": 0.6453080052137374
+    }
+   ],
+   "pred_over_true_mean": 0.19208095513310175,
+   "iou@0.5_mean": 0.14452823944189794,
+   "ap_mean": 0.37173801704720527,
+   "oracle_iou_mean": 0.22331833117361619,
+   "n_tiles": null,
+   "steps": 400,
+   "sched": "const"
+  },
+  "Moxitaidi D_all 3200 poly": {
+   "per_seed": [
+    {
+     "pred_over_true": 0.12565160377983012,
+     "iou@0.5": 0.11570062179666755,
+     "ap": 0.45418055408660096,
+     "oracle_iou": 0.24113325537941702,
+     "n_tiles": null,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.36056973367929457
+    },
+    {
+     "pred_over_true": 0.08102164524115034,
+     "iou@0.5": 0.0750702236698591,
+     "ap": 0.35829358693471314,
+     "oracle_iou": 0.1977188964530461,
+     "n_tiles": null,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.359094644933939
+    },
+    {
+     "pred_over_true": 0.13004046598561367,
+     "iou@0.5": 0.12156946986613383,
+     "ap": 0.43740439374155177,
+     "oracle_iou": 0.24039205118924425,
+     "n_tiles": null,
+     "steps": 3200,
+     "sched": "poly",
+     "final_loss": 0.36888994351029397
+    }
+   ],
+   "pred_over_true_mean": 0.11223790500219803,
+   "iou@0.5_mean": 0.10411343844422016,
+   "ap_mean": 0.4166261782542886,
+   "oracle_iou_mean": 0.22641473434056913,
+   "n_tiles": null,
+   "steps": 3200,
+   "sched": "poly"
+  }
+ },
+ "below_0.3": {
+  "Longxi B 1600 poly": true,
+  "Longxi B 3200 poly": true,
+  "Longxi C_all 3200 poly": true,
+  "Longxi D 1600 poly": true,
+  "Longxi D 3200 poly": true,
+  "Longxi D_all 3200 poly": true,
+  "Moxitaidi C_all 3200 poly": false,
+  "Moxitaidi D_all 3200 poly": true
+ },
+ "reading": "collapse depends on training budget or data volume in: Moxitaidi C_all 3200 poly"
+}

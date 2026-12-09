@@ -1,0 +1,2090 @@
+{
+ "near_DL_D_s17_d0": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_DL_D_s17",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s17_d0": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_DL_D_s17",
+  "draw": "far_d0",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s17_d0": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 17,
+  "base": "E2_DL_A_s17",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s17_d1": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_DL_D_s17",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s17_d1": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_DL_D_s17",
+  "draw": "far_d1",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    4
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s17_d1": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 17,
+  "base": "E2_DL_A_s17",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s17_d2": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_DL_D_s17",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s17_d2": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_DL_D_s17",
+  "draw": "far_d2",
+  "region": "train",
+  "blocks": [
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s17_d2": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 17,
+  "base": "E2_DL_A_s17",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s42_d0": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_DL_D_s42",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s42_d0": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_DL_D_s42",
+  "draw": "far_d0",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s42_d0": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 42,
+  "base": "E2_DL_A_s42",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s42_d1": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_DL_D_s42",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s42_d1": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_DL_D_s42",
+  "draw": "far_d1",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    4
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s42_d1": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 42,
+  "base": "E2_DL_A_s42",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s42_d2": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_DL_D_s42",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s42_d2": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_DL_D_s42",
+  "draw": "far_d2",
+  "region": "train",
+  "blocks": [
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s42_d2": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 42,
+  "base": "E2_DL_A_s42",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s123_d0": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_DL_D_s123",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s123_d0": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_DL_D_s123",
+  "draw": "far_d0",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s123_d0": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 123,
+  "base": "E2_DL_A_s123",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s123_d1": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_DL_D_s123",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s123_d1": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_DL_D_s123",
+  "draw": "far_d1",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    4
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s123_d1": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 123,
+  "base": "E2_DL_A_s123",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s123_d2": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_DL_D_s123",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s123_d2": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_DL_D_s123",
+  "draw": "far_d2",
+  "region": "train",
+  "blocks": [
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s123_d2": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 123,
+  "base": "E2_DL_A_s123",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s1_d0": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 1,
+  "base": "E2_DL_D_s1",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s1_d0": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 1,
+  "base": "E2_DL_D_s1",
+  "draw": "far_d0",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s1_d0": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 1,
+  "base": "E2_DL_A_s1",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s1_d1": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 1,
+  "base": "E2_DL_D_s1",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s1_d1": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 1,
+  "base": "E2_DL_D_s1",
+  "draw": "far_d1",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    4
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s1_d1": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 1,
+  "base": "E2_DL_A_s1",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s1_d2": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 1,
+  "base": "E2_DL_D_s1",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s1_d2": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 1,
+  "base": "E2_DL_D_s1",
+  "draw": "far_d2",
+  "region": "train",
+  "blocks": [
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s1_d2": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 1,
+  "base": "E2_DL_A_s1",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s2_d0": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 2,
+  "base": "E2_DL_D_s2",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s2_d0": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 2,
+  "base": "E2_DL_D_s2",
+  "draw": "far_d0",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s2_d0": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 2,
+  "base": "E2_DL_A_s2",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s2_d1": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 2,
+  "base": "E2_DL_D_s2",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s2_d1": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 2,
+  "base": "E2_DL_D_s2",
+  "draw": "far_d1",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    4
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s2_d1": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 2,
+  "base": "E2_DL_A_s2",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_DL_D_s2_d2": {
+  "kind": "near",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 2,
+  "base": "E2_DL_D_s2",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "far_DL_D_s2_d2": {
+  "kind": "far",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "D",
+  "seed": 2,
+  "base": "E2_DL_D_s2",
+  "draw": "far_d2",
+  "region": "train",
+  "blocks": [
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_DL_s2_d2": {
+  "kind": "Anear",
+  "arch": "deeplab",
+  "family": "E2_DL",
+  "unit": "A",
+  "seed": 2,
+  "base": "E2_DL_A_s2",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "near_SF_D_s17_d0": {
+  "kind": "near",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_SF_D_s17",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_SF_D_s17_d0": {
+  "kind": "far",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_SF_D_s17",
+  "draw": "far_d0",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_SF_s17_d0": {
+  "kind": "Anear",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 17,
+  "base": "E2_SF_A_s17",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_SF_D_s17_d1": {
+  "kind": "near",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_SF_D_s17",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_SF_D_s17_d1": {
+  "kind": "far",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_SF_D_s17",
+  "draw": "far_d1",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    4
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_SF_s17_d1": {
+  "kind": "Anear",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 17,
+  "base": "E2_SF_A_s17",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_SF_D_s17_d2": {
+  "kind": "near",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_SF_D_s17",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "far_SF_D_s17_d2": {
+  "kind": "far",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 17,
+  "base": "E2_SF_D_s17",
+  "draw": "far_d2",
+  "region": "train",
+  "blocks": [
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_SF_s17_d2": {
+  "kind": "Anear",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 17,
+  "base": "E2_SF_A_s17",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "near_SF_D_s42_d0": {
+  "kind": "near",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_SF_D_s42",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_SF_D_s42_d0": {
+  "kind": "far",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_SF_D_s42",
+  "draw": "far_d0",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_SF_s42_d0": {
+  "kind": "Anear",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 42,
+  "base": "E2_SF_A_s42",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_SF_D_s42_d1": {
+  "kind": "near",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_SF_D_s42",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_SF_D_s42_d1": {
+  "kind": "far",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_SF_D_s42",
+  "draw": "far_d1",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    4
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_SF_s42_d1": {
+  "kind": "Anear",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 42,
+  "base": "E2_SF_A_s42",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_SF_D_s42_d2": {
+  "kind": "near",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_SF_D_s42",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "far_SF_D_s42_d2": {
+  "kind": "far",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 42,
+  "base": "E2_SF_D_s42",
+  "draw": "far_d2",
+  "region": "train",
+  "blocks": [
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_SF_s42_d2": {
+  "kind": "Anear",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 42,
+  "base": "E2_SF_A_s42",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "near_SF_D_s123_d0": {
+  "kind": "near",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_SF_D_s123",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_SF_D_s123_d0": {
+  "kind": "far",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_SF_D_s123",
+  "draw": "far_d0",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    6
+   ],
+   [
+    7,
+    2
+   ],
+   [
+    6,
+    6
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_SF_s123_d0": {
+  "kind": "Anear",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 123,
+  "base": "E2_SF_A_s123",
+  "draw": "near_d0",
+  "region": "val",
+  "blocks": [
+   [
+    16,
+    10
+   ],
+   [
+    17,
+    10
+   ],
+   [
+    18,
+    12
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_SF_D_s123_d1": {
+  "kind": "near",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_SF_D_s123",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "far_SF_D_s123_d1": {
+  "kind": "far",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_SF_D_s123",
+  "draw": "far_d1",
+  "region": "train",
+  "blocks": [
+   [
+    7,
+    4
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    6,
+    3
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_SF_s123_d1": {
+  "kind": "Anear",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 123,
+  "base": "E2_SF_A_s123",
+  "draw": "near_d1",
+  "region": "val",
+  "blocks": [
+   [
+    17,
+    11
+   ],
+   [
+    19,
+    13
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    16,
+    11
+   ]
+  ],
+  "updates": 100
+ },
+ "near_SF_D_s123_d2": {
+  "kind": "near",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_SF_D_s123",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ },
+ "far_SF_D_s123_d2": {
+  "kind": "far",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "D",
+  "seed": 123,
+  "base": "E2_SF_D_s123",
+  "draw": "far_d2",
+  "region": "train",
+  "blocks": [
+   [
+    5,
+    1
+   ],
+   [
+    6,
+    1
+   ],
+   [
+    6,
+    5
+   ],
+   [
+    7,
+    2
+   ]
+  ],
+  "updates": 100
+ },
+ "Anear_SF_s123_d2": {
+  "kind": "Anear",
+  "arch": "segformer",
+  "family": "E2_SF",
+  "unit": "A",
+  "seed": 123,
+  "base": "E2_SF_A_s123",
+  "draw": "near_d2",
+  "region": "val",
+  "blocks": [
+   [
+    19,
+    11
+   ],
+   [
+    19,
+    12
+   ],
+   [
+    18,
+    13
+   ],
+   [
+    18,
+    12
+   ]
+  ],
+  "updates": 100
+ }
+}

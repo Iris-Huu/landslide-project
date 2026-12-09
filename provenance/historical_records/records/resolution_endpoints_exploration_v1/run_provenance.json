@@ -1,0 +1,12 @@
+{
+  "config_sha256": "a206bdd26862a09009f51b2d75db93ef9f0ef40dc7b44f28e9335458e36c2bdd",
+  "cache_audit_sha256": "97d66811177fa152d25f0ad91d08f5190125b1dc4f5dfdfebb8a51424a99e26a",
+  "split_audit_sha256": "41aa6a111b7568d7aca75e6a4e316741be61ce83f83f13058a4cf5309421caa8",
+  "weights_sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+  "runner_sha256": "ea6d6526fc3a9293ffab04475aa36847f88e4e42714b3b5a397c90f9dfa4a4fd",
+  "dataset_transform_sha256": "2b9771d32076c5ebb6aacb09e5146fa1446b8c26d5db04a147c99b53c78d0dd5",
+  "model_sha256": "4f107971dfaba4a1bd3b107553c14f3bbe88311cc8d24e177bc01c517911eb43",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA GeForce RTX 5090"
+}

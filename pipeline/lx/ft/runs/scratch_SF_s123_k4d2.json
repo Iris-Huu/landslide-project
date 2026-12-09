@@ -1,0 +1,32 @@
+{
+ "kind": "scratch",
+ "arch": "segformer",
+ "seed": 123,
+ "draw": "k4d2",
+ "k": 4,
+ "cols": [
+  0,
+  7,
+  15,
+  5
+ ],
+ "updates": 200,
+ "job": "scratch_SF_s123_k4d2",
+ "prereg_sha256": "dbed9664730f8010bee4a9b0dc8b31bb46c1c64adc8ed17b6c99af8d2e415551",
+ "started_utc": "2026-12-07T17:05:07.158703+00:00",
+ "n_train_tiles": 29,
+ "updates_done": 200,
+ "diverged": false,
+ "test_opened": true,
+ "threshold_k_blocks": 0.43,
+ "threshold_bin": 1621,
+ "test_iou@0.5": 0.48144376440060604,
+ "test_pred_pos@0.5": 0.20801341015359628,
+ "test_iou@k_threshold": 0.476621686248636,
+ "test_pred_pos@k_threshold": 0.21567742720894192,
+ "test_true_pos": 0.1283264574797257,
+ "minutes": 0.94,
+ "finished_utc": "2026-12-07T17:06:04.272942+00:00",
+ "hist_sha256": "ebcc1dc4601a46b15ff10b36a4488d291be77d08bb663766f80fb12057c71fb8",
+ "split": "test"
+}

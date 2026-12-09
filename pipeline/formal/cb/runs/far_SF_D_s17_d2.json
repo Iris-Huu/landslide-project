@@ -1,0 +1,47 @@
+{
+ "kind": "far",
+ "arch": "segformer",
+ "family": "E2_SF",
+ "unit": "D",
+ "seed": 17,
+ "base": "E2_SF_D_s17",
+ "draw": "far_d2",
+ "region": "train",
+ "blocks": [
+  [
+   5,
+   1
+  ],
+  [
+   6,
+   1
+  ],
+  [
+   6,
+   5
+  ],
+  [
+   7,
+   2
+  ]
+ ],
+ "updates": 100,
+ "job": "far_SF_D_s17_d2",
+ "prereg_sha256": "9a0eb770129cb1b4d8d9cfdf0ce02697d5bf4c44f87fe789aa60934f44ff7b46",
+ "started_utc": "2026-12-08T17:54:10.337444+00:00",
+ "split": "test",
+ "n_train_tiles": 55,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.21872778339068377,
+  "pred_true@0.5": 0.8210180527001538,
+  "ap": 0.29279703590467065,
+  "oracle_iou": 0.28022333459763055,
+  "true_pos": 0.11043276122867651
+ },
+ "band_opened": true,
+ "hist_sha256": "2f836ec4e5dd47e04a959a0bd8d3cd81ee9d4bea07e529ab31d9df5642fe7233",
+ "minutes": 0.81,
+ "finished_utc": "2026-12-08T17:54:59.080109+00:00"
+}

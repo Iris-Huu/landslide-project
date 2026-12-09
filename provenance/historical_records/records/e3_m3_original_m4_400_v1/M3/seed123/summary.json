@@ -1,0 +1,136 @@
+{
+  "status": "completed",
+  "seed": 123,
+  "method": "M3",
+  "tau_iou": null,
+  "protocol_sha256": "2160fc85d82c0574588a41028b92a06f36013f99a15ad5624fe325fde9c216e4",
+  "initial": {
+    "path": "/root/autodl-tmp/landslide_project/experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed123/training/last.pt",
+    "sha256": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50",
+    "model": "DeepLabV3Plus",
+    "seed": 123
+  },
+  "updates": 400,
+  "evaluation": {
+    "loss": 1.8120124055642375,
+    "threshold": 0.5,
+    "confusion": {
+      "aggregation": "pooled_pixels",
+      "tp": 277356,
+      "fp": 32408,
+      "fn": 1852581,
+      "tn": 16386598,
+      "valid_pixels": 18548943,
+      "samples": 71,
+      "empty_samples": 0,
+      "denominators": {
+        "iou": 2162345,
+        "f1": 2439701,
+        "precision": 309764,
+        "recall": 2129937
+      },
+      "metrics": {
+        "iou": 0.1282663034807119,
+        "f1": 0.22736884560853973,
+        "precision": 0.8953784171175475,
+        "recall": 0.13021793602345985
+      }
+    }
+  },
+  "history": [
+    {
+      "updates": 50,
+      "source_loss_mean": 0.709570842385292,
+      "target_loss_mean": 0.8268510818807409,
+      "valid_pixels": 104041281,
+      "positive_pixels": 145471,
+      "negative_pixels": 100846318,
+      "total_pixels": 104857600,
+      "sam": {}
+    },
+    {
+      "updates": 100,
+      "source_loss_mean": 0.5646973836421967,
+      "target_loss_mean": 0.30254266304895283,
+      "valid_pixels": 103918024,
+      "positive_pixels": 615462,
+      "negative_pixels": 99938090,
+      "total_pixels": 104857600,
+      "sam": {}
+    },
+    {
+      "updates": 150,
+      "source_loss_mean": 0.5067529448866844,
+      "target_loss_mean": 0.11918915174901486,
+      "valid_pixels": 104157229,
+      "positive_pixels": 924678,
+      "negative_pixels": 100993592,
+      "total_pixels": 104857600,
+      "sam": {}
+    },
+    {
+      "updates": 200,
+      "source_loss_mean": 0.4599212610721588,
+      "target_loss_mean": 0.14350011590868234,
+      "valid_pixels": 104018681,
+      "positive_pixels": 1031881,
+      "negative_pixels": 101388706,
+      "total_pixels": 104857600,
+      "sam": {}
+    },
+    {
+      "updates": 250,
+      "source_loss_mean": 0.45463345587253573,
+      "target_loss_mean": 0.11949256040155888,
+      "valid_pixels": 104021969,
+      "positive_pixels": 1354021,
+      "negative_pixels": 101258792,
+      "total_pixels": 104857600,
+      "sam": {}
+    },
+    {
+      "updates": 300,
+      "source_loss_mean": 0.46383310854434967,
+      "target_loss_mean": 0.09342309450730682,
+      "valid_pixels": 104040583,
+      "positive_pixels": 1374750,
+      "negative_pixels": 101487617,
+      "total_pixels": 104857600,
+      "sam": {}
+    },
+    {
+      "updates": 350,
+      "source_loss_mean": 0.4851833665370941,
+      "target_loss_mean": 0.15831327181309462,
+      "valid_pixels": 103913541,
+      "positive_pixels": 1495808,
+      "negative_pixels": 101188579,
+      "total_pixels": 104857600,
+      "sam": {}
+    },
+    {
+      "updates": 400,
+      "source_loss_mean": 0.4407350915670395,
+      "target_loss_mean": 0.1466649893298745,
+      "valid_pixels": 103952323,
+      "positive_pixels": 1767341,
+      "negative_pixels": 100885177,
+      "total_pixels": 104857600,
+      "sam": {}
+    }
+  ],
+  "source_trace_sha256": "89dd3ed93cb21df6c6dfe6c9b45a63e968e4551bd6c0882a6abfea3f061a04d2",
+  "target_trace_sha256": "941897ff9c961ee3bb7f6698ada4bb09bc8ee40e4c4dfefca5cf8d597255d7cc",
+  "checkpoint_sha256": "87cbf4d5aa2b15c597181541c1e4ec9f79b788e0bdbf50fcd70f4d5612652548",
+  "training_elapsed_seconds": 278.5280939154327,
+  "peak_allocated_bytes": 11012449280,
+  "peak_reserved_bytes": 11502878720,
+  "access": {
+    "target_train": 3200,
+    "source": 6400,
+    "validation": 142,
+    "denied": 0
+  },
+  "sam_strict_load": null,
+  "precision": "FP32, TF32 off; SAM local BF16"
+}

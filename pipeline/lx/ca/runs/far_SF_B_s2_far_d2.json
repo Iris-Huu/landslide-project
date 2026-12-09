@@ -1,0 +1,49 @@
+{
+ "kind": "farft",
+ "arch": "segformer",
+ "unit": "B",
+ "seed": 2,
+ "base": "LX_SF_B_s2",
+ "draw": "far_d2",
+ "blocks": [
+  [
+   14,
+   11
+  ],
+  [
+   3,
+   11
+  ],
+  [
+   12,
+   8
+  ],
+  [
+   3,
+   9
+  ]
+ ],
+ "updates": 100,
+ "adabn": false,
+ "near_job": "ft_SF_B_s2_k4d2",
+ "job": "far_SF_B_s2_far_d2",
+ "prereg_sha256": "52b5864be1af31a0cb2e4bbc121d54ed3aeadcf59e7e6f15964598e177f4842d",
+ "started_utc": "2026-12-08T17:33:19.054331+00:00",
+ "split": "test",
+ "n_train_tiles": 100,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.41946820853985906,
+  "pred_true@0.5": 1.0859697028738748,
+  "ap": 0.549415722622248,
+  "oracle_iou": 0.4546320832275067,
+  "true_pos": 0.1283264574797257
+ },
+ "band_opened": true,
+ "hist_sha256": {
+  "after": "1dd589fde0a751d1dd4c36e280dd633ad7e2d18b43d01fcda9b469f61ecae93e"
+ },
+ "minutes": 0.86,
+ "finished_utc": "2026-12-08T17:34:10.419012+00:00"
+}

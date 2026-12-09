@@ -1,0 +1,47 @@
+{
+ "kind": "Afar",
+ "arch": "deeplab",
+ "unit": "A",
+ "seed": 17,
+ "base": "LX_DL_A_s17",
+ "draw": "far_d1",
+ "blocks": [
+  [
+   11,
+   8
+  ],
+  [
+   14,
+   8
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   0,
+   9
+  ]
+ ],
+ "updates": 100,
+ "job": "Afar_DL_s17_far_d1",
+ "prereg_sha256": "52b5864be1af31a0cb2e4bbc121d54ed3aeadcf59e7e6f15964598e177f4842d",
+ "started_utc": "2026-12-08T17:37:10.029659+00:00",
+ "split": "test",
+ "n_train_tiles": 69,
+ "updates_done": 100,
+ "diverged": false,
+ "after": {
+  "iou@0.5": 0.38505869124477593,
+  "pred_true@0.5": 0.6613010322529365,
+  "ap": 0.6239471877666751,
+  "oracle_iou": 0.4753314242766816,
+  "true_pos": 0.1283264574797257
+ },
+ "band_opened": true,
+ "hist_sha256": {
+  "after": "552ee91232b8e16d17ab54de2b67122a7ff5282b1f0269218f840e55ef8bea77"
+ },
+ "minutes": 1.02,
+ "finished_utc": "2026-12-08T17:38:11.220114+00:00"
+}

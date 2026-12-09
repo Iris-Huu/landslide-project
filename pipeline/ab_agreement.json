@@ -1,0 +1,46 @@
+{
+ "Moxitaidi": {
+  "components": {
+   "154": {
+    "offset_image": [
+     830,
+     641
+    ],
+    "score_image": 0.6936557292938232,
+    "offset_mask": [
+     830,
+     642
+    ],
+    "score_mask": 0.6500880122184753,
+    "tiles": 234
+   },
+   "156": {
+    "offset_image": [
+     1337,
+     1428
+    ],
+    "score_image": 0.8803130388259888,
+    "offset_mask": [
+     3068,
+     2179
+    ],
+    "score_mask": 0.7271446585655212,
+    "tiles": 24
+   }
+  },
+  "B_tiles_placed": 237,
+  "iou": 0.4927721292755653,
+  "uav_positive_fraction": 0.1031156354093969,
+  "sat_positive_fraction": 0.06861432161895417,
+  "overlap_pixels_quarter_res": 3798551,
+  "tiles": 237
+ },
+ "Longxi": {
+  "B_tiles_placed": 237,
+  "iou": 0.28207607476116014,
+  "uav_positive_fraction": 0.17357181188408624,
+  "sat_positive_fraction": 0.10772938053006455,
+  "overlap_pixels_quarter_res": 3115696,
+  "tiles": 237
+ }
+}
