@@ -1,0 +1,35 @@
+{
+  "status": "frozen_before_training",
+  "configs": {
+    "source": {
+      "path": "configs/protocols/current/e3_dacs_matched_source_v1.json",
+      "sha256": "75c2a9e82aa7d61d5f8e6682125c4adc69635b839ca99fdc39311e0ee35863f8"
+    },
+    "ema": {
+      "path": "configs/protocols/current/e3_dacs_matched_ema_v1.json",
+      "sha256": "a968afe1cda7286d74a2b85b42bae4004d53f86cdbc3ae984aaca016876bbd12"
+    }
+  },
+  "check_sha256": "3e1b45e1a2ec035a87a2f2ce07dfea5ea61c9eb2a804640dc414df8a1fd96439",
+  "code_hashes": {
+    "scripts/training/run_e3_matched_controls_v1.py": "e9329094210683cd6d4c7c575f6aeaaecae03a1747c7d1f436925d246ef27f02",
+    "scripts/training/run_e3_dacs_development_v1.py": "df2ca39b4c2a475d982da9161aaf481d0b7ec35fd3dea45560834501079d6604",
+    "src/training/e3_ema_self_training.py": "b05e691b8f9fd608419354294d3ede4242869fa941b757fc3f19775d7ce1f708",
+    "src/training/segmentation_steps.py": "04abaa97ded8d0ccd466785a4dbf0eb8f364a9bc8440c787bf67db4fe8771f37",
+    "src/data/e3_training_v1.py": "2a9ccb82db86cb8eb0d258ea45464382527aac97571e98788e6ac0833d4e68cf",
+    "src/data/e3_m2_histogram.py": "77f38973cea1dd3af90c351ffa2f3278539b5e5808c63d1f48a4120b457b66ed",
+    "src/data/geometric_augmentation.py": "33f23efdfda832e25c1151112ccd91e6852508eb00fad7ffd48862f3ade45c99"
+  },
+  "methods": [
+    "source",
+    "ema"
+  ],
+  "seeds": [
+    17,
+    42,
+    123
+  ],
+  "dacs_config_sha256": "a0124c9deb3fa51b6382e473a700ff7dcc48ed1ef70b3eb13c0cd9e4c10a38dc",
+  "no_reuse_reason": "old controls lacked the current DACS deterministic and TF32 setting evidence and included intermediate evaluation",
+  "storage_plan": "6 x approximately 408 MiB final complete state, one approximately 408 MiB atomic temporary file, plus 2 GiB reserve; 200 and 400 only"
+}

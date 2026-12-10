@@ -1,0 +1,491 @@
+{
+  "status": "completed",
+  "number_training_runs": 4,
+  "number_evaluation_groups": 16,
+  "results": {
+    "Moxi_UAV_0.2m/0.5": {
+      "status": "completed",
+      "source": "Moxi_UAV_0.2m",
+      "training_scale_m": 0.5,
+      "seed": 17,
+      "successful_updates": 400,
+      "initial_model_sha256": "27bfa812af99f0e7b724c9c84cd45de23b4dd0c022ffc9ac391eacf7b58f6465",
+      "checkpoint_sha256": "f1e9e5cc4c69f828b7601e9be1024b04f4dbcb70519b5b36779946702804a845",
+      "evaluations": {
+        "0.5": {
+          "loss": 0.9098731558850289,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 2967912,
+            "fp": 1438655,
+            "fn": 1464375,
+            "tn": 12741120,
+            "valid_pixels": 18612062,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5870942,
+              "f1": 8838854,
+              "precision": 4406567,
+              "recall": 4432287
+            },
+            "metrics": {
+              "iou": 0.5055256890631861,
+              "f1": 0.671560362915826,
+              "precision": 0.6735202256087335,
+              "recall": 0.6696118730578593
+            }
+          }
+        },
+        "1.0": {
+          "loss": 1.2202526288766937,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 3055125,
+            "fp": 2185185,
+            "fn": 1377162,
+            "tn": 11994590,
+            "valid_pixels": 18612062,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 6617472,
+              "f1": 9672597,
+              "precision": 5240310,
+              "recall": 4432287
+            },
+            "metrics": {
+              "iou": 0.46167554619044854,
+              "f1": 0.6317072860577154,
+              "precision": 0.5830046314053939,
+              "recall": 0.6892886223297363
+            }
+          }
+        },
+        "2.0": {
+          "loss": 1.0701418175494632,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 1795136,
+            "fp": 696300,
+            "fn": 2637151,
+            "tn": 13483475,
+            "valid_pixels": 18612062,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5128587,
+              "f1": 6923723,
+              "precision": 2491436,
+              "recall": 4432287
+            },
+            "metrics": {
+              "iou": 0.35002545535446705,
+              "f1": 0.5185464525371682,
+              "precision": 0.7205226222949336,
+              "recall": 0.40501348400949666
+            }
+          }
+        },
+        "4.0": {
+          "loss": 1.4155890985362594,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 199061,
+            "fp": 37131,
+            "fn": 4233226,
+            "tn": 14142644,
+            "valid_pixels": 18612062,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 4469418,
+              "f1": 4668479,
+              "precision": 236192,
+              "recall": 4432287
+            },
+            "metrics": {
+              "iou": 0.044538461159819916,
+              "f1": 0.08527873853561299,
+              "precision": 0.8427931513345075,
+              "recall": 0.04491157725120237
+            }
+          }
+        }
+      },
+      "elapsed_seconds": 52.03947826474905,
+      "peak_allocated_bytes": 5680526336,
+      "validation_nonoverlap": true,
+      "independent_test": false
+    },
+    "Moxi_UAV_0.2m/4.0": {
+      "status": "completed",
+      "source": "Moxi_UAV_0.2m",
+      "training_scale_m": 4.0,
+      "seed": 17,
+      "successful_updates": 400,
+      "initial_model_sha256": "27bfa812af99f0e7b724c9c84cd45de23b4dd0c022ffc9ac391eacf7b58f6465",
+      "checkpoint_sha256": "5ba5e54bb80df4e91cb98b2dbf16ae23419bca053ba3c9a2368264e069d195f7",
+      "evaluations": {
+        "0.5": {
+          "loss": 1.109543210958928,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 1304913,
+            "fp": 330635,
+            "fn": 3127374,
+            "tn": 13849140,
+            "valid_pixels": 18612062,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 4762922,
+              "f1": 6067835,
+              "precision": 1635548,
+              "recall": 4432287
+            },
+            "metrics": {
+              "iou": 0.2739732038441948,
+              "f1": 0.43010826761110016,
+              "precision": 0.7978445144991159,
+              "recall": 0.2944107635629191
+            }
+          }
+        },
+        "1.0": {
+          "loss": 1.0565333563746824,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 1523328,
+            "fp": 112296,
+            "fn": 2908959,
+            "tn": 14067479,
+            "valid_pixels": 18612062,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 4544583,
+              "f1": 6067911,
+              "precision": 1635624,
+              "recall": 4432287
+            },
+            "metrics": {
+              "iou": 0.33519643056359627,
+              "f1": 0.5020930597037432,
+              "precision": 0.9313436339892298,
+              "recall": 0.34368893530585903
+            }
+          }
+        },
+        "2.0": {
+          "loss": 0.7538109884436904,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 2865642,
+            "fp": 876763,
+            "fn": 1566645,
+            "tn": 13303012,
+            "valid_pixels": 18612062,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5309050,
+              "f1": 8174692,
+              "precision": 3742405,
+              "recall": 4432287
+            },
+            "metrics": {
+              "iou": 0.5397654947683672,
+              "f1": 0.7011009099792384,
+              "precision": 0.7657220423764932,
+              "recall": 0.6465380062256799
+            }
+          }
+        },
+        "4.0": {
+          "loss": 0.9271339548895757,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 2929314,
+            "fp": 1679835,
+            "fn": 1502973,
+            "tn": 12499940,
+            "valid_pixels": 18612062,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 6112122,
+              "f1": 9041436,
+              "precision": 4609149,
+              "recall": 4432287
+            },
+            "metrics": {
+              "iou": 0.4792630120930178,
+              "f1": 0.6479753879804049,
+              "precision": 0.635543350844158,
+              "recall": 0.660903501961854
+            }
+          }
+        }
+      },
+      "elapsed_seconds": 51.9070203602314,
+      "peak_allocated_bytes": 6015094272,
+      "validation_nonoverlap": true,
+      "independent_test": false
+    },
+    "Jiuzhai_UAV_0.2m/0.5": {
+      "status": "completed",
+      "source": "Jiuzhai_UAV_0.2m",
+      "training_scale_m": 0.5,
+      "seed": 17,
+      "successful_updates": 400,
+      "initial_model_sha256": "27bfa812af99f0e7b724c9c84cd45de23b4dd0c022ffc9ac391eacf7b58f6465",
+      "checkpoint_sha256": "6d8e23452a2b387f2ab94b6a363b26997ec92a14313db03faf110215c46ca768",
+      "evaluations": {
+        "0.5": {
+          "loss": 0.5532614903551605,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 6792445,
+            "fp": 824659,
+            "fn": 1488821,
+            "tn": 9158661,
+            "valid_pixels": 18264586,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 9105925,
+              "f1": 15898370,
+              "precision": 7617104,
+              "recall": 8281266
+            },
+            "metrics": {
+              "iou": 0.7459368488099781,
+              "f1": 0.8544831954470804,
+              "precision": 0.891735888075048,
+              "recall": 0.8202181888614615
+            }
+          }
+        },
+        "1.0": {
+          "loss": 0.6518786970826446,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 6319053,
+            "fp": 595663,
+            "fn": 1962213,
+            "tn": 9387657,
+            "valid_pixels": 18264586,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 8876929,
+              "f1": 15195982,
+              "precision": 6914716,
+              "recall": 8281266
+            },
+            "metrics": {
+              "iou": 0.7118512494580052,
+              "f1": 0.8316741886111737,
+              "precision": 0.913855753439476,
+              "recall": 0.7630539823258907
+            }
+          }
+        },
+        "2.0": {
+          "loss": 0.9440442888173184,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 5260469,
+            "fp": 295397,
+            "fn": 3020797,
+            "tn": 9687923,
+            "valid_pixels": 18264586,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 8576663,
+              "f1": 13837132,
+              "precision": 5555866,
+              "recall": 8281266
+            },
+            "metrics": {
+              "iou": 0.6133468226511873,
+              "f1": 0.7603409434845313,
+              "precision": 0.9468315110551623,
+              "recall": 0.6352252179799562
+            }
+          }
+        },
+        "4.0": {
+          "loss": 1.4318799797243404,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 3760666,
+            "fp": 160209,
+            "fn": 4520600,
+            "tn": 9823111,
+            "valid_pixels": 18264586,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 8441475,
+              "f1": 12202141,
+              "precision": 3920875,
+              "recall": 8281266
+            },
+            "metrics": {
+              "iou": 0.4454986835831416,
+              "f1": 0.6163944507771218,
+              "precision": 0.959139477795135,
+              "recall": 0.45411728110170596
+            }
+          }
+        }
+      },
+      "elapsed_seconds": 52.43241101130843,
+      "peak_allocated_bytes": 6015618560,
+      "validation_nonoverlap": true,
+      "independent_test": false
+    },
+    "Jiuzhai_UAV_0.2m/4.0": {
+      "status": "completed",
+      "source": "Jiuzhai_UAV_0.2m",
+      "training_scale_m": 4.0,
+      "seed": 17,
+      "successful_updates": 400,
+      "initial_model_sha256": "27bfa812af99f0e7b724c9c84cd45de23b4dd0c022ffc9ac391eacf7b58f6465",
+      "checkpoint_sha256": "72473e979bf5f75b268fa118c3a0c5487fdab322290ed78675b3f533dddf99c1",
+      "evaluations": {
+        "0.5": {
+          "loss": 0.8004483198985933,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 7408435,
+            "fp": 3114290,
+            "fn": 872831,
+            "tn": 6869030,
+            "valid_pixels": 18264586,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 11395556,
+              "f1": 18803991,
+              "precision": 10522725,
+              "recall": 8281266
+            },
+            "metrics": {
+              "iou": 0.6501161505414917,
+              "f1": 0.7879641082576566,
+              "precision": 0.7040414911536698,
+              "recall": 0.8946017432600282
+            }
+          }
+        },
+        "1.0": {
+          "loss": 0.7520116098952576,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 7434787,
+            "fp": 2912778,
+            "fn": 846479,
+            "tn": 7070542,
+            "valid_pixels": 18264586,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 11194044,
+              "f1": 18628831,
+              "precision": 10347565,
+              "recall": 8281266
+            },
+            "metrics": {
+              "iou": 0.6641734658180726,
+              "f1": 0.7982022060321444,
+              "precision": 0.718505948017722,
+              "recall": 0.8977838654138147
+            }
+          }
+        },
+        "2.0": {
+          "loss": 0.5685133848271481,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 7495674,
+            "fp": 1991674,
+            "fn": 785592,
+            "tn": 7991646,
+            "valid_pixels": 18264586,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 10272940,
+              "f1": 17768614,
+              "precision": 9487348,
+              "recall": 8281266
+            },
+            "metrics": {
+              "iou": 0.7296522709175757,
+              "f1": 0.8436982197936204,
+              "precision": 0.7900705233960007,
+              "recall": 0.9051362436612953
+            }
+          }
+        },
+        "4.0": {
+          "loss": 0.52078602340928,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 6878641,
+            "fp": 970100,
+            "fn": 1402625,
+            "tn": 9013220,
+            "valid_pixels": 18264586,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 9251366,
+              "f1": 16130007,
+              "precision": 7848741,
+              "recall": 8281266
+            },
+            "metrics": {
+              "iou": 0.743527064003305,
+              "f1": 0.8528999398450354,
+              "precision": 0.8764005590195931,
+              "recall": 0.8306267423362563
+            }
+          }
+        }
+      },
+      "elapsed_seconds": 52.14828880503774,
+      "peak_allocated_bytes": 6012210688,
+      "validation_nonoverlap": true,
+      "independent_test": false
+    }
+  },
+  "same_initial_model": true,
+  "limitations": [
+    "single-seed exploration",
+    "nominal GSD, synthetic antialias not measured PSF",
+    "within one relative reconstructed component per source",
+    "cross-dataset ground overlap not independently mapped",
+    "0.5 and 4 matched endpoints only"
+  ]
+}

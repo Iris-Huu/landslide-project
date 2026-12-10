@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "scope": "A484 train full tiles, no augmentation",
+  "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_A484_pretrain_compare_Lusxvnfp/A_noaug/update_3000/last.pt",
+  "checkpoint_sha256": "6f49a62658175833f726a409fcd75cdea93b25f5fe64f07a6f3c9510274d38df",
+  "successful_updates": 3000,
+  "manifest": "/root/autodl-tmp/landslide_project/data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv",
+  "manifest_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "split": "train",
+  "samples": 484,
+  "preprocessing": {
+    "input_space": "RGB",
+    "input_range_before_normalization": [
+      0,
+      1
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "augmentation": "none",
+  "valid_policy": "edge_connected_black_4_neighbors_keep_positive_v1",
+  "aggregation": "tile-pooled valid pixels, overlaps not deduplicated",
+  "evaluation": {
+    "loss": 0.03757034399037126,
+    "threshold": 0.5,
+    "confusion": {
+      "aggregation": "pooled_pixels",
+      "tp": 11039037,
+      "fp": 186240,
+      "fn": 218157,
+      "tn": 114411486,
+      "valid_pixels": 125854920,
+      "samples": 484,
+      "empty_samples": 0,
+      "denominators": {
+        "iou": 11443434,
+        "f1": 22482471,
+        "precision": 11225277,
+        "recall": 11257194
+      },
+      "metrics": {
+        "iou": 0.9646612197003103,
+        "f1": 0.9820127867617399,
+        "precision": 0.9834088726719171,
+        "recall": 0.9806206591091883
+      }
+    }
+  },
+  "source_sha256": {
+    "scripts/training/evaluate_a484_split.py": "0fcee8ba837b898a9e581f26eb004268a5e9c20d39dfe191b02bcfa7acc3bc75"
+  }
+}

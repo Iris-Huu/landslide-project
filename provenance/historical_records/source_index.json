@@ -1,0 +1,1515 @@
+{
+  "classification": "Historical records from experiments outside the paper main line; not official results.",
+  "created_utc": "2026-12-09T21:49:12.341930+00:00",
+  "approved_paths": [
+    "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_checks_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_development_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_classmix_development_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_ema_positive090_sensitivity_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_m4_online_integration_smoke_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_mic_checks_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_mic_development_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1",
+    "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1",
+    "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1",
+    "/root/autodl-tmp/landslide_project/experiments/resolution_original_reference_v1",
+    "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1",
+    "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1",
+    "/root/autodl-tmp/landslide_project/experiments/uav_A_random_split_diagnostic_gBuidxzm",
+    "/root/autodl-tmp/landslide_project/experiments/uav_A484_pretrain_compare_Lusxvnfp",
+    "/root/autodl-tmp/sam2_m4_assets",
+    "/root/autodl-tmp/sam3_m4_assets"
+  ],
+  "selection": "Small existing JSON/CSV final summaries, metrics, configurations, selections, failure/status, access, audit and hash records; no models, arrays, imagery or step logs.",
+  "records": [
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_checks_v1/result.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_checks_v1/result.json",
+      "bytes": 1837,
+      "sha256": "9ed168e206ccbafb623dd970d33da74fc476c4646b975fd02aabbf2a25dd6592",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_checks_v1/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_checks_v1/recovery_entry.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_checks_v1/recovery_entry.json",
+      "bytes": 672,
+      "sha256": "da74100fe555337a1c48ee4d801e2457dc05c411ccef09d888d6bd2038fa6d0a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_checks_v1/recovery_entry.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_development_v1/frozen_config.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_development_v1/frozen_config.json",
+      "bytes": 5959,
+      "sha256": "a0124c9deb3fa51b6382e473a700ff7dcc48ed1ef70b3eb13c0cd9e4c10a38dc",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_development_v1/frozen_config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_development_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_development_v1/summary.json",
+      "bytes": 4349,
+      "sha256": "7affa4620c3c8312652e352c5062246f936e4397a066bbe38fbdfa623c5b09a1",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_development_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_development_v1/seed17/status.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_development_v1/seed17/status.json",
+      "bytes": 134,
+      "sha256": "25301c095a8b42980f9be3ada03fbe21bf36394f057ad629a651b43b4cb853a7",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_development_v1/seed17/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_development_v1/seed17/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_development_v1/seed17/summary.json",
+      "bytes": 4640,
+      "sha256": "131b4c286aa09310aac5a9f5cbbec6c6f04ed1b71c5f39b1043e9b5ef76a7a1e",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_development_v1/seed17/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_development_v1/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_development_v1/seed42/status.json",
+      "bytes": 134,
+      "sha256": "8fdc3d162852b9943f83a1ba50575cfac81b5842d2e666ad69fdc982754a85da",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_development_v1/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_development_v1/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_development_v1/seed42/summary.json",
+      "bytes": 4634,
+      "sha256": "952ae5527b7795991fadefca6cd281a875aac460d5d53916d3ef218ab77c933b",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_development_v1/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_development_v1/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_development_v1/seed123/status.json",
+      "bytes": 134,
+      "sha256": "7bcef1dc1ba171c2b47f8cce549609444c1c1b7167162f2533d89c4f163f78cc",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_development_v1/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_mechanism_development_v1/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_mechanism_development_v1/seed123/summary.json",
+      "bytes": 4638,
+      "sha256": "2a4184f3d6393741f6df793e987992417c8cdd077711c8212c40610eb06e665f",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_mechanism_development_v1/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/frozen_config.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/frozen_config.json",
+      "bytes": 1775,
+      "sha256": "b33f7037eb5938df4bc5273f8e387a89367ce797349794744439394de05decee",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/frozen_config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/summary.json",
+      "bytes": 12363,
+      "sha256": "13dd2fa569660409904cf13eba6ddcb54c039da877e4a13e3811681ef144163a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/source/seed17/status.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/source/seed17/status.json",
+      "bytes": 134,
+      "sha256": "7fc8fb7abf9c9e32d20965f1272adf65ee05f92a45cac0e3a5c9a71b1fc4ca39",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/source/seed17/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/source/seed17/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/source/seed17/summary.json",
+      "bytes": 3421,
+      "sha256": "ef609c7b51913cb0ce6849b1c57a328c04e37ba5993091c92a1505b4cca066ba",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/source/seed17/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/source/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/source/seed42/status.json",
+      "bytes": 134,
+      "sha256": "384dc55e0adce0787d545be62d7032a8a8ee1d0180da1619cfb52aaaa8b3b826",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/source/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/source/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/source/seed42/summary.json",
+      "bytes": 3419,
+      "sha256": "e98aed3677a6809d99d81e8e5d281374dc0ac45e8ffefd8b1c89f26417cfd76d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/source/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/source/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/source/seed123/status.json",
+      "bytes": 134,
+      "sha256": "96d601f6347a9fbb4ff997a14b93ddf59e76dc75853eff4c89a5324d2e0d2bf9",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/source/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/source/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/source/seed123/summary.json",
+      "bytes": 3420,
+      "sha256": "0bbc361a27651ae1ecbce92ce1e105eb0c844f51f477dec2d06e34db34d74d69",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/source/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/ema/seed17/status.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/ema/seed17/status.json",
+      "bytes": 134,
+      "sha256": "d55bf9dd4efddda4f3b5c955dcfd6560646c65d2d0b5353a101ffb9f19bcdc5d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/ema/seed17/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/ema/seed17/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/ema/seed17/summary.json",
+      "bytes": 3823,
+      "sha256": "3994ce803a2d2c453e70aea4853eb6b2c1f0833dde69bbbbdb4b01f300204c52",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/ema/seed17/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/ema/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/ema/seed42/status.json",
+      "bytes": 134,
+      "sha256": "a2a798eebf5db1c23486594f7af1d0b2f7e26ca1f173f5f1e939d8ca5373843f",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/ema/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/ema/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/ema/seed42/summary.json",
+      "bytes": 3824,
+      "sha256": "6ec0cda394ca2ed182436a47f3c1d0529dfe3bd062f18dd7ccaacda2f866bf01",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/ema/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/ema/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/ema/seed123/status.json",
+      "bytes": 134,
+      "sha256": "4daf9ab0828e8daa4c351825713ba833a9f2b0cbfc155ed93b604fc8526c3eb7",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/ema/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_dacs_matched_controls_v1/ema/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_dacs_matched_controls_v1/ema/seed123/summary.json",
+      "bytes": 3808,
+      "sha256": "1162d4fee8597430236a05179d26637f65bf717621f4f1d078fd3a5bb3ea36d5",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_dacs_matched_controls_v1/ema/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_classmix_development_v1/config.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_classmix_development_v1/config.json",
+      "bytes": 4385,
+      "sha256": "edb608b0e8011f9a27af2d07118cab65be13b9c8caba3bbce3dc88462766c228",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_classmix_development_v1/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_classmix_development_v1/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_classmix_development_v1/status.json",
+      "bytes": 148,
+      "sha256": "29f765a37402e096d5a287b2023f2a6d592d4c36f40e05efaa1275244de56f41",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_classmix_development_v1/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_classmix_development_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_classmix_development_v1/summary.json",
+      "bytes": 3862,
+      "sha256": "4bec670d8d6aef49d190295b1b0e857f2586954d9b0f494f16dc87445ced1a0a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_classmix_development_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/aggregate_metrics.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/aggregate_metrics.json",
+      "bytes": 13737,
+      "sha256": "9e74d46331b08aedbe7ee9e93833d08b617aa3ccccb930d1ae5472da75b5a110",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/aggregate_metrics.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/summary.json",
+      "bytes": 29678,
+      "sha256": "25ef42a67ea33ee43b5f7dbce1cc13b44877a0bbe48aa4dfa9476c970725beeb",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/A/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/A/seed123/status.json",
+      "bytes": 241,
+      "sha256": "bf0d61660c3a53a11a812326abd9448235cbed4dd20c8d32ecb86279afdc5747",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/A/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/A/seed123/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/A/seed123/training_summary.json",
+      "bytes": 1326,
+      "sha256": "7caa364ba06171722faeca463bcabc81d4591b53b7dfbf28c8ea40969445568d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/A/seed123/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/A/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/A/seed42/status.json",
+      "bytes": 241,
+      "sha256": "afbe36f2e5ff0ee87a0404dcf337a60a3e6fc5a4f2617eadae7e31b1e8278262",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/A/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/A/seed42/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/A/seed42/training_summary.json",
+      "bytes": 1321,
+      "sha256": "01e20220c3fa8051c26ce3a39ef95c7d5f3f9567231e565e7446cd852e8337ad",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/A/seed42/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/B/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/B/seed123/status.json",
+      "bytes": 241,
+      "sha256": "6783e4c30895339b9b3e1b154e0e78c2a0f32cafd272fedcb254758300c3b31c",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/B/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/B/seed123/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/B/seed123/training_summary.json",
+      "bytes": 1326,
+      "sha256": "f71b0824280fc34baf785ee6fee800cce6fae400d2c4bd5bfaa02e42d4939cc6",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/B/seed123/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/B/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/B/seed42/status.json",
+      "bytes": 241,
+      "sha256": "f9c240fc59bfd6be6536b51940dd9305cc87563d92c5b1dd352edd4a85e46a56",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/B/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/B/seed42/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/B/seed42/training_summary.json",
+      "bytes": 1325,
+      "sha256": "b56323f6f8df5a7a91f81bec93204495b5d0b88ea529e09362f0b7f8db078ff4",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/B/seed42/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/C/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/C/seed123/status.json",
+      "bytes": 241,
+      "sha256": "80b6d5036e9caa9114bdfe0e18cdfa2e6da9c9b2e0ca4413785c9e40af6b936d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/C/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/C/seed123/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/C/seed123/training_summary.json",
+      "bytes": 1470,
+      "sha256": "4df6335eb35482472a4107689a876a211f0eec5a8baa052735563ad9d6ec563d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/C/seed123/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/C/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/C/seed42/status.json",
+      "bytes": 241,
+      "sha256": "cbdec8dcdeb7fe9601b90fbce13abceaf97dfe2b21a98f4f91c7822f33817b9a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/C/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/C/seed42/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/C/seed42/training_summary.json",
+      "bytes": 1472,
+      "sha256": "80f8ffcaeb20dca2949d5ef47ec0c6b1e73bb40734e22ba08df351988c11acc4",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/C/seed42/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/D/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/D/seed123/status.json",
+      "bytes": 241,
+      "sha256": "620e974c7597945ca51e21c5298bfafb7f480b34c5ef97cddcd0c36790eb0bdc",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/D/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/D/seed123/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/D/seed123/training_summary.json",
+      "bytes": 2290,
+      "sha256": "13cd022f47f1703647cbc3da503a3ad27bfc1acfdbba64586fb26051ddfa46f3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/D/seed123/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/D/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/D/seed42/status.json",
+      "bytes": 241,
+      "sha256": "262535bbb9bd6532b1668ac9e0d484aadbaf61dc62b6434b1fd99ce76ac6d6d8",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/D/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_four_methods_three_seeds_v1/D/seed42/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/D/seed42/training_summary.json",
+      "bytes": 2292,
+      "sha256": "2edc287f04398241e892e335191771ecf0c68a2879cfc39288570a9f4873eaf0",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_four_methods_three_seeds_v1/D/seed42/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/config.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/config.json",
+      "bytes": 1240,
+      "sha256": "6b299bf9f0312cb89c39bd77bb5c6abe3963e6b8bef80a8949559ea6182d307d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/summary.json",
+      "bytes": 7159,
+      "sha256": "1fb9b9cd0048b3c0691271f5f6ae0612ced21cb389bc11b70a824fb6ab9acb40",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/A/config.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/A/config.json",
+      "bytes": 2504,
+      "sha256": "4c185a6b93b10cb7e6f498539c8bf48d07c3cce38a634adde25962dc3396d024",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/A/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/A/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/A/status.json",
+      "bytes": 241,
+      "sha256": "e1213a1663446cab1b75884dccfb34ed81b40fd6a089e086240290942e77be09",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/A/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/A/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/A/training_summary.json",
+      "bytes": 1358,
+      "sha256": "ec0db3b469339b4951001476ca46486ea29f6ea0eac2978d10f155dcf7a26702",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/A/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/B/config.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/B/config.json",
+      "bytes": 2503,
+      "sha256": "e636266e0bb2a16fc34b4f59deeb29d4e4fcfa5349892d9c853fcdd5b8e92d40",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/B/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/B/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/B/status.json",
+      "bytes": 241,
+      "sha256": "9c29f80bc7b4e8de1e9176100fb3077e050447ed236530fe005308935427290d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/B/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/B/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/B/training_summary.json",
+      "bytes": 1362,
+      "sha256": "3a315b4c9da752b0d905906cf176ca260abd06c18273a042ccacd69c2eab5b39",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/B/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/C/config.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/C/config.json",
+      "bytes": 2506,
+      "sha256": "86e26bacfec46d559ac49c46a9cefc08ee10524cedca5ab7e8b421479e0e2667",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/C/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/C/status.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/C/status.json",
+      "bytes": 241,
+      "sha256": "73808657b847a4617e4266ef8ed1efd7aabc13bd675ccce6beb3cbfb7bb50232",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/C/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_deeplab_single_seed_development_v1/C/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_deeplab_single_seed_development_v1/C/training_summary.json",
+      "bytes": 1512,
+      "sha256": "dc00a97fddd300e4c803392cb2a62b3d65a2a471836ff701798894b7a132e644",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_deeplab_single_seed_development_v1/C/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_ema_positive090_sensitivity_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_ema_positive090_sensitivity_v1/summary.json",
+      "bytes": 22839,
+      "sha256": "77a4f249cd40780103ec48a0b3e1fb992c37d8d9618474bb0328350f5e28b644",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_ema_positive090_sensitivity_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_ema_positive090_sensitivity_v1/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_ema_positive090_sensitivity_v1/seed123/status.json",
+      "bytes": 391,
+      "sha256": "b38387f2b3506c37e1dc01fc2de64b6065d4d1e7f7166ff24808de0f151322b4",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_ema_positive090_sensitivity_v1/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_ema_positive090_sensitivity_v1/seed123/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_ema_positive090_sensitivity_v1/seed123/training_summary.json",
+      "bytes": 2182,
+      "sha256": "2822bfc9f0e9a6a12c34c49b11a9cfe1dd414a0d66643de42f7ecaeb7e6fef21",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_ema_positive090_sensitivity_v1/seed123/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_ema_positive090_sensitivity_v1/seed17/status.json",
+      "retained": "provenance/historical_records/records/e3_ema_positive090_sensitivity_v1/seed17/status.json",
+      "bytes": 391,
+      "sha256": "1afb3dba7d45e2a6e8b727ef562f0f6249c11b719bca1c026ce241eb02533b75",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_ema_positive090_sensitivity_v1/seed17/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_ema_positive090_sensitivity_v1/seed17/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_ema_positive090_sensitivity_v1/seed17/training_summary.json",
+      "bytes": 2182,
+      "sha256": "77afb8ebcc72ea5fa7c6146db6711e0a89a17023064425e9a63e40cc43d91a4e",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_ema_positive090_sensitivity_v1/seed17/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_ema_positive090_sensitivity_v1/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_ema_positive090_sensitivity_v1/seed42/status.json",
+      "bytes": 391,
+      "sha256": "8b6e0972cb6d4f58dcaa393a57f1335c7e92c09d52e1c889d0aa6f9d32c2f710",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_ema_positive090_sensitivity_v1/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_ema_positive090_sensitivity_v1/seed42/training_summary.json",
+      "retained": "provenance/historical_records/records/e3_ema_positive090_sensitivity_v1/seed42/training_summary.json",
+      "bytes": 2192,
+      "sha256": "02137d0c2c8c81299951e7f8ed03553e5467cc055f2ad141e156ea2cfa94b871",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_ema_positive090_sensitivity_v1/seed42/training_summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/tau_selection.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/tau_selection.json",
+      "bytes": 889,
+      "sha256": "2ae1a43a508a9bf1cb4ee91107f0809667b0d4a5634f8f8f6b56773039bdd62f",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/tau_selection.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/comparison.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/comparison.json",
+      "bytes": 13175,
+      "sha256": "0d281e2ccd74e655e0474f366632cad7e7515055c2c6079d3f2e02d7d39711b5",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/comparison.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/comparison.csv",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/comparison.csv",
+      "bytes": 1461,
+      "sha256": "06582103b57b3446846a793f3ec8035903122b3cb2dcc453821495a6604a91e7",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/comparison.csv"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M3/seed17/status.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M3/seed17/status.json",
+      "bytes": 134,
+      "sha256": "5d583959da842b4c9c02fb53ef5f29b778a93347b0cc8c30fb5e860a1f316ee4",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M3/seed17/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M3/seed17/summary.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M3/seed17/summary.json",
+      "bytes": 3905,
+      "sha256": "6c34f348b8273635b67b05dd902d7048af3f29a8b753650f2b558625b4d44c0d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M3/seed17/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M3/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M3/seed42/status.json",
+      "bytes": 134,
+      "sha256": "254d6e5419007fc207a8cc6c25d3c6524d6a81017ca629a0087f6b239e771634",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M3/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M3/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M3/seed42/summary.json",
+      "bytes": 3899,
+      "sha256": "a79fb9f6ff78f19f505fe84d863247e6928bc1973794e1af1e6d9b4a4d4b545a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M3/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M3/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M3/seed123/status.json",
+      "bytes": 134,
+      "sha256": "e5f6bc2ba44c767b6f199c933121791a097e5e8ca5f792374f4f5be76371d1b0",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M3/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M3/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M3/seed123/summary.json",
+      "bytes": 3905,
+      "sha256": "4a767b04a4f5f69527cea5b96e2814a21b53d8f7b953922da9ae476c30c6e206",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M3/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.4/seed17/status.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.4/seed17/status.json",
+      "bytes": 134,
+      "sha256": "75500f305d14968e5cc970108093f1094630de07d4e148775a28cafe2f8ea252",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.4/seed17/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.4/seed17/summary.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.4/seed17/summary.json",
+      "bytes": 6428,
+      "sha256": "ebb94878f61851fea69821908ca9c92b22430d8deae842f968091aed48b31d7a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.4/seed17/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.5/seed17/status.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed17/status.json",
+      "bytes": 134,
+      "sha256": "4f96415f664afb7c800368c2f4221167c1d235741f71147a46e0a4fe342ec682",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed17/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.5/seed17/summary.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed17/summary.json",
+      "bytes": 6432,
+      "sha256": "887d9f495e7eb9e1fa38be794ecea8d44af04584e7be1367e822ac59d6d630a3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed17/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.5/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed42/status.json",
+      "bytes": 134,
+      "sha256": "1d4ddcb94b27033540490cf9f88cbf76e2c9fcf796038badb92f17e538beda0d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.5/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed42/summary.json",
+      "bytes": 6426,
+      "sha256": "857fe24427cea248c8a66911ef05365560a4524613d871836ef485b30bb628e3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.5/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed123/status.json",
+      "bytes": 134,
+      "sha256": "edb266c4bd07461cecbb3e105e3d6a751138cbf1613c8812d5c6af2cfe67cb47",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.5/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed123/summary.json",
+      "bytes": 6399,
+      "sha256": "a6aa32fe8135003362ccdb14f6bef9e867cb761cdde37577c8794c66e363f0bf",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.5/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.6/seed17/status.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.6/seed17/status.json",
+      "bytes": 134,
+      "sha256": "e152532b3cd4a64cd6c0ab7ab59e2516d16d255040542550874b68d35c97cc9c",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.6/seed17/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m3_original_m4_400_v1/M4_tau_0.6/seed17/summary.json",
+      "retained": "provenance/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.6/seed17/summary.json",
+      "bytes": 6425,
+      "sha256": "b2e28f970606d526a20fc5e729183d2354bab0ee9d54d0a3e601fb6497645c5c",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m3_original_m4_400_v1/M4_tau_0.6/seed17/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m4_online_integration_smoke_v1/autocast_failure.json",
+      "retained": "provenance/historical_records/records/e3_m4_online_integration_smoke_v1/autocast_failure.json",
+      "bytes": 652,
+      "sha256": "e5aca5bd7506c27d02a1df09f3254a2ed63be4167458f91c061edd652686a534",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m4_online_integration_smoke_v1/autocast_failure.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m4_online_integration_smoke_v1/failure.json",
+      "retained": "provenance/historical_records/records/e3_m4_online_integration_smoke_v1/failure.json",
+      "bytes": 949,
+      "sha256": "2d21ad1e72e15a260121dcc8f7b4b0d959aebc8f589f2c523de761ee49a0127c",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m4_online_integration_smoke_v1/failure.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_m4_online_integration_smoke_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_m4_online_integration_smoke_v1/summary.json",
+      "bytes": 7457,
+      "sha256": "151af320d893570417e1c132e6fee302209bb1dec903f61041074fd9b48b87b3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_m4_online_integration_smoke_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_mic_checks_v1/result.json",
+      "retained": "provenance/historical_records/records/e3_mic_checks_v1/result.json",
+      "bytes": 2268,
+      "sha256": "9b9229307d240503f87683ad253bdf35ad052f62f22537a199a650fe5465c7d8",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_mic_checks_v1/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_mic_development_v1/frozen_config.json",
+      "retained": "provenance/historical_records/records/e3_mic_development_v1/frozen_config.json",
+      "bytes": 5968,
+      "sha256": "910d0a7b07c81954d959153f172b5034dcef56b5d0171a9629dde5f5e09fde2b",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_mic_development_v1/frozen_config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_mic_development_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_mic_development_v1/summary.json",
+      "bytes": 8734,
+      "sha256": "df89e42d47a0884bc457bca59913c1b41b1e7d0487c94bb9b2ff74124bf3a3df",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_mic_development_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_mic_development_v1/seed17/status.json",
+      "retained": "provenance/historical_records/records/e3_mic_development_v1/seed17/status.json",
+      "bytes": 134,
+      "sha256": "d5b0b50cd6d4fd48168c8346bacf8d4ebaf5a9e392976361a5678b3e2052d2b5",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_mic_development_v1/seed17/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_mic_development_v1/seed17/summary.json",
+      "retained": "provenance/historical_records/records/e3_mic_development_v1/seed17/summary.json",
+      "bytes": 5402,
+      "sha256": "0565bb547a8245250c48643e0b0a7c8ab7412acf97ea9278389528859b95139e",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_mic_development_v1/seed17/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_mic_development_v1/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_mic_development_v1/seed42/status.json",
+      "bytes": 134,
+      "sha256": "6500ac583787f33780a790edb5e5e2baf658d5b5569356836f38e56a682a30b6",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_mic_development_v1/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_mic_development_v1/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_mic_development_v1/seed42/summary.json",
+      "bytes": 5393,
+      "sha256": "1f405e11ba1582b290b92bd2a0e5396089fa814d269a21afac40c39e2c45c4f0",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_mic_development_v1/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_mic_development_v1/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_mic_development_v1/seed123/status.json",
+      "bytes": 134,
+      "sha256": "362694ce6ddc22b0110d9893d2a89d439766d22909e58966f0b9552b51341160",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_mic_development_v1/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_mic_development_v1/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_mic_development_v1/seed123/summary.json",
+      "bytes": 5400,
+      "sha256": "eac0b5730240914103e761771ff5ca0daab10104d2f4341018592b7eb09cb0dd",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_mic_development_v1/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/config.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/config.json",
+      "bytes": 1195,
+      "sha256": "e1508b513b47749c14682ead59a9bf5a99ad3f59e5aa64c8c974be48999b5ede",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/resume_audit.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/resume_audit.json",
+      "bytes": 4659,
+      "sha256": "84363a8ae4b3495fb8b18c92eacbc4e4578efbc6763161d9048fa3e17c1162be",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/resume_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/summary.json",
+      "bytes": 15646,
+      "sha256": "5ba23c2123e49a06750e3ac3889c8217f81185e9926247529fe40e85c350557b",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/A/status.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/A/status.json",
+      "bytes": 134,
+      "sha256": "c251ab75e9fd6920f4752e23ad65449a2bb78c97b96438656f225db153b7311e",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/A/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/A/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/A/summary.json",
+      "bytes": 3395,
+      "sha256": "c2fbc7c18c57473d63edf612541c3f99d9d16563c7987550d51b8ec1a84e82f0",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/A/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/B/status.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/B/status.json",
+      "bytes": 134,
+      "sha256": "8b39d4841780938b61ebf1fc18df8ee74ef673f3a64da5b9c4a45093ae58bc43",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/B/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/B/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/B/summary.json",
+      "bytes": 3417,
+      "sha256": "4eb7f66e8147bfe65d0a27357073d76fb84615dcb00b87c6ffa7e3ae83667b71",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/B/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/C/status.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/C/status.json",
+      "bytes": 134,
+      "sha256": "68c4fb99f895b0106d3606a6c41b0bd49c1042a9dc00a4fa6c54f09c0bd5e11c",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/C/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/C/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/C/summary.json",
+      "bytes": 3399,
+      "sha256": "51fb85664c71bbf95ad8bf7cf0e175b11e17bd93af79962c4b872018285aa303",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/C/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/D/status.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/D/status.json",
+      "bytes": 134,
+      "sha256": "cb018c481e22039859fcc7a4720afe516408ce68c8a24fc519a865bab6e262c9",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/D/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed17_budget_400_continuation_v1/D/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed17_budget_400_continuation_v1/D/summary.json",
+      "bytes": 3244,
+      "sha256": "848b74803dbf1c2a817dbb65c698ebc22b409afe4495c6d5290d19d74ad32726",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed17_budget_400_continuation_v1/D/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/config.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/config.json",
+      "bytes": 648,
+      "sha256": "9f7235f25d3c18ca637578777ab69515f5da2e741c1e30eaa0e810a1c7b51446",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/summary.json",
+      "bytes": 38479,
+      "sha256": "5a20729b4cde67d39c8c365a679c5d3463dd68d0ecd3ab89212093912bd4f651",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/A/seed123/resume_audit.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed123/resume_audit.json",
+      "bytes": 843,
+      "sha256": "9b5424d8c810545604adfac2f417acf36a9e3e7ad883e2e7e4fdc566312eb570",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed123/resume_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/A/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed123/status.json",
+      "bytes": 134,
+      "sha256": "03df6514ab1da17bdf30cc828789795bd0220cc956512bce372d2904496868f4",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/A/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed123/summary.json",
+      "bytes": 3287,
+      "sha256": "984cb504ff486d75d8804250bcea97b7afbb7d8af0ba95263951943706080ef4",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/A/seed42/resume_audit.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed42/resume_audit.json",
+      "bytes": 840,
+      "sha256": "a0818c91163b560a5568ab744001278cb0d50def51277dec9349dcc01aeff0f7",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed42/resume_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/A/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed42/status.json",
+      "bytes": 134,
+      "sha256": "cd6d16396ba4697b33f53fda874e68364ee393e3c4ba38a946727af750ef1440",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/A/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed42/summary.json",
+      "bytes": 3284,
+      "sha256": "4bd80ae6358cdd6271b38559d86b58bbeac1479a0fcca58f578022577f4d4ebe",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/A/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/B/seed123/resume_audit.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed123/resume_audit.json",
+      "bytes": 843,
+      "sha256": "f18a31e447de1a0228b4aa4f0de26d769131fbf9ed3cdaf07e64b5031d208b01",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed123/resume_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/B/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed123/status.json",
+      "bytes": 134,
+      "sha256": "d40c8689044f3e8eb290a76e4eb27dd5e68047fa4818b86100db88e9e38021d5",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/B/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed123/summary.json",
+      "bytes": 3293,
+      "sha256": "6ad69977a4fd3bcb0b799af5f99161a9e97cd5574737e1ba51477f5ec2d4e2b7",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/B/seed42/resume_audit.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed42/resume_audit.json",
+      "bytes": 840,
+      "sha256": "2163681f65ec6a813c5b46fbdf2c93a576254ac4536c3c543c4f1fa79bc127ce",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed42/resume_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/B/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed42/status.json",
+      "bytes": 134,
+      "sha256": "7bc4b9c642c0f1c4fa1feb5d4be14310debba9fda5b834ec9b3ba062f1d7ead3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/B/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed42/summary.json",
+      "bytes": 3293,
+      "sha256": "d988c7db40689c1f4f0b2124732ed233d68820e70bc9ae377d93187869c4389a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/B/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/C/seed123/resume_audit.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed123/resume_audit.json",
+      "bytes": 845,
+      "sha256": "f1db1760d4d77b34b29f1c38ac91463926c089c9e781794435b8719a06c952a3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed123/resume_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/C/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed123/status.json",
+      "bytes": 134,
+      "sha256": "8920e2a3463a29fbee8f868a1cf8a36a5952f7e755ed687aa011189cbbbe4646",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/C/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed123/summary.json",
+      "bytes": 3284,
+      "sha256": "e3b7ef7e7d113e98ef3e0e1e77a2ec417c542c800d388644cad26212068f8c8e",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/C/seed42/resume_audit.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed42/resume_audit.json",
+      "bytes": 842,
+      "sha256": "ceff141a5ac6755a6592d30594e7388b531f7b774566a2979557ab958fd3a1b8",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed42/resume_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/C/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed42/status.json",
+      "bytes": 134,
+      "sha256": "5cf503bb34efa8334c7224f01820b468734fe067b43bdba548b758ba3d492257",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/C/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed42/summary.json",
+      "bytes": 3285,
+      "sha256": "866cfbaeae52551afdfa9f83c56cdc06e8eb512522e23e5a642e5a549fcf74fb",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/C/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/D/seed123/resume_audit.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed123/resume_audit.json",
+      "bytes": 845,
+      "sha256": "7a173d87179a0f1212bde1db12771cc111286777a836841e4cb3bd3828a279bd",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed123/resume_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/D/seed123/status.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed123/status.json",
+      "bytes": 134,
+      "sha256": "67b209ca353dda08f6f1c082cd6e87eeaa03b52c53d3360041cd8fd4e4c6b94f",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed123/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/D/seed123/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed123/summary.json",
+      "bytes": 3284,
+      "sha256": "53f311def0e382d3161b173d4c1065ee3587556991e8e449e1bf8a7620fb7221",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed123/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/D/seed42/resume_audit.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed42/resume_audit.json",
+      "bytes": 842,
+      "sha256": "6a9a5fe14a4e524c9e8011f9fdb2a4b063f306d0bd830f1c1fb4072753abd2d4",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed42/resume_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/D/seed42/status.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed42/status.json",
+      "bytes": 134,
+      "sha256": "081f1a0613fe3809d9d4a96ff048ffe7787737532a5c855846c3332a43d25ed1",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed42/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/e3_seed42_123_budget_400_continuation_v1/D/seed42/summary.json",
+      "retained": "provenance/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed42/summary.json",
+      "bytes": 3287,
+      "sha256": "8c944478b363aae8f3b5b7f3d5b2cca2a0cbb13a5df1ea4d5bb5e5b108f16ede",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/e3_seed42_123_budget_400_continuation_v1/D/seed42/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/config.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/config.json",
+      "bytes": 2486,
+      "sha256": "a206bdd26862a09009f51b2d75db93ef9f0ef40dc7b44f28e9335458e36c2bdd",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/run_provenance.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/run_provenance.json",
+      "bytes": 713,
+      "sha256": "53499fd9bf7672d0623eed89b8147dcf88ac114172fdfca922d31b1847878266",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/run_provenance.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/summary.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/summary.json",
+      "bytes": 14850,
+      "sha256": "316e5f8013d8386e4c4368cdfd4c0edf76f2db64e785c5d10d72b23e43226fba",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/config.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/config.json",
+      "bytes": 5472,
+      "sha256": "87458125eec0f7d40dff63b3f87e3cb8e1d803d221a4f84c3d1555a3f515ba08",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/status.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/status.json",
+      "bytes": 134,
+      "sha256": "c50554774f7e3014cf360fc52d89c5bdc6cf5711a4d9938d905d4d326defb36a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/summary.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/summary.json",
+      "bytes": 3108,
+      "sha256": "0522dca27389f67169df772a3a4574b8c150f248f6efdb87fc561a0afb075fd4",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_4.0m/config.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_4.0m/config.json",
+      "bytes": 5472,
+      "sha256": "a629491cf5e0b889bb22f216590c86e079b6bdba1143326176fc8e096385f51a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_4.0m/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_4.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_4.0m/status.json",
+      "bytes": 134,
+      "sha256": "ccae438c0b55e0b16f47937865ddc79cfa9a9dec16d140f76b36e96f78dbde1f",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_4.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_4.0m/summary.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_4.0m/summary.json",
+      "bytes": 3111,
+      "sha256": "68086f23150693d91eb0476e84560b5edf9d3e9095c02c01fd29df96ae1133b9",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_4.0m/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_0.5m/config.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_0.5m/config.json",
+      "bytes": 5469,
+      "sha256": "f028bf7086a3c640949447e1773d2bd53588ee6a788387486397dd64f1cdc7e5",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_0.5m/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_0.5m/status.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_0.5m/status.json",
+      "bytes": 134,
+      "sha256": "58be3fd0d0d9454a9ad31f671d365c62b3e98572b2771957a9651ab219f782e3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_0.5m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_0.5m/summary.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_0.5m/summary.json",
+      "bytes": 3112,
+      "sha256": "6fee08289e14b1748e3ed99a327456de1e33c277eaf0ead40a95b966d9b4d043",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_0.5m/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_4.0m/config.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_4.0m/config.json",
+      "bytes": 5469,
+      "sha256": "6f8858a34a4313bb29a15a18a56ae58b887401b28c1e9fe9ad06e0a6f5bda5d8",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_4.0m/config.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_4.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_4.0m/status.json",
+      "bytes": 134,
+      "sha256": "4764045113c020b08089787807e2844beaab2af0239e99db3da50b59606f7a83",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_4.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_4.0m/summary.json",
+      "retained": "provenance/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_4.0m/summary.json",
+      "bytes": 3107,
+      "sha256": "e62ee80c186c358c31a3530f56f8f32ee91871ebcd43c2b51ace3bcbc602e608",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_endpoints_exploration_v1/Moxi_UAV_0.2m/train_4.0m/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_original_reference_v1/run_started.json",
+      "retained": "provenance/historical_records/records/resolution_original_reference_v1/run_started.json",
+      "bytes": 348,
+      "sha256": "3047e4ad2d0e9ce146802c6f610c2b70f3cd2bc1ce788a8227957a1b4ffdb875",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_original_reference_v1/run_started.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_original_reference_v1/summary.json",
+      "retained": "provenance/historical_records/records/resolution_original_reference_v1/summary.json",
+      "bytes": 9570,
+      "sha256": "f0b9f74f57168cd01636cba49196b367d8ad37a7bb344a1f0c9c2e7f3020ac0a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_original_reference_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_original_reference_v1/Moxi_UAV_0.2m/train_0.2m/result.json",
+      "retained": "provenance/historical_records/records/resolution_original_reference_v1/Moxi_UAV_0.2m/train_0.2m/result.json",
+      "bytes": 3861,
+      "sha256": "559e9e2434e916edf1da7fdb153183680f42ef7624df7d7cf393702e0a40f52c",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_original_reference_v1/Moxi_UAV_0.2m/train_0.2m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_original_reference_v1/Jiuzhai_UAV_0.2m/train_0.2m/result.json",
+      "retained": "provenance/historical_records/records/resolution_original_reference_v1/Jiuzhai_UAV_0.2m/train_0.2m/result.json",
+      "bytes": 4023,
+      "sha256": "01b1931b838f18df444524d7f0a3b5c23d759d42f3996a376eea5eed7ad73c80",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_original_reference_v1/Jiuzhai_UAV_0.2m/train_0.2m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/run_started.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/run_started.json",
+      "bytes": 331,
+      "sha256": "ac546842e3f1f1db105bb94038b730b82c7023784bd5e253e03ddc54f8a65226",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/run_started.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/summary.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/summary.json",
+      "bytes": 17371,
+      "sha256": "04b28fdd497efe17281fe7e2af0057a6da41a29ffb05f8b81456d6f012068c1e",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/input_consistency_audit.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/input_consistency_audit.json",
+      "bytes": 2111,
+      "sha256": "537f54ac148006623cfa2322ca9724bc6211def9280b4a0f6d39220ccdb5193d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/input_consistency_audit.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/Moxi_UAV_0.2m/train_0.5m/result.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/Moxi_UAV_0.2m/train_0.5m/result.json",
+      "bytes": 1793,
+      "sha256": "fab23d801ecb9207098cd6702ab123a28d61363a1bcc9649530985ec532af156",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/Moxi_UAV_0.2m/train_0.5m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/Moxi_UAV_0.2m/train_1.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/Moxi_UAV_0.2m/train_1.0m/result.json",
+      "bytes": 1841,
+      "sha256": "56d59aa19ae520e0382cdd6164c995f77af1b0e9f40e411538d235ef55819d5a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/Moxi_UAV_0.2m/train_1.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/Moxi_UAV_0.2m/train_2.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/Moxi_UAV_0.2m/train_2.0m/result.json",
+      "bytes": 1768,
+      "sha256": "504e0c91ce6c944458f4733a0be0f754c19bcbd8c5c6fe1c2d78c4f350c225fc",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/Moxi_UAV_0.2m/train_2.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/Moxi_UAV_0.2m/train_4.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/Moxi_UAV_0.2m/train_4.0m/result.json",
+      "bytes": 1791,
+      "sha256": "94558db932ad29d1ca535d641c12a9f23316fbe7f020e6b8b0b739d1ab8372df",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/Moxi_UAV_0.2m/train_4.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_0.5m/result.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_0.5m/result.json",
+      "bytes": 1815,
+      "sha256": "c2fcb48eb03c56a56aca7e82f797b3b68056eb2c150065f258472f34672b802a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_0.5m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_1.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_1.0m/result.json",
+      "bytes": 1849,
+      "sha256": "3f3d5f40680b2042fb64034bd96ecbe25f671cdc8eac0ac409b6f71599d2906a",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_1.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_2.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_2.0m/result.json",
+      "bytes": 1846,
+      "sha256": "98817822edf15757634b8d2be2815c0d077804d6eb82a95f6101fba93ca42270",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_2.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_4.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_4.0m/result.json",
+      "bytes": 1814,
+      "sha256": "fc75c1cd21b507760a46075ca4222fa5c64e41ad854d389450e6021f88ace4d3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_paired_development_v1/Jiuzhai_UAV_0.2m/train_4.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/run_started.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/run_started.json",
+      "bytes": 25099,
+      "sha256": "228b5972701e1d0898ab4cf13a70852850e5a6c61f527723669e4a59d3ceeb64",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/run_started.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/summary.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/summary.json",
+      "bytes": 70500,
+      "sha256": "3ff99836cdd710b04807d2ea7312a2c29cc517347f5c5dd330236fa20a73f289",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/paired_comparisons.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/paired_comparisons.json",
+      "bytes": 81126,
+      "sha256": "e727e969f8e4dd0fb0517b23064d50a45b3733f2fbb2cbf86703c80f2ef2e1ea",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/paired_comparisons.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/paired_comparisons.csv",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/paired_comparisons.csv",
+      "bytes": 8547,
+      "sha256": "b6f9aa5ed4cc7f3ef60f129d48e315002b0fdf4f6e081b72c13a5991be3798aa",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/paired_comparisons.csv"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/verification.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/verification.json",
+      "bytes": 625,
+      "sha256": "622444a293f3a363fd148eb760ce95b60a3e60a9dafc86f92980675ea06e0741",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/verification.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.2m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.2m/status.json",
+      "bytes": 134,
+      "sha256": "9a7518cde9bd263ab11617f978bab1a8093f1eaf795f12877b143a72ceb70502",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.2m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.2m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.2m/result.json",
+      "bytes": 4294,
+      "sha256": "9039ea3ab6c0c4b8200ec6229acb6dac98afbe859dbbc53fcb4a59f10fe802df",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.2m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.5m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.5m/status.json",
+      "bytes": 134,
+      "sha256": "90176c361c72b2aadeb2007527127e276b98fdc1b32deefbdcd650db4dcd38d4",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.5m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.5m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.5m/result.json",
+      "bytes": 2305,
+      "sha256": "ebf4f5b1caa92eb44c3608a9243ecc1d910d534e14643017c73fa5bb20624242",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_0.5m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_1.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_1.0m/status.json",
+      "bytes": 134,
+      "sha256": "4bee055eb945633bfcfc7cd76c381d88e670eba2fc499bbc03bd6679cc9ec1be",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_1.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_1.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_1.0m/result.json",
+      "bytes": 2288,
+      "sha256": "f48deb13e6e6f7378deffd49295faab61a589107fb5370a6d2a82c66e8e757f2",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_1.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_2.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_2.0m/status.json",
+      "bytes": 134,
+      "sha256": "90955e6f756053218a79ab99068500f3b5c497c3f83be129200cc128de6960c3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_2.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_2.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_2.0m/result.json",
+      "bytes": 2305,
+      "sha256": "b5902e0108a4ad19b80fe6ae34101da9c49bb4153ae823f93f4864bf5a3fe41d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_2.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_4.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_4.0m/status.json",
+      "bytes": 134,
+      "sha256": "6f3e775964b11b004fada3d5c64b8aa6632e1de5d1d594ab7adcbfa04f3d6999",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_4.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_4.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_4.0m/result.json",
+      "bytes": 2299,
+      "sha256": "3e11e7db062261ea4b82fb662562ed7fa510b40e5daea419a180a82c14c6e8de",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed42/train_4.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.2m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.2m/status.json",
+      "bytes": 134,
+      "sha256": "0083c4cf652ac1ea1c94547683883c6e9e23ce3693f0f204574c423a033c41f7",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.2m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.2m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.2m/result.json",
+      "bytes": 4368,
+      "sha256": "3f428333de63c91375ee4680f957304ede5f0ba3c498819f1ffba42ff5d98f2d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.2m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.5m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.5m/status.json",
+      "bytes": 134,
+      "sha256": "2afcd70e9e5d6746e6ac6357e1808b92a2fb30af59d4ff6a74672634a46d4fe8",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.5m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.5m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.5m/result.json",
+      "bytes": 2305,
+      "sha256": "0bfed2e065856ddf25cd0049021afae622594c5a2e638e852352916073e52504",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_0.5m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_1.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_1.0m/status.json",
+      "bytes": 134,
+      "sha256": "851b386a16b408da5366890af7c7f11fb431d7fe1d47e272f97076c54451f261",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_1.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_1.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_1.0m/result.json",
+      "bytes": 2228,
+      "sha256": "fc08e30ff47b4411fe4088db3be773c393f8a37f81e783f5a9e6ccbd5a8e5c58",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_1.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_2.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_2.0m/status.json",
+      "bytes": 134,
+      "sha256": "05020f8e7ee8c64a45e17b07206e9d8b06fe64ca7af2daa0db9d8cb21eb478ea",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_2.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_2.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_2.0m/result.json",
+      "bytes": 2306,
+      "sha256": "bc67f629f0336336f8042537ce59cb811775940bc2c01ce68db03e7edc91d985",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_2.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_4.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_4.0m/status.json",
+      "bytes": 134,
+      "sha256": "994fde3501419eb4185c3be9d3c2f99dd01951f97d424da1229e37832dfbc262",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_4.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_4.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_4.0m/result.json",
+      "bytes": 2303,
+      "sha256": "49a3162840c70cc0c284014d1eaee7678cef708a22ae67a40ec826f0948ff405",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Moxi_UAV_0.2m/seed123/train_4.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.2m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.2m/status.json",
+      "bytes": 134,
+      "sha256": "92e595b91ce6d1eb9633c9c34f605550541088a6e3758191044c69b4151b2a54",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.2m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.2m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.2m/result.json",
+      "bytes": 4375,
+      "sha256": "854258cf3f8f22e2a42febca97d8b168a41a8969e7b75e15b387bb14b3c97406",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.2m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.5m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.5m/status.json",
+      "bytes": 134,
+      "sha256": "6ff5f547788877f282224321278d57ffe9f630bfa8ad03047de65a5d89f43d78",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.5m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.5m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.5m/result.json",
+      "bytes": 2313,
+      "sha256": "05146a8d14442b53e06835e8632d5ac4fc9cf5ca4202b5d49ff69fe56883df08",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_0.5m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_1.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_1.0m/status.json",
+      "bytes": 134,
+      "sha256": "627a7bb646b0117deca78b3cb6b4e1ccc0a281454e7b5fb6968fe19ec6166e04",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_1.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_1.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_1.0m/result.json",
+      "bytes": 2312,
+      "sha256": "e7d35459d121e87cf8c7b4856838436f5aac59f0aa29d9fde59840ad68a88989",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_1.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_2.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_2.0m/status.json",
+      "bytes": 134,
+      "sha256": "ad7ea9435162698091f41e50e10fe2ad3723d5100f3d6cd859206a9a5a67541f",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_2.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_2.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_2.0m/result.json",
+      "bytes": 2313,
+      "sha256": "b9bd42868e9be1692bdaca85d0336bf737bb4609dd3948e6c878268ff8237e56",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_2.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_4.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_4.0m/status.json",
+      "bytes": 134,
+      "sha256": "54fb07a76716fd1c69fe8922f518a936f12f612992a876c9c94cd5a0195be315",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_4.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_4.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_4.0m/result.json",
+      "bytes": 2313,
+      "sha256": "ea1c61eb4e92fabe87aaaaad236b9077f6b0a9108c88744fbf7b83a42950133b",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed42/train_4.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.2m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.2m/status.json",
+      "bytes": 134,
+      "sha256": "56278219f839211c472613ea686f1454382c704f75075e9eb5df4f474e9405b3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.2m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.2m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.2m/result.json",
+      "bytes": 4371,
+      "sha256": "6e43510aff7dabbc39d488bc987f5465528d8cdae8bf0534aded8fedb13a263d",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.2m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.5m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.5m/status.json",
+      "bytes": 134,
+      "sha256": "b0d9794637008d0ea8578f8cad9495cb46bd99e39aec8d6769fc114c7cda6889",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.5m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.5m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.5m/result.json",
+      "bytes": 2312,
+      "sha256": "77af33c1e0839ebb2f3e0ad892d37946e42bdcd723282822e2bc36302a38e54e",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_0.5m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_1.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_1.0m/status.json",
+      "bytes": 134,
+      "sha256": "279006d94840def3c1369c39c4e58f47807ffc08613b67b75c9bb69b2a02bab3",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_1.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_1.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_1.0m/result.json",
+      "bytes": 2310,
+      "sha256": "03d61016f1545d5ff9de28ff1f158ea273771be5d14c25869346a913a66ec87f",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_1.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_2.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_2.0m/status.json",
+      "bytes": 134,
+      "sha256": "0faeaa9ee1fbb3a830b6450ab96418f0e382b79a521ccdc33ac3a5352d5a9146",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_2.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_2.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_2.0m/result.json",
+      "bytes": 2316,
+      "sha256": "b0bb06ced43288bea4d0067f0cd7d06aa713feabd14d737b546e1c4e85d548fd",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_2.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_4.0m/status.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_4.0m/status.json",
+      "bytes": 134,
+      "sha256": "a8760e7434c4d0bdb3730b521a91dd665d3b400212f11e59a447f4ebcfc92e61",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_4.0m/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_4.0m/result.json",
+      "retained": "provenance/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_4.0m/result.json",
+      "bytes": 2314,
+      "sha256": "13e3ecc2520906c1590added118fe63d498b485e59ae1afb327880fe4dc81347",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/resolution_three_seed_development_v1/Jiuzhai_UAV_0.2m/seed123/train_4.0m/result.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/uav_A_random_split_diagnostic_gBuidxzm/status.json",
+      "retained": "provenance/historical_records/records/uav_A_random_split_diagnostic_gBuidxzm/status.json",
+      "bytes": 725,
+      "sha256": "ffe89482ef1dbed674cfce97efac379f316316fe623c742da2041c28f22a5771",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/uav_A_random_split_diagnostic_gBuidxzm/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/uav_A_random_split_diagnostic_gBuidxzm/summary.json",
+      "retained": "provenance/historical_records/records/uav_A_random_split_diagnostic_gBuidxzm/summary.json",
+      "bytes": 1948,
+      "sha256": "27c0e0812d4d562ca29023b677b6e4832a01e88c3ba5bc5d8ddaa5b5a3780dce",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/uav_A_random_split_diagnostic_gBuidxzm/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/uav_A484_pretrain_compare_Lusxvnfp/status.json",
+      "retained": "provenance/historical_records/records/uav_A484_pretrain_compare_Lusxvnfp/status.json",
+      "bytes": 8801,
+      "sha256": "b179e8b8c08dbebacbe829a0ccc3d93e0a55242971491cb11166fa8a0c555763",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/uav_A484_pretrain_compare_Lusxvnfp/status.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/uav_A484_pretrain_compare_Lusxvnfp/summary.json",
+      "retained": "provenance/historical_records/records/uav_A484_pretrain_compare_Lusxvnfp/summary.json",
+      "bytes": 1679,
+      "sha256": "5879d887c56020723c50eeef7bb4f9fda4ef8a4187a58253b152e69f3e551140",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/uav_A484_pretrain_compare_Lusxvnfp/summary.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/uav_A484_pretrain_compare_Lusxvnfp/A_noaug/final_train.json",
+      "retained": "provenance/historical_records/records/uav_A484_pretrain_compare_Lusxvnfp/A_noaug/final_train.json",
+      "bytes": 1736,
+      "sha256": "840d6ca1e352fdd74e8d78fee21aadb8ba863de4a3b4dc4280c4b05fa8d6f085",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/uav_A484_pretrain_compare_Lusxvnfp/A_noaug/final_train.json"
+    },
+    {
+      "source": "/root/autodl-tmp/landslide_project/experiments/uav_A484_pretrain_compare_Lusxvnfp/B_geometry/final_train.json",
+      "retained": "provenance/historical_records/records/uav_A484_pretrain_compare_Lusxvnfp/B_geometry/final_train.json",
+      "bytes": 1739,
+      "sha256": "8e098579f0150d0e0365972b4f7bf6ef619ae958295b1a2dbe7740bb145c7d59",
+      "previous_retained": "/root/autodl-tmp/historical_records/records/uav_A484_pretrain_compare_Lusxvnfp/B_geometry/final_train.json"
+    }
+  ],
+  "excluded": []
+}

@@ -1,0 +1,64 @@
+{
+  "status": "passed",
+  "scope": "one existing development validation tile per source, no inference",
+  "identity_checks": [
+    {
+      "source": "Moxi_UAV_0.2m",
+      "sample": "moxizheng_0.2m_UAV1115.tif",
+      "original_equals_factor1_transform": true,
+      "labels_unchanged": true,
+      "validity_unchanged": true,
+      "normalized_input_equal": true,
+      "metadata": {
+        "source_nominal_gsd_m": 0.2,
+        "target_nominal_gsd_m": 0.2,
+        "requested_factor": 1.0,
+        "reduced_shape_hw": [
+          512,
+          512
+        ],
+        "actual_factor_yx": [
+          1.0,
+          1.0
+        ],
+        "antialias_sigma_original_pixels": 0.0,
+        "extra_blur_sigma": 0.0,
+        "combined_sigma_original_pixels": 0.0,
+        "operation": "masked_gaussian_area_downsample_bilinear_restore_original_grid",
+        "label_and_validity": "unchanged original grid; no class interpolation",
+        "interpretation": "artificial nominal detail reduction, not measured sensor effective resolution"
+      }
+    },
+    {
+      "source": "Jiuzhai_UAV_0.2m",
+      "sample": "jiuzzhaigou_0.2m_UVA3758.tif",
+      "original_equals_factor1_transform": true,
+      "labels_unchanged": true,
+      "validity_unchanged": true,
+      "normalized_input_equal": true,
+      "metadata": {
+        "source_nominal_gsd_m": 0.2,
+        "target_nominal_gsd_m": 0.2,
+        "requested_factor": 1.0,
+        "reduced_shape_hw": [
+          512,
+          512
+        ],
+        "actual_factor_yx": [
+          1.0,
+          1.0
+        ],
+        "antialias_sigma_original_pixels": 0.0,
+        "extra_blur_sigma": 0.0,
+        "combined_sigma_original_pixels": 0.0,
+        "operation": "masked_gaussian_area_downsample_bilinear_restore_original_grid",
+        "label_and_validity": "unchanged original grid; no class interpolation",
+        "interpretation": "artificial nominal detail reduction, not measured sensor effective resolution"
+      }
+    }
+  ],
+  "all_8_pairs_same_support_and_positives": true,
+  "samples_per_group": 71,
+  "models_exist": true,
+  "no_new_evaluation": true
+}

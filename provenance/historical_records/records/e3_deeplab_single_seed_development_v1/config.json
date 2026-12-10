@@ -1,0 +1,21 @@
+{
+  "status": "precommitted_development_not_formal",
+  "groups": {
+    "A": "4c185a6b93b10cb7e6f498539c8bf48d07c3cce38a634adde25962dc3396d024",
+    "B": "e636266e0bb2a16fc34b4f59deeb29d4e4fcfa5349892d9c853fcdd5b8e92d40",
+    "C": "86e26bacfec46d559ac49c46a9cefc08ee10524cedca5ab7e8b421479e0e2667"
+  },
+  "source_manifest": {
+    "path": "data/interim/splits/e2_equal237_candidates_v1/D_candidates.csv",
+    "sha256": "2bc7a2f866a8b7239bfc2f2710f11fa39a4c99c1035009ad9a98f432d01eedf7"
+  },
+  "target_manifest_sha256": "98ed4195dd1f03c3b9739f12f2e3affdfdcc8aa8e40e82d2d9e754444f939bfc",
+  "validation_split_sha256": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba",
+  "source_code_sha256": {
+    "scripts/training/run_e3_deeplab_development.py": "43c55c4955bb842b593a7febf1d8773798efdfa5348754fd52261f9758598bae",
+    "src/training/e3_ema_self_training.py": "b05e691b8f9fd608419354294d3ede4242869fa941b757fc3f19775d7ce1f708",
+    "src/data/e3_training_v1.py": "2a9ccb82db86cb8eb0d258ea45464382527aac97571e98788e6ac0833d4e68cf",
+    "src/data/e3_m2_histogram.py": "77f38973cea1dd3af90c351ffa2f3278539b5e5808c63d1f48a4120b457b66ed"
+  },
+  "initial_sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b"
+}

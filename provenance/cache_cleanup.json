@@ -1,0 +1,10 @@
+{
+  "path": "/root/autodl-tmp/landslide_project/data/interim/degradation/endpoints_exploration_v1/cache",
+  "status": "deleted",
+  "size_bytes": 2263302144,
+  "basis": "Derived exploration cache, 616 train/validation samples; no formal pipeline reference found. The source data, split audit, cache audit and hashes remain.",
+  "audit_path": "data/interim/degradation/endpoints_exploration_v1/cache_audit.json",
+  "audit_sha256": "97d66811177fa152d25f0ad91d08f5190125b1dc4f5dfdfebb8a51424a99e26a",
+  "timestamp_utc": "2026-12-09T21:56:11.303730+00:00",
+  "deleted_utc": "2026-12-09T21:56:11.324007+00:00"
+}

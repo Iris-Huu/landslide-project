@@ -1,0 +1,1428 @@
+{
+  "status": "completed",
+  "protocol": "/root/autodl-tmp/landslide_project/configs/protocols/current/e2_n237_segformer_target_test_v1.json",
+  "protocol_sha256": "7e989ea4584be49bb4e34c261cdee57dd2dee11540d3ef75b42d75451af3116e",
+  "target_manifest_sha256": "1aaa646125630f56d2e030a67c2218a648242d4b3530ae56364f55077281f91c",
+  "runs": [
+    {
+      "id": "A_17",
+      "configuration": "A",
+      "seed": 17,
+      "checkpoint_sha256": "35cbcb7c2ad5f7336649618449739597219aa97b8ffebe9e446e1451eeb2fccc",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_AN237_segformer_formal200_Qo2x6Vtf/seed17/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 534156,
+        "fp": 414707,
+        "fn": 820489,
+        "tn": 10497343
+      },
+      "metrics": {
+        "iou": 0.30189357459680155,
+        "f1": 0.4637761188587146,
+        "precision": 0.5629432278421648,
+        "recall": 0.3943143775675546
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 57423,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 5487,
+        "matched_true_pixels": 5451,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.09479155130048622,
+        "boundary_precision": 0.09555404628807272,
+        "boundary_recall": 0.09404112897660617
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "A_42",
+      "configuration": "A",
+      "seed": 42,
+      "checkpoint_sha256": "551d1b3cff62acdd81c6369bcc8da826e706c5f67b9b12a9430f092309a1b201",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_AN237_segformer_formal200_Qo2x6Vtf/seed42/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 373379,
+        "fp": 195127,
+        "fn": 981266,
+        "tn": 10716923
+      },
+      "metrics": {
+        "iou": 0.24092511672684755,
+        "f1": 0.3882992027147114,
+        "precision": 0.6567723119896711,
+        "recall": 0.27562867024201915
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 47912,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 5098,
+        "matched_true_pixels": 5008,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.095363082085587,
+        "boundary_precision": 0.1064034062447821,
+        "boundary_recall": 0.08639845421295977
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "A_123",
+      "configuration": "A",
+      "seed": 123,
+      "checkpoint_sha256": "b68a7921eab05465f64a73508b1e877a0b5adf9d200e8eb61c4161363a0e316f",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/uav_AN237_segformer_formal200_Qo2x6Vtf/seed123/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 416697,
+        "fp": 176253,
+        "fn": 937948,
+        "tn": 10735797
+      },
+      "metrics": {
+        "iou": 0.2721912237131409,
+        "f1": 0.42790929325655486,
+        "precision": 0.7027523399949406,
+        "recall": 0.3076060517700209
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 47703,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 5233,
+        "matched_true_pixels": 5164,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.09832631105425471,
+        "boundary_precision": 0.1096995996058948,
+        "boundary_recall": 0.08908977986336347
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "B_17",
+      "configuration": "B",
+      "seed": 17,
+      "checkpoint_sha256": "5b9c804b69665cae1b8b75f5cea788415895aa6ef3d5e1bc38d5809147040f0d",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/B/seed17/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 579439,
+        "fp": 459148,
+        "fn": 775206,
+        "tn": 10452902
+      },
+      "metrics": {
+        "iou": 0.3194625847602235,
+        "f1": 0.4842313657848466,
+        "precision": 0.5579108923951485,
+        "recall": 0.4277423236346054
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 66180,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 5907,
+        "matched_true_pixels": 5861,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.0948162236369892,
+        "boundary_precision": 0.08925657298277426,
+        "boundary_recall": 0.10111448485266718
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "B_42",
+      "configuration": "B",
+      "seed": 42,
+      "checkpoint_sha256": "3b570d200107dbfeb53bf77a414a10f2d63ddb78dfc2b1e2e477a9fbf1f27738",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/B/seed42/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 308875,
+        "fp": 124389,
+        "fn": 1045770,
+        "tn": 10787661
+      },
+      "metrics": {
+        "iou": 0.2088356319056898,
+        "f1": 0.3455153478169191,
+        "precision": 0.7129025259426124,
+        "recall": 0.2280117669204847
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 37108,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 2866,
+        "matched_true_pixels": 2829,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.05981419130790842,
+        "boundary_precision": 0.07723401961841113,
+        "boundary_recall": 0.04880615554482092
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "B_123",
+      "configuration": "B",
+      "seed": 123,
+      "checkpoint_sha256": "ec494a27a7e5e5f14ae73dee67ea40e64f17d63f5a60d3d66cbf7a75475d611c",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/B/seed123/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 685309,
+        "fp": 505565,
+        "fn": 669336,
+        "tn": 10406485
+      },
+      "metrics": {
+        "iou": 0.36840410491288617,
+        "f1": 0.5384434372715348,
+        "precision": 0.5754672618597769,
+        "recall": 0.5058956405552746
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 67137,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 5547,
+        "matched_true_pixels": 5568,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.08883558662877747,
+        "boundary_precision": 0.08262210107690246,
+        "boundary_recall": 0.09605962321440895
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "C_17",
+      "configuration": "C",
+      "seed": 17,
+      "checkpoint_sha256": "7b1314a70f98ee8b554932a1fb410842f694dcd666a3d5baa72e30813a2b9048",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/C/seed17/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 648421,
+        "fp": 476909,
+        "fn": 706224,
+        "tn": 10435141
+      },
+      "metrics": {
+        "iou": 0.35402778187266115,
+        "f1": 0.5229254327160556,
+        "precision": 0.5762052020296269,
+        "recall": 0.47866489006344837
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 71614,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 7130,
+        "matched_true_pixels": 7034,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.10938175403828963,
+        "boundary_precision": 0.09956153824671153,
+        "boundary_recall": 0.12135118349320267
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "C_42",
+      "configuration": "C",
+      "seed": 42,
+      "checkpoint_sha256": "62339f1f7de0182f38845d94c14da35107087f79aa6a322f4db652baf7069593",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/C/seed42/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 542674,
+        "fp": 399338,
+        "fn": 811971,
+        "tn": 10512712
+      },
+      "metrics": {
+        "iou": 0.30939524499382265,
+        "f1": 0.47257731563746785,
+        "precision": 0.5760797102372369,
+        "recall": 0.4006023718391165
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 67817,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 6805,
+        "matched_true_pixels": 6711,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.10750998451964071,
+        "boundary_precision": 0.10034357167082,
+        "boundary_recall": 0.11577875922986682
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "C_123",
+      "configuration": "C",
+      "seed": 123,
+      "checkpoint_sha256": "3513eea1594928d850086001b454c837c75b4c9937be71f2c152f47f9f84b484",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/C/seed123/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 697228,
+        "fp": 916304,
+        "fn": 657417,
+        "tn": 9995746
+      },
+      "metrics": {
+        "iou": 0.3070205451553514,
+        "f1": 0.4698021715012279,
+        "precision": 0.43211290510507383,
+        "recall": 0.5146942556906053
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 81230,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 6785,
+        "matched_true_pixels": 6702,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.09698964219700941,
+        "boundary_precision": 0.08352825310845746,
+        "boundary_recall": 0.11562349044234352
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "D_17",
+      "configuration": "D",
+      "seed": 17,
+      "checkpoint_sha256": "025e29b80d2cde56fd02246a1a48760f976d83ae88829479209e31b23cd14052",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/D/seed17/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 351479,
+        "fp": 157826,
+        "fn": 1003166,
+        "tn": 10754224
+      },
+      "metrics": {
+        "iou": 0.2323872656070761,
+        "f1": 0.3771335068000751,
+        "precision": 0.6901149605835403,
+        "recall": 0.25946207308925956
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 50194,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 4032,
+        "matched_true_pixels": 3881,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.07303472321152663,
+        "boundary_precision": 0.08032832609475236,
+        "boundary_recall": 0.0669553515975433
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "D_42",
+      "configuration": "D",
+      "seed": 42,
+      "checkpoint_sha256": "781b59419b4cf90bdbf6fe79926579d8878163febb0c136340678bbafdfa2e46",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/D/seed42/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 79165,
+        "fp": 35844,
+        "fn": 1275480,
+        "tn": 10876206
+      },
+      "metrics": {
+        "iou": 0.05693320838927888,
+        "f1": 0.10773284051892486,
+        "precision": 0.6883374344616509,
+        "recall": 0.05843966500448457
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 18913,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 1644,
+        "matched_true_pixels": 1585,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.04160200595959504,
+        "boundary_precision": 0.08692433775709829,
+        "boundary_recall": 0.027344558691601684
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    },
+    {
+      "id": "D_123",
+      "configuration": "D",
+      "seed": 123,
+      "checkpoint_sha256": "45d3499d3e9e554d95c3b33f675ffb6359d849d35d323a35bcd8b05a89aa2f78",
+      "checkpoint": "/root/autodl-tmp/landslide_project/experiments/segformer_BCD_n237_formal200_FRk96biE/D/seed123/training/last.pt",
+      "preprocessing": {
+        "input_space": "RGB",
+        "input_range_before_normalization": [
+          0,
+          1
+        ],
+        "mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "std": [
+          0.229,
+          0.224,
+          0.225
+        ]
+      },
+      "confusion": {
+        "tp": 58774,
+        "fp": 22305,
+        "fn": 1295871,
+        "tn": 10889745
+      },
+      "metrics": {
+        "iou": 0.042684193325828824,
+        "f1": 0.08187367488458784,
+        "precision": 0.7248979390471022,
+        "recall": 0.04338701283362062
+      },
+      "boundary_counts": {
+        "predicted_boundary_pixels": 9996,
+        "true_boundary_pixels": 57964,
+        "matched_predicted_pixels": 1061,
+        "matched_true_pixels": 1034,
+        "scored_support_pixels": 12165660
+      },
+      "boundary_metrics": {
+        "boundary_f1": 0.030543991043557917,
+        "boundary_precision": 0.10614245698279312,
+        "boundary_recall": 0.0178386584776758
+      },
+      "components": [
+        {
+          "source": "Moxitaidi_UAV_0.6m",
+          "component": "2",
+          "unique_valid_pixels": 12266695,
+          "valid_tile_contributions": 38605377
+        }
+      ]
+    }
+  ],
+  "configurations": {
+    "A": {
+      "run_ids": [
+        "A_17",
+        "A_42",
+        "A_123"
+      ],
+      "seed_summary": {
+        "iou": {
+          "seed_mean": 0.27166997167893,
+          "seed_sample_sd": 0.030487571099096528
+        },
+        "f1": {
+          "seed_mean": 0.4266615382766603,
+          "seed_sample_sd": 0.03775392545179391
+        },
+        "precision": {
+          "seed_mean": 0.6408226266089255,
+          "seed_sample_sd": 0.07125616680712933
+        },
+        "recall": {
+          "seed_mean": 0.32584969985986495,
+          "seed_sample_sd": 0.0614100749271666
+        },
+        "boundary_f1": {
+          "seed_mean": 0.09616031481344263,
+          "seed_sample_sd": 0.0018974500378108735
+        }
+      },
+      "spatial_bootstrap": {
+        "replicates": 10000,
+        "seed": 20261127,
+        "block_count": 28,
+        "per_seed": [
+          {
+            "iou": {
+              "percentile_95": [
+                0.19080536442148976,
+                0.40350785910778314
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.3204644010631026,
+                0.5749990731395623
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.37747739802876074,
+                0.7019339466832024
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.26163917176827883,
+                0.5139698086563167
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.15737610956667397,
+                0.3298284810524892
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.2719532713002381,
+                0.49604664924732617
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.5364532619473201,
+                0.7370493196651018
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.1786024736357149,
+                0.38394069890172744
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.1822095754321327,
+                0.3666201103959333
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.3082525788704882,
+                0.5365355120453802
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.568266666622412,
+                0.7871848761586422
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.20565168265975792,
+                0.4191955145963474
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          }
+        ],
+        "paired_seed_mean": {
+          "iou": {
+            "percentile_95": [
+              0.18435350223255756,
+              0.36129181467346033
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "f1": {
+            "percentile_95": [
+              0.31086081588792513,
+              0.5296443886333762
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "precision": {
+            "percentile_95": [
+              0.49976230166184177,
+              0.7348140347630228
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "recall": {
+            "percentile_95": [
+              0.22324515223638472,
+              0.43401974346524763
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          }
+        },
+        "limitation": "Conditional on fixed models and this test region."
+      }
+    },
+    "B": {
+      "run_ids": [
+        "B_17",
+        "B_42",
+        "B_123"
+      ],
+      "seed_summary": {
+        "iou": {
+          "seed_mean": 0.29890077385959984,
+          "seed_sample_sd": 0.08174726567351867
+        },
+        "f1": {
+          "seed_mean": 0.4560633836244335,
+          "seed_sample_sd": 0.09950069517040601
+        },
+        "precision": {
+          "seed_mean": 0.6154268933991792,
+          "seed_sample_sd": 0.08487155431592752
+        },
+        "recall": {
+          "seed_mean": 0.3872165770367882,
+          "seed_sample_sd": 0.1433060149105816
+        },
+        "boundary_f1": {
+          "seed_mean": 0.0811553338578917,
+          "seed_sample_sd": 0.018722320335899288
+        }
+      },
+      "spatial_bootstrap": {
+        "replicates": 10000,
+        "seed": 20261127,
+        "block_count": 28,
+        "per_seed": [
+          {
+            "iou": {
+              "percentile_95": [
+                0.22818230853754806,
+                0.40450201233424493
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.3715772594895956,
+                0.5760077361858231
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.4112792581467301,
+                0.6777848860668095
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.32961555140991367,
+                0.5113853701567604
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.15256103007802124,
+                0.26180157326578235
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.26473397259530534,
+                0.41496472780566057
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.5842187618804261,
+                0.8045218767382634
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.16946685806918504,
+                0.2820943825408199
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.2745758219997521,
+                0.4503576859754644
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.43085051030379984,
+                0.6210298195125523
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.46400086234052246,
+                0.6595756232128032
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.38949190137341566,
+                0.6019662588969952
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          }
+        ],
+        "paired_seed_mean": {
+          "iou": {
+            "percentile_95": [
+              0.22156360946366205,
+              0.3684037736229275
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "f1": {
+            "percentile_95": [
+              0.35978707441209395,
+              0.5330929248686582
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "precision": {
+            "percentile_95": [
+              0.49385951319967264,
+              0.707091383217385
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "recall": {
+            "percentile_95": [
+              0.3002391686840134,
+              0.46234904275474764
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          }
+        },
+        "limitation": "Conditional on fixed models and this test region."
+      }
+    },
+    "C": {
+      "run_ids": [
+        "C_17",
+        "C_42",
+        "C_123"
+      ],
+      "seed_summary": {
+        "iou": {
+          "seed_mean": 0.32348119067394504,
+          "seed_sample_sd": 0.02648075669664329
+        },
+        "f1": {
+          "seed_mean": 0.48843497328491714,
+          "seed_sample_sd": 0.029901826032409543
+        },
+        "precision": {
+          "seed_mean": 0.5281326057906458,
+          "seed_sample_sd": 0.08315552373028279
+        },
+        "recall": {
+          "seed_mean": 0.46465383919772335,
+          "seed_sample_sd": 0.05832213687757722
+        },
+        "boundary_f1": {
+          "seed_mean": 0.10462712691831326,
+          "seed_sample_sd": 0.006680139215154727
+        }
+      },
+      "spatial_bootstrap": {
+        "replicates": 10000,
+        "seed": 20261127,
+        "block_count": 28,
+        "per_seed": [
+          {
+            "iou": {
+              "percentile_95": [
+                0.24617765772954836,
+                0.44289946657572077
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.39509239501483445,
+                0.6139020445503679
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.46723634746732795,
+                0.6751050671870659
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.3279801315401431,
+                0.5979861766933049
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.1975371595753685,
+                0.417644778325541
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.3299056866419057,
+                0.5892093487505506
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.42374421890854796,
+                0.721200551725093
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.25473372979638265,
+                0.5294476072397423
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.2067161910847221,
+                0.40057739844883167
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.3426094595922069,
+                0.5720175101253441
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.3090837368860783,
+                0.5558975402833343
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.3638678745810768,
+                0.6339521096499409
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          }
+        ],
+        "paired_seed_mean": {
+          "iou": {
+            "percentile_95": [
+              0.21942632263219797,
+              0.41853650532344394
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "f1": {
+            "percentile_95": [
+              0.35927792028708216,
+              0.589721900498391
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "precision": {
+            "percentile_95": [
+              0.4044704542815446,
+              0.6449477215474204
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "recall": {
+            "percentile_95": [
+              0.3189708466863784,
+              0.5846182239140315
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          }
+        },
+        "limitation": "Conditional on fixed models and this test region."
+      }
+    },
+    "D": {
+      "run_ids": [
+        "D_17",
+        "D_42",
+        "D_123"
+      ],
+      "seed_summary": {
+        "iou": {
+          "seed_mean": 0.11066822244072794,
+          "seed_sample_sd": 0.10565227261904073
+        },
+        "f1": {
+          "seed_mean": 0.18891334073452926,
+          "seed_sample_sd": 0.16351543443091926
+        },
+        "precision": {
+          "seed_mean": 0.7011167780307644,
+          "seed_sample_sd": 0.02061425754768376
+        },
+        "recall": {
+          "seed_mean": 0.12042958364245492,
+          "seed_sample_sd": 0.1206406665501983
+        },
+        "boundary_f1": {
+          "seed_mean": 0.0483935734048932,
+          "seed_sample_sd": 0.022044491858864382
+        }
+      },
+      "spatial_bootstrap": {
+        "replicates": 10000,
+        "seed": 20261127,
+        "block_count": 28,
+        "per_seed": [
+          {
+            "iou": {
+              "percentile_95": [
+                0.1472480244146696,
+                0.32440802222735315
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.2566978040452626,
+                0.48989135768539327
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.5351943064822621,
+                0.7897266019759465
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.16492742946006125,
+                0.3633311070220143
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.033580784844070274,
+                0.08515480889280416
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.06497950684007457,
+                0.15694499659293148
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.552552518966251,
+                0.7744871902391712
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.03433085766953473,
+                0.08837117913297961
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          },
+          {
+            "iou": {
+              "percentile_95": [
+                0.025612634529085063,
+                0.0657459003597007
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "f1": {
+              "percentile_95": [
+                0.049946019845039574,
+                0.12338006696654004
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "precision": {
+              "percentile_95": [
+                0.5525022912822234,
+                0.8458213568613477
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            },
+            "recall": {
+              "percentile_95": [
+                0.02595944816720746,
+                0.0673368646797828
+              ],
+              "defined_replicates": 10000,
+              "undefined_replicates": 0
+            }
+          }
+        ],
+        "paired_seed_mean": {
+          "iou": {
+            "percentile_95": [
+              0.07268415757437523,
+              0.15014670460354212
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "f1": {
+            "percentile_95": [
+              0.13076562352089385,
+              0.24353108129166665
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "precision": {
+            "percentile_95": [
+              0.5682039758085792,
+              0.7894171684828722
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          },
+          "recall": {
+            "percentile_95": [
+              0.07897954120675653,
+              0.16517443900236597
+            ],
+            "defined_replicates": 10000,
+            "undefined_replicates": 0
+          }
+        },
+        "limitation": "Conditional on fixed models and this test region."
+      }
+    }
+  },
+  "paired_iou_effects_percentage_points": {
+    "platform_satellite_minus_uav": {
+      "point_percentage_points": -9.279108302627366,
+      "percentile_95_percentage_points": [
+        -13.329386384990693,
+        -4.651630129115669
+      ],
+      "defined_replicates": 10000,
+      "undefined_replicates": 0
+    },
+    "geography_other_minus_target_region": {
+      "point_percentage_points": -6.821066621192844,
+      "percentile_95_percentage_points": [
+        -9.486860170316557,
+        -3.891582498478667
+      ],
+      "defined_replicates": 10000,
+      "undefined_replicates": 0
+    },
+    "interaction_satellite_by_other_geography": {
+      "point_percentage_points": -24.004377041388693,
+      "percentile_95_percentage_points": [
+        -34.8387325942989,
+        -12.45228936281067
+      ],
+      "defined_replicates": 10000,
+      "undefined_replicates": 0
+    },
+    "same_site_A_minus_B": {
+      "point_percentage_points": -2.723080218066977,
+      "percentile_95_percentage_points": [
+        -8.1862940724205,
+        2.6870982862537236
+      ],
+      "defined_replicates": 10000,
+      "undefined_replicates": 0
+    }
+  },
+  "spatial_block_count": 28,
+  "all_spatial_block_counts_sha256": "1f27ea757fdc68310856e548e20d318ba35098f03ed3adb868846d977157020b",
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20261127,
+    "draws": "same component grid blocks and draws for all models",
+    "interval": "95% percentile; conditional on fixed models and this target test region"
+  },
+  "limitations": [
+    "Spatial intervals are conditional on fixed models and this target region.",
+    "Seed variation is separate from spatial uncertainty.",
+    "A_N seeds 17 and 42 participated in A-domain development."
+  ],
+  "reference_deeplab_protocol_sha256": "61da248793e01ba8eab55a34198824bc5a627a80ee98950572b5e8b5e16f8a85",
+  "reference_deeplab_summary_sha256": "f1a107f0d74f8a25cc53af17e641e444944e1851ed8d7dc0d2dc94bb0f0df545",
+  "cross_model_comparison": "descriptive only; no predeclared cross-model paired significance test"
+}

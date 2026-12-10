@@ -1,0 +1,9 @@
+{
+  "status": "moved_verified",
+  "zip_destination": "assets/release/landslide-offtarget-upload.zip",
+  "zip_sha256": "773dc5bc6c2d40588226710d88d78b4e1023c8a4d3f364000249ccaf615743e0",
+  "manifest_entries": 1408,
+  "all_entries_matched": true,
+  "removed_unpacked_release": "/root/autodl-tmp/landslide-offtarget-v1.0",
+  "timestamp_utc": "2026-12-09T22:32:47.583418+00:00"
+}

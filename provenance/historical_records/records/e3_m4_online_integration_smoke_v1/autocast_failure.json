@@ -1,0 +1,4 @@
+{
+  "error": "RuntimeError('Global CUDA autocast must be disabled')",
+  "traceback": "Traceback (most recent call last):\n  File \"/root/autodl-tmp/landslide_project/scripts/training/check_e3_m4_online_integration.py\", line 115, in <module>\n    try:main()\n        ^^^^^^\n  File \"/root/autodl-tmp/landslide_project/scripts/training/check_e3_m4_online_integration.py\", line 88, in main\n    if torch.is_autocast_enabled('cuda'):raise RuntimeError('Global CUDA autocast must be disabled')\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Global CUDA autocast must be disabled\n"
+}

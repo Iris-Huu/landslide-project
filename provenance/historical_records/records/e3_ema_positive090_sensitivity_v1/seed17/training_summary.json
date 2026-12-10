@@ -1,0 +1,67 @@
+{
+  "successful_updates": 200,
+  "checkpoint_sha256": "779ff8cd58a52cb4c8067160583c8f304b2774b58e6fc1f58b763242803e9b30",
+  "source_trace_sha256": "2c56a6186144cb92b4413a94b7f10698470e24f66bc9d29cbe93398997424f73",
+  "target_trace_sha256": "1013ceef0b5be220d2043f21d367be0c0a767d333a77369b9e30defb317127c2",
+  "baseline_trajectory_checks": {
+    "source_trace_equal": true,
+    "target_epoch_equal": true,
+    "target_position_equal": true,
+    "target_order_equal": true,
+    "target_rng_equal": true,
+    "target_augmentation_seed_equal": true
+  },
+  "history": [
+    {
+      "updates": 50,
+      "source_loss_mean": 0.574178615808487,
+      "target_loss_mean": 0.2946820612251759,
+      "teacher_valid": 103948182,
+      "teacher_predicted_positive": 3953613,
+      "teacher_predicted_positive_fraction": 0.03803446028522173,
+      "retained_positive": 2119880,
+      "retained_negative": 95984746,
+      "bn_unchanged": true
+    },
+    {
+      "updates": 100,
+      "source_loss_mean": 0.4579808962345123,
+      "target_loss_mean": 0.0562375140376389,
+      "teacher_valid": 103977104,
+      "teacher_predicted_positive": 4989497,
+      "teacher_predicted_positive_fraction": 0.04798649710420863,
+      "retained_positive": 3202809,
+      "retained_negative": 96517897,
+      "bn_unchanged": true
+    },
+    {
+      "updates": 150,
+      "source_loss_mean": 0.452925483584404,
+      "target_loss_mean": 0.06721062035299838,
+      "teacher_valid": 104210988,
+      "teacher_predicted_positive": 4806558,
+      "teacher_predicted_positive_fraction": 0.046123332023298734,
+      "retained_positive": 3552178,
+      "retained_negative": 97771961,
+      "bn_unchanged": true
+    },
+    {
+      "updates": 200,
+      "source_loss_mean": 0.42695379346609114,
+      "target_loss_mean": 0.06986560540273785,
+      "teacher_valid": 103989771,
+      "teacher_predicted_positive": 5138768,
+      "teacher_predicted_positive_fraction": 0.049416091126885935,
+      "retained_positive": 4029763,
+      "retained_negative": 97438339,
+      "bn_unchanged": true
+    }
+  ],
+  "access": {
+    "target_train": 1600,
+    "source": 3200,
+    "validation": 0,
+    "denied": 1,
+    "probe": true
+  }
+}

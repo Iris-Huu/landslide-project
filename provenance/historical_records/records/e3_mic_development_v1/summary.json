@@ -1,0 +1,272 @@
+{
+  "status": "completed",
+  "scope": "71 development tiles, pooled valid pixels, 400-step final students, no test/E4",
+  "rows": [
+    {
+      "seed": 17,
+      "mic": {
+        "iou": 0.2983061120493096,
+        "f1": 0.4595312450288765,
+        "precision": 0.3571418718065576,
+        "recall": 0.6442246883358522
+      },
+      "dacs": {
+        "iou": 0.3038993259453409,
+        "f1": 0.46613924848072247,
+        "precision": 0.4161498265357039,
+        "recall": 0.5297781108079722
+      },
+      "source": {
+        "iou": 0.061178039327739096,
+        "f1": 0.11530212096453796,
+        "precision": 0.9166806581598388,
+        "recall": 0.06152012946861809
+      },
+      "ema": {
+        "iou": 0.12878926135597665,
+        "f1": 0.2281900896209208,
+        "precision": 0.8465871927418505,
+        "recall": 0.1318668110840837
+      },
+      "initial": {
+        "iou": 0.11465850542522227,
+        "f1": 0.20572848969825444,
+        "precision": 0.9490171088711234,
+        "recall": 0.11536914002620735
+      },
+      "source_trace_sha256": "d93f41308b652e50db80a0cb9b5dd9196b3738384271eb4cb6e501c9bee053ec",
+      "target_trace_sha256": "f3225a0228e10b4a392e35b1f09c5b489c50bc9b6fa0e8a884f27f4cb0c0e9bf",
+      "target_and_source_trace_match_ema": true,
+      "base_mixed_source_and_valid_pixel_counts_match_dacs_each_window": true,
+      "confidence_coverage": 0.872374395020479,
+      "pseudo_positive_fraction": 0.20725731253904295,
+      "masked_fraction": 0.699892578125,
+      "base_mixed_source_fraction": 0.4996039721446215,
+      "source_loss_mean": 0.5110202345997095,
+      "base_mixed_loss_mean": 0.33446783473715186,
+      "mic_loss_mean": 0.5062079707533121,
+      "training_seconds": 821.6087101474404,
+      "peak_allocated_bytes": 16145082880,
+      "peak_reserved_bytes": 16691232768,
+      "checkpoint_bytes": 427859292,
+      "access": {
+        "target_train": 3200,
+        "source": 6400,
+        "validation": 142,
+        "denied": 0
+      },
+      "mic_minus_initial": 0.18364760662408736,
+      "mic_minus_source": 0.23712807272157052,
+      "mic_minus_ema": 0.16951685069333297,
+      "mic_minus_dacs": -0.0055932138960312905
+    },
+    {
+      "seed": 42,
+      "mic": {
+        "iou": 0.21167098308851348,
+        "f1": 0.34938689799927436,
+        "precision": 0.5412907942288063,
+        "recall": 0.25793955408070757
+      },
+      "dacs": {
+        "iou": 0.20101070266316032,
+        "f1": 0.33473590571246803,
+        "precision": 0.46617910235078647,
+        "recall": 0.2611128873764811
+      },
+      "source": {
+        "iou": 0.21118135188234943,
+        "f1": 0.34871962246470084,
+        "precision": 0.4722969877792744,
+        "recall": 0.276399255001439
+      },
+      "ema": {
+        "iou": 0.14567860917127068,
+        "f1": 0.2543097305039982,
+        "precision": 0.836255717565986,
+        "recall": 0.14995607851312034
+      },
+      "initial": {
+        "iou": 0.11092710545596617,
+        "f1": 0.19970186146540644,
+        "precision": 0.9046743260221304,
+        "recall": 0.1122390004962588
+      },
+      "source_trace_sha256": "d7e596b82a67faaa5f4c74a360c894261e596df092bd68fd2e3b17d68b5ce114",
+      "target_trace_sha256": "5f46e0b04089507f04ae0bad83af63b5b6f610295df4a2be06a2c1119376b809",
+      "target_and_source_trace_match_ema": true,
+      "base_mixed_source_and_valid_pixel_counts_match_dacs_each_window": true,
+      "confidence_coverage": 0.9385703043116678,
+      "pseudo_positive_fraction": 0.05705588120949561,
+      "masked_fraction": 0.699287109375,
+      "base_mixed_source_fraction": 0.4973441528138252,
+      "source_loss_mean": 0.4973261950910091,
+      "base_mixed_loss_mean": 0.5280564998835325,
+      "mic_loss_mean": 0.7319192853569985,
+      "training_seconds": 849.1562509462237,
+      "peak_allocated_bytes": 16586541568,
+      "peak_reserved_bytes": 17158897664,
+      "checkpoint_bytes": 427859228,
+      "access": {
+        "target_train": 3200,
+        "source": 6400,
+        "validation": 142,
+        "denied": 0
+      },
+      "mic_minus_initial": 0.10074387763254732,
+      "mic_minus_source": 0.0004896312061640484,
+      "mic_minus_ema": 0.0659923739172428,
+      "mic_minus_dacs": 0.010660280425353164
+    },
+    {
+      "seed": 123,
+      "mic": {
+        "iou": 0.3573736789134409,
+        "f1": 0.526566389882429,
+        "precision": 0.5563610422257703,
+        "recall": 0.499800698330514
+      },
+      "dacs": {
+        "iou": 0.23825027485290376,
+        "f1": 0.38481764097521626,
+        "precision": 0.6950706307026765,
+        "recall": 0.26605904306089806
+      },
+      "source": {
+        "iou": 0.15165395713345078,
+        "f1": 0.2633672314397779,
+        "precision": 0.8837235491586138,
+        "recall": 0.15474166606805742
+      },
+      "ema": {
+        "iou": 0.05999037166849487,
+        "f1": 0.1131904086526108,
+        "precision": 0.8780768706555813,
+        "recall": 0.06049427753027437
+      },
+      "initial": {
+        "iou": 0.04773851343535496,
+        "f1": 0.0911267703214012,
+        "precision": 0.950027027530802,
+        "recall": 0.047858692534098426
+      },
+      "source_trace_sha256": "89dd3ed93cb21df6c6dfe6c9b45a63e968e4551bd6c0882a6abfea3f061a04d2",
+      "target_trace_sha256": "941897ff9c961ee3bb7f6698ada4bb09bc8ee40e4c4dfefca5cf8d597255d7cc",
+      "target_and_source_trace_match_ema": true,
+      "base_mixed_source_and_valid_pixel_counts_match_dacs_each_window": true,
+      "confidence_coverage": 0.901902313766674,
+      "pseudo_positive_fraction": 0.0912286118175498,
+      "masked_fraction": 0.699140625,
+      "base_mixed_source_fraction": 0.49506965415544457,
+      "source_loss_mean": 0.4864883851259947,
+      "base_mixed_loss_mean": 0.4621833638846874,
+      "mic_loss_mean": 0.6916620457172393,
+      "training_seconds": 861.8929966650903,
+      "peak_allocated_bytes": 16146917888,
+      "peak_reserved_bytes": 17125343232,
+      "checkpoint_bytes": 427859228,
+      "access": {
+        "target_train": 3200,
+        "source": 6400,
+        "validation": 142,
+        "denied": 0
+      },
+      "mic_minus_initial": 0.30963516547808595,
+      "mic_minus_source": 0.20571972177999012,
+      "mic_minus_ema": 0.29738330724494605,
+      "mic_minus_dacs": 0.11912340406053715
+    }
+  ],
+  "stats": {
+    "mic": {
+      "iou": {
+        "mean": 0.28911692468375466,
+        "sample_sd": 0.07328471713797009
+      },
+      "f1": {
+        "mean": 0.4451615109701933,
+        "sample_sd": 0.08945954408938811
+      },
+      "precision": {
+        "mean": 0.48493123608704475,
+        "sample_sd": 0.11092506169067828
+      },
+      "recall": {
+        "mean": 0.4673216469156913,
+        "sample_sd": 0.19517996265558052
+      }
+    },
+    "dacs": {
+      "iou": {
+        "mean": 0.24772010115380166,
+        "sample_sd": 0.05209390950823812
+      },
+      "f1": {
+        "mean": 0.39523093172280227,
+        "sample_sd": 0.06631769817185426
+      },
+      "precision": {
+        "mean": 0.525799853196389,
+        "sample_sd": 0.14871173187691925
+      },
+      "recall": {
+        "mean": 0.3523166804151171,
+        "sample_sd": 0.15370600369478818
+      }
+    },
+    "ema": {
+      "iou": {
+        "mean": 0.11148608073191407,
+        "sample_sd": 0.04538907970387514
+      },
+      "f1": {
+        "mean": 0.19856340959250993,
+        "sample_sd": 0.07507976343248722
+      },
+      "precision": {
+        "mean": 0.8536399269878059,
+        "sample_sd": 0.02178435233588308
+      },
+      "recall": {
+        "mean": 0.11410572237582614,
+        "sample_sd": 0.04730164545605714
+      }
+    },
+    "source": {
+      "iou": {
+        "mean": 0.14133778278117978,
+        "sample_sd": 0.07553188753294114
+      },
+      "f1": {
+        "mean": 0.24246299162300558,
+        "sample_sd": 0.11810450005559688
+      },
+      "precision": {
+        "mean": 0.7575670650325756,
+        "sample_sd": 0.24760009186288282
+      },
+      "recall": {
+        "mean": 0.1642203501793715,
+        "sample_sd": 0.10775269712076359
+      }
+    },
+    "mic_minus_initial": {
+      "mean": 0.19800888324490687,
+      "sample_sd": 0.10518354069946824
+    },
+    "mic_minus_source": {
+      "mean": 0.1477791419025749,
+      "sample_sd": 0.1285195358617065
+    },
+    "mic_minus_ema": {
+      "mean": 0.17763084395184062,
+      "sample_sd": 0.11590866521324336
+    },
+    "mic_minus_dacs": {
+      "mean": 0.041396823529953004,
+      "sample_sd": 0.0678019911960324
+    }
+  },
+  "failures": [],
+  "limitations": "MIC shares DACS backbone, teacher, NoData policy and base loss; binary weighted BCE+Dice, alpha 0.99 and 0.95 threshold differ from paper multiclass CE, alpha 0.999 and 0.968; validation development only; no convergence or paper result replication claim"
+}

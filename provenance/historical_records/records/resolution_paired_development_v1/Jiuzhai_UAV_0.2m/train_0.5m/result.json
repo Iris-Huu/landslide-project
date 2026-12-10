@@ -1,0 +1,68 @@
+{
+  "source": "Jiuzhai_UAV_0.2m",
+  "training_scale_m": 0.5,
+  "seed": 17,
+  "updates": 400,
+  "model_reused": true,
+  "checkpoint": "experiments/resolution_endpoints_exploration_v1/Jiuzhai_UAV_0.2m/train_0.5m/last.pt",
+  "checkpoint_sha256": "6d8e23452a2b387f2ab94b6a363b26997ec92a14313db03faf110215c46ca768",
+  "initial_model_sha256": "27bfa812af99f0e7b724c9c84cd45de23b4dd0c022ffc9ac391eacf7b58f6465",
+  "original_0.2m": {
+    "loss": 0.8370375198668503,
+    "threshold": 0.5,
+    "confusion": {
+      "aggregation": "pooled_pixels",
+      "tp": 5423483,
+      "fp": 385264,
+      "fn": 2857783,
+      "tn": 9598056,
+      "valid_pixels": 18264586,
+      "samples": 71,
+      "empty_samples": 0,
+      "denominators": {
+        "iou": 8666530,
+        "f1": 14090013,
+        "precision": 5808747,
+        "recall": 8281266
+      },
+      "metrics": {
+        "iou": 0.6257963683273468,
+        "f1": 0.7698336403238237,
+        "precision": 0.9336751970777863,
+        "recall": 0.6549098893816477
+      }
+    }
+  },
+  "matched": {
+    "loss": 0.5532614903551605,
+    "threshold": 0.5,
+    "confusion": {
+      "aggregation": "pooled_pixels",
+      "tp": 6792445,
+      "fp": 824659,
+      "fn": 1488821,
+      "tn": 9158661,
+      "valid_pixels": 18264586,
+      "samples": 71,
+      "empty_samples": 0,
+      "denominators": {
+        "iou": 9105925,
+        "f1": 15898370,
+        "precision": 7617104,
+        "recall": 8281266
+      },
+      "metrics": {
+        "iou": 0.7459368488099781,
+        "f1": 0.8544831954470804,
+        "precision": 0.891735888075048,
+        "recall": 0.8202181888614615
+      }
+    }
+  },
+  "matched_reused": true,
+  "train_seconds": 0,
+  "matched_seconds": 0,
+  "original_seconds": 1.1881250739097595,
+  "total_seconds": 2.453435465693474,
+  "peak_gpu_bytes": 1676005888
+}

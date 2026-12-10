@@ -1,0 +1,948 @@
+{
+  "status": "completed",
+  "protocol_sha256": "42ab8d0ae663b3015a2dee4ac7b9b2814b851851b42ee659ee07de0531b13af8",
+  "runs": {
+    "A_17": {
+      "evaluation": {
+        "validation": {
+          "loss": 1.522625006742287,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 224618,
+            "fp": 22546,
+            "fn": 1905319,
+            "tn": 16396460,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2152483,
+              "f1": 2377101,
+              "precision": 247164,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.10435297282254959,
+              "f1": 0.18898481806200074,
+              "precision": 0.9087812140926672,
+              "recall": 0.10545757926173403
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.503666659784114,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 3210209,
+            "fp": 1314892,
+            "fn": 925678,
+            "tn": 56297953,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5450779,
+              "f1": 8660988,
+              "precision": 4525101,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.5889449930000831,
+              "f1": 0.7413031861953856,
+              "precision": 0.7094226184122742,
+              "recall": 0.776183923787086
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "valid_policy": "existing label-assisted validity on labeled evaluation",
+        "loss_aggregation": "valid-pixel-weighted mean of batch BCE + batch-pooled Dice",
+        "no_augmentation_or_M2": true
+      },
+      "checkpoint": "experiments/e3_deeplab_single_seed_development_v1/A/last.pt",
+      "checkpoint_sha256": "1d053a81fd8a9a7466339dd55bd538698e0fcf1db0b4654731cd51722dadf5c0",
+      "source_trace_sha256": "2c56a6186144cb92b4413a94b7f10698470e24f66bc9d29cbe93398997424f73"
+    },
+    "B_17": {
+      "evaluation": {
+        "validation": {
+          "loss": 1.424093572228286,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 214856,
+            "fp": 63104,
+            "fn": 1915081,
+            "tn": 16355902,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2193041,
+              "f1": 2407897,
+              "precision": 277960,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.09797172054694828,
+              "f1": 0.17845946068291127,
+              "precision": 0.7729745287091668,
+              "recall": 0.10087434510973799
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.7287090491463148,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 2825245,
+            "fp": 1511200,
+            "fn": 1310642,
+            "tn": 56101645,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5647087,
+              "f1": 8472332,
+              "precision": 4336445,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.5003013057882764,
+              "f1": 0.6669344402462037,
+              "precision": 0.6515117798104207,
+              "recall": 0.6831049784483957
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "valid_policy": "existing label-assisted validity on labeled evaluation",
+        "loss_aggregation": "valid-pixel-weighted mean of batch BCE + batch-pooled Dice",
+        "no_augmentation_or_M2": true
+      },
+      "checkpoint": "experiments/e3_deeplab_single_seed_development_v1/B/last.pt",
+      "checkpoint_sha256": "73d232dabe07843052d6425633bf0cb2a63a5078599d066eae961ea3d5201647",
+      "source_trace_sha256": "2c56a6186144cb92b4413a94b7f10698470e24f66bc9d29cbe93398997424f73"
+    },
+    "C_17": {
+      "evaluation": {
+        "validation": {
+          "loss": 1.6482136495969655,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 429477,
+            "fp": 191116,
+            "fn": 1700460,
+            "tn": 16227890,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2321053,
+              "f1": 2750530,
+              "precision": 620593,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.1850354128061703,
+              "f1": 0.3122867229224913,
+              "precision": 0.6920429331300869,
+              "recall": 0.20163835831764038
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.5918988774135107,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 3487642,
+            "fp": 2330693,
+            "fn": 648245,
+            "tn": 55282152,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 6466580,
+              "f1": 9954222,
+              "precision": 5818335,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.539333310652617,
+              "f1": 0.7007362303151367,
+              "precision": 0.5994226870745669,
+              "recall": 0.8432633676887207
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "valid_policy": "existing label-assisted validity on labeled evaluation",
+        "loss_aggregation": "valid-pixel-weighted mean of batch BCE + batch-pooled Dice",
+        "no_augmentation_or_M2": true
+      },
+      "checkpoint": "experiments/e3_deeplab_single_seed_development_v1/C/last.pt",
+      "checkpoint_sha256": "30d0faf3b764ec3d0f3c2c742703826e5a2f913ef5f8b45d9ac3414bb8b2e793",
+      "source_trace_sha256": "2c56a6186144cb92b4413a94b7f10698470e24f66bc9d29cbe93398997424f73"
+    },
+    "D_17": {
+      "evaluation": {
+        "validation": {
+          "loss": 1.6637097480896152,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 363057,
+            "fp": 207662,
+            "fn": 1766880,
+            "tn": 16211344,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2337599,
+              "f1": 2700656,
+              "precision": 570719,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.15531192475698355,
+              "f1": 0.26886578668293926,
+              "precision": 0.6361396764432233,
+              "recall": 0.17045433738180987
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.5148507956361865,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 3089786,
+            "fp": 1124320,
+            "fn": 1046101,
+            "tn": 56488525,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5260207,
+              "f1": 8349993,
+              "precision": 4214106,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.5873886712062852,
+              "f1": 0.7400691234112412,
+              "precision": 0.7332008259877658,
+              "recall": 0.7470673159107103
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "no_augmentation_or_M2": true
+      },
+      "checkpoint": "experiments/e3_deeplab_classmix_development_v1/last.pt",
+      "checkpoint_sha256": "1f1bcf7c29bff259e8717df6658a0571b4387abf256511e860664703085fc9c0",
+      "source_trace_sha256": "2c56a6186144cb92b4413a94b7f10698470e24f66bc9d29cbe93398997424f73"
+    },
+    "A_42": {
+      "evaluation": {
+        "validation": {
+          "loss": 1.785286095010112,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 13197,
+            "fp": 1286,
+            "fn": 2116740,
+            "tn": 16417720,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2131223,
+              "f1": 2144420,
+              "precision": 14483,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.006192219209345995,
+              "f1": 0.012308223202544278,
+              "precision": 0.9112062418007318,
+              "recall": 0.006195957908614199
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.6311079858013579,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 2334860,
+            "fp": 477358,
+            "fn": 1801027,
+            "tn": 57135487,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 4613245,
+              "f1": 6948105,
+              "precision": 2812218,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.5061209625762343,
+              "f1": 0.6720854103385023,
+              "precision": 0.8302556914151037,
+              "recall": 0.5645367003498887
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "no_augmentation_or_M2": true,
+        "endpoint": "student"
+      },
+      "checkpoint": "experiments/e3_deeplab_four_methods_three_seeds_v1/A/seed42/last.pt",
+      "checkpoint_sha256": "821f6eb0af3fc0bd027ccd662925481a4259cd14393b8a4fe1098c1386c1786d",
+      "source_trace_sha256": "cd63352daf83d7355eef5f99a8668c00a57c25c677efc259fef1458484d06553"
+    },
+    "B_42": {
+      "evaluation": {
+        "validation": {
+          "loss": 1.2687105807065284,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 133554,
+            "fp": 99686,
+            "fn": 1996383,
+            "tn": 16319320,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2229623,
+              "f1": 2363177,
+              "precision": 233240,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.059899812658911394,
+              "f1": 0.1130291975590487,
+              "precision": 0.5726033270451037,
+              "recall": 0.06270326305425936
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.8444090750316987,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 1825098,
+            "fp": 779700,
+            "fn": 2310789,
+            "tn": 56833145,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 4915587,
+              "f1": 6740685,
+              "precision": 2604798,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.3712879051881291,
+              "f1": 0.5415170713362217,
+              "precision": 0.7006677677117381,
+              "recall": 0.44128333293438626
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "no_augmentation_or_M2": true,
+        "endpoint": "student"
+      },
+      "checkpoint": "experiments/e3_deeplab_four_methods_three_seeds_v1/B/seed42/last.pt",
+      "checkpoint_sha256": "f8bff50b01dfb87cad37ce24f82570d290a7c4aca6b937dc039785b28416d829",
+      "source_trace_sha256": "cd63352daf83d7355eef5f99a8668c00a57c25c677efc259fef1458484d06553"
+    },
+    "C_42": {
+      "evaluation": {
+        "validation": {
+          "loss": 2.139356477974723,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 188127,
+            "fp": 16550,
+            "fn": 1941810,
+            "tn": 16402456,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2146487,
+              "f1": 2334614,
+              "precision": 204677,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.08764413667541429,
+              "f1": 0.16116325868002163,
+              "precision": 0.9191408902807838,
+              "recall": 0.08832514764521204
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.5317180946730107,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 3271338,
+            "fp": 1514289,
+            "fn": 864549,
+            "tn": 56098556,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5650176,
+              "f1": 8921514,
+              "precision": 4785627,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.5789798406279734,
+              "f1": 0.733359382723605,
+              "precision": 0.6835756317824184,
+              "recall": 0.7909640664747368
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "no_augmentation_or_M2": true,
+        "endpoint": "student"
+      },
+      "checkpoint": "experiments/e3_deeplab_four_methods_three_seeds_v1/C/seed42/last.pt",
+      "checkpoint_sha256": "02d67022119a7dcad4b73d20abf82add38ac5e2fd030de82d61f880c0c98ab58",
+      "source_trace_sha256": "cd63352daf83d7355eef5f99a8668c00a57c25c677efc259fef1458484d06553"
+    },
+    "D_42": {
+      "evaluation": {
+        "validation": {
+          "loss": 1.5914359337920925,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 239638,
+            "fp": 67805,
+            "fn": 1890299,
+            "tn": 16351201,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2197742,
+              "f1": 2437380,
+              "precision": 307443,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.10903827655839493,
+              "f1": 0.19663573181038657,
+              "precision": 0.7794550534570636,
+              "recall": 0.11250943103011966
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.6675730552665137,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 3158508,
+            "fp": 1805050,
+            "fn": 977379,
+            "tn": 55807795,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5940937,
+              "f1": 9099445,
+              "precision": 4963558,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.5316514886456463,
+              "f1": 0.6942199222040465,
+              "precision": 0.6363394967883925,
+              "recall": 0.7636833404781127
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "no_augmentation_or_M2": true,
+        "endpoint": "student"
+      },
+      "checkpoint": "experiments/e3_deeplab_four_methods_three_seeds_v1/D/seed42/last.pt",
+      "checkpoint_sha256": "6c0b4ef38d05f55661be567e388fceb55325566f05132de9bbdf9490c86a3a77",
+      "source_trace_sha256": "cd63352daf83d7355eef5f99a8668c00a57c25c677efc259fef1458484d06553"
+    },
+    "A_123": {
+      "evaluation": {
+        "validation": {
+          "loss": 1.4958970936829439,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 259007,
+            "fp": 46176,
+            "fn": 1870930,
+            "tn": 16372830,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2176113,
+              "f1": 2435120,
+              "precision": 305183,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.11902277133586353,
+              "f1": 0.2127262722165643,
+              "precision": 0.8486940622511738,
+              "recall": 0.12160312722864573
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.5007011137454546,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 3459958,
+            "fp": 1624726,
+            "fn": 675929,
+            "tn": 55988119,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5760613,
+              "f1": 9220571,
+              "precision": 5084684,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.6006232322844809,
+              "f1": 0.7504867106386361,
+              "precision": 0.6804666720685101,
+              "recall": 0.8365697612144626
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "no_augmentation_or_M2": true,
+        "endpoint": "student"
+      },
+      "checkpoint": "experiments/e3_deeplab_four_methods_three_seeds_v1/A/seed123/last.pt",
+      "checkpoint_sha256": "9c02c71aa397bcf8d91b322de47ac00a003b78f518232ad19b0af023cd03f28d",
+      "source_trace_sha256": "0429199cb53b9fd91585131e8ea9403a939857f8aa2d5c1c8cff3cfcebf23c5d"
+    },
+    "B_123": {
+      "evaluation": {
+        "validation": {
+          "loss": 1.6509048025428072,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 87429,
+            "fp": 34011,
+            "fn": 2042508,
+            "tn": 16384995,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2163948,
+              "f1": 2251377,
+              "precision": 121440,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.040402542020418236,
+              "f1": 0.07766713438042584,
+              "precision": 0.7199357707509881,
+              "recall": 0.041047692959932616
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.7938372234255234,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 2559705,
+            "fp": 1633343,
+            "fn": 1576182,
+            "tn": 55979502,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5769230,
+              "f1": 8328935,
+              "precision": 4193048,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.44368225915763454,
+              "f1": 0.6146536141775629,
+              "precision": 0.6104640347546701,
+              "recall": 0.6189010966692272
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "no_augmentation_or_M2": true,
+        "endpoint": "student"
+      },
+      "checkpoint": "experiments/e3_deeplab_four_methods_three_seeds_v1/B/seed123/last.pt",
+      "checkpoint_sha256": "c7cad4faa3677047d9ff800e0eb573f1f10e5bf477e2ff03253cbb3eda707671",
+      "source_trace_sha256": "0429199cb53b9fd91585131e8ea9403a939857f8aa2d5c1c8cff3cfcebf23c5d"
+    },
+    "C_123": {
+      "evaluation": {
+        "validation": {
+          "loss": 2.4185666627608615,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 75098,
+            "fp": 98,
+            "fn": 2054839,
+            "tn": 16418908,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2130035,
+              "f1": 2205133,
+              "precision": 75196,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.035256697659897605,
+              "f1": 0.06811199143090235,
+              "precision": 0.9986967391882547,
+              "recall": 0.03525831984701895
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.5716530256684054,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 2856671,
+            "fp": 1056855,
+            "fn": 1279216,
+            "tn": 56555990,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5192742,
+              "f1": 8049413,
+              "precision": 3913526,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.5501276589516675,
+              "f1": 0.7097836823629251,
+              "precision": 0.7299481337290208,
+              "recall": 0.6907033485199184
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "no_augmentation_or_M2": true,
+        "endpoint": "student"
+      },
+      "checkpoint": "experiments/e3_deeplab_four_methods_three_seeds_v1/C/seed123/last.pt",
+      "checkpoint_sha256": "337b53ad29854a090ab337c3cc0e7fa9933dbffa34ba3462753875f1154691d2",
+      "source_trace_sha256": "0429199cb53b9fd91585131e8ea9403a939857f8aa2d5c1c8cff3cfcebf23c5d"
+    },
+    "D_123": {
+      "evaluation": {
+        "validation": {
+          "loss": 2.0035784314495344,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 54148,
+            "fp": 1432,
+            "fn": 2075789,
+            "tn": 16417574,
+            "valid_pixels": 18548943,
+            "samples": 71,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 2131369,
+              "f1": 2185517,
+              "precision": 55580,
+              "recall": 2129937
+            },
+            "metrics": {
+              "iou": 0.025405267694143998,
+              "f1": 0.04955166214675978,
+              "precision": 0.9742353364519611,
+              "recall": 0.025422348172739383
+            }
+          }
+        },
+        "source_original": {
+          "loss": 0.616066627760802,
+          "threshold": 0.5,
+          "confusion": {
+            "aggregation": "pooled_pixels",
+            "tp": 3036902,
+            "fp": 1101615,
+            "fn": 1098985,
+            "tn": 56511230,
+            "valid_pixels": 61748732,
+            "samples": 237,
+            "empty_samples": 0,
+            "denominators": {
+              "iou": 5237502,
+              "f1": 8274404,
+              "precision": 4138517,
+              "recall": 4135887
+            },
+            "metrics": {
+              "iou": 0.579837869274322,
+              "f1": 0.7340473102352749,
+              "precision": 0.733814069146025,
+              "recall": 0.734280699641939
+            }
+          }
+        },
+        "validation_samples": 71,
+        "source_samples": 237,
+        "no_augmentation_or_M2": true,
+        "endpoint": "student"
+      },
+      "checkpoint": "experiments/e3_deeplab_four_methods_three_seeds_v1/D/seed123/last.pt",
+      "checkpoint_sha256": "b94d3fb8fd88862ce101bd880e26230067ab4314cf0b5d32fe0f0bb5c56ff32d",
+      "source_trace_sha256": "0429199cb53b9fd91585131e8ea9403a939857f8aa2d5c1c8cff3cfcebf23c5d"
+    }
+  },
+  "reference_original_D": {
+    "17": {
+      "validation": {
+        "loss": 1.1858489829595416,
+        "threshold": 0.5,
+        "confusion": {
+          "aggregation": "pooled_pixels",
+          "tp": 245729,
+          "fp": 13201,
+          "fn": 1884208,
+          "tn": 16405805,
+          "valid_pixels": 18548943,
+          "samples": 71,
+          "empty_samples": 0,
+          "denominators": {
+            "iou": 2143138,
+            "f1": 2388867,
+            "precision": 258930,
+            "recall": 2129937
+          },
+          "metrics": {
+            "iou": 0.11465850542522227,
+            "f1": 0.20572848969825444,
+            "precision": 0.9490171088711234,
+            "recall": 0.11536914002620735
+          }
+        }
+      },
+      "source_original": {
+        "loss": 0.7127181421731593,
+        "threshold": 0.5,
+        "confusion": {
+          "aggregation": "pooled_pixels",
+          "tp": 3415087,
+          "fp": 2396938,
+          "fn": 720800,
+          "tn": 55215907,
+          "valid_pixels": 61748732,
+          "samples": 237,
+          "empty_samples": 0,
+          "denominators": {
+            "iou": 6532825,
+            "f1": 9947912,
+            "precision": 5812025,
+            "recall": 4135887
+          },
+          "metrics": {
+            "iou": 0.5227580717377245,
+            "f1": 0.6865937294177914,
+            "precision": 0.5875898675590694,
+            "recall": 0.8257205769886846
+          }
+        }
+      },
+      "validation_samples": 71,
+      "source_samples": 237,
+      "valid_policy": "existing label-assisted validity on labeled evaluation",
+      "loss_aggregation": "valid-pixel-weighted mean of batch BCE + batch-pooled Dice",
+      "no_augmentation_or_M2": true
+    },
+    "42": {
+      "validation": {
+        "loss": 1.2163750715249464,
+        "threshold": 0.5,
+        "confusion": {
+          "aggregation": "pooled_pixels",
+          "tp": 239062,
+          "fp": 25190,
+          "fn": 1890875,
+          "tn": 16393816,
+          "valid_pixels": 18548943,
+          "samples": 71,
+          "empty_samples": 0,
+          "denominators": {
+            "iou": 2155127,
+            "f1": 2394189,
+            "precision": 264252,
+            "recall": 2129937
+          },
+          "metrics": {
+            "iou": 0.11092710545596617,
+            "f1": 0.19970186146540644,
+            "precision": 0.9046743260221304,
+            "recall": 0.1122390004962588
+          }
+        }
+      },
+      "source_original": {
+        "loss": 0.6482345488473854,
+        "threshold": 0.5,
+        "confusion": {
+          "aggregation": "pooled_pixels",
+          "tp": 3281908,
+          "fp": 1655424,
+          "fn": 853979,
+          "tn": 55957421,
+          "valid_pixels": 61748732,
+          "samples": 237,
+          "empty_samples": 0,
+          "denominators": {
+            "iou": 5791311,
+            "f1": 9073219,
+            "precision": 4937332,
+            "recall": 4135887
+          },
+          "metrics": {
+            "iou": 0.566695174892179,
+            "f1": 0.7234274847769022,
+            "precision": 0.6647128449130016,
+            "recall": 0.793519745582991
+          }
+        }
+      },
+      "validation_samples": 71,
+      "source_samples": 237,
+      "no_augmentation_or_M2": true,
+      "endpoint": "student"
+    },
+    "123": {
+      "validation": {
+        "loss": 1.3012230923941956,
+        "threshold": 0.5,
+        "confusion": {
+          "aggregation": "pooled_pixels",
+          "tp": 101936,
+          "fp": 5362,
+          "fn": 2028001,
+          "tn": 16413644,
+          "valid_pixels": 18548943,
+          "samples": 71,
+          "empty_samples": 0,
+          "denominators": {
+            "iou": 2135299,
+            "f1": 2237235,
+            "precision": 107298,
+            "recall": 2129937
+          },
+          "metrics": {
+            "iou": 0.04773851343535496,
+            "f1": 0.0911267703214012,
+            "precision": 0.950027027530802,
+            "recall": 0.047858692534098426
+          }
+        }
+      },
+      "source_original": {
+        "loss": 0.6960376494812754,
+        "threshold": 0.5,
+        "confusion": {
+          "aggregation": "pooled_pixels",
+          "tp": 3008033,
+          "fp": 1225927,
+          "fn": 1127854,
+          "tn": 56386918,
+          "valid_pixels": 61748732,
+          "samples": 237,
+          "empty_samples": 0,
+          "denominators": {
+            "iou": 5361814,
+            "f1": 8369847,
+            "precision": 4233960,
+            "recall": 4135887
+          },
+          "metrics": {
+            "iou": 0.5610103222528794,
+            "f1": 0.7187784914108943,
+            "precision": 0.7104538068380428,
+            "recall": 0.7273005766356769
+          }
+        }
+      },
+      "validation_samples": 71,
+      "source_samples": 237,
+      "no_augmentation_or_M2": true,
+      "endpoint": "student"
+    }
+  },
+  "access": {
+    "target_train": 9600,
+    "source": 30340,
+    "validation": 1420,
+    "denied": 1,
+    "probe": true
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "status": "frozen_before_training",
+  "candidate": {
+    "status": "candidate_not_frozen_gpu_checks_and_runner_pending_no_training",
+    "scope": "binary DACS mechanism adaptation; D237 labelled source, A484 unlabelled target; no A training labels, main test, E4 or MIC",
+    "reference_paper": "https://openaccess.thecvf.com/content/WACV2021/papers/Tranheden_DACS_Domain_Adaptation_via_Cross-Domain_Mixed_Sampling_WACV_2021_paper.pdf",
+    "reference_code": "https://github.com/vikolss/DACS/tree/cc6a87f23b1c81ae32edad767b9772258774a974",
+    "reference_commit": "cc6a87f23b1c81ae32edad767b9772258774a974",
+    "proposed_initial_models_and_common_settings": "configs/protocols/current/e3_deeplab_four_methods_development_v1.json",
+    "proposed_seeds": [
+      17,
+      42,
+      123
+    ],
+    "proposed_successful_updates": 400,
+    "proposed_batch_source": 8,
+    "proposed_batch_target": 8,
+    "proposed_optimizer": "Adam lr=0.0001, no schedule, FP32",
+    "proposed_teacher": "copy D initialization; EMA parameter/float-buffer updates after successful optimizer step; decay=min(1-1/(step+1),0.99), integer buffers copied; inference eval",
+    "proposed_confidence": "0.95 existing project threshold; per target image confident fraction of valid pixels, not the official code batch-wide 0.968; all valid target pseudo pixels share this scalar",
+    "proposed_mix": "random half of valid present binary source classes; one present class selected; source validity and target validity follow their respective pixels",
+    "proposed_strong_augmentation": "after mixing, RGB color jitter brightness/contrast/saturation/hue 0.25 probability 0.8, Gaussian blur kernel 23 sigma 0.15-1.15 probability 0.5; project geometry already synchronized",
+    "proposed_loss": "source masked BCE plus Dice, plus confidence-weighted mixed BCE plus binary Dice; BCE divided by valid mixed-pixel count, weighted Dice scaled by mean valid weight; all-ignored/zero-weight mixed loss zero",
+    "proposed_bn": "student BN frozen, affine trainable; teacher eval and floating buffer EMA, integer buffers copied",
+    "evaluation": "after final step only: existing 71 validation tiles, student endpoint, fixed 0.5, pooled valid pixels; no test",
+    "unresolved": [
+      "Complete and verify dedicated no-overwrite runner and raster-access guard",
+      "GPU synthetic/small-batch numerical, gradients, EMA and uninterrupted-versus-resumed checks",
+      "Confirm source/target sampling and deterministic numerical settings against old 400-update controls before freezing",
+      "Train and evaluate three seeds only after all checks pass"
+    ]
+  },
+  "candidate_sha256": "2987c69990754f3debabde59aa5c914583f12d894986b55687606c0f1040333f",
+  "old_config_sha256": "42ab8d0ae663b3015a2dee4ac7b9b2814b851851b42ee659ee07de0531b13af8",
+  "check_sha256": "9ed168e206ccbafb623dd970d33da74fc476c4646b975fd02aabbf2a25dd6592",
+  "code_hashes": {
+    "src/training/e3_dacs.py": "ba2c4676e4d0e498eb0abef3f7c091d0ba752f3b1c83854d15cdb90c5b840a6e",
+    "src/training/e3_classmix.py": "75f8047f627b2589048d73ea5461ea878d748be30b20ce66eeb34e665e727f53",
+    "src/training/e3_ema_self_training.py": "b05e691b8f9fd608419354294d3ede4242869fa941b757fc3f19775d7ce1f708",
+    "src/training/segmentation_steps.py": "04abaa97ded8d0ccd466785a4dbf0eb8f364a9bc8440c787bf67db4fe8771f37",
+    "src/data/e3_training_v1.py": "2a9ccb82db86cb8eb0d258ea45464382527aac97571e98788e6ac0833d4e68cf",
+    "src/data/e3_m2_histogram.py": "77f38973cea1dd3af90c351ffa2f3278539b5e5808c63d1f48a4120b457b66ed",
+    "src/data/geometric_augmentation.py": "33f23efdfda832e25c1151112ccd91e6852508eb00fad7ffd48862f3ade45c99",
+    "scripts/training/run_e3_dacs_development_v1.py": "df2ca39b4c2a475d982da9161aaf481d0b7ec35fd3dea45560834501079d6604"
+  },
+  "engine": {
+    "status": "candidate_not_frozen_no_adaptation_training",
+    "method": "M3 basic EMA self-training; not DACS or MIC",
+    "data_protocol": "configs/protocols/current/e3_d237_a484_unlabeled_data_v1.json",
+    "m2_config": "configs/protocols/current/e3_m2_histogram_match_v1.json",
+    "m2_enabled": false,
+    "mode": "self_training",
+    "ema_decay": 0.99,
+    "pseudo_label_threshold": 0.5,
+    "confidence_threshold": 0.95,
+    "target_weight": 1.0,
+    "target_weight_warmup_successful_updates": 0,
+    "dice_smooth": 1.0,
+    "bce_weight": 1.0,
+    "dice_weight": 1.0,
+    "teacher_student_geometry": "teacher and student receive the exact same already-augmented target tensor and validity mask",
+    "ema_parameter_and_float_buffer_rule": "teacher = decay * teacher + (1-decay) * student after successful optimizer update",
+    "ema_nonfloating_buffer_rule": "copy student nonfloating buffers, including integer counters, after successful optimizer update",
+    "source_only": "mode=source_only disables target access/loss; same student initialization and optimizer/update budget must be externally specified",
+    "target_labels": "forbidden",
+    "validation_test_access": "forbidden",
+    "start_from_D_checkpoint": "optional explicitly hash-verified checkpoint; no checkpoint/seed chosen by this config",
+    "freeze_student_batchnorm": true
+  },
+  "seeds": [
+    17,
+    42,
+    123
+  ],
+  "updates": 400,
+  "batch": 8,
+  "lr": 0.0001,
+  "sampling": "source rng seed, target rng 100*seed+1; augmentation seeds seed and 100*seed+2; complete batches cross epoch",
+  "mix_rng_seed": "100*seed+17",
+  "runtime": {
+    "deterministic_algorithms": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": true,
+    "tf32": false,
+    "cublas_workspace_config": ":4096:8",
+    "cpu_threads": 2,
+    "workers": 0
+  },
+  "control_comparability": "old E3 same initialization/source ordering and geometry, batch/lr/loss/BN; old numerical deterministic settings not fully recorded; DACS mixed confidence/strong augmentation/EMA decay differ by design",
+  "evaluation": "only 71 validation tiles at final student step 400, threshold 0.5; no test/E4"
+}

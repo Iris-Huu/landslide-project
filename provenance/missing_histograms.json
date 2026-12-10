@@ -1,0 +1,3000 @@
+{
+  "classification": "missing formal histogram supplements; do not regenerate or change expected hashes",
+  "updated_utc": "2026-12-09T22:05:51.460154+00:00",
+  "search_scope": "/root/autodl-tmp excluding raw data, .git, virtual environments and symlink traversal; known release ZIP member list inspected; existing indexed histogram hashes compared",
+  "size_note": "Task result JSON records hashes but no expected file sizes.",
+  "files": [
+    {
+      "task_id": "Afar_DL_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s123_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "0c4ee07b6a5694b02e0fb54b87f09cbf9d350f4d9f305bba26180e49663f1d99",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s123_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1d992be2e043a41ef48c90f42ff66269b6ded535b2f85715c9e8b12246836255",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s123_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "32149ad17273d9527911dabb7214322178b7565f944410052e8b5b136ded653e",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s17_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8f881edfd54127875500c489b6c90d2b4acea204d8aabe3e3a07ffed7fef09fe",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s17_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "552ee91232b8e16d17ab54de2b67122a7ff5282b1f0269218f840e55ef8bea77",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s17_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "7dd630ba14f49386bd9325adc42b4f049899d24fdd8b69b049b8d59974b2120a",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s1_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "387f2cea03ce2a3207ac01df2a83647303fbca9840655344e01c44a29976504c",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s1_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "5613a879154c72d955615e5e3fefff79adcc3e7b4d180b1baf726fb0d9070b06",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s1_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "5147406c240cc73ac0b720779478fb91d3cb88b657b39e64e8de8eb2e056ee22",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s2_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "4f88f62c395fbfdda4f30e288bc8ba9bf9c4c02fc5f657d1a1f0a2bc75729740",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s2_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "ab75cc7f878ac23e599b25720b226b74fdd9668cd25bbe21760997fd3c5db149",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s2_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8258ade9cf4b28198f0ee9ecbad2f691152a69940e8c97b4570fb23cb20cf8a7",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s42_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a3b3b4160634499fc79ebc7f107837e1e49e646123708e93256ea8d341ff4915",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s42_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "baf4e01fb015e35f6ccc6438e41fa5eb1fd096ad8e6cdda490acf6474c03ba58",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_DL_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_DL_s42_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d09408fcba81512623900cc05f5312d2887ce69eb7be5cd85b15e410c76dbcc4",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_DL_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s123_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "28508e2d83b5e2ef943a2b77c312a2650735513fa3c33023e46abe9e47078374",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s123_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "70cce528e4a7e9108ee55a1dd65b9a9cbf100d245fcdc81eff6dbe3b5ebd3033",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s123_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "6dbcb6621fb2a23371061d8ea4a5916bb2ff8a47fa3ddd5e0326be9120214f0a",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s17_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d8b6ec456fd0b91160e2f8cf90ef224f385c6f2899282eb39e5157ade03d6135",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s17_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "5b291d0f6bc5dcb878e5cb1779df91523e1b32892fbac05fcbd92c971d8a9ca9",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s17_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f6942a4dfb13cb79409b515d61b39800302df6f0a0c91afd8f3177611b4dd9b0",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s1_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a8e36e054e2601e657d1357a8b642064d8d7c561ab54164569cfb489bf4f6f5c",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s1_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "ac500225cf84dcf92e93ec65599276f346ea422747a4778a4a4c4f84a6d163a4",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s1_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "663716af8ae5b6c14929e36991fb49b9d4913ed6ad9ef411263704a226c08ef8",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s2_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "05e3a5fdce4fba22ff641894d2b9cc7449463d613cf0969969cefc2c2f4229bf",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s2_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3bf3232278df3622a51fa48e251b465678e7791805f8fd8ee74dd31914b6fbae",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s2_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "425751344db6b45b53a652e4ea345ab7475c248259f84d795c9ff320794ec175",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s42_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "16462be2d368832d2fefd228b6efd0d461c2c607df7f7d3a29fef9afd65822f9",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s42_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1b2319af9906df81b6089231ea360ea3f849116cb5f7353bc7ba93049db853c3",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "Afar_SF_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/Afar_SF_s42_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "85456d43828ee5e50d1e88c128b1a3d8e1fe8f732e46f51c1b88c276dab75bfd",
+      "source_records": [
+        "pipeline/lx/ca/runs/Afar_SF_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s123_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "9df65d4bd7014706f6bd8adbf1654e481a534a2fb768389b04b6edd78689b83f",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s123_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f91898b77321e750ec565f9ccb2ce0ec0063ec89d30a3c074473ab9fdceaa34b",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s123_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "787fcf3379e126c801b1ce203e3f7bb5a111d0ebbe68b0f71a340a903ce75836",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s123_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "c1e878f53f7451c53290231d240d1aec40e414f2c22bd28b6539caa168ad0b94",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s123_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a9c476c3b2aeb8c771d2f365b8b52d5c1164be574a2fe42daf822a08fafd93cd",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s123_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "fa2d6bc90bc7535de28cf42568bf66127bf8f111fc07b3eddd47ce15c8909839",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s17_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "763ee8f01cd829669a280b980d0f2cdf6eb178beddefa6406a97f9f224c89415",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s17_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e8252e2a52a29bb9ab27d8ffcd451938095765e1a4b90eb71daba618e75b0010",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s17_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d51380df0b65cd80e51a01b80d0c28d14a44053914fddcae071447293ab66562",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s17_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "57875ff0c81e44ac0198c180ba2bc03a03605fdab808d5b73ce98907a1793662",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s17_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1dd74195887c6fe9bc23e6806f8ad73fa6d6fc67fc138705b4df42cb5af38403",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s17_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "6c71f725ef679a5215d4b8d127a8c8c2676cd7a8c78a33549f9c005b7fcd22bf",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s1_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8b5de8357e292f8e8616da37feef49d48dd0f223b0d307aa32e803f6f45a5822",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s1_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "90a9eef4d977ea67c9c020090c4056dde6115f9893a027b2376d5b4c801bdfdc",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s1_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "74444ada622eadbd36eacb25b36a4fe33cb2393974b829661b397d8d0c11b278",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s1_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "37ae0b9db07dd07a101b9d545ab9f9f6253f2b9847fc5d8e131829abcdb2ef72",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s1_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e1e199d2c712589d192a3473a7e6a472d560f350ad9adae7a45becdd9a53f674",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s1_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e27f9e257f1948f7e74357dea67ee7c6413dca290fa5023b460bff944965d04a",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s2_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "81f501d03b0d2fc3337a3700297b1c2ac9479c4e2b3d99a1f2961e32ff20ea5b",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s2_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1e24215988004d4f0435b15481fca74b8c1c81210cb29d0d2ab3924a0b3aa82e",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s2_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "96fd6473c804d6454aa1b72fb7b91b220d89dbb2e70ea70ab6a6d3af303e5f1a",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s2_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "ef3acefd157c3d1f9bfd58f1580aea7c712b0d2d179387dac61592906def95a5",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s2_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e92699f5c8e731969df99eb29d29cc86f40b72dab4e9d79adc6f0056f861f05c",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s2_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "70b4649074283d4460746c74883ad1c788c731c4d2cf68242a5b7e1b00119016",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s42_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a8cfa35d6396d642c44bfe58ee9d913ffa872239ce1142ead9bed85d82fec0c6",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s42_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d813408ee55e35802227c6a4140d1ea1dccd149580ddb0d55af5186677d3029d",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s42_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a4767cbbfe63b6dcddf197e8aa16be3e7ab7f0cd5602f7e0d35c7bead9f46499",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s42_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "0cd63113104d783a4468f71bc63a505c5becf6ce577298eef0f2ce4362e91441",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s42_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "966a1ce4761611e4d747b399c6434fd659d66e67bfcc99f3100df8a5c752349a",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_B_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_B_s42_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "083a42cb1173ed645f42acc909f6b43c558b613cd2a37d45792442e943c8ac50",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_B_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s123_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "55fd35dce94dbf99d8eecaa07a58fa7f997c345bd3c8f1ed3df80fc41f282e01",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s123_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "6403367d042a41c95f181ab030c10adf7c1f2ac17dd312d3fea50d55df7929d8",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s123_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "75f7b9a1530206fbee4d715a1eb7ef45c773c70c2b311ab6547c1d1e254a3808",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s123_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "610e49531053340a1dee59afa86603b4eb53fc18dc6d3faab22c70e0f1796988",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s123_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "45cc828e2c453ac8e28fb91e4c4e6b48f3acce17499dc51044923052a5d67cd2",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s123_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "75730c924632bc925c0351ddf20cb9753d91ed1a75f422167d224c4be1cd7051",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s17_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "2ad5d46ccd746410141b10752d2c2e91151d7f9a98cd307b10b1d92ee30f83f1",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s17_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "dedda65597b60e4ead2b934543545b41a18a4885a1ceea6a9302822914139d2c",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s17_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "73ac7e5df13d14f69ea1b157720a04a33e4aded297dadcd1d6a21ee5fff09395",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s17_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "53829d7dc47bcf4880091a9b2a3b65417b152894c17f35fe63096dba0611ed37",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s17_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "0ca54cdca5a91773d013e0fd803ff3374ae87926de2ba7b8d16f8cb18d1f7954",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s17_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "466ffc593bd9e0e950647c2b0bed5b32ebaccd157090960bed314048c59e1f0b",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s1_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8e2b6d8c3ba76324e747da5774e2d8adafc535b1116b17abd04f10b9f7878e5c",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s1_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d9bcb1113180b9befdacf87e7f9759f1f794fbb05d925587ab8a41cbabc21590",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s1_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "21bf5615c292589573d5967fbb38186c491cd015752feeb2420d86229028e179",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s1_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "60048c0dfff32fb8974df2319005c062849190119c7aaa435181320ba473a591",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s1_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "af0e8d7bb86146749174a0b0d9077691d99f950426d84302394206726da14dbd",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s1_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "77e58b4baf33967393147ef225ed75ecc35e5ed3d56d99450f5dbcbce4fb1cd3",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s2_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f9c851b2948fb526df917a30f43b7f7d6a60fcea3aac91d08fb372778e282cd2",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s2_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "de376b10a18646b8fe099df65c5a1719e50a6da976b64d2ee9def8eab1d21732",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s2_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "2b2fb5fb5f4e8ee8d6d7153e2f265047c21be0f2ba8eb17939dd8e81ec42d4bb",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s2_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "178356c79215b6fe85245b23232e76b725892eb01e1b67501c77f0a6dee92b5d",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s2_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "c356cdecb8c6ae491b04daaaf06501556f9f2c418a390d364a89656eb2f92fb8",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s2_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "876b0543e1596cec276412af535c6638eb12feb163fae5717910293c74a4c818",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s42_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8d4708ee827a6c6b79996cc8fea96bb1388c7fc94fd629afef2d2f912f1b593c",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s42_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "4e2bf34f2c6fb14e8a8d7f3391c60edbee390cbaae049664be602244eb64887f",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s42_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "06cd1fb160eaef21f5f3fb8893d315803c5678d43b0435427e1aff3e54044e65",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s42_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1e227383465ac7cb02b341beb83aa362d10b5a1e7921b255676e324f2836b1f8",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s42_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "be8b4afa7f529c2d8fa07ef223dbb607456ce6e77172616889467d7303f7cdb3",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_C_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_C_s42_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3d0e3e562e59336a343aea3b70bff4f585e24cc7cf2b1212a1ec91b34e5cbe99",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_C_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s123_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "59efe97262d28053700f5fe1f1e0de181b8dba2fbf5e38fb1c591b3f696c6024",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s123_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f3a04c4c573b36cbe000bfcb013f4db0e76400fd026587b782ea6a22ccc16d18",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s123_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3a3147c2fa6bf54b306143e4a1680509c16fc507ee0987dee38cb671d440c94d",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s123_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f80488ede045c2be4be63f350acd87c72576c8be1992b5b74e4a5cfe3d1e9a8c",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s123_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "19f7b69ceb5dbe8fa7f6773da47532e36bf4dc368be2682ee7170638d8178989",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s123_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "39a09d02d7396553850b8949dbc54f0b0c104730d6133a646b09a757d19d2876",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s17_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f672f87290372a259c6be7c66d383acf430fbec7c570caec1f3d01ac7fb6a3ba",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s17_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "81108e724d8c9fc36bfcd6b81fe739ad04e49aecbe438d0ec8088852f3c0f945",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s17_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f802cf98dc40847aa1ad4a07098579bc013e5e1729c59da0128f827a789bdee8",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s17_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e4bb2c22732341893dcac33329dfcf27c62c138e52ce6bac9f30c4d274d68d16",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s17_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "41ff3a0dbf40582cf4639e31969c612f05e03e432112a74b9f59e89a4e9f9eed",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s17_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "003a5f8b3dffd0a581d22f979a4fd2c99dd1637225bdb8b18ab352afd6aa2a8f",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s1_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8cc646b9aa43698a9bb900191ab342c47ddc9a0bc13c83fd37be3f66ccd3cbff",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s1_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e1023e6281191c1e44aa5307384ba10e2eca35327cbda772ab57c125e7724b38",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s1_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "767fa3f60273cf3f68e64b89cdd0c16e0f568de646af080afc84630f691fc054",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s1_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a7bb9877ac371abc73f5d634833384afccde52b29e568d53585fcb14ddceff23",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s1_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "09b08a4b77e5e6209bf10a70482eaa66e24f85fe529170ae5248e0a42a5836ef",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s1_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "b77d1d1a7d69c09a5d35c8f46300cd1e87a90cd31f2bb1bfa822ce973da4eec6",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s2_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "56f7488313f1006bfac9e997de37ccfa55770029e4174f763d9253bcaa397513",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s2_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a2ec9bd0eaca8c4381a4e2d13bb2067a3b7f27b57fcf3af1aaa42e79ac799d99",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s2_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "902a94f6722fcaadfb640b60f3ba50c959da1fc70f3dd0f1ad02df7ff369d66f",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s2_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "87385068870c0125c93e7049cb6afe69ac698e067c11608ef8eb02038ff8c28c",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s2_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "0484dfc714154300da934150b675c312a55794e0aa8724d511354202745dca8c",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s2_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d657a0155c0b69aa86c9b3af1744e5f0bacc396aefee1997bd76ed8a04390f26",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s42_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f361bec01bce3aaf2cd86b1189ad57db6395c6fb6c74e8093bccc45e323595ab",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s42_far_d0__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3dbc425863980e8d92852f07fdf26ce2ded0e91e2351b13ffae553afca705c38",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s42_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8160985dd74a20e1b30c9984422208797885ea0a94da9421ca5845aae6707ae9",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s42_far_d1__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8068038f06d3fc5e3204791373645ecfe35ef481389d9fa0e2b605954ccc67c9",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s42_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f1211325e0a03e82de98ccb1b7162aabafd0a7d50bfaae00401eaf843b4e07c7",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "adabn",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_DL_D_s42_far_d2__adabn.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d35abc7236bc3ace8ff8e2c89167bb50d0d6c7b2f7643e8ea21b1d0366f4dd3a",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_DL_D_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s123_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8214edd00a7da27465d2f753e4eaeae1fc6f762d016d3ebde5b5bcec89ded080",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s123_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "27b18c7cbdce80cf50ad67d23c818135bb7a2d962eb6a4209d37495bc774c26a",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s123_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "16959a7075317578509a15a1bcdfde120749827b6f3ec19f4e9dde4af5e7ceb7",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s17_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "44d667c3c1b237563b9bece51ab75308c01e109a059043bae62ecffb7958af0e",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s17_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a4c6fe105b95fa3695fc9bb8ecdf391636fe3f1a90022c873591805bbd684003",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s17_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "2c0e0b3dbfafe826ce1831aef52fa48b0f80d08a811f72d9386606857df9a7a7",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s1_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "914d6d5b3713109905af0ae5e2b3c26d57190bebb19a39356772f13db117eceb",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s1_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "04b92e1b28a36422e60c02748f5d86a439431e323b833e78bca7b0bf542e71ac",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s1_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1323c3d4802330f94aafe625a09066c5841a5e3d77956af45f018c9aad4dd001",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s2_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "ed0d9b32c7a0c05cd04d8bf8e8ff3b16396128c81813ea45b01267c9caf870be",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s2_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "5bb146f07919c5980dcc042c5b9111eae37e16bd433c34f15ab1ee069a8d8aba",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s2_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1dd589fde0a751d1dd4c36e280dd633ad7e2d18b43d01fcda9b469f61ecae93e",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s42_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "da7c09b2d6963e3bc154a2baf6172b53e276b5f3bff4f9e8c432117e2bc2084d",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s42_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f298541489616362379b0de1f935ff7a694b9aa87d412091398cfdf3bb24e54c",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_B_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_B_s42_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "ec33e6bb36d8c274172aabb30d7a7444b1b5ab8a12273aafb5566889a92ca860",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_B_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s123_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s123_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "47636803b07ed8a6b8ad6ab55ed2b646ce8ac7c67ed33a5a86a577fd94e07667",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s123_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s123_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s123_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "6002827c0026f09d3b7dcefd0376f42d85ac7f3875950e61aa7e9b54f9814437",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s123_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s123_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s123_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "0834e29ec389b40459e23a9b9d63f2215aed4bc2c7b659ef37671db300f975f8",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s123_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s17_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s17_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d480d2d07b1399415589da9ef1087fdde47326b19f253a8f326178a2282ee5eb",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s17_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s17_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s17_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8c11e583e8e397e599110a8b8ec6fb23070df9512a45a089287ba1bb5bc42076",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s17_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s17_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s17_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "4e06897984acd3c486f6ab7965d3e1bc66ec15cd8efbcb18a019f0c7ed7d7090",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s17_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s1_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s1_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "38343f42eee261a81d6c8a39e6a151df58a30ecf5c35875dafae19d8c499d3dd",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s1_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s1_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s1_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "ab99072179014cd4eb67a446ee5bf211ec32656817fd3c1710349924c1e73b85",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s1_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s1_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s1_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "c634794930f74d53cb32930b5e5d016af23b4df4f8b2dcabf793931fd95b473c",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s1_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s2_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s2_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "6b69f488b206f863c888fd0a40970a651a0b2e36c4beb0643fcd680f863e204e",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s2_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s2_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s2_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "949641aed08ce133a64315272b3e1fcae623045798cb794f1bcc87f07403fbf8",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s2_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s2_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s2_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "50100fcf4496018227bf8a6d984b19dc6b384484e10ff0e9e71686d8f663229b",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s2_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s42_far_d0",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s42_far_d0__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a61edadfc7d88bbc8e32315d3891743464f60fd45ae0e51d96cd5dc4ea17803d",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s42_far_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s42_far_d1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s42_far_d1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d36fc0cdf93008585a3430bbf8c73d4080842626f68ad040ee95bfe8557ce42f",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s42_far_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s42_far_d2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/far_SF_D_s42_far_d2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "fb3668712abfcfc6b14055b72a1e3c478df2f7558d677f67ccc68437431fa5fb",
+      "source_records": [
+        "pipeline/lx/ca/runs/far_SF_D_s42_far_d2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s1",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s1__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "9933e98d477f05cbf13552845f7c1e33ce1e8e30ceafa431948b928a606c0344",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "ad3b7a8911787a9deeedb2e80f3a4828145daaecb9e697d4200280a24e41f194",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s123",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s123__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "886c8640a6fb5f2f3c75942277521b08f51cdb2a6e2943ba590957fb228978f7",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s123",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s123__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a7747aecb2c6c52215a908de1f3ae342797893209665b441d50e0cd2b2a17416",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s17",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s17__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1affd2c9e84c7755e44809e8309c13ab265c107664df35a89f40ef0bcea42315",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s17",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s17__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "b1af725ae0171ee05e05e8760d7f2e0ac447e2e19e45d062b566e3b6a68f1762",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s2",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s2__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "fad8e0b14ce2e2285c84d175fd5b6596442e0f07d32adca91ead2224331f1b79",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "9513d8c4b3e22c19129e6f786677d66e6ebb3b3fb71ed0e3f23e9d35d2b099a3",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s42",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s42__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3364ef66256983c51a676ba5c6ca67a2000c7a793e5daa0a79a25de44f9c1f9c",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s42.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_B_s42",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_B_s42__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "230688ebb33c7ce68d0a754eb765dff1d1d40b986a91341302ca09ad5ed59fab",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_B_s42.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s1",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s1__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "97d7a748073d96f5bfa7849e2ea6be239c7167cc1840eef9dc43b40eeb270564",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "b542c21deb9aeaa04f71c6409e53604b2531700f51dde996c45a1bdd2d96a286",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s123",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s123__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3c7a7f7b0249a57ab671b7490cea5d47b478dd711bac07babaadcbd3671ec1bc",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s123",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s123__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "88eb369991b56380c227b5d04ff0a9df898c0d4c5285fc30c17b5cf1b035fbaa",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s17",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s17__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "b450ebd8f77a92d33de61e0fda64c21819365b6807620e54809a4405f31882f2",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s17",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s17__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "37df1d1b86413aeb2ad55dbbfe8577c01701a12caa2a0a7746ab1dc0d0f8fdc5",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s2",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s2__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "abe45228af718532477bf8f1a742f6cb33d8836f8d5c1d9094e3c5f0be4f5f85",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "bfde3294eec76526e18dd2edc1d950b51f06dfcd256bc694b88edda300e03697",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s42",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s42__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "81d6e81735cd0357cb99ce4a5b1a17778b00b4c5e8fc79d770e156e1156da4c7",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s42.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_C_s42",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_C_s42__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e3f6273b6e8d5f87f019ab2ad0ebb200216d18b83bab3aed29f9355ce25cfe4f",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_C_s42.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s1",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s1__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "ac908664dee8ada70a7313b61bd0bfce1e357b6effb16d9b14009a156ceb5f59",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "4f62febd438693a979b7c600dc27ba4ce5ec8b38ee6ddcef376146a7d6b4bdde",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s123",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s123__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e38081f46983930312318ed2fc0dc09065e0f86db6060086d5d292cfa7ed6896",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s123",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s123__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "28630cf7f9562b2c285b6f9ea961ae3f6a8a63fdb255147604014a906f9f826c",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s17",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s17__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3b1f8a0fa6ca76ca924d8df0b24d09177589158025d2772e8e40db5a20a39a31",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s17",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s17__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "5c5c8acb0c2e9a38f0abfa17c4e5d39aa627b1ca0bac84967e9bbed204649387",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s2",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s2__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8f75e14a44b40e0faf9085e7fce5faf5644a2eaf51373a9d7265f9e4936604e5",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "72fe7d5abd8faf3caa6435a28a443286a38d8ff20df61473e7eb9ab56f4bacc8",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s42",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s42__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e7e3b0f78a86576505b055acfeddf42fbf02f30341b494214c31970145fda45c",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s42.json"
+      ]
+    },
+    {
+      "task_id": "tentq_DL_D_s42",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_DL_D_s42__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "5979b0b972b5814496927d7e65b477e89a6464d570af7083630543403a89804d",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_DL_D_s42.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s1",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s1__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "254026ad40069c82bddf4d3ab2ee30b28d5a75f473ee242d24384bbca9217ce2",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a5f8f9137450610e11fedc6bd4c5fb63b55691b5ae1339c68a68f20a37d0a4c0",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s123",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s123__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "c82ff0d2834b25a5bc71ce58aa7b75cca01d68ee6bc60657f385ed81203cb0e5",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s123",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s123__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "b81c743bac2ca04e0d3348008c633a50d06b88e168f1711a140c67e5b48999e1",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s17",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s17__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "fd545048a50cd48055245bb1594f905bcc62bf2c8b7d82fb3dc5833dedc79ae0",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s17",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s17__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "05c1858135d7f20ea2813a72a661c7256a59bae50ffe7f2d45296c8479f73246",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s2",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s2__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "b9df1c7cbc37b461807d2d0346a55132b2b0e26e1dc42545d9fffd87a2b2c0cc",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a2202fb384e7f9bc10540783af3ea5fbf49a9e963139743a033e4cc8f32fd3c6",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s42",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s42__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1c507a2d44b660c4bee33029ecf724db5791d44a0cc1258f117b449f12f91dea",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s42.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_B_s42",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_B_s42__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "54ae44c96a11422421c15c937817cafe5a81d476b175c7e866c6fc83b8f5daa0",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_B_s42.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s1",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s1__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a0c984b7687734c2583ae132aef3fbb9f58cf8f39459558e34e20338c92fdcc7",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s1",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s1__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "86544f061edbfe37278f3f83a9963839e2c9fb794adee9d1833d60ac1131f71c",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s1.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s123",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s123__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "aae6d48997b65622336a0f7ccf9fc40be6991d688d0d432551836785644a8a04",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s123",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s123__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8b6e6dde7377d98bca37c3453ab7eff08677360014f1e34142167d2ebdb95ca2",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s123.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s17",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s17__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "50375d24b911ab9c94225a568c78343a3b51c4c8eb01140451859d9488cf4bf8",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s17",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s17__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "213c66530f0547adcf66ae562b4fb6f95a7edaeff472c7bd5fb014c72a91a53d",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s17.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s2",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s2__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1ae31a4d239a51ce6942e6232df95ca37181eebf30255cf081627033293368dd",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s2",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s2__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "bf4cadb0569ab4755659b59043388cbc7329e5ba52703eeaddd6b8462bc2dbc3",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s2.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s42",
+      "category": "CA",
+      "histogram_tag": "base",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s42__base.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "61a649fdafd0411e47864d579327577e383d19f3b79b0f9852f42976ba2871ce",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s42.json"
+      ]
+    },
+    {
+      "task_id": "tentq_SF_D_s42",
+      "category": "CA",
+      "histogram_tag": "after",
+      "original_path": "/root/autodl-tmp/supervisor_pilot/lx/ca/hist/tentq_SF_D_s42__after.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "5a09e61316b679c8cc869bd21c31492597dec60ee22011b0e4c8653146337432",
+      "source_records": [
+        "pipeline/lx/ca/runs/tentq_SF_D_s42.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s123_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s123_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "0421e1580773335a982b9538fb7fd6de1dbf4fea115bd3dd859d0b8a0640a151",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s123_d0.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s123_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s123_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1c5bf3cd30d7f95c93bf75acf55ae69adf2443cd7d15634457c97bcbf5aff7b1",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s123_d1.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s123_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s123_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "07497ba52336bdb8a574e9dfb12a2e2227bc7f872d8a2614570c9627af9eb336",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s123_d2.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s17_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s17_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d6610df19b9330a5764fcd15dc3113740b2fa8a8ac0c91c93408f3edfc093f04",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s17_d0.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s17_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s17_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8d17976b607de43ec7b2f3938c3e238aaab49164979206e9d118546c58a958cf",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s17_d1.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s17_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s17_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "791c777691a2eed045e0474c7d6ea381e6ce2b0ec87a5a483c95bd6fcca543f5",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s17_d2.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s1_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s1_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a0ae078f3a55714a13f99b6450788c3145cd02fa03638f98f9984c8c1e0585c2",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s1_d0.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s1_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s1_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "37d9eef4bcc5824ced7e717a341f24f263cc6ec2294c9dd6e05ed0434c717b03",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s1_d1.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s1_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s1_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1f454410dbc5c701630e6dcc81cbc843d58f16c55d99d994f746036179faaeab",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s1_d2.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s2_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s2_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3a811970db1859d9131b029b5df892098682c265ae2d3740add14665618e257c",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s2_d0.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s2_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s2_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "abbd84c0a9479a2d83ca365c4736423b351d001a8765875ce3824e8f3800f380",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s2_d1.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s2_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s2_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "c230045826bfbab9039ffe76aa03dc43c97b994f2366e26d6ff19bcca35987d4",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s2_d2.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s42_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s42_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8f17fd984fad98a81308adde6a160f1a0862824588722cff64d85b543c7659cf",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s42_d0.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s42_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s42_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "4d9ad5f533821b9ce0a506725dfd346f4f8ca3d714b4879851506460e0793546",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s42_d1.json"
+      ]
+    },
+    {
+      "task_id": "Anear_DL_s42_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_DL_s42_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d2ff49494eba05e9b9b4f470644d40c8b6368118c62eb60979a67ff8cd3001c8",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_DL_s42_d2.json"
+      ]
+    },
+    {
+      "task_id": "Anear_SF_s123_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_SF_s123_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8d9e489575135754f2a9bb883372f5ff449d349361cacbb9606f710415ab739c",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_SF_s123_d0.json"
+      ]
+    },
+    {
+      "task_id": "Anear_SF_s123_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_SF_s123_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "4d9ca8ce490ec11ee11865cd1c46ae1c1dc2d5111594727fa7a8afbacaa75dfe",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_SF_s123_d1.json"
+      ]
+    },
+    {
+      "task_id": "Anear_SF_s123_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_SF_s123_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "9dde1c210c4bc39910a4df98f9dbae88e9b0a9911988cfc1534c8c4bc388577b",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_SF_s123_d2.json"
+      ]
+    },
+    {
+      "task_id": "Anear_SF_s17_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_SF_s17_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "81c1bbcabc344674a51210b915d01fc4d199b9de0f1d3b1ff1fa5c11d1ca2b24",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_SF_s17_d0.json"
+      ]
+    },
+    {
+      "task_id": "Anear_SF_s17_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_SF_s17_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "df5da091fdb561c75a795d144c931c4b7b37c7cf497beac947eacc9766d1489d",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_SF_s17_d1.json"
+      ]
+    },
+    {
+      "task_id": "Anear_SF_s17_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_SF_s17_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "255ed59ca4256c57c7b1bdef8d6b4446cd48c8aeab4eba604e152fbdee32e6f0",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_SF_s17_d2.json"
+      ]
+    },
+    {
+      "task_id": "Anear_SF_s42_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_SF_s42_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "cbdbe7380b7cf3a6f51a6584d69b288d354676732c7909d03245b22935ba86b2",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_SF_s42_d0.json"
+      ]
+    },
+    {
+      "task_id": "Anear_SF_s42_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_SF_s42_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f16b3c02faa043b4bb59a99bcd383c06bdb94a5e7ad69fcbc4d13015268dc09a",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_SF_s42_d1.json"
+      ]
+    },
+    {
+      "task_id": "Anear_SF_s42_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/Anear_SF_s42_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "de82384ca35dc4152c2be29d7bde233d0a2eb99e0a4bcaa1b46df2a6379e41da",
+      "source_records": [
+        "pipeline/formal/cb/runs/Anear_SF_s42_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s123_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s123_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "775462b108a893a71eb2897e4b6670d43043d2bea595e3844cc76fd88053b122",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s123_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s123_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s123_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3f2706e5c0d92800230725aa0295209c3d76d915a2a873df44604fddec0cb9ba",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s123_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s123_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s123_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "5ffdd540c617da1e44ae78bd44b98767aca78324afbfd776bae33d427b9955b7",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s123_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s17_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s17_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a7b3a1573bc4367ecd80ad8174e409866766d70bab8dc7c1df4979b6032c4f54",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s17_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s17_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s17_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "7921879c97ae3d318b8da63a7c45e81ed1e8556731151839d51093d0595fcbb0",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s17_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s17_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s17_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "46240077134cbcbff5c50903a19069ea35001bd1f0b39d3fbea57031c40d5465",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s17_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s1_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s1_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8961f0c61960c411c8ebd25a2cea0959c0425c51dfd7653d9ed4d4aed2532e74",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s1_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s1_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s1_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "11610686561406edaea51381909dd7840656a519933195b01bd2ef1f0e27a9b2",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s1_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s1_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s1_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e8c8b724c87aa3ddaabaaba80e49c8d47ffadae0ce1bea3f519fea9a3f0120a7",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s1_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s2_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s2_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "9d8f2959f2b74bd6e577b37aefdf4fe34d38603d013de813973a722f5c92f217",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s2_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s2_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s2_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d9a690b14390a917918036001dbf9208325ee63aeec30324831ca13adc0593e4",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s2_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s2_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s2_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "814afa7863785886de461e353e52bc1b22d333d7f36a64e6c9a9adeed84b331e",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s2_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s42_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s42_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "8786c19feabe3396f28192131dbb1acf0aaba0e3b25239a84df0b5819df2ba58",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s42_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s42_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s42_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "6e3fc2af0ad7c84c9fd2d71e95112b78a9de8801131c63de4c92985288260fd1",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s42_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_DL_D_s42_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_DL_D_s42_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "30bd619ad1cf79257733aa85ac52db9e96b1a1aa5340603ec30cfedd59fc60b9",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_DL_D_s42_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s123_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_SF_D_s123_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1ac3bd9f814feb4282edb22be0aad3b900e688bb5a324389f213a1f08d634565",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_SF_D_s123_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s123_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_SF_D_s123_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "97607735e8f8737f157c2cd02f740aec7b1672a82442faea4002d6f1d9e4c7f2",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_SF_D_s123_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s123_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_SF_D_s123_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "f132652def562c9a9358d3a89bcc9aef27786b9843a3808013a24523cc891c86",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_SF_D_s123_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s17_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_SF_D_s17_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d36cf96eeffd178da75208c5ee30cb324cb017dd2a54d73e2826e209934b548c",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_SF_D_s17_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s17_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_SF_D_s17_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e1841e2b959d70016fbce777a6b537db7dfe22b064031d89cbebdc5be0208857",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_SF_D_s17_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s17_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_SF_D_s17_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "2f836ec4e5dd47e04a959a0bd8d3cd81ee9d4bea07e529ab31d9df5642fe7233",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_SF_D_s17_d2.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s42_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_SF_D_s42_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "ba9de2dc0c60e6120abc3b59a5c30d7ab2259e03b7b929f77e16449bc7d7431c",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_SF_D_s42_d0.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s42_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_SF_D_s42_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "930cdf74ea4cc9ef50c6c2458f8d1eaec4815576d679939c12d3b581d0576794",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_SF_D_s42_d1.json"
+      ]
+    },
+    {
+      "task_id": "far_SF_D_s42_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/far_SF_D_s42_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "1104d01171e3799ffc8388d68471b19a2d41dafae7b28b62860ffdb03ee571b1",
+      "source_records": [
+        "pipeline/formal/cb/runs/far_SF_D_s42_d2.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s123_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s123_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "9153be1b2c9c84d70ecf87e8d6e0f03b3cf9a324e85f8a4f29b004d7899d793d",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s123_d0.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s123_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s123_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "11ca9f3808755b2af06fe8ef128b7816fba13aba3d2ae3d57cc77c2251fd58cd",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s123_d1.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s123_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s123_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d018c5a5b9daefdbb6492ebbc604987fed429aaf0e67259d584d36a8106a3590",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s123_d2.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s17_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s17_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "c489c931532b8431e379e4de9d2cae46dd6a555aabe30c97524975371fff9599",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s17_d0.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s17_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s17_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "9e735534366ef1e05c82248194e1df2def5e33fbd55861cb56f532f404148e14",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s17_d1.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s17_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s17_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "7cf8a35135af387f248c6b3fa7c67bfbae25ee5fa0fcdb92cbc18596eab9aa93",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s17_d2.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s1_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s1_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "c7d0c3eec485cafa1e531ace4f0b2c458eaba677758d3934113aeabb955a82b4",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s1_d0.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s1_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s1_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "dade19c2a63b9db94cd78010e05e226236ee0b0821052266975e8820c6148419",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s1_d1.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s1_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s1_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "e4fbdbdefffc19b1bc2c98bc5e334305b5250b10798fc6ed0062386059616625",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s1_d2.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s2_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s2_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "364e1da8774468f1e688aca217b5711d2265f126c0b58e76af36eb063a9f34d7",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s2_d0.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s2_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s2_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "2323f2e8dbd48df8ce6b7cbf24dd1e7ce988de8fc076f65addf58e6f0d157eda",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s2_d1.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s2_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s2_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d4dad5131172f6e89cb6b27532d246fad267e0d5e4b6b82369290cb39150104d",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s2_d2.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s42_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s42_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "01ca1cf2c868720a00cfe9d8235278e144fc4bacc2f38d6562349e27e6b890dd",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s42_d0.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s42_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s42_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "4209b565855801d7eb6ba950167ca5d1ed56c7e16af0bfed909049e637046e88",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s42_d1.json"
+      ]
+    },
+    {
+      "task_id": "near_DL_D_s42_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_DL_D_s42_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "0e70c9501913e061a85a483a512bd7dc7b6acf56bf29b28e532cdf661578e550",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_DL_D_s42_d2.json"
+      ]
+    },
+    {
+      "task_id": "near_SF_D_s123_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_SF_D_s123_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "a7f8ce9b6e018a3a9e77df5c709bf1e12d446d143c9801c98f918adf1c4a347d",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_SF_D_s123_d0.json"
+      ]
+    },
+    {
+      "task_id": "near_SF_D_s123_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_SF_D_s123_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "25b239402572a0ba4e698299476ab5633c0c44c967821d7abc29eb9aadc167fc",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_SF_D_s123_d1.json"
+      ]
+    },
+    {
+      "task_id": "near_SF_D_s123_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_SF_D_s123_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "45e142d266c987c5c56918cacea076c3fccdfe15f300fe866fc279efd24b8fa4",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_SF_D_s123_d2.json"
+      ]
+    },
+    {
+      "task_id": "near_SF_D_s17_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_SF_D_s17_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "3de3e52f92056a394818596c99568c05175a079c97a367af6f1d412979092156",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_SF_D_s17_d0.json"
+      ]
+    },
+    {
+      "task_id": "near_SF_D_s17_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_SF_D_s17_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "46768bc371c30f9a8b7e380511c47835db31ad99bef70626af21b535525c1806",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_SF_D_s17_d1.json"
+      ]
+    },
+    {
+      "task_id": "near_SF_D_s17_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_SF_D_s17_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "60edf353dcf22e9d5b2b822a6a949c57ed42ddf6c5743b537d3c2abd01b51fe1",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_SF_D_s17_d2.json"
+      ]
+    },
+    {
+      "task_id": "near_SF_D_s42_d0",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_SF_D_s42_d0.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "777e375bbd2241a3b042bea250510a89cf9dcb8a5ed6df52ac1bb8d80daff8ad",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_SF_D_s42_d0.json"
+      ]
+    },
+    {
+      "task_id": "near_SF_D_s42_d1",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_SF_D_s42_d1.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "d3c0b7d90d469e6ad3395d71067fcc2b59b6ba5253a861c9a8ed26736c817fce",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_SF_D_s42_d1.json"
+      ]
+    },
+    {
+      "task_id": "near_SF_D_s42_d2",
+      "category": "CB",
+      "histogram_tag": null,
+      "original_path": "/root/autodl-tmp/supervisor_pilot/formal/cb/hist/near_SF_D_s42_d2.npz",
+      "expected_size_bytes": null,
+      "expected_sha256": "b34c0690f55c9deaa7b5acd022bdab5ca20eca994f7d142d93f076a12217178c",
+      "source_records": [
+        "pipeline/formal/cb/runs/near_SF_D_s42_d2.json"
+      ]
+    }
+  ]
+}

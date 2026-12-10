@@ -1,0 +1,9 @@
+{
+  "project": ".",
+  "pipeline": "pipeline",
+  "results": "results_tables",
+  "formal_assets": "assets/formal_runtime",
+  "raw_data": "data/raw/CAS",
+  "weights": "weights",
+  "histogram_mapping": "provenance/histogram_mappings.json"
+}

@@ -1,0 +1,166 @@
+{
+  "status": "frozen_before_training_and_validation",
+  "created_utc": "2026-12-08T21:59:19.123917+00:00",
+  "preflight_sha256": "83ef9f285c13d46d31b771367965c7876828ea8f00205dbd1614fed864069ac0",
+  "reference_candidate": "configs/protocols/current/e3_m3_m4_matched_candidate_v1.json",
+  "reference_candidate_sha256": "6d6eb9b05e97e44d5647e76a4007ac05716efc8fe205211a3c1223c6b0fd7eff",
+  "code_hashes": {
+    "scripts/training/run_e3_m3_m4_matched_development.py": "e8339ed173cf09b853a234bc52378ebc52c24563b99147e8b2188985be6e5287",
+    "scripts/training/run_e3_deeplab_development.py": "43c55c4955bb842b593a7febf1d8773798efdfa5348754fd52261f9758598bae",
+    "src/training/e3_ema_self_training.py": "b05e691b8f9fd608419354294d3ede4242869fa941b757fc3f19775d7ce1f708",
+    "src/training/e3_m4_online.py": "5ff53208d3b72f9af1cab5f382bfa34ad47858bfaa8ae9918e5f9db2008cdc23",
+    "src/training/e3_sam2_refinement.py": "33ec1a683aad01474e0b1458106274387a1675788928dbff3b2f09081e534754",
+    "src/training/e3_sam31_box_adapter.py": "c65557e4fe9579a1d1fa0181981b80248d42538ff6951c5e8f31f3e5e2d85f30",
+    "src/training/e3_sam31_checkpoint.py": "515f829577516ace6ab5c53a6944eb505da05851a6a6ae5325bc37f468ea320b",
+    "src/training/e3_sam31_session.py": "444a3adf77374bd6bfb212eb222dee78538907320d1827f1b82f00b781a921b2",
+    "src/training/segmentation_steps.py": "04abaa97ded8d0ccd466785a4dbf0eb8f364a9bc8440c787bf67db4fe8771f37",
+    "src/training/exploratory.py": "787936e339234469e7396c998f789a9a317fcaabb344b6f7a82d50150365e661",
+    "src/data/e3_training_v1.py": "2a9ccb82db86cb8eb0d258ea45464382527aac97571e98788e6ac0833d4e68cf",
+    "src/data/e3_m4_target.py": "673dcae33bfa02b13313ae1b5576b05ccf707a71bc08790328425c9185f313e5",
+    "src/data/e3_m2_histogram.py": "77f38973cea1dd3af90c351ffa2f3278539b5e5808c63d1f48a4120b457b66ed",
+    "src/data/e2_training_v1.py": "7b91f4f9c899510d853908ff583651bd7cd0888b257fb5f7aa7c68e55008ee20",
+    "src/data/geometric_augmentation.py": "33f23efdfda832e25c1151112ccd91e6852508eb00fad7ffd48862f3ade45c99",
+    "src/data/preprocessing.py": "33528ec45e7370c5ae12cbfdfa04ab398f8e4a2c9823d25d0c07a5587ae7742e",
+    "src/data/inference_validity.py": "00775f37be130e09f0bcd7da46ecbbb9cd1f637eb406d263cc9ab56c0260e723",
+    "src/models/deeplabv3plus.py": "4f107971dfaba4a1bd3b107553c14f3bbe88311cc8d24e177bc01c517911eb43",
+    "src/training/e3_m3_original_view.py": "9adb78cc6108b72000b991b5c4afebc2fdfa00ff8038967954e7fccd810b2aaa",
+    "scripts/training/run_e3_m4_matched_400_v1.py": "078af4e64b17e45ead778a3153fa7ec247c9030f05a92b457bad89d532bf18af"
+  },
+  "input_hashes": {
+    "configs/protocols/current/e3_deeplab_four_methods_development_v1.json": "42ab8d0ae663b3015a2dee4ac7b9b2814b851851b42ee659ee07de0531b13af8",
+    "configs/protocols/current/e3_d237_a484_unlabeled_data_v1.json": "bafa9cd6155d413c084722054bd49d9c06ea8f4d49c8f8585a6ed042bc92020b",
+    "configs/protocols/current/e3_m3_ema_self_training_candidate_v1.json": "87367192a46ed933796a458db5e0612ba124e5a739d646f966d864ed24b64d65",
+    "configs/protocols/current/e3_m4_sam31_box_candidate_v1.json": "84fbc89842ba391bb689b3bc2787f138c60d86c25cf36fa6d34adb680b0ccdc0",
+    "configs/protocols/current/uav_a_resnet50_imagenet_v1.json": "d14d5096a87a119497c8c4931e1ff7457efe4ba3ef2ce8b7194a99cdaedaeb3a",
+    "experiments/e3_deeplab_single_seed_development_v1/C/config.json": "86e26bacfec46d559ac49c46a9cefc08ee10524cedca5ab7e8b421479e0e2667",
+    "data/interim/splits/e2_equal237_candidates_v1/D_candidates.csv": "2bc7a2f866a8b7239bfc2f2710f11fa39a4c99c1035009ad9a98f432d01eedf7",
+    "data/interim/splits/e3_d237_a484_unlabeled_v1/target_train_images.csv": "98ed4195dd1f03c3b9739f12f2e3affdfdcc8aa8e40e82d2d9e754444f939bfc",
+    "data/interim/splits/moxitaidi_uav_spatial_split_formal_v1.csv": "8788ed446d7c2e9573ce1e9e8b77bff8a26eae4c0763d4eea7698889210c45ba"
+  },
+  "initial_D": {
+    "17": {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed17/training/last.pt",
+      "sha256": "a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b"
+    },
+    "42": {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed42/training/last.pt",
+      "sha256": "d7392f42441ea824ced8553abe6839b116476be3890b96f7470195684ec5a3d0"
+    },
+    "123": {
+      "path": "experiments/uav_D237_deeplab_fixed400_mQto7uuf/seed123/training/last.pt",
+      "sha256": "d49b2612c4f2df33192d1a012e3c649f127d4cc0795f58f4d470fce212549f50"
+    }
+  },
+  "m3_engine": {
+    "status": "candidate_not_frozen_no_adaptation_training",
+    "method": "M3 basic EMA self-training; not DACS or MIC",
+    "data_protocol": "configs/protocols/current/e3_d237_a484_unlabeled_data_v1.json",
+    "m2_config": "configs/protocols/current/e3_m2_histogram_match_v1.json",
+    "m2_enabled": false,
+    "mode": "self_training",
+    "ema_decay": 0.99,
+    "pseudo_label_threshold": 0.5,
+    "confidence_threshold": 0.95,
+    "target_weight": 1.0,
+    "target_weight_warmup_successful_updates": 0,
+    "dice_smooth": 1.0,
+    "bce_weight": 1.0,
+    "dice_weight": 1.0,
+    "teacher_student_geometry": "teacher and student receive the exact same already-augmented target tensor and validity mask",
+    "ema_parameter_and_float_buffer_rule": "teacher = decay * teacher + (1-decay) * student after successful optimizer update",
+    "ema_nonfloating_buffer_rule": "copy student nonfloating buffers, including integer counters, after successful optimizer update",
+    "source_only": "mode=source_only disables target access/loss; same student initialization and optimizer/update budget must be externally specified",
+    "target_labels": "forbidden",
+    "validation_test_access": "forbidden",
+    "start_from_D_checkpoint": "optional explicitly hash-verified checkpoint; no checkpoint/seed chosen by this config",
+    "freeze_student_batchnorm": true
+  },
+  "data": "D237 labeled source; A484 image only; no A training labels or test/E4",
+  "teacher_view": "original normalized target image for M3 and M4; no teacher geometry",
+  "student_view": "same exact synchronized horizontal/vertical flips and quarter turns; labels and loss-valid mask transformed to student view",
+  "common": {
+    "source_batch": 8,
+    "target_batch": 8,
+    "optimizer": "Adam fresh, lr 0.0001, no schedule",
+    "updates": 400,
+    "endpoint": "last student",
+    "bn": "student BN statistics frozen, teacher eval",
+    "precision": "student/teacher FP32, SAM local BF16, TF32 disabled after SAM construction",
+    "runtime": {
+      "deterministic_algorithms": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": true,
+      "tf32": false,
+      "CUBLAS_WORKSPACE_CONFIG": ":4096:8",
+      "cpu_threads": 2,
+      "workers": 0
+    },
+    "ema_decay": 0.99,
+    "teacher_confidence": 0.95,
+    "pseudo_label_threshold": 0.5,
+    "loss": "source BCE+Dice + target BCE+Dice over kept pixels; weight=1"
+  },
+  "sampling": "source seed=seed, target sampler=100*seed+1, target geometry=100*seed+2, complete batches cross epoch; SAM calls preserve global RNG",
+  "sam": {
+    "checkpoint": "/root/autodl-tmp/sam3_m4_assets/sam3.1_multiplex.pt",
+    "sha256": "0567debeec80ba4ac6369540c6c248025283cb3ff2b92827509e57e2b3541cb6",
+    "code_commit": "31cb7e624e4fe95301b1be1d4e809111593d2e45",
+    "min_component_pixels": 64,
+    "component_probability_threshold": 0.5,
+    "confidence_threshold": 0.95,
+    "sam_default_output_probability_threshold": 0.5,
+    "sam_internal_detection_score_threshold": 0.4,
+    "tau_meaning": "candidate-mask IoU with teacher connected component; no effect on confidence or SAM internal thresholds",
+    "rules": "existing refinement, rejection, conflict, background and NoData rules unchanged"
+  },
+  "stage1": {
+    "seed": 17,
+    "runs": [
+      "M3",
+      "M4_tau_0.4",
+      "M4_tau_0.5",
+      "M4_tau_0.6"
+    ],
+    "candidate_taus": [
+      0.4,
+      0.5,
+      0.6
+    ],
+    "selection": "highest 400-step 71-tile validation IoU; exact ties prefer 0.5, then 0.4, then 0.6",
+    "no_intermediate_validation": true
+  },
+  "stage2": {
+    "seeds": [
+      42,
+      123
+    ],
+    "runs": [
+      "M3",
+      "M4_selected_tau"
+    ],
+    "selected_tau_fixed_after_stage1": true
+  },
+  "evaluation": "final student only, 71 development validation tiles, threshold 0.5, valid-pixel pooled; no test/E4; same-region development repeat, not independent-region confirmation",
+  "checkpoint_policy": "one complete state per run atomically replaced at 200 and 400; no SAM probability/mask cache",
+  "limits": "maximum 8 trainings; no budget/parameter extension",
+  "space_preflight": {
+    "status": "passed",
+    "created_utc": "2026-12-08T21:59:09.178613+00:00",
+    "original_view_synthetic_tests": 2,
+    "m3_m4_no_refinement_equivalence": true,
+    "sam_rng_isolated_synthetic": true,
+    "restore_next_step_synthetic": true,
+    "source_trajectory_matches_existing": true,
+    "existing_real_sam_check": "experiments/e3_m4_online_integration_smoke_v1/summary.json",
+    "existing_real_sam_check_sha256": "151af320d893570417e1c132e6fee302209bb1dec903f61041074fd9b48b87b3",
+    "sam_tf32_effect": "pinned SAM constructor enables TF32 globally; new runner resets both matmul and cuDNN TF32 off after constructor and asserts each step",
+    "cuda_device": "NVIDIA GeForce RTX 5090",
+    "free_bytes": 6735974400,
+    "per_checkpoint_bytes_estimate": 427858524,
+    "eight_checkpoints_plus_atomic_bytes": 3850726716,
+    "safety_reserve_bytes": 2147483648,
+    "additional_allowance_bytes": 67108864,
+    "required_bytes": 6065319228,
+    "no_data_rasters_opened": true
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "status": "completed",
+  "source": "Jiuzhai_UAV_0.2m",
+  "seed": 17,
+  "training_scale_m": 0.2,
+  "successful_updates": 400,
+  "initial_model_sha256": "27bfa812af99f0e7b724c9c84cd45de23b4dd0c022ffc9ac391eacf7b58f6465",
+  "checkpoint": "experiments/resolution_original_reference_v1/Jiuzhai_UAV_0.2m/train_0.2m/last.pt",
+  "checkpoint_sha256": "01fa14cbdce7e183bba9a78798e6f48bcff9de79b4f197d10ed19a2fd7d98a4b",
+  "evaluations": {
+    "0.2": {
+      "loss": 0.7204532815524872,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 5922158,
+        "fp": 482854,
+        "fn": 2359108,
+        "tn": 9500466,
+        "valid_pixels": 18264586,
+        "samples": 71,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 8764120,
+          "f1": 14686278,
+          "precision": 6405012,
+          "recall": 8281266
+        },
+        "metrics": {
+          "iou": 0.6757276258198199,
+          "f1": 0.8064886147463639,
+          "precision": 0.9246130998661674,
+          "recall": 0.7151271315279571
+        }
+      }
+    },
+    "0.5": {
+      "loss": 0.6887385590901102,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 6135324,
+        "fp": 550254,
+        "fn": 2145942,
+        "tn": 9433066,
+        "valid_pixels": 18264586,
+        "samples": 71,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 8831520,
+          "f1": 14966844,
+          "precision": 6685578,
+          "recall": 8281266
+        },
+        "metrics": {
+          "iou": 0.6947075928039568,
+          "f1": 0.8198554083947157,
+          "precision": 0.9176953735338964,
+          "recall": 0.7408678817948849
+        }
+      }
+    },
+    "1.0": {
+      "loss": 0.805765156422606,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 5657516,
+        "fp": 410063,
+        "fn": 2623750,
+        "tn": 9573257,
+        "valid_pixels": 18264586,
+        "samples": 71,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 8691329,
+          "f1": 14348845,
+          "precision": 6067579,
+          "recall": 8281266
+        },
+        "metrics": {
+          "iou": 0.6509379635726597,
+          "f1": 0.7885674421878556,
+          "precision": 0.9324173611913417,
+          "recall": 0.6831704234594083
+        }
+      }
+    },
+    "2.0": {
+      "loss": 1.3249840191824311,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 3779940,
+        "fp": 181102,
+        "fn": 4501326,
+        "tn": 9802218,
+        "valid_pixels": 18264586,
+        "samples": 71,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 8462368,
+          "f1": 12242308,
+          "precision": 3961042,
+          "recall": 8281266
+        },
+        "metrics": {
+          "iou": 0.4466763912890576,
+          "f1": 0.6175208138857476,
+          "precision": 0.9542792022907104,
+          "recall": 0.4564447030200455
+        }
+      }
+    },
+    "4.0": {
+      "loss": 2.7049096182464973,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 398499,
+        "fp": 62470,
+        "fn": 7882767,
+        "tn": 9920850,
+        "valid_pixels": 18264586,
+        "samples": 71,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 8343736,
+          "f1": 8742235,
+          "precision": 460969,
+          "recall": 8281266
+        },
+        "metrics": {
+          "iou": 0.04776025991234622,
+          "f1": 0.09116638937296927,
+          "precision": 0.8644811256288384,
+          "recall": 0.04812054098974722
+        }
+      }
+    }
+  },
+  "preload_seconds": 2.1496687158942223,
+  "train_seconds": 39.261173006147146,
+  "evaluation_seconds": {
+    "0.2": 1.1589235365390778,
+    "0.5": 0.6103256493806839,
+    "1.0": 0.5830747112631798,
+    "2.0": 0.5904979817569256,
+    "4.0": 0.5902796722948551
+  },
+  "peak_gpu_bytes": 6015094272
+}

@@ -1,0 +1,13 @@
+{
+ "status":"precommitted_budget_diagnostic_not_formal", "seed":17,"initial_successful_updates":200,"final_successful_updates":400,
+ "groups":{
+  "A":{"name":"source-only continuation","prior":"experiments/e3_deeplab_single_seed_development_v1/A"},
+  "B":{"name":"source-only + M2 CDF histogram alignment","prior":"experiments/e3_deeplab_single_seed_development_v1/B"},
+  "C":{"name":"basic EMA self-training","prior":"experiments/e3_deeplab_single_seed_development_v1/C"},
+  "D":{"name":"simplified binary ClassMix","prior":"experiments/e3_deeplab_classmix_development_v1"}
+ },
+ "initial_source":"D237 DeepLab seed17 final400 SHA256 a0778a5cb33ff528561922bfdc15552a1141ca742e3cf833dd3c965f0d405c6b",
+ "continuation":"restore each full 200 step state including optimizer, teacher, RNG, sampler; no scheduler in original; checkpoints every 50 steps in new directory",
+ "protocol":"original group settings unchanged, batch source 8 and target 8 where applicable, Adam lr 0.0001, FP32, frozen BN running stats, original loss and augmentation",
+ "evaluation":"last student at 200 from existing evaluation and at 400 on D original and 71 A validation tiles; no target train labels, no formal test"
+}

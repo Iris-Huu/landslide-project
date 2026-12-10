@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "successful_updates": 200,
+  "checkpoint_sha256": "566ce0b2f522e3310ec281c71f00b4f0500eb9328b330f6b375139fb101d04c0",
+  "baseline_trajectory_checks": {
+    "source_trace_equal": true,
+    "target_epoch_equal": true,
+    "target_position_equal": true,
+    "target_order_equal": true,
+    "target_rng_equal": true,
+    "target_augmentation_seed_equal": true
+  }
+}

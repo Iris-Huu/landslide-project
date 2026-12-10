@@ -1,0 +1,125 @@
+{
+  "seed": 42,
+  "method": "A",
+  "successful_updates": 400,
+  "evaluation_200": {
+    "validation": {
+      "loss": 1.785286095010112,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 13197,
+        "fp": 1286,
+        "fn": 2116740,
+        "tn": 16417720,
+        "valid_pixels": 18548943,
+        "samples": 71,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 2131223,
+          "f1": 2144420,
+          "precision": 14483,
+          "recall": 2129937
+        },
+        "metrics": {
+          "iou": 0.006192219209345995,
+          "f1": 0.012308223202544278,
+          "precision": 0.9112062418007318,
+          "recall": 0.006195957908614199
+        }
+      }
+    },
+    "source_original": {
+      "loss": 0.6311079858013579,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 2334860,
+        "fp": 477358,
+        "fn": 1801027,
+        "tn": 57135487,
+        "valid_pixels": 61748732,
+        "samples": 237,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 4613245,
+          "f1": 6948105,
+          "precision": 2812218,
+          "recall": 4135887
+        },
+        "metrics": {
+          "iou": 0.5061209625762343,
+          "f1": 0.6720854103385023,
+          "precision": 0.8302556914151037,
+          "recall": 0.5645367003498887
+        }
+      }
+    },
+    "validation_samples": 71,
+    "source_samples": 237,
+    "no_augmentation_or_M2": true,
+    "endpoint": "student"
+  },
+  "evaluation_400": {
+    "validation": {
+      "loss": 1.6538382974596078,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 160806,
+        "fp": 12508,
+        "fn": 1969131,
+        "tn": 16406498,
+        "valid_pixels": 18548943,
+        "samples": 71,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 2142445,
+          "f1": 2303251,
+          "precision": 173314,
+          "recall": 2129937
+        },
+        "metrics": {
+          "iou": 0.07505723600839229,
+          "f1": 0.1396339348164833,
+          "precision": 0.9278304118536298,
+          "recall": 0.07549800768755133
+        }
+      }
+    },
+    "source_original": {
+      "loss": 0.4742090344013862,
+      "threshold": 0.5,
+      "confusion": {
+        "aggregation": "pooled_pixels",
+        "tp": 3233283,
+        "fp": 1079546,
+        "fn": 902604,
+        "tn": 56533299,
+        "valid_pixels": 61748732,
+        "samples": 237,
+        "empty_samples": 0,
+        "denominators": {
+          "iou": 5215433,
+          "f1": 8448716,
+          "precision": 4312829,
+          "recall": 4135887
+        },
+        "metrics": {
+          "iou": 0.6199452662894912,
+          "f1": 0.7653903859474032,
+          "precision": 0.7496895888986093,
+          "recall": 0.781762896326713
+        }
+      }
+    },
+    "validation_samples": 71,
+    "source_samples": 237,
+    "endpoint": "student",
+    "no_augmentation_or_M2": true
+  },
+  "source_trace_sha256": "d7e596b82a67faaa5f4c74a360c894261e596df092bd68fd2e3b17d68b5ce114",
+  "checkpoint_sha256": "69985e13e6013a97205331663f5ee9b85e11cc6f9e889ce7b8421ac5ad701d87",
+  "elapsed_seconds": 42.57353728637099,
+  "peak_allocated_bytes": 5786229760
+}

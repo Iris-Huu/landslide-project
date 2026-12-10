@@ -1,2 +1,5 @@
-release/** -text
-README.md text eol=lf
+# Keep hashed CSV bytes intact; accept CSV CRLF without hiding actual trailing spaces.
+# Frozen source and protocol hashes must survive checkout on every platform.
+* -text
+* whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
