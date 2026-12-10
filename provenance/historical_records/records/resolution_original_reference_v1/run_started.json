@@ -1,8 +1,0 @@
-{
-  "config_sha256": "a5f9312650afaa2c28350b3fb3b25f2b1e5d4b1421164d13ebe4833069ad907f",
-  "diagnostic_sha256": "c9fcb5693b5acb115a9ed24f761147c7376ca17bdcb99eb49e401aa77fef37fb",
-  "runner_sha256": "08e4d9f51c53cc006e900ebf809825b0c136a982c9772a1a7220c7ebd6c3cf41",
-  "torch": "2.8.0+cu128",
-  "cuda": "12.8",
-  "gpu": "NVIDIA GeForce RTX 5090"
-}

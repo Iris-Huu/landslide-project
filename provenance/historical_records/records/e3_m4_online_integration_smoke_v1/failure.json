@@ -1,4 +1,0 @@
-{
-  "error": "RuntimeError(\"Next step replay mismatch {'student_exact': False, 'teacher_exact': False, 'optimizer_exact': False, 'rng_exact': True, 'loss_and_diagnostics_exact': True, 'updates_exact': True}\")",
-  "traceback": "Traceback (most recent call last):\n  File \"/root/autodl-tmp/landslide_project/scripts/training/check_e3_m4_online_integration.py\", line 116, in <module>\n    try:main()\n        ^^^^^^\n  File \"/root/autodl-tmp/landslide_project/scripts/training/check_e3_m4_online_integration.py\", line 109, in main\n    if not all(replay_checks.values()):raise RuntimeError('Next step replay mismatch '+str(replay_checks))\n                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: Next step replay mismatch {'student_exact': False, 'teacher_exact': False, 'optimizer_exact': False, 'rng_exact': True, 'loss_and_diagnostics_exact': True, 'updates_exact': True}\n"
-}

@@ -1,8 +1,0 @@
-{
-  "status": "superseded_by_delivery_record",
-  "previous_status": "candidate_reviewed_not_tagged",
-  "previous_generated_utc": "2026-12-09T22:12:52.441189+00:00",
-  "current_delivery_record": "provenance/delivery_record.json",
-  "current_file_manifest": "provenance/delivery_files.json",
-  "no_tag_created": true
-}

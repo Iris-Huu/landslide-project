@@ -1,8 +1,0 @@
-{
-  "config_sha256": "3dc06bf72476226a450ad48224fff5f4992850b8aee7f2d63914fc98b1850e7a",
-  "runner_sha256": "f2cb3b32fa709d42d70bee7f464684dd888267c378e87ec1c2feae8a334b5e42",
-  "torch": "2.8.0+cu128",
-  "cuda": "12.8",
-  "gpu": "NVIDIA GeForce RTX 5090",
-  "scope": "only manifest train and development val; no main test or E4"
-}

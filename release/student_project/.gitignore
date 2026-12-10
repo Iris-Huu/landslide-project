@@ -1,0 +1,70 @@
+# 原始数据和处理后的大数据
+data/raw/
+data/processed/
+
+# 含原始影像内容的中间预览
+data/interim/image_previews/
+
+
+# 实验输出和日志
+experiments/*
+logs/
+
+# 模型权重和常见大文件
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.tif
+*.tiff
+*.zip
+
+# Python 缓存与本地环境
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# 凭据与本地配置
+.env
+.env.*
+*.pem
+*.key
+
+# 配准拼图数组与含原始影像的预览
+/data/interim/registration/mosaics_v1/
+
+# 本地模型权重及随附文件
+/weights/
+
+# 保留轻量机器结果；训练日志、缓存及检查点仍忽略
+!experiments/results/
+!experiments/results/**
+
+# 放行轻量结果后，重新排除该目录中的权重、影像、归档和凭据
+/experiments/results/**/*.pt
+/experiments/results/**/*.pth
+/experiments/results/**/*.ckpt
+/experiments/results/**/*.safetensors
+/experiments/results/**/*.onnx
+/experiments/results/**/*.bin
+/experiments/results/**/*.tif
+/experiments/results/**/*.tiff
+/experiments/results/**/*.zip
+/experiments/results/**/.env
+/experiments/results/**/.env.*
+/experiments/results/**/*.pem
+/experiments/results/**/*.key
+
+# 分辨率探索的派生影像缓存；清单与审计继续保留可跟踪
+/data/interim/degradation/endpoints_exploration_v1/cache/
+
+# 本地凭据及未完成下载
+.netrc
+.huggingface/token
+*.part
+*.partial
+*.incomplete
+*.crdownload

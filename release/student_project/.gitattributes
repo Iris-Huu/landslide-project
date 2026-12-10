@@ -1,0 +1,2 @@
+# Keep hashed CSV bytes intact; accept CSV CRLF without hiding actual trailing spaces.
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
